@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-11-28T16:00:43Z",
+ "asOf": "2026-11-28T20:45:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,186 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-11-27T16:00:43Z",
-   "to": "2026-11-28T16:00:43Z",
+   "from": "2026-11-27T20:45:00Z",
+   "to": "2026-11-28T20:45:00Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "7441c59b5063247a",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "lang": "en",
+      "publishedAt": "2026-11-28T20:45:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-28T21:54:55Z",
+      "day": "2026-11-28",
+      "category": "models",
+      "tags": [
+       "ai",
+       "startups",
+       "anthropic"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "7441c59b5063247a",
+      "related": [],
+      "score": {
+       "total": 67.5,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 100.0,
+        "novelty": 84.6
+       },
+       "asOf": "2026-11-28T20:45:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "Anthropic انکار می کند که کلود \"آموزش داده شده برای خرابکاری کار\"",
+        "excerpt": "Anthropic تلاش کرده است تا به اتهامات مربوط شود که chatbot کلود شرکت در حال تخریب انواع خاصی از کار است.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-28T21:54:55Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "3abc6b6c20438a10",
+      "url": "https://www.youtube.com/shorts/qPSI_u2aGTA",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Sharing code gives more people a chance to spot problems and fix them.",
+      "excerpt": "Red Hat’s Chris Wright explains why transparency matters for AI security. Catch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc",
+      "lang": "en",
+      "publishedAt": "2026-11-28T17:03:54Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-28T21:54:55Z",
+      "day": "2026-11-28",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/qPSI_u2aGTA/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "qPSI_u2aGTA",
+       "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA"
+      },
+      "eventId": "3abc6b6c20438a10",
+      "related": [],
+      "score": {
+       "total": 65.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 80.8,
+        "topic": 70.0,
+        "novelty": 88.2
+       },
+       "asOf": "2026-11-28T20:45:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کد اشتراک گذاری به افراد فرصت می دهد تا مشکلات را تشخیص دهند و آنها را اصلاح کنند.",
+        "excerpt": "کریس رایت کلاه قرمز توضیح می دهد که چرا شفافیت برای امنیت هوش مصنوعی مهم است. دانلود بازی NVIDIA AI Podcast: https://nvda",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-28T21:54:55Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "73f44d865de34c8b",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "excerpt": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move",
+      "lang": "en",
+      "publishedAt": "2026-11-28T18:54:58Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-28T21:54:55Z",
+      "day": "2026-11-28",
+      "category": "products",
+      "tags": [
+       "ai",
+       "cameras",
+       "gadgets",
+       "news",
+       "samsung",
+       "tech"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "Photo of blue Galaxy S26 Plus cameras",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "73f44d865de34c8b",
+      "related": [],
+      "score": {
+       "total": 61.1,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 89.9,
+        "topic": 65.0,
+        "novelty": 94.1
+       },
+       "asOf": "2026-11-28T20:45:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "سامسونگ یک ویژگی را آزمایش می کند که زاویه عکس هایی که قبلا گرفته اید را تغییر می دهد.",
+        "excerpt": "Android Authority کد را در نسخه بتا برای یک UI 9.5 پیدا کرد که به یک ویژگی به نام Recompose اشاره می کند که ممکن است به شما اجازه دهد زاویه عکس را بعد از گرفتن آن تغییر دهید. این کد بخشی از برنامه ویرایشگر عکس سامسونگ است و بر روی ابزار حرکت موجود ساخته شده است. کاربران می توانند بین حرکت به هم بزنند",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-28T21:54:55Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "4368ae26f97153ee",
@@ -47,15 +223,15 @@
       "eventId": "4368ae26f97153ee",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 61.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 76.1,
         "topic": 85.0,
         "novelty": 90.0
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -66,7 +242,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -76,217 +252,52 @@
     },
     {
      "article": {
-      "id": "356e5a9fe2342392",
-      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
-      "excerpt": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context…",
-      "lang": "en",
-      "publishedAt": "2026-11-28T14:45:01Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-28T16:57:36Z",
-      "day": "2026-11-28",
-      "category": "models",
-      "tags": [
-       "ai in practice",
-       "artificial intelligence",
-       "ai and math",
-       "math"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math.png",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
-      },
-      "eventId": "356e5a9fe2342392",
-      "related": [],
-      "score": {
-       "total": 60.4,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 93.0,
-        "topic": 100.0,
-        "novelty": 88.2
-       },
-       "asOf": "2026-11-28T16:00:43Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Terence Tao می بیند که هوش مصنوعی در “مال ریاضیات بزرگ” قرار دارد، اما شواهد شرکت های بزرگ تکنولوژی را “ففش های سمی” می نامد.",
-        "excerpt": "Terence Tao چشم انداز خود را از \" ریاضیات بزرگ\" در پادکست هارد Fork ترسیم می کند. به جای کار انفرادی، تیم های هوش مصنوعی انسان به طور سیستماتیک هزاران مشکل را ترسیم می کنند. او همچنین شواهد هوش مصنوعی را از شرکت های بزرگ تکنولوژی “فبار سمی” می نامد و می گوید که مدل ها مشکلات را حل می کنند اما نمی توانند نتایج خود را توضیح دهند. تائو امیدوار است که یک بخش جدید از کار که در آن AI اولین راه حل خشن را ارائه می دهد و انسان آن را در زمینه ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T16:57:36Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-recency"
-     ]
-    },
-    {
-     "article": {
-      "id": "3973f080fe72e258",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "id": "da0dc6110f1178a4",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
       "sourceId": "techcrunch-ai",
       "sourceName": "TechCrunch AI",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "excerpt": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
       "lang": "en",
-      "publishedAt": "2026-11-28T14:00:00Z",
+      "publishedAt": "2026-11-28T17:46:47Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-28T14:34:53Z",
+      "fetchedAt": "2026-11-28T21:54:55Z",
       "day": "2026-11-28",
       "category": "business",
       "tags": [
-       "startups",
        "ai",
-       "sakana ai"
+       "hardware",
+       "apple",
+       "openai"
       ],
-      "entities": [],
-      "brand": null,
+      "entities": [
+       "apple",
+       "openai"
+      ],
+      "brand": "openai",
       "image": {
        "url": "images/fallbacks/business.svg",
        "kind": "fallback"
       },
-      "eventId": "3973f080fe72e258",
+      "eventId": "da0dc6110f1178a4",
       "related": [],
       "score": {
-       "total": 59.0,
+       "total": 58.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 89.0,
+        "recency": 84.2,
         "topic": 55.0,
-        "novelty": 90.0
+        "novelty": 92.3
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
-        "title": "مدیر عامل Saana AI می گوید که مدل های خانگی آن بیش از امنیت ملی ژاپن است.",
-        "excerpt": "Saana AI قصد دارد رقابت صنعتی ژاپن را با مدل های هوش مصنوعی خانگی تقویت کند.",
+        "title": "لباس جدید OpenAI، اپل را به \"فروشندگان غیر قانونی\" متهم می کند",
+        "excerpt": "پس از اینکه اپل در تابستان امسال از OpenAI شکایت کرد، OpenAI با یک ضد لباس از خود اخراج شده است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T14:34:53Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "22def186f505dc00",
-      "url": "https://www.datacenterdynamics.com/en/opinions/from-pilot-to-production-three-enterprise-ai-infrastructure-decisions-that-matter",
-      "sourceId": "datacenter-dynamics",
-      "sourceName": "DatacenterDynamics",
-      "title": "Sponsored: From pilot to production: Three enterprise AI infrastructure decisions that matter",
-      "excerpt": "As enterprise AI moves from experimentation to production, infrastructure decisions carry greater weight. Here are three areas leaders should evaluate to scale AI with control, cost visibility, and operational resilience",
-      "lang": "en",
-      "publishedAt": "2026-11-28T16:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-28T16:57:36Z",
-      "day": "2026-11-28",
-      "category": "hardware",
-      "tags": [],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://media.datacenterdynamics.com/media/images/Martin-T-Olsen.2e16d0ba.fill-750x500.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.datacenterdynamics.com/en/rss/"
-      },
-      "eventId": "22def186f505dc00",
-      "related": [],
-      "score": {
-       "total": 57.5,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 99.9,
-        "topic": 70.0,
-        "novelty": 90.0
-       },
-       "asOf": "2026-11-28T16:00:43Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "حمایت: از خلبان تا تولید: سه تصمیم زیرساختی سازمانی که مهم است",
-        "excerpt": "همانطور که هوش مصنوعی سازمانی از آزمایش به تولید حرکت می کند، تصمیمات زیربنایی وزن بیشتری دارند. در اینجا سه رهبر حوزه باید AI را با کنترل، دید هزینه و انعطاف پذیری عملیاتی ارزیابی کنند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T16:57:36Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-recency"
-     ]
-    },
-    {
-     "article": {
-      "id": "256cd61e1a96beca",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-      "excerpt": "Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a “bombshell” revelation about encryption. Depending on what it is, it could have major consequences for the world’s secret information, and the…",
-      "lang": "en",
-      "publishedAt": "2026-11-28T05:00:30Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-28T07:59:53Z",
-      "day": "2026-11-28",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "computing",
-       "technology",
-       "mathematics",
-       "openai",
-       "anthropic"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/7b3c245cf23380f751f0177a251f8961f4cecd5a/0_0_2502_2003/master/2502.jpg?width=700&quality=85&auto=format&fit=max&s=fcac6dd8776c8a3b00a7ff6fd71c58a2",
-       "credit": "Photograph: Tomasz Zajda/Alamy",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "256cd61e1a96beca",
-      "related": [],
-      "score": {
-       "total": 57.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 53.0,
-        "topic": 85.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-11-28T16:00:43Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آیا AI می تواند رمزگذاری را بشکند؟ چه پیشرفت های ریاضی برای امنیت سایبری",
-        "excerpt": "کارشناسان پیشنهاد می کنند که شرکت های AI ممکن است بر روی \"کفت بمب\" بنشینند که می تواند عواقب شدیدی برای اطلاعات محرمانه ای داشته باشد که کارشناسان را هدایت می کند و فرماندار بانک انگلستان پیشنهاد کرده اند که شرکت های برتر AI ممکن است چیزی تحت کلاه خود داشته باشند - یک وحی \"قصد بمب\" در مورد رمزگذاری. بسته به آنچه که هست، می تواند عواقب عمده ای برای اطلاعات محرمانه جهان داشته باشد و ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T07:59:53Z"
+        "at": "2026-11-28T21:54:55Z"
        }
       }
      },
@@ -300,54 +311,54 @@
     },
     {
      "article": {
-      "id": "eb35ff7f0def1417",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+      "id": "53ed084752fdeb33",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
       "sourceId": "the-decoder",
       "sourceName": "The Decoder",
-      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-      "excerpt": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs…",
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "excerpt": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the…",
       "lang": "en",
-      "publishedAt": "2026-11-28T13:42:00Z",
+      "publishedAt": "2026-11-28T18:46:09Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-28T14:34:53Z",
+      "fetchedAt": "2026-11-28T21:54:55Z",
       "day": "2026-11-28",
-      "category": "safety",
+      "category": "research",
       "tags": [
        "ai in practice",
        "artificial intelligence",
-       "short news",
-       "ai and policy",
        "ai and safety",
-       "ai safety"
+       "ai and security",
+       "cybersecurity",
+       "safety"
       ],
       "entities": [
-       "anthropic"
+       "openai"
       ],
-      "brand": "claude",
+      "brand": null,
       "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue.png",
+       "url": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png",
        "kind": "feed",
        "sourceUrl": "https://the-decoder.com/feed/"
       },
-      "eventId": "eb35ff7f0def1417",
+      "eventId": "53ed084752fdeb33",
       "related": [],
       "score": {
-       "total": 57.3,
+       "total": 56.8,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 87.5,
-        "topic": 90.0,
-        "novelty": 83.3
+        "recency": 89.2,
+        "topic": 80.0,
+        "novelty": 90.0
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
-        "title": "پارلمان بریتانیا خواستار گزارش ایمنی METR بدون واکنش پس از واکنش های آنتروتیک بیشتر شواهد",
-        "excerpt": "پارلمان بریتانیا فشار بر آنتروپی را بالا می برد. لیام بایرن، رئیس کمیته، خواستار گزارش ایمنی ضعیف METR در مورد شتاب هوش مصنوعی تا ۴ دسامبر است. METR از Anthropic برای برش \"اطلاعات بیشتر\" شواهد قبل از انتشار انتقاد کرد. این قسمت سوالات گسترده تری در مورد شفافیت ارزیابی ایمنی داوطلبانه AI مطرح می کند و دوباره وابستگی اروپا به آزمایشگاه های هوش مصنوعی آمریکا را نشان می دهد.",
+        "title": "مطالعه جدید در مورد اینکه چگونه شرکت های AI سیستم های ایمنی را آزمایش می کنند، تردید دارد.",
+        "excerpt": "موسسه امنیت هوش مصنوعی بریتانیا سوال می کند که آیا تست های شبیه سازی شده برای مانیتورهای AI در واقع چیزی را ثابت می کند. در یک مطالعه جدید، یک مانیتور سابق OpenAI که بر روی GPT-5.4 ساخته شده است، تنها 0.2 تا 0.5 درصد از اقدامات مضر را در حملات استاندارد از دست داد، اما نزدیک به 23 درصد زمانی که محققان از روش های بهینه سازی شده استفاده کردند. تست های ساده به تنهایی ثابت نمی کنند که مانیتورها در استقرار زنده نگه خواهند داشت، ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T14:34:53Z"
+        "at": "2026-11-28T21:54:55Z"
        }
       }
      },
@@ -362,10 +373,126 @@
    ]
   },
   "weekly": {
-   "from": "2026-11-21T16:00:43Z",
-   "to": "2026-11-28T16:00:43Z",
+   "from": "2026-11-21T20:45:00Z",
+   "to": "2026-11-28T20:45:00Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "3abc6b6c20438a10",
+      "url": "https://www.youtube.com/shorts/qPSI_u2aGTA",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Sharing code gives more people a chance to spot problems and fix them.",
+      "excerpt": "Red Hat’s Chris Wright explains why transparency matters for AI security. Catch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc",
+      "lang": "en",
+      "publishedAt": "2026-11-28T17:03:54Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-28T21:54:55Z",
+      "day": "2026-11-28",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/qPSI_u2aGTA/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "qPSI_u2aGTA",
+       "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA"
+      },
+      "eventId": "3abc6b6c20438a10",
+      "related": [],
+      "score": {
+       "total": 68.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.5,
+        "topic": 70.0,
+        "novelty": 88.2
+       },
+       "asOf": "2026-11-28T20:45:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کد اشتراک گذاری به افراد فرصت می دهد تا مشکلات را تشخیص دهند و آنها را اصلاح کنند.",
+        "excerpt": "کریس رایت کلاه قرمز توضیح می دهد که چرا شفافیت برای امنیت هوش مصنوعی مهم است. دانلود بازی NVIDIA AI Podcast: https://nvda",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-28T21:54:55Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "7441c59b5063247a",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "lang": "en",
+      "publishedAt": "2026-11-28T20:45:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-28T21:54:55Z",
+      "day": "2026-11-28",
+      "category": "models",
+      "tags": [
+       "ai",
+       "startups",
+       "anthropic"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "7441c59b5063247a",
+      "related": [],
+      "score": {
+       "total": 67.5,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 100.0,
+        "novelty": 84.6
+       },
+       "asOf": "2026-11-28T20:45:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "Anthropic انکار می کند که کلود \"آموزش داده شده برای خرابکاری کار\"",
+        "excerpt": "Anthropic تلاش کرده است تا به اتهامات مربوط شود که chatbot کلود شرکت در حال تخریب انواع خاصی از کار است.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-28T21:54:55Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "49ef9cf5084cd81b",
@@ -401,15 +528,15 @@
        "92c709b4dedffefa"
       ],
       "score": {
-       "total": 67.1,
+       "total": 66.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 32.7,
+        "recency": 31.3,
         "topic": 100.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -420,7 +547,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 3,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -461,15 +588,15 @@
       "eventId": "3de8ad86ef21f8d0",
       "related": [],
       "score": {
-       "total": 66.0,
+       "total": 65.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.0,
+        "recency": 77.4,
         "topic": 70.0,
         "novelty": 92.9
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -480,7 +607,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -521,15 +648,15 @@
       "eventId": "4368ae26f97153ee",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 64.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 95.5,
         "topic": 85.0,
         "novelty": 90.0
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -540,7 +667,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -581,15 +708,15 @@
       "eventId": "256cd61e1a96beca",
       "related": [],
       "score": {
-       "total": 64.7,
+       "total": 63.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 89.9,
+        "recency": 85.9,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -600,7 +727,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -635,15 +762,15 @@
       "eventId": "2d7f8b4f8454af31",
       "related": [],
       "score": {
-       "total": 64.2,
+       "total": 63.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 68.0,
+        "recency": 65.0,
         "topic": 75.0,
         "novelty": 93.8
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -653,7 +780,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -693,15 +820,15 @@
       "eventId": "726045a047c880b6",
       "related": [],
       "score": {
-       "total": 64.1,
+       "total": 63.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 53.9,
+        "recency": 51.5,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -709,119 +836,6 @@
         "excerpt": "شما ما را در محل استقرار قرار داده اید. ❤️ ما از مشتریان و همه چیزهایی که ما با هم می سازیم سپاسگزار هستیم. با تشکر از شما برای اعتماد به ما و به اشتراک گذاری آنچه شما در طول راه یاد می گیرید.",
         "engine": "argos-en_fa-1.5",
         "at": "2026-11-26T02:53:49Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "ec8743068e332d96",
-      "url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How your dot can keep work moving while you’re away",
-      "excerpt": "Even when you step away for the holidays, work doesn’t always stop. Your dot can help. Raymond walks through how his dot keeps an eye on ongoing projects, flags what needs his attention, and helps move work forward so he can review and approve next steps on the go. Steal Raymond’s workflow. Try these prompts with your dot and make them your own: \"I’m stepping away until [time + time zone]. Watch…",
-      "lang": "en",
-      "publishedAt": "2026-11-25T18:21:11Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-25T19:24:12Z",
-      "day": "2026-11-25",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/A4UNP-axGHU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "A4UNP-axGHU",
-       "url": "https://www.youtube.com/watch?v=A4UNP-axGHU"
-      },
-      "eventId": "ec8743068e332d96",
-      "related": [],
-      "score": {
-       "total": 63.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 51.1,
-        "topic": 100.0,
-        "novelty": 86.7
-       },
-       "asOf": "2026-11-28T16:00:43Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه می توانید کار خود را در حالی که شما دور",
-        "excerpt": "حتی زمانی که برای تعطیلات قدم می گذارید، کار همیشه متوقف نمی شود. شما نمی توانید کمک کنید. ریموند از طریق چگونگی نگه داشتن یک چشم در پروژه های مداوم، پرچم آنچه که نیاز به توجه خود را، و کمک به حرکت به جلو به طوری که او می تواند بررسی و تایید گام های بعدی در ادامه. جریان کاری ریموند سعی کنید این موارد را با خود امتحان کنید و آنها را به خود اختصاص دهید: \"من تا زمان + منطقه زمانی از بین می روم.\" تماشا کنید ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-25T19:24:12Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "02a088434703556c",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-11-26T11:37:17Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-26T12:49:12Z",
-      "day": "2026-11-26",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "huggingface",
-       "meta"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-      },
-      "eventId": "02a088434703556c",
-      "related": [],
-      "score": {
-       "total": 63.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 60.4,
-        "topic": 80.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-11-28T16:00:43Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی داشبورد llama.cpp برای AMD Ryzen و Radeon",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-26T12:49:12Z"
        }
       }
      },
@@ -836,8 +850,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-10-29T16:00:43Z",
-   "to": "2026-11-28T16:00:43Z",
+   "from": "2026-10-29T20:45:00Z",
+   "to": "2026-11-28T20:45:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -875,15 +889,15 @@
        "f1eea0a2781af6aa"
       ],
       "score": {
-       "total": 76.7,
+       "total": 76.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 27.1,
+        "recency": 26.7,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -937,15 +951,15 @@
        "92c709b4dedffefa"
       ],
       "score": {
-       "total": 74.9,
+       "total": 74.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 71.5,
+        "recency": 70.6,
         "topic": 100.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -997,15 +1011,15 @@
        "d0b83026be95e613"
       ],
       "score": {
-       "total": 73.1,
+       "total": 73.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 44.0,
+        "recency": 43.4,
         "topic": 85.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1063,15 +1077,15 @@
        "ecab1061c917e910"
       ],
       "score": {
-       "total": 70.6,
+       "total": 70.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 70.3,
+        "recency": 69.4,
         "topic": 55.0,
         "novelty": 55.6
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1087,65 +1101,6 @@
      "reason": [
       "tier-2",
       "voices-3",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "726045a047c880b6",
-      "url": "https://www.youtube.com/watch?v=C6DENY3rgqg",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "You had us at Deployed",
-      "excerpt": "You had us at deployed. ❤️ We’re thankful for our customers and everything we’re building together. Thank you for trusting us and sharing what you’re learning along the way.",
-      "lang": "en",
-      "publishedAt": "2026-11-25T23:50:43Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-26T02:53:49Z",
-      "day": "2026-11-25",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i4.ytimg.com/vi/C6DENY3rgqg/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "C6DENY3rgqg",
-       "url": "https://www.youtube.com/watch?v=C6DENY3rgqg"
-      },
-      "eventId": "726045a047c880b6",
-      "related": [],
-      "score": {
-       "total": 70.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 83.1,
-        "topic": 100.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-11-28T16:00:43Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ما را در Deployed",
-        "excerpt": "شما ما را در محل استقرار قرار داده اید. ❤️ ما از مشتریان و همه چیزهایی که ما با هم می سازیم سپاسگزار هستیم. با تشکر از شما برای اعتماد به ما و به اشتراک گذاری آنچه شما در طول راه یاد می گیرید.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-26T02:53:49Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1182,15 +1137,15 @@
       "eventId": "ec8743068e332d96",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.8,
+        "recency": 80.7,
         "topic": 100.0,
         "novelty": 86.7
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1201,7 +1156,125 @@
        }
       }
      },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "726045a047c880b6",
+      "url": "https://www.youtube.com/watch?v=C6DENY3rgqg",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "You had us at Deployed",
+      "excerpt": "You had us at deployed. ❤️ We’re thankful for our customers and everything we’re building together. Thank you for trusting us and sharing what you’re learning along the way.",
+      "lang": "en",
+      "publishedAt": "2026-11-25T23:50:43Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-26T02:53:49Z",
+      "day": "2026-11-25",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/C6DENY3rgqg/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "C6DENY3rgqg",
+       "url": "https://www.youtube.com/watch?v=C6DENY3rgqg"
+      },
+      "eventId": "726045a047c880b6",
+      "related": [],
+      "score": {
+       "total": 69.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 82.0,
+        "topic": 100.0,
+        "novelty": 83.3
+       },
+       "asOf": "2026-11-28T20:45:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ما را در Deployed",
+        "excerpt": "شما ما را در محل استقرار قرار داده اید. ❤️ ما از مشتریان و همه چیزهایی که ما با هم می سازیم سپاسگزار هستیم. با تشکر از شما برای اعتماد به ما و به اشتراک گذاری آنچه شما در طول راه یاد می گیرید.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-26T02:53:49Z"
+       }
+      }
+     },
      "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "3abc6b6c20438a10",
+      "url": "https://www.youtube.com/shorts/qPSI_u2aGTA",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Sharing code gives more people a chance to spot problems and fix them.",
+      "excerpt": "Red Hat’s Chris Wright explains why transparency matters for AI security. Catch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc",
+      "lang": "en",
+      "publishedAt": "2026-11-28T17:03:54Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-28T21:54:55Z",
+      "day": "2026-11-28",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/qPSI_u2aGTA/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "qPSI_u2aGTA",
+       "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA"
+      },
+      "eventId": "3abc6b6c20438a10",
+      "related": [],
+      "score": {
+       "total": 69.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.9,
+        "topic": 70.0,
+        "novelty": 88.2
+       },
+       "asOf": "2026-11-28T20:45:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کد اشتراک گذاری به افراد فرصت می دهد تا مشکلات را تشخیص دهند و آنها را اصلاح کنند.",
+        "excerpt": "کریس رایت کلاه قرمز توضیح می دهد که چرا شفافیت برای امنیت هوش مصنوعی مهم است. دانلود بازی NVIDIA AI Podcast: https://nvda",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-28T21:54:55Z"
+       }
+      }
+     },
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1241,15 +1314,15 @@
       "eventId": "3de8ad86ef21f8d0",
       "related": [],
       "score": {
-       "total": 68.6,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.9,
+        "recency": 92.6,
         "topic": 70.0,
         "novelty": 92.9
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1260,7 +1333,7 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1295,15 +1368,15 @@
       "eventId": "2d7f8b4f8454af31",
       "related": [],
       "score": {
-       "total": 68.5,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.1,
+        "recency": 87.9,
         "topic": 75.0,
         "novelty": 93.8
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1313,7 +1386,7 @@
        }
       }
      },
-     "rank": 8,
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1349,72 +1422,19 @@
       "eventId": "02a088434703556c",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.0,
+        "recency": 84.8,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-11-28T16:00:43Z"
+       "asOf": "2026-11-28T20:45:00Z"
       },
       "tr": {
        "fa": {
         "title": "معرفی داشبورد llama.cpp برای AMD Ryzen و Radeon",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-26T12:49:12Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "d3aa48daa62df585",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-11-26T05:05:36Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-26T12:49:12Z",
-      "day": "2026-11-26",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/6365c3f398da81987e2753f2/zArpuP9uLsLz9luMW0K2g.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-      },
-      "eventId": "d3aa48daa62df585",
-      "related": [],
-      "score": {
-       "total": 67.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 84.4,
-        "topic": 75.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-11-28T16:00:43Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ساختمان بر روی Nemotron 3.5 Parse: Open Data، Fine-Tuning و Quick Inference",
         "engine": "argos-en_fa-1.5",
         "at": "2026-11-26T12:49:12Z"
        }
