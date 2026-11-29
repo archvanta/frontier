@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-11-29T00:00:00Z",
+ "asOf": "2026-11-29T12:37:38Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,56 +10,61 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-11-28T00:00:00Z",
-   "to": "2026-11-29T00:00:00Z",
+   "from": "2026-11-28T12:37:38Z",
+   "to": "2026-11-29T12:37:38Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "7441c59b5063247a",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "id": "2acd547e038bb843",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Who will reap the riches of the AI Gilded Age?",
+      "excerpt": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg’s count…",
       "lang": "en",
-      "publishedAt": "2026-11-28T20:45:00Z",
+      "publishedAt": "2026-11-29T11:00:07Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-28T21:54:55Z",
-      "day": "2026-11-28",
-      "category": "models",
+      "fetchedAt": "2026-11-29T12:41:55Z",
+      "day": "2026-11-29",
+      "category": "policy",
       "tags": [
-       "ai",
-       "startups",
-       "anthropic"
+       "anthropic",
+       "ai (artificial intelligence)",
+       "the super-rich",
+       "us income inequality",
+       "ipos",
+       "dario amodei"
       ],
       "entities": [
        "anthropic"
       ],
-      "brand": "claude",
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
+       "url": "https://i.guim.co.uk/img/media/54b95db96a7e335fb27a599e69442a5c7588a445/467_0_4679_3742/master/4679.jpg?width=700&quality=85&auto=format&fit=max&s=d6f89c66d78fc1a07ed491000387f4ec",
+       "credit": "Photograph: Brendan McDermid/Reuters",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "7441c59b5063247a",
+      "eventId": "2acd547e038bb843",
       "related": [],
       "score": {
-       "total": 64.0,
+       "total": 64.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 82.9,
-        "topic": 100.0,
-        "novelty": 84.6
+        "recency": 91.0,
+        "topic": 85.0,
+        "novelty": 91.7
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
-        "title": "Anthropic انکار می کند که کلود \"آموزش داده شده برای خرابکاری کار\"",
-        "excerpt": "Anthropic تلاش کرده است تا به اتهامات مربوط شود که chatbot کلود شرکت در حال تخریب انواع خاصی از کار است.",
+        "title": "چه کسی از ثروت هوش مصنوعی که در عصر طلایی به دست می آورد بهره می برد؟",
+        "excerpt": "این می تواند آینده ای را که صاحبان سرمایه در آن همه را می گیرند، یا کسب و کارهای کوچک را قادر سازد تا بهره وری عظیمی از هوش مصنوعی کسب کنند، هنوز عصر طلایی را بازسازی نکرده است. Dario Amodei و شش بنیانگذارش به شدت ثروتمند شده اند. اما سقوط آنها از پیشنهاد عمومی اولیه سهام Anthropic هر یک تا حدودی بیش از 20 میلیارد دلار اضافه شده است. با شمارش بلومبرگ ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T21:54:55Z"
+        "at": "2026-11-29T12:41:55Z"
        }
       }
      },
@@ -73,172 +78,173 @@
     },
     {
      "article": {
-      "id": "3abc6b6c20438a10",
-      "url": "https://www.youtube.com/shorts/qPSI_u2aGTA",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "Sharing code gives more people a chance to spot problems and fix them.",
-      "excerpt": "Red Hat’s Chris Wright explains why transparency matters for AI security. Catch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc",
+      "id": "a396a1fb216dcbb3",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "excerpt": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages…",
       "lang": "en",
-      "publishedAt": "2026-11-28T17:03:54Z",
+      "publishedAt": "2026-11-29T12:37:38Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-28T21:54:55Z",
-      "day": "2026-11-28",
-      "category": "hardware",
-      "tags": [],
-      "entities": [
-       "nvidia"
+      "fetchedAt": "2026-11-29T12:41:55Z",
+      "day": "2026-11-29",
+      "category": "models",
+      "tags": [
+       "ai in practice",
+       "artificial intelligence",
+       "ai research",
+       "anthropic",
+       "claude",
+       "research"
       ],
-      "brand": null,
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
       "image": {
-       "url": "https://i2.ytimg.com/vi/qPSI_u2aGTA/hqdefault.jpg",
+       "url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+       "sourceUrl": "https://the-decoder.com/feed/"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "qPSI_u2aGTA",
-       "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA"
-      },
-      "eventId": "3abc6b6c20438a10",
+      "eventId": "a396a1fb216dcbb3",
       "related": [],
       "score": {
-       "total": 62.7,
+       "total": 60.5,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 67.0,
-        "topic": 70.0,
-        "novelty": 88.2
+        "recency": 100.0,
+        "topic": 100.0,
+        "novelty": 75.0
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
-        "title": "کد اشتراک گذاری به افراد فرصت می دهد تا مشکلات را تشخیص دهند و آنها را اصلاح کنند.",
-        "excerpt": "کریس رایت کلاه قرمز توضیح می دهد که چرا شفافیت برای امنیت هوش مصنوعی مهم است. دانلود بازی NVIDIA AI Podcast: https://nvda",
+        "title": "Anthropic رد می کند ادعا می کند که کلود کار برنامه نویسی مرتبط با توسعه AI را خراب می کند",
+        "excerpt": "چندین کاربر، کلود Anthropic را متهم کرده اند که عمدا وظایف برنامه نویسی AI را خراب می کند. یک مطالعه مستقل در 295 جلسه آزمایشی هیچ مدرکی از آن پیدا نکرد و کلود هنگام ارائه زمینه هوش مصنوعی بیشتر کار کرد. Anthropic اذعان کرد که حفاظت های پنهان قبلی اشتباه بوده و رفتار عجیب و غریب در مدل را بیش از حد محتاط می داند. مقاله Anthropic رد می کند ادعا می کند که کلود خرابکاری می کند ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T21:54:55Z"
+        "at": "2026-11-29T12:41:55Z"
        }
       }
      },
      "rank": 2,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-3",
       "first-report",
-      "top-factor-reliability"
+      "top-factor-recency"
      ]
     },
     {
      "article": {
-      "id": "4368ae26f97153ee",
-      "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-      "excerpt": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan, he is expected to define what the UK government can do to help and support citizens of all ages. In a story arc refreshing the idea of a modern, “cradle to grave” welfare state, the document will, according to some…",
+      "id": "25dea78c542f541c",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "excerpt": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering…",
       "lang": "en",
-      "publishedAt": "2026-11-28T16:00:43Z",
+      "publishedAt": "2026-11-29T10:14:12Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-28T16:57:36Z",
-      "day": "2026-11-28",
-      "category": "policy",
+      "fetchedAt": "2026-11-29T12:41:55Z",
+      "day": "2026-11-29",
+      "category": "models",
       "tags": [
-       "business",
-       "andy burnham",
-       "politics",
-       "welfare",
-       "economic policy",
-       "economics"
+       "ai in practice",
+       "artificial intelligence",
+       "ai and science"
       ],
-      "entities": [],
+      "entities": [
+       "openai"
+      ],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/1af99028027c11918e5e55c443acd02f43e28b82/429_0_4201_3361/master/4201.jpg?width=700&quality=85&auto=format&fit=max&s=c34f4d1f1cfa98c59b0239fa36c6ed52",
-       "credit": "Photograph: Adrian Sherratt/Alamy",
+       "url": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
+       "alt": "Collage: AI magnifying glass over documents from 1808, a portrait of an officer, and a drawing of Fort William.",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://the-decoder.com/feed/"
       },
-      "eventId": "4368ae26f97153ee",
+      "eventId": "25dea78c542f541c",
       "related": [],
       "score": {
-       "total": 58.4,
+       "total": 59.8,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 63.0,
-        "topic": 85.0,
-        "novelty": 90.0
+        "recency": 87.1,
+        "topic": 100.0,
+        "novelty": 93.8
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه برنامه 10 ساله برنهام می تواند شادی بیشتری را به رشد بالاتر تبدیل کند",
-        "excerpt": "هدف قرار دادن GDP جاده ای برای نابودی است. یک تمرکز گسترده تر مورد نیاز است، از جوانان بهتر و خدمات سلامت روان گرفته تا دوره های کارآموزی بیشتر، زمانی که اندی برنهام برنامه 10 ساله خود را منتشر می کند، انتظار می رود او تعریف کند که دولت بریتانیا چه کاری می تواند برای کمک و حمایت از شهروندان در تمام سنین انجام دهد. در یک داستان، ایده یک دولت رفاه مدرن، \"به قبر\" را بازسازی می کند، این سند با توجه به برخی از ...",
+        "title": "آرشیو 22 دقیقه ای AI پیدا می کند تاریخ دانان تعجب می کنند که آیا زمان ریاضی آنها رسیده است",
+        "excerpt": "GPT-6.2 Astra ۲۲ دقیقه طول کشید تا یک پازل تاریخی را حل کند که برای سال ها یک مورخ کانادایی را شکست داده بود. مدل هوش مصنوعی، هنرمند را در پشت یک کتاب ۱۸۰۸ ناشناس شناسایی کرد و یک دفتر خاطرات سفر ناشناخته را در طول مسیر قرار داد. مورخان در حال حاضر بحث می کنند که آیا AI می تواند زمینه خود را به شیوه ریاضی تغییر دهد. آرشیو 22 دقیقه ای AI کشف کرده است که تاریخ دانان...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T16:57:36Z"
+        "at": "2026-11-29T12:41:55Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-3",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "73f44d865de34c8b",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "excerpt": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move",
+      "id": "582666727b0a5dab",
+      "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "excerpt": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problems The mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to discuss the whirlwind impact of artificial intelligence on mathematics. It came after a flurry of…",
       "lang": "en",
-      "publishedAt": "2026-11-28T18:54:58Z",
+      "publishedAt": "2026-11-29T06:00:03Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-28T21:54:55Z",
-      "day": "2026-11-28",
-      "category": "products",
+      "fetchedAt": "2026-11-29T12:41:55Z",
+      "day": "2026-11-29",
+      "category": "policy",
       "tags": [
-       "ai",
-       "cameras",
-       "gadgets",
-       "news",
-       "samsung",
-       "tech"
+       "mathematics",
+       "ai (artificial intelligence)",
+       "science",
+       "technology",
+       "anthropic",
+       "openai"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "Photo of blue Galaxy S26 Plus cameras",
+       "url": "https://i.guim.co.uk/img/media/0c22ffcb4fedc6fcc9a3c1433860db22fbadd1be/600_0_6046_4835/master/6046.jpg?width=700&quality=85&auto=format&fit=max&s=f06668108996bb2b88cdfac1f1c367a5",
+       "credit": "Photograph: Luciano de Polo Stokkete/Alamy",
        "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "73f44d865de34c8b",
+      "eventId": "582666727b0a5dab",
       "related": [],
       "score": {
-       "total": 58.1,
+       "total": 59.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 74.6,
-        "topic": 65.0,
-        "novelty": 94.1
+        "recency": 68.2,
+        "topic": 85.0,
+        "novelty": 93.8
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
-        "title": "سامسونگ یک ویژگی را آزمایش می کند که زاویه عکس هایی که قبلا گرفته اید را تغییر می دهد.",
-        "excerpt": "Android Authority کد را در نسخه بتا برای یک UI 9.5 پیدا کرد که به یک ویژگی به نام Recompose اشاره می کند که ممکن است به شما اجازه دهد زاویه عکس را بعد از گرفتن آن تغییر دهید. این کد بخشی از برنامه ویرایشگر عکس سامسونگ است و بر روی ابزار حرکت موجود ساخته شده است. کاربران می توانند بین حرکت به هم بزنند",
+        "title": "اشک و نافرمانی: ریاضیدانان برای پیدا کردن معنی پس از آنفولانزای راه حل های AI",
+        "excerpt": "پس از احساس غرق شدن توسط قدرت AI، استادان پیشرو می گویند که ارزش در ریاضیات بیشتر از یافتن راه حل برای مشکلات خلق و خوی در جلسه انجمن سلطنتی مضطرب است، به گفته حداقل. این گردهمایی، خانه ای پر از بیش از ۳۰۰ نفر و ۷۰۰ نفر آنلاین، به سرعت برای بحث در مورد تاثیر هوش مصنوعی بر ریاضیات گرد هم آمد. بعد از یک وحشت از ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T21:54:55Z"
+        "at": "2026-11-29T12:41:55Z"
        }
       }
      },
@@ -252,133 +258,6 @@
     },
     {
      "article": {
-      "id": "da0dc6110f1178a4",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "excerpt": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "lang": "en",
-      "publishedAt": "2026-11-28T17:46:47Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-28T21:54:55Z",
-      "day": "2026-11-28",
-      "category": "business",
-      "tags": [
-       "ai",
-       "hardware",
-       "apple",
-       "openai"
-      ],
-      "entities": [
-       "apple",
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "da0dc6110f1178a4",
-      "related": [],
-      "score": {
-       "total": 55.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 69.8,
-        "topic": 55.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-11-29T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "لباس جدید OpenAI، اپل را به \"فروشندگان غیر قانونی\" متهم می کند",
-        "excerpt": "پس از اینکه اپل در تابستان امسال از OpenAI شکایت کرد، OpenAI با یک ضد لباس از خود اخراج شده است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T21:54:55Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "53ed084752fdeb33",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "excerpt": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the…",
-      "lang": "en",
-      "publishedAt": "2026-11-28T18:46:09Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-28T21:54:55Z",
-      "day": "2026-11-28",
-      "category": "research",
-      "tags": [
-       "ai in practice",
-       "artificial intelligence",
-       "ai and safety",
-       "ai and security",
-       "cybersecurity",
-       "safety"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
-      },
-      "eventId": "53ed084752fdeb33",
-      "related": [],
-      "score": {
-       "total": 53.8,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 73.9,
-        "topic": 80.0,
-        "novelty": 90.0
-       },
-       "asOf": "2026-11-29T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مطالعه جدید در مورد اینکه چگونه شرکت های AI سیستم های ایمنی را آزمایش می کنند، تردید دارد.",
-        "excerpt": "موسسه امنیت هوش مصنوعی بریتانیا سوال می کند که آیا تست های شبیه سازی شده برای مانیتورهای AI در واقع چیزی را ثابت می کند. در یک مطالعه جدید، یک مانیتور سابق OpenAI که بر روی GPT-5.4 ساخته شده است، تنها 0.2 تا 0.5 درصد از اقدامات مضر را در حملات استاندارد از دست داد، اما نزدیک به 23 درصد زمانی که محققان از روش های بهینه سازی شده استفاده کردند. تست های ساده به تنهایی ثابت نمی کنند که مانیتورها در استقرار زنده نگه خواهند داشت، ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T21:54:55Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    }
-   ]
-  },
-  "weekly": {
-   "from": "2026-11-22T00:00:00Z",
-   "to": "2026-11-29T00:00:00Z",
-   "halfLifeHours": 72,
-   "picks": [
-    {
-     "article": {
       "id": "3abc6b6c20438a10",
       "url": "https://www.youtube.com/shorts/qPSI_u2aGTA",
       "sourceId": "nvidia-youtube",
@@ -409,15 +288,15 @@
       "eventId": "3abc6b6c20438a10",
       "related": [],
       "score": {
-       "total": 68.0,
+       "total": 55.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.5,
+        "recency": 32.3,
         "topic": 70.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -428,7 +307,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -466,15 +345,15 @@
       "eventId": "7441c59b5063247a",
       "related": [],
       "score": {
-       "total": 66.8,
+       "total": 55.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 96.9,
+        "recency": 40.0,
         "topic": 100.0,
         "novelty": 84.6
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -485,14 +364,21 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
-    },
+    }
+   ]
+  },
+  "weekly": {
+   "from": "2026-11-22T12:37:38Z",
+   "to": "2026-11-29T12:37:38Z",
+   "halfLifeHours": 72,
+   "picks": [
     {
      "article": {
       "id": "49ef9cf5084cd81b",
@@ -528,15 +414,15 @@
        "92c709b4dedffefa"
       ],
       "score": {
-       "total": 66.7,
+       "total": 66.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 30.3,
+        "recency": 26.8,
         "topic": 100.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -547,11 +433,249 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 1,
      "sources": 2,
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "3abc6b6c20438a10",
+      "url": "https://www.youtube.com/shorts/qPSI_u2aGTA",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Sharing code gives more people a chance to spot problems and fix them.",
+      "excerpt": "Red Hat’s Chris Wright explains why transparency matters for AI security. Catch the NVIDIA AI Podcast: https://nvda.ws/3XKEiqc",
+      "lang": "en",
+      "publishedAt": "2026-11-28T17:03:54Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-28T21:54:55Z",
+      "day": "2026-11-28",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/qPSI_u2aGTA/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "qPSI_u2aGTA",
+       "url": "https://www.youtube.com/watch?v=qPSI_u2aGTA"
+      },
+      "eventId": "3abc6b6c20438a10",
+      "related": [],
+      "score": {
+       "total": 65.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 82.8,
+        "topic": 70.0,
+        "novelty": 88.2
+       },
+       "asOf": "2026-11-29T12:37:38Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کد اشتراک گذاری به افراد فرصت می دهد تا مشکلات را تشخیص دهند و آنها را اصلاح کنند.",
+        "excerpt": "کریس رایت کلاه قرمز توضیح می دهد که چرا شفافیت برای امنیت هوش مصنوعی مهم است. دانلود بازی NVIDIA AI Podcast: https://nvda",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-28T21:54:55Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "2acd547e038bb843",
+      "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Who will reap the riches of the AI Gilded Age?",
+      "excerpt": "It could portend a future in which owners of capital take all, or enable small businesses to reap huge productivity gains Artificial intelligence hasn’t quite recreated the Gilded Age, yet. Dario Amodei and his six co-founders have been made immensely rich. But their windfall from the initial public offering of Anthropic shares added up to somewhat more than $20bn each. By Bloomberg’s count…",
+      "lang": "en",
+      "publishedAt": "2026-11-29T11:00:07Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-29T12:41:55Z",
+      "day": "2026-11-29",
+      "category": "policy",
+      "tags": [
+       "anthropic",
+       "ai (artificial intelligence)",
+       "the super-rich",
+       "us income inequality",
+       "ipos",
+       "dario amodei"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/54b95db96a7e335fb27a599e69442a5c7588a445/467_0_4679_3742/master/4679.jpg?width=700&quality=85&auto=format&fit=max&s=d6f89c66d78fc1a07ed491000387f4ec",
+       "credit": "Photograph: Brendan McDermid/Reuters",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "2acd547e038bb843",
+      "related": [],
+      "score": {
+       "total": 65.6,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 98.4,
+        "topic": 85.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-11-29T12:37:38Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چه کسی از ثروت هوش مصنوعی که در عصر طلایی به دست می آورد بهره می برد؟",
+        "excerpt": "این می تواند آینده ای را که صاحبان سرمایه در آن همه را می گیرند، یا کسب و کارهای کوچک را قادر سازد تا بهره وری عظیمی از هوش مصنوعی کسب کنند، هنوز عصر طلایی را بازسازی نکرده است. Dario Amodei و شش بنیانگذارش به شدت ثروتمند شده اند. اما سقوط آنها از پیشنهاد عمومی اولیه سهام Anthropic هر یک تا حدودی بیش از 20 میلیارد دلار اضافه شده است. با شمارش بلومبرگ ...",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-29T12:41:55Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "582666727b0a5dab",
+      "url": "https://www.theguardian.com/science/2026/nov/29/mathematicians-finding-meaning-amid-ai-solutions",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions",
+      "excerpt": "After feeling overwhelmed by AI’s power, leading professors say value in maths is more than simply finding solutions to problems The mood at the Royal Society meeting was anxious, to say the least. The gathering, a full house of more than 300 in-person and 700 online, was hastily convened to discuss the whirlwind impact of artificial intelligence on mathematics. It came after a flurry of…",
+      "lang": "en",
+      "publishedAt": "2026-11-29T06:00:03Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-29T12:41:55Z",
+      "day": "2026-11-29",
+      "category": "policy",
+      "tags": [
+       "mathematics",
+       "ai (artificial intelligence)",
+       "science",
+       "technology",
+       "anthropic",
+       "openai"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/0c22ffcb4fedc6fcc9a3c1433860db22fbadd1be/600_0_6046_4835/master/6046.jpg?width=700&quality=85&auto=format&fit=max&s=f06668108996bb2b88cdfac1f1c367a5",
+       "credit": "Photograph: Luciano de Polo Stokkete/Alamy",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "582666727b0a5dab",
+      "related": [],
+      "score": {
+       "total": 64.9,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 93.8,
+        "topic": 85.0,
+        "novelty": 93.8
+       },
+       "asOf": "2026-11-29T12:37:38Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اشک و نافرمانی: ریاضیدانان برای پیدا کردن معنی پس از آنفولانزای راه حل های AI",
+        "excerpt": "پس از احساس غرق شدن توسط قدرت AI، استادان پیشرو می گویند که ارزش در ریاضیات بیشتر از یافتن راه حل برای مشکلات خلق و خوی در جلسه انجمن سلطنتی مضطرب است، به گفته حداقل. این گردهمایی، خانه ای پر از بیش از ۳۰۰ نفر و ۷۰۰ نفر آنلاین، به سرعت برای بحث در مورد تاثیر هوش مصنوعی بر ریاضیات گرد هم آمد. بعد از یک وحشت از ...",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-29T12:41:55Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "7441c59b5063247a",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "lang": "en",
+      "publishedAt": "2026-11-28T20:45:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-28T21:54:55Z",
+      "day": "2026-11-28",
+      "category": "models",
+      "tags": [
+       "ai",
+       "startups",
+       "anthropic"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "7441c59b5063247a",
+      "related": [],
+      "score": {
+       "total": 64.6,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 85.8,
+        "topic": 100.0,
+        "novelty": 84.6
+       },
+       "asOf": "2026-11-29T12:37:38Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "Anthropic انکار می کند که کلود \"آموزش داده شده برای خرابکاری کار\"",
+        "excerpt": "Anthropic تلاش کرده است تا به اتهامات مربوط شود که chatbot کلود شرکت در حال تخریب انواع خاصی از کار است.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-28T21:54:55Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -588,15 +712,15 @@
       "eventId": "3de8ad86ef21f8d0",
       "related": [],
       "score": {
-       "total": 64.8,
+       "total": 63.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 75.0,
+        "recency": 66.4,
         "topic": 70.0,
         "novelty": 92.9
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -607,130 +731,10 @@
        }
       }
      },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4368ae26f97153ee",
-      "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-      "excerpt": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan, he is expected to define what the UK government can do to help and support citizens of all ages. In a story arc refreshing the idea of a modern, “cradle to grave” welfare state, the document will, according to some…",
-      "lang": "en",
-      "publishedAt": "2026-11-28T16:00:43Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-28T16:57:36Z",
-      "day": "2026-11-28",
-      "category": "policy",
-      "tags": [
-       "business",
-       "andy burnham",
-       "politics",
-       "welfare",
-       "economic policy",
-       "economics"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/1af99028027c11918e5e55c443acd02f43e28b82/429_0_4201_3361/master/4201.jpg?width=700&quality=85&auto=format&fit=max&s=c34f4d1f1cfa98c59b0239fa36c6ed52",
-       "credit": "Photograph: Adrian Sherratt/Alamy",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "4368ae26f97153ee",
-      "related": [],
-      "score": {
-       "total": 64.3,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 92.6,
-        "topic": 85.0,
-        "novelty": 90.0
-       },
-       "asOf": "2026-11-29T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه برنامه 10 ساله برنهام می تواند شادی بیشتری را به رشد بالاتر تبدیل کند",
-        "excerpt": "هدف قرار دادن GDP جاده ای برای نابودی است. یک تمرکز گسترده تر مورد نیاز است، از جوانان بهتر و خدمات سلامت روان گرفته تا دوره های کارآموزی بیشتر، زمانی که اندی برنهام برنامه 10 ساله خود را منتشر می کند، انتظار می رود او تعریف کند که دولت بریتانیا چه کاری می تواند برای کمک و حمایت از شهروندان در تمام سنین انجام دهد. در یک داستان، ایده یک دولت رفاه مدرن، \"به قبر\" را بازسازی می کند، این سند با توجه به برخی از ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T16:57:36Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "256cd61e1a96beca",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/could-ai-break-encryption-what-mathematical-breakthroughs-mean-for-cybersecurity",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Could AI break encryption? What mathematical breakthroughs mean for cybersecurity",
-      "excerpt": "Experts suggest AI companies may be sitting on ‘bombshell’ that could have severe consequences for secret information Leading experts and the governor of the Bank of England have suggested that top AI companies might have something under their hat – a “bombshell” revelation about encryption. Depending on what it is, it could have major consequences for the world’s secret information, and the…",
-      "lang": "en",
-      "publishedAt": "2026-11-28T05:00:30Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-28T07:59:53Z",
-      "day": "2026-11-28",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "computing",
-       "technology",
-       "mathematics",
-       "openai",
-       "anthropic"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/7b3c245cf23380f751f0177a251f8961f4cecd5a/0_0_2502_2003/master/2502.jpg?width=700&quality=85&auto=format&fit=max&s=fcac6dd8776c8a3b00a7ff6fd71c58a2",
-       "credit": "Photograph: Tomasz Zajda/Alamy",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "256cd61e1a96beca",
-      "related": [],
-      "score": {
-       "total": 63.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 83.3,
-        "topic": 85.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-11-29T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آیا AI می تواند رمزگذاری را بشکند؟ چه پیشرفت های ریاضی برای امنیت سایبری",
-        "excerpt": "کارشناسان پیشنهاد می کنند که شرکت های AI ممکن است بر روی \"کفت بمب\" بنشینند که می تواند عواقب شدیدی برای اطلاعات محرمانه ای داشته باشد که کارشناسان را هدایت می کند و فرماندار بانک انگلستان پیشنهاد کرده اند که شرکت های برتر AI ممکن است چیزی تحت کلاه خود داشته باشند - یک وحی \"قصد بمب\" در مورد رمزگذاری. بسته به آنچه که هست، می تواند عواقب عمده ای برای اطلاعات محرمانه جهان داشته باشد و ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T07:59:53Z"
-       }
-      }
-     },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -767,15 +771,15 @@
       "eventId": "726045a047c880b6",
       "related": [],
       "score": {
-       "total": 63.3,
+       "total": 62.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 49.9,
+        "recency": 44.2,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -821,15 +825,15 @@
       "eventId": "2d7f8b4f8454af31",
       "related": [],
       "score": {
-       "total": 63.2,
+       "total": 61.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 63.0,
+        "recency": 55.8,
         "topic": 75.0,
         "novelty": 93.8
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -850,8 +854,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-10-30T00:00:00Z",
-   "to": "2026-11-29T00:00:00Z",
+   "from": "2026-10-30T12:37:38Z",
+   "to": "2026-11-29T12:37:38Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -889,15 +893,15 @@
        "f1eea0a2781af6aa"
       ],
       "score": {
-       "total": 76.6,
+       "total": 76.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 26.5,
+        "recency": 25.5,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -951,15 +955,15 @@
        "92c709b4dedffefa"
       ],
       "score": {
-       "total": 74.6,
+       "total": 74.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 69.9,
+        "recency": 67.4,
         "topic": 100.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -1011,15 +1015,15 @@
        "d0b83026be95e613"
       ],
       "score": {
-       "total": 72.9,
+       "total": 72.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 43.0,
+        "recency": 41.5,
         "topic": 85.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -1077,15 +1081,15 @@
        "ecab1061c917e910"
       ],
       "score": {
-       "total": 70.3,
+       "total": 69.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 68.7,
+        "recency": 66.3,
         "topic": 55.0,
         "novelty": 55.6
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -1137,15 +1141,15 @@
       "eventId": "ec8743068e332d96",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 79.9,
+        "recency": 77.0,
         "topic": 100.0,
         "novelty": 86.7
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -1196,15 +1200,15 @@
       "eventId": "726045a047c880b6",
       "related": [],
       "score": {
-       "total": 69.6,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.2,
+        "recency": 78.3,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -1255,15 +1259,15 @@
       "eventId": "3abc6b6c20438a10",
       "related": [],
       "score": {
-       "total": 68.9,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.0,
+        "recency": 94.5,
         "topic": 70.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -1314,15 +1318,15 @@
       "eventId": "3de8ad86ef21f8d0",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 88.4,
         "topic": 70.0,
         "novelty": 92.9
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -1368,15 +1372,15 @@
       "eventId": "2d7f8b4f8454af31",
       "related": [],
       "score": {
-       "total": 68.0,
+       "total": 67.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.1,
+        "recency": 83.9,
         "topic": 75.0,
         "novelty": 93.8
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
@@ -1422,15 +1426,15 @@
       "eventId": "02a088434703556c",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 67.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.0,
+        "recency": 81.0,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-11-29T00:00:00Z"
+       "asOf": "2026-11-29T12:37:38Z"
       },
       "tr": {
        "fa": {
