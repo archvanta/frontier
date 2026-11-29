@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-11-29T19:04:31Z",
+ "asOf": "2026-11-29T21:29:31Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,127 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-11-28T19:04:31Z",
-   "to": "2026-11-29T19:04:31Z",
+   "from": "2026-11-28T21:29:31Z",
+   "to": "2026-11-29T21:29:31Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "10586a2be5767ef2",
+      "url": "https://www.youtube.com/shorts/Qr4xU7lJi7o",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "NVIDIA GTC DC stars on Tuesday. Who's ready?",
+      "excerpt": "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C.",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:13:27Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-29T21:49:20Z",
+      "day": "2026-11-29",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/Qr4xU7lJi7o/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Qr4xU7lJi7o",
+       "url": "https://www.youtube.com/watch?v=Qr4xU7lJi7o"
+      },
+      "eventId": "10586a2be5767ef2",
+      "related": [],
+      "score": {
+       "total": 69.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.5,
+        "topic": 70.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-11-29T21:29:31Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ستاره های NVIDIA GTC در روز سه شنبه چه کسی آماده است؟",
+        "excerpt": "ما آخرین هوش مصنوعی را از سن خوزه تا برلین گرفته ایم و اکنون به واشنگتن دی سی می رویم.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-29T21:49:20Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "4193f290e6724293",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "excerpt": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:29:31Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-29T21:49:20Z",
+      "day": "2026-11-29",
+      "category": "business",
+      "tags": [
+       "ai",
+       "apps",
+       "social",
+       "anthropic",
+       "granola",
+       "hinge"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/business.svg",
+       "kind": "fallback"
+      },
+      "eventId": "4193f290e6724293",
+      "related": [],
+      "score": {
+       "total": 61.1,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 55.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-11-29T21:29:31Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "هر کاری که با AI انجام می دهید، از آن استفاده نکنید تا به طور مخفیانه تاریخ های خود را ثبت کنید.",
+        "excerpt": "یک مدیر صندوق امنیتی به قدری مجذوب بهینه سازی جستجوی عاشقانه خود بود که او مخفیانه تاریخ های خود را ثبت کرد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-29T21:49:20Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "c5cb967b5923c248",
@@ -46,15 +163,15 @@
       "eventId": "c5cb967b5923c248",
       "related": [],
       "score": {
-       "total": 61.8,
+       "total": 59.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 79.0,
+        "recency": 68.7,
         "topic": 85.0,
         "novelty": 92.3
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -65,7 +182,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -105,15 +222,15 @@
       "eventId": "824292b5065f7b97",
       "related": [],
       "score": {
-       "total": 60.1,
+       "total": 57.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 93.9,
+        "recency": 81.7,
         "topic": 55.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -124,7 +241,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -166,15 +283,15 @@
       "eventId": "a852a8e7390b0ef8",
       "related": [],
       "score": {
-       "total": 59.3,
+       "total": 56.7,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 87.0,
         "topic": 80.0,
         "novelty": 93.3
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -185,12 +302,12 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-3",
       "first-report",
-      "top-factor-recency"
+      "top-factor-reliability"
      ]
     },
     {
@@ -224,15 +341,15 @@
       "eventId": "bd47087ce50da699",
       "related": [],
       "score": {
-       "total": 58.6,
+       "total": 56.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 81.8,
+        "recency": 71.2,
         "topic": 55.0,
         "novelty": 100.0
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -240,122 +357,6 @@
         "excerpt": "به گزارش Accel و Salesforce Ventures، موشک می گوید که تنها چند ماه پس از لغو بودجه برنامه ریزی شده، آن را ترک کرد.",
         "engine": "argos-en_fa-1.5",
         "at": "2026-11-29T20:58:16Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "25dea78c542f541c",
-      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
-      "excerpt": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering…",
-      "lang": "en",
-      "publishedAt": "2026-11-29T10:14:12Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-29T12:41:55Z",
-      "day": "2026-11-29",
-      "category": "models",
-      "tags": [
-       "ai in practice",
-       "artificial intelligence",
-       "ai and science"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/11/ki-historische-dokumente.png",
-       "alt": "Collage: AI magnifying glass over documents from 1808, a portrait of an officer, and a drawing of Fort William.",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
-      },
-      "eventId": "25dea78c542f541c",
-      "related": [],
-      "score": {
-       "total": 54.4,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 60.0,
-        "topic": 100.0,
-        "novelty": 93.8
-       },
-       "asOf": "2026-11-29T19:04:31Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آرشیو 22 دقیقه ای AI پیدا می کند تاریخ دانان تعجب می کنند که آیا زمان ریاضی آنها رسیده است",
-        "excerpt": "GPT-6.2 Astra ۲۲ دقیقه طول کشید تا یک پازل تاریخی را حل کند که برای سال ها یک مورخ کانادایی را شکست داده بود. مدل هوش مصنوعی، هنرمند را در پشت یک کتاب ۱۸۰۸ ناشناس شناسایی کرد و یک دفتر خاطرات سفر ناشناخته را در طول مسیر قرار داد. مورخان در حال حاضر بحث می کنند که آیا AI می تواند زمینه خود را به شیوه ریاضی تغییر دهد. آرشیو 22 دقیقه ای AI کشف کرده است که تاریخ دانان...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-29T12:41:55Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "7441c59b5063247a",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "lang": "en",
-      "publishedAt": "2026-11-28T20:45:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-28T21:54:55Z",
-      "day": "2026-11-28",
-      "category": "models",
-      "tags": [
-       "ai",
-       "startups",
-       "anthropic"
-      ],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "7441c59b5063247a",
-      "related": [],
-      "score": {
-       "total": 53.0,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 27.5,
-        "topic": 100.0,
-        "novelty": 84.6
-       },
-       "asOf": "2026-11-29T19:04:31Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Anthropic انکار می کند که کلود \"آموزش داده شده برای خرابکاری کار\"",
-        "excerpt": "Anthropic تلاش کرده است تا به اتهامات مربوط شود که chatbot کلود شرکت در حال تخریب انواع خاصی از کار است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-28T21:54:55Z"
        }
       }
      },
@@ -370,10 +371,69 @@
    ]
   },
   "weekly": {
-   "from": "2026-11-22T19:04:31Z",
-   "to": "2026-11-29T19:04:31Z",
+   "from": "2026-11-22T21:29:31Z",
+   "to": "2026-11-29T21:29:31Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "10586a2be5767ef2",
+      "url": "https://www.youtube.com/shorts/Qr4xU7lJi7o",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "NVIDIA GTC DC stars on Tuesday. Who's ready?",
+      "excerpt": "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C.",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:13:27Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-29T21:49:20Z",
+      "day": "2026-11-29",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/Qr4xU7lJi7o/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Qr4xU7lJi7o",
+       "url": "https://www.youtube.com/watch?v=Qr4xU7lJi7o"
+      },
+      "eventId": "10586a2be5767ef2",
+      "related": [],
+      "score": {
+       "total": 69.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.7,
+        "topic": 70.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-11-29T21:29:31Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ستاره های NVIDIA GTC در روز سه شنبه چه کسی آماده است؟",
+        "excerpt": "ما آخرین هوش مصنوعی را از سن خوزه تا برلین گرفته ایم و اکنون به واشنگتن دی سی می رویم.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-29T21:49:20Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "49ef9cf5084cd81b",
@@ -409,15 +469,15 @@
        "92c709b4dedffefa"
       ],
       "score": {
-       "total": 65.6,
+       "total": 65.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 25.2,
+        "recency": 24.6,
         "topic": 100.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -428,7 +488,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -469,15 +529,15 @@
       "eventId": "c5cb967b5923c248",
       "related": [],
       "score": {
-       "total": 65.2,
+       "total": 64.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 96.2,
+        "recency": 93.9,
         "topic": 85.0,
         "novelty": 92.3
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -488,7 +548,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -528,15 +588,15 @@
       "eventId": "3abc6b6c20438a10",
       "related": [],
       "score": {
-       "total": 64.9,
+       "total": 64.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.8,
+        "recency": 76.1,
         "topic": 70.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -547,7 +607,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -590,15 +650,15 @@
       "eventId": "2acd547e038bb843",
       "related": [],
       "score": {
-       "total": 64.4,
+       "total": 64.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 92.5,
+        "recency": 90.4,
         "topic": 85.0,
         "novelty": 91.7
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -609,7 +669,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -647,15 +707,15 @@
       "eventId": "7441c59b5063247a",
       "related": [],
       "score": {
-       "total": 63.6,
+       "total": 63.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 80.7,
+        "recency": 78.8,
         "topic": 100.0,
         "novelty": 84.6
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -666,124 +726,7 @@
        }
       }
      },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "3de8ad86ef21f8d0",
-      "url": "https://www.youtube.com/shorts/sHWEMk0l2iU",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "One livestream. Four Spotlight Sessions. Straight from #NVIDIAGTC in Washington, D.C.",
-      "excerpt": "Join Ian Buck, Justin Boitano, Kari Briski, and Rev Lebaredian for a look at what’s next in infrastructure, security, physical AI, open models, and agents. Live on December 1, starting at 2:00 PM ET. Add to your calendar: https://nvda.ws/4ATNJSK",
-      "lang": "en",
-      "publishedAt": "2026-11-27T18:06:08Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-27T22:59:57Z",
-      "day": "2026-11-27",
-      "category": "hardware",
-      "tags": [],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i4.ytimg.com/vi/sHWEMk0l2iU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "sHWEMk0l2iU",
-       "url": "https://www.youtube.com/watch?v=sHWEMk0l2iU"
-      },
-      "eventId": "3de8ad86ef21f8d0",
-      "related": [],
-      "score": {
-       "total": 62.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 62.4,
-        "topic": 70.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-11-29T19:04:31Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "یک جریان زنده چهار جلسه مستقیم از #NVIDIAGTC در واشنگتن، D.C.",
-        "excerpt": "به ایان باک، جاستین بوتانو، کاری بریسکی و لیبرونیان ملحق شوید تا نگاهی به آنچه در زیرساخت، امنیت، هوش مصنوعی فیزیکی، مدل های باز و عوامل وجود دارد، بیاندازید. در 1 دسامبر زندگی کنید و ساعت 2:00 PM ET را شروع کنید. به تقویم خود اضافه کنید: https://nvda.ws/4ATNJSK",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-27T22:59:57Z"
-       }
-      }
-     },
      "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "bd47087ce50da699",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "excerpt": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "lang": "en",
-      "publishedAt": "2026-11-29T15:36:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-29T20:58:16Z",
-      "day": "2026-11-29",
-      "category": "business",
-      "tags": [
-       "ai",
-       "startups",
-       "accel",
-       "rocket",
-       "salesforce ventures",
-       "vibe coding"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "bd47087ce50da699",
-      "related": [],
-      "score": {
-       "total": 61.6,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 96.7,
-        "topic": 55.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-11-29T19:04:31Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "راکت، یک رقیب هندی برای Lovable و Replit، تعطیل می شود",
-        "excerpt": "به گزارش Accel و Salesforce Ventures، موشک می گوید که تنها چند ماه پس از لغو بودجه برنامه ریزی شده، آن را ترک کرد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-29T20:58:16Z"
-       }
-      }
-     },
-     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -823,15 +766,15 @@
       "eventId": "726045a047c880b6",
       "related": [],
       "score": {
-       "total": 61.6,
+       "total": 61.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 41.5,
+        "recency": 40.6,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -842,10 +785,68 @@
        }
       }
      },
-     "rank": 8,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "bd47087ce50da699",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "excerpt": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "lang": "en",
+      "publishedAt": "2026-11-29T15:36:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-29T20:58:16Z",
+      "day": "2026-11-29",
+      "category": "business",
+      "tags": [
+       "ai",
+       "startups",
+       "accel",
+       "rocket",
+       "salesforce ventures",
+       "vibe coding"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/business.svg",
+       "kind": "fallback"
+      },
+      "eventId": "bd47087ce50da699",
+      "related": [],
+      "score": {
+       "total": 61.2,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 94.5,
+        "topic": 55.0,
+        "novelty": 100.0
+       },
+       "asOf": "2026-11-29T21:29:31Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "راکت، یک رقیب هندی برای Lovable و Replit، تعطیل می شود",
+        "excerpt": "به گزارش Accel و Salesforce Ventures، موشک می گوید که تنها چند ماه پس از لغو بودجه برنامه ریزی شده، آن را ترک کرد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-29T20:58:16Z"
+       }
+      }
+     },
+     "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -853,8 +854,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-10-30T19:04:31Z",
-   "to": "2026-11-29T19:04:31Z",
+   "from": "2026-10-30T21:29:31Z",
+   "to": "2026-11-29T21:29:31Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -892,15 +893,15 @@
        "f1eea0a2781af6aa"
       ],
       "score": {
-       "total": 76.3,
+       "total": 76.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 25.1,
+        "recency": 24.9,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -954,15 +955,15 @@
        "92c709b4dedffefa"
       ],
       "score": {
-       "total": 73.8,
+       "total": 73.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 66.2,
+        "recency": 65.7,
         "topic": 100.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -1014,15 +1015,15 @@
        "d0b83026be95e613"
       ],
       "score": {
-       "total": 72.5,
+       "total": 72.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 40.7,
+        "recency": 40.5,
         "topic": 85.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -1080,15 +1081,15 @@
        "ecab1061c917e910"
       ],
       "score": {
-       "total": 69.6,
+       "total": 69.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 65.0,
+        "recency": 64.6,
         "topic": 55.0,
         "novelty": 55.6
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -1104,6 +1105,65 @@
      "reason": [
       "tier-2",
       "voices-3",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "10586a2be5767ef2",
+      "url": "https://www.youtube.com/shorts/Qr4xU7lJi7o",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "NVIDIA GTC DC stars on Tuesday. Who's ready?",
+      "excerpt": "We’ve taken the latest in AI from San Jose to Berlin, and now we’re heading to Washington, D.C.",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:13:27Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-29T21:49:20Z",
+      "day": "2026-11-29",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/Qr4xU7lJi7o/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Qr4xU7lJi7o",
+       "url": "https://www.youtube.com/watch?v=Qr4xU7lJi7o"
+      },
+      "eventId": "10586a2be5767ef2",
+      "related": [],
+      "score": {
+       "total": 69.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.9,
+        "topic": 70.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-11-29T21:29:31Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ستاره های NVIDIA GTC در روز سه شنبه چه کسی آماده است؟",
+        "excerpt": "ما آخرین هوش مصنوعی را از سن خوزه تا برلین گرفته ایم و اکنون به واشنگتن دی سی می رویم.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-29T21:49:20Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1140,15 +1200,15 @@
       "eventId": "ec8743068e332d96",
       "related": [],
       "score": {
-       "total": 68.8,
+       "total": 68.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 75.6,
+        "recency": 75.1,
         "topic": 100.0,
         "novelty": 86.7
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -1159,7 +1219,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1199,15 +1259,15 @@
       "eventId": "726045a047c880b6",
       "related": [],
       "score": {
-       "total": 68.7,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 76.8,
+        "recency": 76.3,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -1218,7 +1278,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1258,15 +1318,15 @@
       "eventId": "3abc6b6c20438a10",
       "related": [],
       "score": {
-       "total": 67.9,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.8,
+        "recency": 92.1,
         "topic": 70.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -1274,65 +1334,6 @@
         "excerpt": "کریس رایت کلاه قرمز توضیح می دهد که چرا شفافیت برای امنیت هوش مصنوعی مهم است. دانلود بازی NVIDIA AI Podcast: https://nvda",
         "engine": "argos-en_fa-1.5",
         "at": "2026-11-28T21:54:55Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "3de8ad86ef21f8d0",
-      "url": "https://www.youtube.com/shorts/sHWEMk0l2iU",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "One livestream. Four Spotlight Sessions. Straight from #NVIDIAGTC in Washington, D.C.",
-      "excerpt": "Join Ian Buck, Justin Boitano, Kari Briski, and Rev Lebaredian for a look at what’s next in infrastructure, security, physical AI, open models, and agents. Live on December 1, starting at 2:00 PM ET. Add to your calendar: https://nvda.ws/4ATNJSK",
-      "lang": "en",
-      "publishedAt": "2026-11-27T18:06:08Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-27T22:59:57Z",
-      "day": "2026-11-27",
-      "category": "hardware",
-      "tags": [],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i4.ytimg.com/vi/sHWEMk0l2iU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "sHWEMk0l2iU",
-       "url": "https://www.youtube.com/watch?v=sHWEMk0l2iU"
-      },
-      "eventId": "3de8ad86ef21f8d0",
-      "related": [],
-      "score": {
-       "total": 67.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 86.8,
-        "topic": 70.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-11-29T19:04:31Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "یک جریان زنده چهار جلسه مستقیم از #NVIDIAGTC در واشنگتن، D.C.",
-        "excerpt": "به ایان باک، جاستین بوتانو، کاری بریسکی و لیبرونیان ملحق شوید تا نگاهی به آنچه در زیرساخت، امنیت، هوش مصنوعی فیزیکی، مدل های باز و عوامل وجود دارد، بیاندازید. در 1 دسامبر زندگی کنید و ساعت 2:00 PM ET را شروع کنید. به تقویم خود اضافه کنید: https://nvda.ws/4ATNJSK",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-27T22:59:57Z"
        }
       }
      },
@@ -1371,15 +1372,15 @@
       "eventId": "2d7f8b4f8454af31",
       "related": [],
       "score": {
-       "total": 67.1,
+       "total": 67.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.4,
+        "recency": 81.8,
         "topic": 75.0,
         "novelty": 93.8
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
@@ -1425,15 +1426,15 @@
       "eventId": "02a088434703556c",
       "related": [],
       "score": {
-       "total": 66.8,
+       "total": 66.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 79.5,
+        "recency": 78.9,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-11-29T19:04:31Z"
+       "asOf": "2026-11-29T21:29:31Z"
       },
       "tr": {
        "fa": {
