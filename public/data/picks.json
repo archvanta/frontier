@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-11-29T21:29:31Z",
+ "asOf": "2026-11-30T00:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-11-28T21:29:31Z",
-   "to": "2026-11-29T21:29:31Z",
+   "from": "2026-11-29T00:00:00Z",
+   "to": "2026-11-30T00:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -46,15 +46,15 @@
       "eventId": "10586a2be5767ef2",
       "related": [],
       "score": {
-       "total": 69.0,
+       "total": 66.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.5,
+        "recency": 85.2,
         "topic": 70.0,
         "novelty": 87.5
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -69,6 +69,125 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "5e8e56494bfe8152",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "excerpt": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:43:48Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-30T02:59:00Z",
+      "day": "2026-11-29",
+      "category": "policy",
+      "tags": [
+       "ai",
+       "news",
+       "nvidia",
+       "policy",
+       "politics",
+       "tech"
+      ],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "5e8e56494bfe8152",
+      "related": [],
+      "score": {
+       "total": 60.7,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 87.7,
+        "topic": 85.0,
+        "novelty": 63.6
+       },
+       "asOf": "2026-11-30T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "جنسن هوانگ قرار است این هفته قبل از کنگره شهادت دهد",
+        "excerpt": "دوباره، مدیر عامل شرکت Nvidia قرار است قبل از هر دو خانه کنگره در این هفته شهادت دهد. کمیته مشاور عمومی Nvidia، Tim Teter همچنین با پرسش از اعضای کمیته های منتخب مجلس در یک جلسه بسته در روز چهارشنبه مواجه خواهد شد. روز سه شنبه، اعضای سه کمیته مختلف مجلس، از جمله کمیته های اطلاعاتی و امور خارجه، هوانگ را خواهند نشست.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-30T02:59:00Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "60e7dd75a350a2fe",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "excerpt": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:54:57Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-30T02:59:00Z",
+      "day": "2026-11-29",
+      "category": "business",
+      "tags": [
+       "ai",
+       "biotech & health",
+       "smart ring",
+       "smart watch",
+       "wearable devices",
+       "xpanceo"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/business.svg",
+       "kind": "fallback"
+      },
+      "eventId": "60e7dd75a350a2fe",
+      "related": [],
+      "score": {
+       "total": 59.3,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 88.7,
+        "topic": 55.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-11-30T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "از لنزهای تماسی هوشمند گرفته تا باندهای هوشمند، تکنولوژی به بدن انسان نزدیک می شود.",
+        "excerpt": "دو استارت آپ در حال بررسی مرزهای بعدی تکنولوژی پوشیدنی هستند و به طور مستقیم الکترونیک را به چشم و پوست انسان می رسانند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-30T02:59:00Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -104,15 +223,15 @@
       "eventId": "4193f290e6724293",
       "related": [],
       "score": {
-       "total": 61.1,
+       "total": 58.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 86.5,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -123,7 +242,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -163,15 +282,15 @@
       "eventId": "c5cb967b5923c248",
       "related": [],
       "score": {
-       "total": 59.7,
+       "total": 57.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 68.7,
+        "recency": 59.5,
         "topic": 85.0,
         "novelty": 92.3
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -182,7 +301,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -222,139 +341,20 @@
       "eventId": "824292b5065f7b97",
       "related": [],
       "score": {
-       "total": 57.7,
+       "total": 55.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 81.7,
+        "recency": 70.6,
         "topic": 55.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "AI ممکن است روح نداشته باشد، اما برخورد ما با آن ممکن است نامه ما را تغییر دهد.",
         "excerpt": "کالین Fairweather به مقاله ای در مورد زندگی درونی هوش مصنوعی پاسخ می دهد که کوین دیل حق مقاومت در برابر تمایل سیلیکون دره برای اندازه گیری ارزش انسانی با بهره وری است (من یک کشیش هستم). جستجوی سیلیکون دره برای \"soul\" AI عمیقا نگران کننده است، 21 نوامبر. اما فکر می کنم حساب او از رابطه ما با هوش مصنوعی، چیزی مهم را نادیده می گیرد. من هم هستم ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-29T20:58:16Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "a852a8e7390b0ef8",
-      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
-      "excerpt": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert…",
-      "lang": "en",
-      "publishedAt": "2026-11-29T19:04:31Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-29T20:58:16Z",
-      "day": "2026-11-29",
-      "category": "research",
-      "tags": [
-       "ai in practice",
-       "artificial intelligence",
-       "short news",
-       "anthropic",
-       "cryptography",
-       "openai"
-      ],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
-      },
-      "eventId": "a852a8e7390b0ef8",
-      "related": [],
-      "score": {
-       "total": 56.7,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 87.0,
-        "topic": 80.0,
-        "novelty": 93.3
-       },
-       "asOf": "2026-11-29T21:29:31Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "یک پنل رمزنگاری متخصص در حال آماده سازی یک بیانیه به عنوان نشانه هایی است که آزمایشگاه های AI یک مانع نظری را ترک کردند.",
-        "excerpt": "مهندس Anthropic استیو Weis یک لینک به گروه بررسی رویداد Cryptography را به اشتراک گذاشت، که وب سایت آن یک \"بیانیه پیش رو\" است که هنوز منتشر نشده است. در وبلاگ خود، دانشمند کامپیوتر اسکات آرونسون می نویسد که آزمایشگاه های هوش مصنوعی به زودی یک پیشرفت بزرگ در تجزیه و تحلیل نظری منتشر خواهند کرد. او می گوید که سیستم های رمزنگاری فعلی را در خطر فوری قرار نخواهد داد. مقاله ای که یک متخصص...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-29T20:58:16Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "bd47087ce50da699",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "excerpt": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "lang": "en",
-      "publishedAt": "2026-11-29T15:36:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-29T20:58:16Z",
-      "day": "2026-11-29",
-      "category": "business",
-      "tags": [
-       "ai",
-       "startups",
-       "accel",
-       "rocket",
-       "salesforce ventures",
-       "vibe coding"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "bd47087ce50da699",
-      "related": [],
-      "score": {
-       "total": 56.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 71.2,
-        "topic": 55.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-11-29T21:29:31Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "راکت، یک رقیب هندی برای Lovable و Replit، تعطیل می شود",
-        "excerpt": "به گزارش Accel و Salesforce Ventures، موشک می گوید که تنها چند ماه پس از لغو بودجه برنامه ریزی شده، آن را ترک کرد.",
         "engine": "argos-en_fa-1.5",
         "at": "2026-11-29T20:58:16Z"
        }
@@ -371,8 +371,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-11-22T21:29:31Z",
-   "to": "2026-11-29T21:29:31Z",
+   "from": "2026-11-23T00:00:00Z",
+   "to": "2026-11-30T00:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -407,15 +407,15 @@
       "eventId": "10586a2be5767ef2",
       "related": [],
       "score": {
-       "total": 69.2,
+       "total": 68.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.7,
+        "recency": 97.4,
         "topic": 70.0,
         "novelty": 87.5
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -469,15 +469,15 @@
        "92c709b4dedffefa"
       ],
       "score": {
-       "total": 65.5,
+       "total": 65.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 24.6,
+        "recency": 24.1,
         "topic": 100.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -529,15 +529,15 @@
       "eventId": "c5cb967b5923c248",
       "related": [],
       "score": {
-       "total": 64.8,
+       "total": 64.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 93.9,
+        "recency": 91.7,
         "topic": 85.0,
         "novelty": 92.3
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -588,15 +588,15 @@
       "eventId": "3abc6b6c20438a10",
       "related": [],
       "score": {
-       "total": 64.5,
+       "total": 64.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 76.1,
+        "recency": 74.2,
         "topic": 70.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -650,15 +650,15 @@
       "eventId": "2acd547e038bb843",
       "related": [],
       "score": {
-       "total": 64.0,
+       "total": 63.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 90.4,
+        "recency": 88.2,
         "topic": 85.0,
         "novelty": 91.7
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -707,15 +707,15 @@
       "eventId": "7441c59b5063247a",
       "related": [],
       "score": {
-       "total": 63.2,
+       "total": 62.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 78.8,
+        "recency": 76.9,
         "topic": 100.0,
         "novelty": 84.6
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -727,6 +727,67 @@
       }
      },
      "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "5e8e56494bfe8152",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "excerpt": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:43:48Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-30T02:59:00Z",
+      "day": "2026-11-29",
+      "category": "policy",
+      "tags": [
+       "ai",
+       "news",
+       "nvidia",
+       "policy",
+       "politics",
+       "tech"
+      ],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "5e8e56494bfe8152",
+      "related": [],
+      "score": {
+       "total": 62.7,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 97.8,
+        "topic": 85.0,
+        "novelty": 63.6
+       },
+       "asOf": "2026-11-30T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "جنسن هوانگ قرار است این هفته قبل از کنگره شهادت دهد",
+        "excerpt": "دوباره، مدیر عامل شرکت Nvidia قرار است قبل از هر دو خانه کنگره در این هفته شهادت دهد. کمیته مشاور عمومی Nvidia، Tim Teter همچنین با پرسش از اعضای کمیته های منتخب مجلس در یک جلسه بسته در روز چهارشنبه مواجه خواهد شد. روز سه شنبه، اعضای سه کمیته مختلف مجلس، از جمله کمیته های اطلاعاتی و امور خارجه، هوانگ را خواهند نشست.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-30T02:59:00Z"
+       }
+      }
+     },
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -766,15 +827,15 @@
       "eventId": "726045a047c880b6",
       "related": [],
       "score": {
-       "total": 61.5,
+       "total": 61.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 40.6,
+        "recency": 39.6,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -785,68 +846,10 @@
        }
       }
      },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "bd47087ce50da699",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "excerpt": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "lang": "en",
-      "publishedAt": "2026-11-29T15:36:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-29T20:58:16Z",
-      "day": "2026-11-29",
-      "category": "business",
-      "tags": [
-       "ai",
-       "startups",
-       "accel",
-       "rocket",
-       "salesforce ventures",
-       "vibe coding"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "bd47087ce50da699",
-      "related": [],
-      "score": {
-       "total": 61.2,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 94.5,
-        "topic": 55.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-11-29T21:29:31Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "راکت، یک رقیب هندی برای Lovable و Replit، تعطیل می شود",
-        "excerpt": "به گزارش Accel و Salesforce Ventures، موشک می گوید که تنها چند ماه پس از لغو بودجه برنامه ریزی شده، آن را ترک کرد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-29T20:58:16Z"
-       }
-      }
-     },
      "rank": 8,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -854,8 +857,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-10-30T21:29:31Z",
-   "to": "2026-11-29T21:29:31Z",
+   "from": "2026-10-31T00:00:00Z",
+   "to": "2026-11-30T00:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -897,11 +900,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 24.9,
+        "recency": 24.7,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -955,15 +958,15 @@
        "92c709b4dedffefa"
       ],
       "score": {
-       "total": 73.7,
+       "total": 73.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 65.7,
+        "recency": 65.2,
         "topic": 100.0,
         "novelty": 90.9
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1019,11 +1022,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 40.5,
+        "recency": 40.2,
         "topic": 85.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1081,15 +1084,15 @@
        "ecab1061c917e910"
       ],
       "score": {
-       "total": 69.5,
+       "total": 69.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 64.6,
+        "recency": 64.1,
         "topic": 55.0,
         "novelty": 55.6
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1141,15 +1144,15 @@
       "eventId": "10586a2be5767ef2",
       "related": [],
       "score": {
-       "total": 69.2,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.9,
+        "recency": 99.2,
         "topic": 70.0,
         "novelty": 87.5
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1200,15 +1203,15 @@
       "eventId": "ec8743068e332d96",
       "related": [],
       "score": {
-       "total": 68.7,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 75.1,
+        "recency": 74.6,
         "topic": 100.0,
         "novelty": 86.7
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1259,15 +1262,15 @@
       "eventId": "726045a047c880b6",
       "related": [],
       "score": {
-       "total": 68.6,
+       "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 76.3,
+        "recency": 75.8,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1318,15 +1321,15 @@
       "eventId": "3abc6b6c20438a10",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.1,
+        "recency": 91.5,
         "topic": 70.0,
         "novelty": 88.2
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1372,15 +1375,15 @@
       "eventId": "2d7f8b4f8454af31",
       "related": [],
       "score": {
-       "total": 67.0,
+       "total": 66.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.8,
+        "recency": 81.2,
         "topic": 75.0,
         "novelty": 93.8
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1426,15 +1429,15 @@
       "eventId": "02a088434703556c",
       "related": [],
       "score": {
-       "total": 66.7,
+       "total": 66.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 78.9,
+        "recency": 78.4,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-11-29T21:29:31Z"
+       "asOf": "2026-11-30T00:00:00Z"
       },
       "tr": {
        "fa": {
