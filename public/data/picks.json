@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-01T06:00:15Z",
+ "asOf": "2026-12-02T00:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,119 +10,118 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-11-30T06:00:15Z",
-   "to": "2026-12-01T06:00:15Z",
+   "from": "2026-12-01T00:00:00Z",
+   "to": "2026-12-02T00:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "db8c86268ab0482b",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/ai-experts-to-be-embedded-england-public-services",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "AI experts to be embedded around England to link up public services",
-      "excerpt": "Government hands five towns £2.5m each to share data more quickly and better protect vulnerable people AI data scientists will be embedded around the country to design tools to join up health, housing and welfare services in five towns. The pilot scheme, spearheaded by the first secretary of state, Louise Haigh, is modelled on the Total Place programme launched in 2009. Continue reading...",
+      "id": "00adc0241511aebd",
+      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Cooking with Codex: Ep. 2",
+      "excerpt": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot…",
       "lang": "en",
-      "publishedAt": "2026-12-01T06:00:15Z",
+      "publishedAt": "2026-12-01T19:24:18Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-01T06:59:21Z",
+      "fetchedAt": "2026-12-02T00:28:00Z",
       "day": "2026-12-01",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "local government",
-       "england",
-       "louise haigh",
-       "health",
-       "nhs"
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
       ],
-      "entities": [],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://i.guim.co.uk/img/media/daf9fa2824307a8ab2dc9a1bbcd2a50b7b4295d2/242_0_2918_2334/master/2918.jpg?width=700&quality=85&auto=format&fit=max&s=fb0b88473ff3b29e302f156b2a29eaaf",
-       "credit": "Photograph: Joel Goodman/The Guardian",
+       "url": "https://i3.ytimg.com/vi/JlOGuapN_5k/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "db8c86268ab0482b",
+      "video": {
+       "provider": "youtube",
+       "id": "JlOGuapN_5k",
+       "url": "https://www.youtube.com/watch?v=JlOGuapN_5k"
+      },
+      "eventId": "00adc0241511aebd",
       "related": [],
       "score": {
-       "total": 66.0,
+       "total": 69.1,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 85.0,
-        "novelty": 92.9
+        "recency": 76.7,
+        "topic": 100.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "کارشناسان AI باید در سراسر انگلستان تعبیه شوند تا خدمات عمومی را پیوند دهند",
-        "excerpt": "دولت هر کدام از ۵ شهر را برای به اشتراک گذاشتن اطلاعات سریع تر و بهتر محافظت از دانشمندان داده های هوش مصنوعی در سراسر کشور برای طراحی ابزار برای پیوستن به سلامت، مسکن و خدمات رفاهی در پنج شهر، در اختیار دارد. طرح خلبان، که توسط اولین وزیر امور خارجه، لوئیس Haigh، رهبری می شود، در برنامه کل مکان راه اندازی شده در سال 2009 مدل سازی شده است. ادامه خواندن ...",
+        "title": "آشپزی با Codex: Ep 2",
+        "excerpt": "در این قسمت از پخت و پز با Codex، Astra به ساخت یک شبیه ساز پنیر کبابی کمک می کند که به شما اجازه می دهد پنیر ذوب شده را گسترش دهید، در حالی که ساندویچ واقعی بر روی اجاق است. همچنین پوشش داده شده است: ایجاد GIF با تصاویر ChatGPT 2.6، طبقه بندی متن و تصاویر با API تصمیم گیری، و آنچه در GPT-6.2 Astra و Sol جدید است. تیjs سیمونیان به این نتیجه می رسد که چگونه از آسترا و چند دوربین برای هدایت یک ربات استفاده می کند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T06:59:21Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
      "rank": 1,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "2c22c277e8043683",
-      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "id": "78add1e324d46d15",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
       "sourceId": "mit-news-ai",
       "sourceName": "MIT News — Artificial intelligence",
-      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "excerpt": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+      "title": "Children, AI, and chatbots",
+      "excerpt": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
       "lang": "en",
-      "publishedAt": "2026-11-30T21:00:00Z",
+      "publishedAt": "2026-12-01T22:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
       "category": "research",
       "tags": [
-       "school of engineering",
-       "school of science",
-       "mit schwarzman college of computing",
-       "biology",
-       "chemical engineering",
-       "civil and environmental engineering"
+       "special events and guest speakers",
+       "artificial intelligence",
+       "electronics",
+       "industry",
+       "design",
+       "algorithms"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-nanosummit-Anantha-%26-Dario.jpg?itok=395O37PH",
-       "credit": "Photo: Jared Charney",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ",
+       "credit": "Photo: Hanley Valentin",
        "kind": "feed",
        "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "2c22c277e8043683",
+      "eventId": "78add1e324d46d15",
       "related": [],
       "score": {
-       "total": 63.3,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 59.4,
+        "recency": 89.1,
         "topic": 80.0,
-        "novelty": 94.4
+        "novelty": 87.5
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "در MIT، Darío Gil SM 00، PhD 03 می گوید: \"ما در وسط یک انقلاب محاسباتی هستیم.\"",
-        "excerpt": "ایالات متحده تحت وزیر علوم در اجلاس 2026 نانو در مورد ماموریت پیدایش، شتاب هوش مصنوعی و آینده آموزش صحبت کرد.",
+        "title": "کودکان، AI و chatbots",
+        "excerpt": "در طول سخنرانی آرتور میلر در علوم و اخلاق امسال، کارشناسان درباره هوش مصنوعی و تأثیرات آن بر کودکان، دستگاه های کودکان و رفتارهای آن ها بحث کردند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
@@ -136,115 +135,116 @@
     },
     {
      "article": {
-      "id": "1cc2c03e628335f8",
-      "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-      "excerpt": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures The Canadian government has said it has detected unauthorised activity in its digital networks, apparently involving AI tools, and warned that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the…",
+      "id": "e1c1b76b659e4fbf",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "excerpt": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea",
       "lang": "en",
-      "publishedAt": "2026-12-01T03:19:08Z",
+      "publishedAt": "2026-12-01T17:34:13Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
+      "fetchedAt": "2026-12-02T00:28:00Z",
       "day": "2026-12-01",
-      "category": "policy",
+      "category": "products",
       "tags": [
-       "canada",
-       "ai (artificial intelligence)",
-       "computing",
-       "cybercrime",
-       "technology",
-       "americas"
+       "ai",
+       "gadgets",
+       "meta",
+       "news",
+       "tech"
       ],
-      "entities": [],
+      "entities": [
+       "meta"
+      ],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=700&quality=85&auto=format&fit=max&s=4cf1f8990171210c6ea8b9c4eda7a508",
-       "credit": "Photograph: Westend61/Getty Images",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,0,100,100",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "1cc2c03e628335f8",
-      "related": [],
+      "eventId": "e1c1b76b659e4fbf",
+      "related": [
+       "c03e2bf59033e868"
+      ],
       "score": {
-       "total": 63.2,
+       "total": 68.4,
        "parts": {
         "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 85.6,
-        "topic": 85.0,
-        "novelty": 92.9
+        "corroboration": 50.0,
+        "recency": 69.0,
+        "topic": 65.0,
+        "novelty": 83.3
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "کانادا هشدار می دهد که برخی از وب سایت های عمومی ممکن است پس از شناسایی حمله سایبری فعال به هوش مصنوعی، آفلاین شوند.",
-        "excerpt": "نفوذ در شبکه های دیجیتال کشور در طول چند هفته گذشته پیدا شد و در میان افزایش افشای هک مبتنی بر هوش مصنوعی، دولت کانادا گفته است که فعالیت غیر مجاز در شبکه های دیجیتال خود را شناسایی کرده است، ظاهرا شامل ابزارهای AI است و هشدار داد که برخی از وب سایت ها و خدمات عمومی ممکن است به طور موقت آفلاین شوند. دفتر مدیر ارشد اطلاعات گفت:",
+        "title": "Muse این هفته راه اندازی می شود و امروز در حال فروش است",
+        "excerpt": "متا نشان داده است که ابزار Muse AI 299 دلار هزینه دارد و شما می توانید یکی را در حال حاضر با درخواست عامل Muse AI سفارش دهید. در فروشگاه های متا در روز پنج شنبه با توجه به بلومبرگ راه اندازی خواهد شد. The Muse یک ابزار کوچک با صفحه نمایش است که شبیه چیزی مانند Tamagotchi مبتنی بر AI است. ایده",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
      "rank": 3,
-     "sources": 1,
+     "sources": 2,
      "reason": [
       "tier-2",
+      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "ab032c4e503745fa",
-      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "excerpt": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+      "id": "6c68edb83f2ac10f",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "A new form of memory helps robots learn complex skills",
+      "excerpt": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
       "lang": "en",
-      "publishedAt": "2026-11-30T18:55:54Z",
+      "publishedAt": "2026-12-01T21:35:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "policy",
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "research",
       "tags": [
-       "advanced (300)",
-       "amazon sagemaker",
-       "amazon sagemaker ai",
-       "europe",
-       "generative ai*",
-       "industries"
+       "research",
+       "computer vision",
+       "learning",
+       "robotics",
+       "algorithms",
+       "machine learning"
       ],
-      "entities": [
-       "amazon"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/REVBLOG-1352-1.png",
-       "alt": "Figure 1. Fine-Tuning FLOPs Meter compliance workflow",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-csail-vlm-learning.jpg?itok=5w6sPdDl",
+       "credit": "Image: Alex Shipps/MIT CSAIL",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "ab032c4e503745fa",
+      "eventId": "6c68edb83f2ac10f",
       "related": [],
       "score": {
-       "total": 62.5,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 52.8,
-        "topic": 85.0,
-        "novelty": 91.7
+        "recency": 87.0,
+        "topic": 80.0,
+        "novelty": 88.9
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "پیاده سازی الزامات قانون AI اتحادیه اروپا برای LLM در آمازون SageMaker AI",
-        "excerpt": "در این پست، ما به شما نشان می دهیم که چگونه ردیابی FLOPs را در طول LLM با استفاده از منبع باز ابزار ابزار FLOPs متری در آمازون SageMaker AI تنظیم کنید. شما یاد می گیرید که چگونه وضعیت انطباق خود را با یک پرچم پیکربندی واحد تعیین کنید و مستندات آماده حسابرسی ایجاد کنید.",
+        "title": "شکل جدید حافظه به ربات ها کمک می کند تا مهارت های پیچیده را یاد بگیرند",
+        "excerpt": "این روش از مدل های بزرگ زبان استفاده می کند تا مدل های کوچکتر را آموزش دهد که چگونه جزئیات کلیدی در مورد محیط اطراف یک ربات را به خاطر بسپارند و ماشین ها را واکنشی تر و منابعی تر می کنند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
@@ -258,103 +258,113 @@
     },
     {
      "article": {
-      "id": "e093bb0035b60f22",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "excerpt": "",
+      "id": "a732dcd9634337a4",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "excerpt": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
       "lang": "en",
-      "publishedAt": "2026-11-30T22:15:02Z",
+      "publishedAt": "2026-12-01T23:25:16Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "models",
+      "tags": [
+       "ai",
+       "anthropic",
+       "apple",
+       "apple watch",
+       "claude"
       ],
-      "brand": null,
+      "entities": [
+       "anthropic",
+       "apple"
+      ],
+      "brand": "claude",
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
       },
-      "eventId": "e093bb0035b60f22",
+      "eventId": "a732dcd9634337a4",
       "related": [],
       "score": {
-       "total": 62.4,
+       "total": 66.9,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 63.9,
-        "topic": 75.0,
-        "novelty": 83.3
+        "recency": 96.7,
+        "topic": 100.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "منبع باز در Hugging Face: Fall 2026",
+        "title": "شما می توانید از کلود با صحبت با Apple Watch خود استفاده کنید",
+        "excerpt": "یک برنامه جدید اختصاصی کلود برای Apple Watch به این معنی است که کاربران می توانند با chatbot خود از طریق دستورات کلامی ساده ارتباط برقرار کنند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "edc6d3799d6043c0",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "id": "8de9de06e6424dc2",
+      "url": "https://www.youtube.com/shorts/rO0NibB0lS4",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Hello from AWS re:Invent 👋",
+      "excerpt": "A little of what we’ve been up to at AWS re:Invent. Come see us at booth #1012. https://openai.com/events/aws-reinvent/",
       "lang": "en",
-      "publishedAt": "2026-11-30T15:00:00Z",
+      "publishedAt": "2026-12-01T19:33:32Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-30T15:41:16Z",
-      "day": "2026-11-30",
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
       "category": "models",
-      "tags": [
-       "search",
-       "ai"
-      ],
+      "tags": [],
       "entities": [
-       "google"
+       "amazon",
+       "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
+       "url": "https://i3.ytimg.com/vi/rO0NibB0lS4/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "edc6d3799d6043c0",
+      "video": {
+       "provider": "youtube",
+       "id": "rO0NibB0lS4",
+       "url": "https://www.youtube.com/watch?v=rO0NibB0lS4"
+      },
+      "eventId": "8de9de06e6424dc2",
       "related": [],
       "score": {
-       "total": 62.3,
+       "total": 66.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 42.0,
+        "recency": 77.4,
         "topic": 100.0,
-        "novelty": 88.9
+        "novelty": 57.1
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "ما یک کنترل آموزش مدل جدید برای تاریخ خدمات جستجو را انجام می دهیم.",
-        "excerpt": "داده های Google خود را با یک محیط جدید مدیریت کنید که به شما اجازه می دهد از آموزش هوش مصنوعی در حالی که جستجو، نقشه ها و تاریخ خرید خود را حفظ کنید. خود را به روز کنید.",
+        "title": "سلام از AWS Re: Invent 👋",
+        "excerpt": "کمی از آنچه ما در AWS دوباره به آن رسیدیم: Invent ما را در غرفه #1012. https://openai.com/events/aws-re Innovation/re",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-30T15:41:16Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
@@ -369,10 +379,417 @@
    ]
   },
   "weekly": {
-   "from": "2026-11-24T06:00:15Z",
-   "to": "2026-12-01T06:00:15Z",
+   "from": "2026-11-25T00:00:00Z",
+   "to": "2026-12-02T00:00:00Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "e1c1b76b659e4fbf",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "excerpt": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea",
+      "lang": "en",
+      "publishedAt": "2026-12-01T17:34:13Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "products",
+      "tags": [
+       "ai",
+       "gadgets",
+       "meta",
+       "news",
+       "tech"
+      ],
+      "entities": [
+       "meta"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "e1c1b76b659e4fbf",
+      "related": [
+       "c03e2bf59033e868"
+      ],
+      "score": {
+       "total": 73.4,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 94.0,
+        "topic": 65.0,
+        "novelty": 83.3
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "Muse این هفته راه اندازی می شود و امروز در حال فروش است",
+        "excerpt": "متا نشان داده است که ابزار Muse AI 299 دلار هزینه دارد و شما می توانید یکی را در حال حاضر با درخواست عامل Muse AI سفارش دهید. در فروشگاه های متا در روز پنج شنبه با توجه به بلومبرگ راه اندازی خواهد شد. The Muse یک ابزار کوچک با صفحه نمایش است که شبیه چیزی مانند Tamagotchi مبتنی بر AI است. ایده",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T00:28:00Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "00adc0241511aebd",
+      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Cooking with Codex: Ep. 2",
+      "excerpt": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot…",
+      "lang": "en",
+      "publishedAt": "2026-12-01T19:24:18Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/JlOGuapN_5k/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "JlOGuapN_5k",
+       "url": "https://www.youtube.com/watch?v=JlOGuapN_5k"
+      },
+      "eventId": "00adc0241511aebd",
+      "related": [],
+      "score": {
+       "total": 72.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 95.7,
+        "topic": 100.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آشپزی با Codex: Ep 2",
+        "excerpt": "در این قسمت از پخت و پز با Codex، Astra به ساخت یک شبیه ساز پنیر کبابی کمک می کند که به شما اجازه می دهد پنیر ذوب شده را گسترش دهید، در حالی که ساندویچ واقعی بر روی اجاق است. همچنین پوشش داده شده است: ایجاد GIF با تصاویر ChatGPT 2.6، طبقه بندی متن و تصاویر با API تصمیم گیری، و آنچه در GPT-6.2 Astra و Sol جدید است. تیjs سیمونیان به این نتیجه می رسد که چگونه از آسترا و چند دوربین برای هدایت یک ربات استفاده می کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T00:28:00Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "78add1e324d46d15",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Children, AI, and chatbots",
+      "excerpt": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "lang": "en",
+      "publishedAt": "2026-12-01T22:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "research",
+      "tags": [
+       "special events and guest speakers",
+       "artificial intelligence",
+       "electronics",
+       "industry",
+       "design",
+       "algorithms"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ",
+       "credit": "Photo: Hanley Valentin",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "78add1e324d46d15",
+      "related": [],
+      "score": {
+       "total": 70.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.1,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کودکان، AI و chatbots",
+        "excerpt": "در طول سخنرانی آرتور میلر در علوم و اخلاق امسال، کارشناسان درباره هوش مصنوعی و تأثیرات آن بر کودکان، دستگاه های کودکان و رفتارهای آن ها بحث کردند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T00:28:00Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "6c68edb83f2ac10f",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "A new form of memory helps robots learn complex skills",
+      "excerpt": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "lang": "en",
+      "publishedAt": "2026-12-01T21:35:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "research",
+      "tags": [
+       "research",
+       "computer vision",
+       "learning",
+       "robotics",
+       "algorithms",
+       "machine learning"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-csail-vlm-learning.jpg?itok=5w6sPdDl",
+       "credit": "Image: Alex Shipps/MIT CSAIL",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "6c68edb83f2ac10f",
+      "related": [],
+      "score": {
+       "total": 70.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.7,
+        "topic": 80.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "شکل جدید حافظه به ربات ها کمک می کند تا مهارت های پیچیده را یاد بگیرند",
+        "excerpt": "این روش از مدل های بزرگ زبان استفاده می کند تا مدل های کوچکتر را آموزش دهد که چگونه جزئیات کلیدی در مورد محیط اطراف یک ربات را به خاطر بسپارند و ماشین ها را واکنشی تر و منابعی تر می کنند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T00:28:00Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "32f300015a9033fe",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind Blog",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-01T17:01:46Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/research.svg",
+       "kind": "fallback"
+      },
+      "eventId": "32f300015a9033fe",
+      "related": [],
+      "score": {
+       "total": 70.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 93.5,
+        "topic": 80.0,
+        "novelty": 93.3
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "CellGemma: پیش بینی پاسخ های سلولی برای کمک به تسریع تحقیقات سرطان",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T00:28:00Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "8de9de06e6424dc2",
+      "url": "https://www.youtube.com/shorts/rO0NibB0lS4",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Hello from AWS re:Invent 👋",
+      "excerpt": "A little of what we’ve been up to at AWS re:Invent. Come see us at booth #1012. https://openai.com/events/aws-reinvent/",
+      "lang": "en",
+      "publishedAt": "2026-12-01T19:33:32Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "amazon",
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/rO0NibB0lS4/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "rO0NibB0lS4",
+       "url": "https://www.youtube.com/watch?v=rO0NibB0lS4"
+      },
+      "eventId": "8de9de06e6424dc2",
+      "related": [],
+      "score": {
+       "total": 69.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 95.8,
+        "topic": 100.0,
+        "novelty": 57.1
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "سلام از AWS Re: Invent 👋",
+        "excerpt": "کمی از آنچه ما در AWS دوباره به آن رسیدیم: Invent ما را در غرفه #1012. https://openai.com/events/aws-re Innovation/re",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T00:28:00Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "9481c9bad7bc5229",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-01T15:50:26Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+      },
+      "eventId": "9481c9bad7bc5229",
+      "related": [],
+      "score": {
+       "total": 68.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 92.4,
+        "topic": 75.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مهندسی هارness از طریق پیکربندی: What VAKRA Taught CUGA",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T00:28:00Z"
+       }
+      }
+     },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "edc6d3799d6043c0",
@@ -403,15 +820,15 @@
       "eventId": "edc6d3799d6043c0",
       "related": [],
       "score": {
-       "total": 71.2,
+       "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.6,
+        "recency": 72.8,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -419,406 +836,6 @@
         "excerpt": "داده های Google خود را با یک محیط جدید مدیریت کنید که به شما اجازه می دهد از آموزش هوش مصنوعی در حالی که جستجو، نقشه ها و تاریخ خرید خود را حفظ کنید. خود را به روز کنید.",
         "engine": "argos-en_fa-1.5",
         "at": "2026-11-30T15:41:16Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "56ed04547c658dca",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "lang": "en",
-      "publishedAt": "2026-11-30T08:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "models",
-      "tags": [
-       "startup"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "56ed04547c658dca",
-      "related": [],
-      "score": {
-       "total": 70.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 80.9,
-        "topic": 100.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Netomi باز کردن وب عامل برای شرکت",
-        "excerpt": "Netomi’s Agentic Digital Experience Studio از هوش مرزی OpenAI برای شکل دادن به دنیای دیجیتال یک برند استفاده می کند زیرا هر مشتری آن را بررسی می کند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "ab032c4e503745fa",
-      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "excerpt": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
-      "lang": "en",
-      "publishedAt": "2026-11-30T18:55:54Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "policy",
-      "tags": [
-       "advanced (300)",
-       "amazon sagemaker",
-       "amazon sagemaker ai",
-       "europe",
-       "generative ai*",
-       "industries"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/REVBLOG-1352-1.png",
-       "alt": "Figure 1. Fine-Tuning FLOPs Meter compliance workflow",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "ab032c4e503745fa",
-      "related": [],
-      "score": {
-       "total": 69.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 89.9,
-        "topic": 85.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "پیاده سازی الزامات قانون AI اتحادیه اروپا برای LLM در آمازون SageMaker AI",
-        "excerpt": "در این پست، ما به شما نشان می دهیم که چگونه ردیابی FLOPs را در طول LLM با استفاده از منبع باز ابزار ابزار FLOPs متری در آمازون SageMaker AI تنظیم کنید. شما یاد می گیرید که چگونه وضعیت انطباق خود را با یک پرچم پیکربندی واحد تعیین کنید و مستندات آماده حسابرسی ایجاد کنید.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "2c22c277e8043683",
-      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "excerpt": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
-      "lang": "en",
-      "publishedAt": "2026-11-30T21:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "research",
-      "tags": [
-       "school of engineering",
-       "school of science",
-       "mit schwarzman college of computing",
-       "biology",
-       "chemical engineering",
-       "civil and environmental engineering"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-nanosummit-Anantha-%26-Dario.jpg?itok=395O37PH",
-       "credit": "Photo: Jared Charney",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "2c22c277e8043683",
-      "related": [],
-      "score": {
-       "total": 69.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 91.7,
-        "topic": 80.0,
-        "novelty": 94.4
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "در MIT، Darío Gil SM 00، PhD 03 می گوید: \"ما در وسط یک انقلاب محاسباتی هستیم.\"",
-        "excerpt": "ایالات متحده تحت وزیر علوم در اجلاس 2026 نانو در مورد ماموریت پیدایش، شتاب هوش مصنوعی و آینده آموزش صحبت کرد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "02182dc8d46c5a89",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "A new model helps AI and humans team up effectively",
-      "excerpt": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-      "lang": "en",
-      "publishedAt": "2026-11-30T05:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-30T14:34:41Z",
-      "day": "2026-11-30",
-      "category": "models",
-      "tags": [
-       "research",
-       "computer science and technology",
-       "artificial intelligence",
-       "machine learning",
-       "human-computer interaction",
-       "data"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm",
-       "credit": "Image: MIT News; Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "02182dc8d46c5a89",
-      "related": [],
-      "score": {
-       "total": 69.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 78.6,
-        "topic": 100.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "یک مدل جدید به AI و انسان کمک می کند تا به طور موثر تیم بندی شوند",
-        "excerpt": "محققان MIT یک سیستم را توسعه دادند که تعیین می کند که کمک AI احتمالاً به عملکرد انسان کمک می کند یا صدمه می زند و راهنمایی هایی برای بهبود همکاری ارائه می دهد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-30T14:34:41Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "1acced75487b5ba9",
-      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Bringing climate risk into focus with GenFocal",
-      "excerpt": "Climate & Sustainability",
-      "lang": "en",
-      "publishedAt": "2026-11-30T19:25:53Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "research",
-      "tags": [
-       "climate & sustainability",
-       "generative ai"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "1acced75487b5ba9",
-      "related": [],
-      "score": {
-       "total": 69.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 90.3,
-        "topic": 80.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ایجاد ریسک آب و هوا در تمرکز با GenFocal",
-        "excerpt": "آب و هوا و پایداری",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "39c5aa0c0843bc0f",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-11-30T13:56:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-30T14:34:41Z",
-      "day": "2026-11-30",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/nvidia/autofa"
-      },
-      "eventId": "39c5aa0c0843bc0f",
-      "related": [],
-      "score": {
-       "total": 68.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 85.7,
-        "topic": 75.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "AutoFA: به سوی بهبود هدفمند AI",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-30T14:34:41Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e093bb0035b60f22",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-11-30T22:15:02Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
-      },
-      "eventId": "e093bb0035b60f22",
-      "related": [],
-      "score": {
-       "total": 68.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 92.8,
-        "topic": 75.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "منبع باز در Hugging Face: Fall 2026",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
        }
       }
      },
@@ -833,8 +850,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-01T06:00:15Z",
-   "to": "2026-12-01T06:00:15Z",
+   "from": "2026-11-02T00:00:00Z",
+   "to": "2026-12-02T00:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -872,15 +889,15 @@
        "f1eea0a2781af6aa"
       ],
       "score": {
-       "total": 75.8,
+       "total": 75.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 22.7,
+        "recency": 21.5,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -896,6 +913,128 @@
      "reason": [
       "tier-1",
       "voices-4",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "e1c1b76b659e4fbf",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "excerpt": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea",
+      "lang": "en",
+      "publishedAt": "2026-12-01T17:34:13Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "products",
+      "tags": [
+       "ai",
+       "gadgets",
+       "meta",
+       "news",
+       "tech"
+      ],
+      "entities": [
+       "meta"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "e1c1b76b659e4fbf",
+      "related": [
+       "c03e2bf59033e868"
+      ],
+      "score": {
+       "total": 74.2,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 98.2,
+        "topic": 65.0,
+        "novelty": 83.3
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "Muse این هفته راه اندازی می شود و امروز در حال فروش است",
+        "excerpt": "متا نشان داده است که ابزار Muse AI 299 دلار هزینه دارد و شما می توانید یکی را در حال حاضر با درخواست عامل Muse AI سفارش دهید. در فروشگاه های متا در روز پنج شنبه با توجه به بلومبرگ راه اندازی خواهد شد. The Muse یک ابزار کوچک با صفحه نمایش است که شبیه چیزی مانند Tamagotchi مبتنی بر AI است. ایده",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T00:28:00Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "00adc0241511aebd",
+      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Cooking with Codex: Ep. 2",
+      "excerpt": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot…",
+      "lang": "en",
+      "publishedAt": "2026-12-01T19:24:18Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/JlOGuapN_5k/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "JlOGuapN_5k",
+       "url": "https://www.youtube.com/watch?v=JlOGuapN_5k"
+      },
+      "eventId": "00adc0241511aebd",
+      "related": [],
+      "score": {
+       "total": 73.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.7,
+        "topic": 100.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آشپزی با Codex: Ep 2",
+        "excerpt": "در این قسمت از پخت و پز با Codex، Astra به ساخت یک شبیه ساز پنیر کبابی کمک می کند که به شما اجازه می دهد پنیر ذوب شده را گسترش دهید، در حالی که ساندویچ واقعی بر روی اجاق است. همچنین پوشش داده شده است: ایجاد GIF با تصاویر ChatGPT 2.6، طبقه بندی متن و تصاویر با API تصمیم گیری، و آنچه در GPT-6.2 Astra و Sol جدید است. تیjs سیمونیان به این نتیجه می رسد که چگونه از آسترا و چند دوربین برای هدایت یک ربات استفاده می کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T00:28:00Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -929,15 +1068,15 @@
       "eventId": "edc6d3799d6043c0",
       "related": [],
       "score": {
-       "total": 73.0,
+       "total": 72.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.8,
+        "recency": 90.9,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -948,125 +1087,73 @@
        }
       }
      },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "56ed04547c658dca",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "lang": "en",
-      "publishedAt": "2026-11-30T08:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "models",
-      "tags": [
-       "startup"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "56ed04547c658dca",
-      "related": [],
-      "score": {
-       "total": 72.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 93.8,
-        "topic": 100.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Netomi باز کردن وب عامل برای شرکت",
-        "excerpt": "Netomi’s Agentic Digital Experience Studio از هوش مرزی OpenAI برای شکل دادن به دنیای دیجیتال یک برند استفاده می کند زیرا هر مشتری آن را بررسی می کند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "02182dc8d46c5a89",
-      "url": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "A new model helps AI and humans team up effectively",
-      "excerpt": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-      "lang": "en",
-      "publishedAt": "2026-11-30T05:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-30T14:34:41Z",
-      "day": "2026-11-30",
-      "category": "models",
-      "tags": [
-       "research",
-       "computer science and technology",
-       "artificial intelligence",
-       "machine learning",
-       "human-computer interaction",
-       "data"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-CorrelationNeglect-01-press.jpg?itok=7qjtzhRm",
-       "credit": "Image: MIT News; Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "02182dc8d46c5a89",
-      "related": [],
-      "score": {
-       "total": 72.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 93.0,
-        "topic": 100.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "یک مدل جدید به AI و انسان کمک می کند تا به طور موثر تیم بندی شوند",
-        "excerpt": "محققان MIT یک سیستم را توسعه دادند که تعیین می کند که کمک AI احتمالاً به عملکرد انسان کمک می کند یا صدمه می زند و راهنمایی هایی برای بهبود همکاری ارائه می دهد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-30T14:34:41Z"
-       }
-      }
-     },
      "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "49ef9cf5084cd81b",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Claude AI can review pull requests and ship fixes on its own now",
+      "excerpt": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have already been able to take advantage of Claude's code review capabilities thanks to the Code Review feature, which was",
+      "lang": "en",
+      "publishedAt": "2026-11-23T20:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-11-23T20:37:19Z",
+      "day": "2026-11-23",
+      "category": "models",
+      "tags": [
+       "ai",
+       "anthropic",
+       "news",
+       "tech"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKB364_CLAUDE_2_C_96d15c-1.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "A robot with the Claude logo on its face.",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "49ef9cf5084cd81b",
+      "related": [
+       "92c709b4dedffefa"
+      ],
+      "score": {
+       "total": 72.0,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 56.8,
+        "topic": 100.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-02T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کلود AI می تواند درخواست ها و اصلاحات کشتی را به تنهایی بررسی کند",
+        "excerpt": "Anthropic راه اندازی برخی از ویژگی های جدید کلود AI برای کمک به مهندسان نرم افزار کشتی کد. به عنوان بخشی از یک محصول جدید کشتی کلود که امروز معرفی می شود، کلود اکنون می تواند درخواست های کششی را بررسی، اصلاح و تایید کند. مهندسان در حال حاضر قادر به استفاده از قابلیت های بررسی کد کلود به لطف ویژگی بررسی کد، که بود.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-11-23T20:37:19Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1103,15 +1190,15 @@
        "d0b83026be95e613"
       ],
       "score": {
-       "total": 71.7,
+       "total": 71.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 36.8,
+        "recency": 35.0,
         "topic": 85.0,
         "novelty": 88.2
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1122,7 +1209,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 3,
      "reason": [
       "tier-2",
@@ -1133,110 +1220,45 @@
     },
     {
      "article": {
-      "id": "ab032c4e503745fa",
-      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "excerpt": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+      "id": "32f300015a9033fe",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind Blog",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-11-30T18:55:54Z",
+      "publishedAt": "2026-12-01T17:01:46Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "policy",
-      "tags": [
-       "advanced (300)",
-       "amazon sagemaker",
-       "amazon sagemaker ai",
-       "europe",
-       "generative ai*",
-       "industries"
-      ],
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "research",
+      "tags": [],
       "entities": [
-       "amazon"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/REVBLOG-1352-1.png",
-       "alt": "Figure 1. Fine-Tuning FLOPs Meter compliance workflow",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "ab032c4e503745fa",
-      "related": [],
-      "score": {
-       "total": 71.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 96.9,
-        "topic": 85.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-01T06:00:15Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "پیاده سازی الزامات قانون AI اتحادیه اروپا برای LLM در آمازون SageMaker AI",
-        "excerpt": "در این پست، ما به شما نشان می دهیم که چگونه ردیابی FLOPs را در طول LLM با استفاده از منبع باز ابزار ابزار FLOPs متری در آمازون SageMaker AI تنظیم کنید. شما یاد می گیرید که چگونه وضعیت انطباق خود را با یک پرچم پیکربندی واحد تعیین کنید و مستندات آماده حسابرسی ایجاد کنید.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "42e75c4eeacc3a39",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "People must remain in control of the future",
-      "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "lang": "en",
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
-      "category": "safety",
-      "tags": [
-       "company"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/safety.svg",
+       "url": "images/fallbacks/research.svg",
        "kind": "fallback"
       },
-      "eventId": "42e75c4eeacc3a39",
+      "eventId": "32f300015a9033fe",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.7,
-        "topic": 90.0,
-        "novelty": 91.7
+        "recency": 98.0,
+        "topic": 80.0,
+        "novelty": 93.3
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "مردم باید در کنترل آینده باشند",
-        "excerpt": "OpenAI یک نقطه شروع برای استانداردهای ایمنی AI مشترک را پیشنهاد می کند تا به افراد کمک کند تا کنترل خود را حفظ کنند زیرا AI توانایی بیشتری دارد.",
+        "title": "CellGemma: پیش بینی پاسخ های سلولی برای کمک به تسریع تحقیقات سرطان",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
@@ -1250,53 +1272,53 @@
     },
     {
      "article": {
-      "id": "2c22c277e8043683",
-      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "id": "6c68edb83f2ac10f",
+      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
       "sourceId": "mit-news-ai",
       "sourceName": "MIT News — Artificial intelligence",
-      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-      "excerpt": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+      "title": "A new form of memory helps robots learn complex skills",
+      "excerpt": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
       "lang": "en",
-      "publishedAt": "2026-11-30T21:00:00Z",
+      "publishedAt": "2026-12-01T21:35:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
       "category": "research",
       "tags": [
-       "school of engineering",
-       "school of science",
-       "mit schwarzman college of computing",
-       "biology",
-       "chemical engineering",
-       "civil and environmental engineering"
+       "research",
+       "computer vision",
+       "learning",
+       "robotics",
+       "algorithms",
+       "machine learning"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-nanosummit-Anantha-%26-Dario.jpg?itok=395O37PH",
-       "credit": "Photo: Jared Charney",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-csail-vlm-learning.jpg?itok=5w6sPdDl",
+       "credit": "Image: Alex Shipps/MIT CSAIL",
        "kind": "feed",
        "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "2c22c277e8043683",
+      "eventId": "6c68edb83f2ac10f",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 70.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 99.3,
         "topic": 80.0,
-        "novelty": 94.4
+        "novelty": 88.9
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "در MIT، Darío Gil SM 00، PhD 03 می گوید: \"ما در وسط یک انقلاب محاسباتی هستیم.\"",
-        "excerpt": "ایالات متحده تحت وزیر علوم در اجلاس 2026 نانو در مورد ماموریت پیدایش، شتاب هوش مصنوعی و آینده آموزش صحبت کرد.",
+        "title": "شکل جدید حافظه به ربات ها کمک می کند تا مهارت های پیچیده را یاد بگیرند",
+        "excerpt": "این روش از مدل های بزرگ زبان استفاده می کند تا مدل های کوچکتر را آموزش دهد که چگونه جزئیات کلیدی در مورد محیط اطراف یک ربات را به خاطر بسپارند و ماشین ها را واکنشی تر و منابعی تر می کنند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
@@ -1310,50 +1332,53 @@
     },
     {
      "article": {
-      "id": "1acced75487b5ba9",
-      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Bringing climate risk into focus with GenFocal",
-      "excerpt": "Climate & Sustainability",
+      "id": "78add1e324d46d15",
+      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Children, AI, and chatbots",
+      "excerpt": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
       "lang": "en",
-      "publishedAt": "2026-11-30T19:25:53Z",
+      "publishedAt": "2026-12-01T22:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-01T05:13:19Z",
-      "day": "2026-11-30",
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
       "category": "research",
       "tags": [
-       "climate & sustainability",
-       "generative ai"
+       "special events and guest speakers",
+       "artificial intelligence",
+       "electronics",
+       "industry",
+       "design",
+       "algorithms"
       ],
-      "entities": [
-       "google"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ",
+       "credit": "Photo: Hanley Valentin",
        "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "1acced75487b5ba9",
+      "eventId": "78add1e324d46d15",
       "related": [],
       "score": {
        "total": 70.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.0,
+        "recency": 99.4,
         "topic": 80.0,
-        "novelty": 92.3
+        "novelty": 87.5
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "ایجاد ریسک آب و هوا در تمرکز با GenFocal",
-        "excerpt": "آب و هوا و پایداری",
+        "title": "کودکان، AI و chatbots",
+        "excerpt": "در طول سخنرانی آرتور میلر در علوم و اخلاق امسال، کارشناسان درباره هوش مصنوعی و تأثیرات آن بر کودکان، دستگاه های کودکان و رفتارهای آن ها بحث کردند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-01T05:13:19Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
@@ -1367,46 +1392,47 @@
     },
     {
      "article": {
-      "id": "39c5aa0c0843bc0f",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "excerpt": "",
+      "id": "6c1f442dff00b5bf",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind Blog",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
       "lang": "en",
-      "publishedAt": "2026-11-30T13:56:10Z",
+      "publishedAt": "2026-12-01T16:58:29Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-30T14:34:41Z",
-      "day": "2026-11-30",
-      "category": "open-source",
+      "fetchedAt": "2026-12-02T00:28:00Z",
+      "day": "2026-12-01",
+      "category": "research",
       "tags": [],
       "entities": [
-       "huggingface"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/nvidia/autofa"
+       "url": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+       "kind": "feed",
+       "sourceUrl": "https://deepmind.google/blog/rss.xml"
       },
-      "eventId": "39c5aa0c0843bc0f",
+      "eventId": "6c1f442dff00b5bf",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.5,
-        "topic": 75.0,
-        "novelty": 100.0
+        "recency": 98.0,
+        "topic": 80.0,
+        "novelty": 88.2
        },
-       "asOf": "2026-12-01T06:00:15Z"
+       "asOf": "2026-12-02T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "AutoFA: به سوی بهبود هدفمند AI",
+        "title": "اطلاعات دقیق علمی و تایید استناد با Google ضد جاذبه",
+        "excerpt": "سفارشی سازی های جدید علمی ادبیات برای تبدیل مقالات به مجموعه داده ها و نسخه های تأیید شده است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-30T14:34:41Z"
+        "at": "2026-12-02T00:28:00Z"
        }
       }
      },
