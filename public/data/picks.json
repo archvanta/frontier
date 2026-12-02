@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-02T02:38:36Z",
+ "asOf": "2026-12-02T21:29:49Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,59 +10,54 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-01T02:38:36Z",
-   "to": "2026-12-02T02:38:36Z",
+   "from": "2026-12-01T21:29:49Z",
+   "to": "2026-12-02T21:29:49Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "c038d037a8796f48",
-      "url": "https://www.youtube.com/shorts/45YGVZc8Rp4",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
-      "excerpt": "Bring your questions. Get hands-on with OpenAI advisors at AWS re:Invent. https://openai.com/events/aws-reinvent/",
+      "id": "f2921a4160401be4",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "The demand for frontier intelligence",
+      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
       "lang": "en",
-      "publishedAt": "2026-12-02T02:22:32Z",
+      "publishedAt": "2026-12-02T20:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T04:38:47Z",
+      "fetchedAt": "2026-12-02T22:07:37Z",
       "day": "2026-12-02",
       "category": "models",
-      "tags": [],
+      "tags": [
+       "research"
+      ],
       "entities": [
-       "amazon",
        "openai"
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i1.ytimg.com/vi/45YGVZc8Rp4/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "45YGVZc8Rp4",
-       "url": "https://www.youtube.com/watch?v=45YGVZc8Rp4"
-      },
-      "eventId": "c038d037a8796f48",
+      "eventId": "f2921a4160401be4",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 71.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.5,
+        "recency": 91.7,
         "topic": 100.0,
-        "novelty": 60.0
+        "novelty": 85.7
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
-        "title": "بپرسید، یاد بگیرید، خودتان را امتحان کنید: OpenAI در AWS",
-        "excerpt": "سوالات خود را مطرح کنید. با مشاوران OpenAI در AWS دوباره دست به دست بگیرید: Invent. https://openai.com/events/aws",
+        "title": "درخواست اطلاعات مرزی",
+        "excerpt": "تحقیقات اقتصادی OpenAI بررسی می کند که چگونه استفاده از مدل های استدلال مرزی در حال رشد است و چگونه استفاده در نقش ها و قابلیت ها متفاوت است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T04:38:47Z"
+        "at": "2026-12-02T22:07:37Z"
        }
       }
      },
@@ -76,59 +71,52 @@
     },
     {
      "article": {
-      "id": "91fae2cb0a63160d",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
-      "sourceId": "nvidia-blog",
-      "sourceName": "NVIDIA Blog",
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "excerpt": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually",
+      "id": "72506ed463abfbb6",
+      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Unleash your creativity with Codex",
+      "excerpt": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. In this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how playing with it often gives him an idea he hadn’t considered.",
       "lang": "en",
-      "publishedAt": "2026-12-02T01:19:00Z",
+      "publishedAt": "2026-12-02T20:42:54Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T04:38:47Z",
+      "fetchedAt": "2026-12-02T22:07:37Z",
       "day": "2026-12-02",
-      "category": "hardware",
-      "tags": [
-       "ai",
-       "ai infrastructure",
-       "ai factory",
-       "cosmos",
-       "cuda-x",
-       "energy"
-      ],
+      "category": "models",
+      "tags": [],
       "entities": [
-       "nvidia"
+       "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
+       "url": "https://i3.ytimg.com/vi/NXDwvNO4_HI/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://blogs.nvidia.com/feed/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "_TBXorfSSbc",
-       "url": "https://www.youtube.com/watch?v=_TBXorfSSbc"
+       "id": "NXDwvNO4_HI",
+       "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI"
       },
-      "eventId": "91fae2cb0a63160d",
+      "eventId": "72506ed463abfbb6",
       "related": [],
       "score": {
-       "total": 68.2,
+       "total": 71.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.6,
-        "topic": 70.0,
-        "novelty": 92.3
+        "recency": 95.6,
+        "topic": 100.0,
+        "novelty": 75.0
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
-        "title": "شرکت NVIDIA’s Rev Lebaredian: کارخانه دنباله دار ایالات متحده با ماشین آلات",
-        "excerpt": "آخرین موج های تکنولوژی دیجیتال بودند. یکی بعدی فیزیکی است، Rev Lebaredian، معاون رئیس شبیه سازی فیزیکی AI در NVIDIA، سه شنبه در GTC واشنگتن، D.C.، که در آن او مدل های جدید باز برای ربات های انسان نما و ناوبری، یک ربات تأیید ایمنی و یک تحقیق انسانی ساخته شده با ربات های Agile را اعلام کرد. ما باید در واقع",
+        "title": "خلاقیت خود را با Codex",
+        "excerpt": "هنگامی که چاد نلسون ایده ای را مطرح می کند، دوست دارد نمونه اولیه کار را به افراد نشان دهد. اخیرا، این متخصص خلاق در OpenAI این نمونه های اولیه را با Codex ساخته است. در این گفتگو با Romain Huet، رئیس DX در OpenAI، چاد به اشتراک می گذارد که چگونه از Codex برای ساخت تجربیات جذاب استفاده می کند و چگونه بازی با آن اغلب به او ایده ای می دهد که در نظر گرفته نشده است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T04:38:47Z"
+        "at": "2026-12-02T22:07:37Z"
        }
       }
      },
@@ -142,175 +130,166 @@
     },
     {
      "article": {
-      "id": "00adc0241511aebd",
-      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Cooking with Codex: Ep. 2",
-      "excerpt": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot…",
+      "id": "2f48306cefe015b9",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost",
+      "sourceId": "ars-ai",
+      "sourceName": "Ars Technica — AI",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "excerpt": "Google's voice models are finally getting the Gemini 4 treatment.",
       "lang": "en",
-      "publishedAt": "2026-12-01T19:24:18Z",
+      "publishedAt": "2026-12-02T19:21:36Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
       "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "tags": [
+       "ai",
+       "google",
+       "artificial intelligence",
+       "gemini 4"
       ],
-      "brand": "openai",
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
       "image": {
-       "url": "https://i3.ytimg.com/vi/JlOGuapN_5k/hqdefault.jpg",
+       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+       "credit": "Aurich Lawson",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://arstechnica.com/ai/feed/"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "JlOGuapN_5k",
-       "url": "https://www.youtube.com/watch?v=JlOGuapN_5k"
-      },
-      "eventId": "00adc0241511aebd",
+      "eventId": "2f48306cefe015b9",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 65.1,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 65.8,
+        "recency": 88.4,
         "topic": 100.0,
-        "novelty": 87.5
+        "novelty": 84.6
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
-        "title": "آشپزی با Codex: Ep 2",
-        "excerpt": "در این قسمت از پخت و پز با Codex، Astra به ساخت یک شبیه ساز پنیر کبابی کمک می کند که به شما اجازه می دهد پنیر ذوب شده را گسترش دهید، در حالی که ساندویچ واقعی بر روی اجاق است. همچنین پوشش داده شده است: ایجاد GIF با تصاویر ChatGPT 2.6، طبقه بندی متن و تصاویر با API تصمیم گیری، و آنچه در GPT-6.2 Astra و Sol جدید است. تیjs سیمونیان به این نتیجه می رسد که چگونه از آسترا و چند دوربین برای هدایت یک ربات استفاده می کند.",
+        "title": "Google نشان می دهد Gemini 4 Live و Gemini 4 Live Translate با سرعت بالا",
+        "excerpt": "مدل های صوتی گوگل در نهایت درمان Gemini 4 را انجام می دهند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
+        "at": "2026-12-02T22:07:37Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e1c1b76b659e4fbf",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "excerpt": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea",
-      "lang": "en",
-      "publishedAt": "2026-12-01T17:34:13Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "products",
-      "tags": [
-       "ai",
-       "gadgets",
-       "meta",
-       "news",
-       "tech"
-      ],
-      "entities": [
-       "meta"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,0,100,100",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "e1c1b76b659e4fbf",
-      "related": [
-       "c03e2bf59033e868"
-      ],
-      "score": {
-       "total": 66.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 59.2,
-        "topic": 65.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-12-02T02:38:36Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Muse این هفته راه اندازی می شود و امروز در حال فروش است",
-        "excerpt": "متا نشان داده است که ابزار Muse AI 299 دلار هزینه دارد و شما می توانید یکی را در حال حاضر با درخواست عامل Muse AI سفارش دهید. در فروشگاه های متا در روز پنج شنبه با توجه به بلومبرگ راه اندازی خواهد شد. The Muse یک ابزار کوچک با صفحه نمایش است که شبیه چیزی مانند Tamagotchi مبتنی بر AI است. ایده",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 2,
-     "reason": [
       "tier-2",
-      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "78add1e324d46d15",
-      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "Children, AI, and chatbots",
-      "excerpt": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+      "id": "e8e0923f4cd3f971",
+      "url": "https://www.theguardian.com/books/ng-interactive/2026/dec/03/anthony-albanese-summer-reading-list-ntwnfb",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Anthony Albanese’s reading list: which six books should the PM be reading this summer?",
+      "excerpt": "At the end of each year, the Grattan Institute compiles a list of must-reads for the prime minister. Here are the titles it recommends in 2026 For the summer holidays, many of us – the prime minister included – will be looking for some good reads to help us make sense of the world we are living in, and there is no doubt we are living through turbulent times. This year’s list invites readers to…",
       "lang": "en",
-      "publishedAt": "2026-12-01T22:00:00Z",
+      "publishedAt": "2026-12-02T20:16:04Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "research",
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "policy",
       "tags": [
-       "special events and guest speakers",
-       "artificial intelligence",
-       "electronics",
-       "industry",
-       "design",
-       "algorithms"
+       "books",
+       "anthony albanese",
+       "canberra",
+       "technology books",
+       "ai (artificial intelligence)",
+       "trade and development"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ",
-       "credit": "Photo: Hanley Valentin",
+       "url": "https://i.guim.co.uk/img/media/b81c07032cdebf716d236b3c85de5f91a343720e/29_64_4596_3677/master/4596.jpg?width=700&quality=85&auto=format&fit=max&s=57826e711948e9fe39ee64ce049c5904",
+       "credit": "Photograph: Lukas Coch/AAP",
        "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "78add1e324d46d15",
+      "eventId": "e8e0923f4cd3f971",
       "related": [],
       "score": {
-       "total": 66.0,
+       "total": 64.8,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 76.5,
-        "topic": 80.0,
-        "novelty": 87.5
+        "recency": 93.1,
+        "topic": 85.0,
+        "novelty": 94.1
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
-        "title": "کودکان، AI و chatbots",
-        "excerpt": "در طول سخنرانی آرتور میلر در علوم و اخلاق امسال، کارشناسان درباره هوش مصنوعی و تأثیرات آن بر کودکان، دستگاه های کودکان و رفتارهای آن ها بحث کردند.",
+        "title": "لیست خواندن آنتونی آلبانز: کدام شش کتاب باید در تابستان بخوانند؟",
+        "excerpt": "در پایان هر سال، موسسه گراتتان لیستی از متون لازم برای نخست وزیر را جمع آوری می کند. در اینجا عناوینی را که در سال 2026 برای تعطیلات تابستانی توصیه می کنیم، بسیاری از ما - نخست وزیر شامل - به دنبال برخی از خواندن های خوب برای کمک به ما در ایجاد حس جهانی که در آن زندگی می کنیم، و شکی نیست که ما از طریق زمان های آشفته زندگی می کنیم. لیست امسال خوانندگان را به ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
+        "at": "2026-12-02T22:07:37Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "622a06fa28d80911",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-02T15:59:23Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2"
+      },
+      "eventId": "622a06fa28d80911",
+      "related": [],
+      "score": {
+       "total": 64.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 72.8,
+        "topic": 75.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-02T21:29:49Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی MolmoWeb 2: Advancing باز عوامل وب بصری با یادگیری تقویت",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T22:07:37Z"
        }
       }
      },
@@ -324,62 +303,53 @@
     },
     {
      "article": {
-      "id": "d51513731d1f8e33",
-      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
-      "excerpt": "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class-action lawsuit from parents of school-aged children and lawmakers calling for an investigation of the company. Parents from eight states filed a lawsuit…",
+      "id": "1892b127ca8ef8d1",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-02T02:38:36Z",
+      "publishedAt": "2026-12-02T15:06:47Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T04:38:47Z",
+      "fetchedAt": "2026-12-02T22:07:37Z",
       "day": "2026-12-02",
-      "category": "policy",
-      "tags": [
-       "us news",
-       "google",
-       "schools",
-       "ai (artificial intelligence)",
-       "law (us)",
-       "us education"
-      ],
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "google"
+       "huggingface"
       ],
-      "brand": "gemini",
+      "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/43b416aaef7cf351570f1128d7dc7e44a61edb82/643_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=14b0e1df865994a07b1f4bbe9b635916",
-       "credit": "Photograph: Arlo Filderman/ZUMA Press Wire/Shutterstock",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
       },
-      "eventId": "d51513731d1f8e33",
+      "eventId": "1892b127ca8ef8d1",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 64.2,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 85.0,
-        "novelty": 90.0
+        "recency": 69.2,
+        "topic": 75.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
-        "title": "پدر و مادر آمریکا از گوگل درخواست می کنند تا فناوری هوش مصنوعی Gemini را از مدارس به رسمیت بشناسند.",
-        "excerpt": "کت و شلوار فدرال و طبقه از والدین در هشت ایالت به دنبال هیچ گونه خسارت مالی نیست و خواستار تحقیقات گوگل است که با فشار فزاینده ای بر فشار آن برای جاسازی ابزارهای هوش مصنوعی در مدارس، از جمله شکایت طبقاتی از والدین کودکان و قانونگذاران مدرسه ای که خواستار تحقیق در مورد این شرکت هستند، روبرو است. پدر و مادر از هشت ایالت یک شکایت...",
+        "title": "واقعیت مجازی: آنچه امتیاز انگلیسی به شما نمی گوید",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T04:38:47Z"
+        "at": "2026-12-02T22:07:37Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -387,10 +357,183 @@
    ]
   },
   "weekly": {
-   "from": "2026-11-25T02:38:36Z",
-   "to": "2026-12-02T02:38:36Z",
+   "from": "2026-11-25T21:29:49Z",
+   "to": "2026-12-02T21:29:49Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "f2921a4160401be4",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "The demand for frontier intelligence",
+      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "lang": "en",
+      "publishedAt": "2026-12-02T20:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "models",
+      "tags": [
+       "research"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "f2921a4160401be4",
+      "related": [],
+      "score": {
+       "total": 73.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.6,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-02T21:29:49Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "درخواست اطلاعات مرزی",
+        "excerpt": "تحقیقات اقتصادی OpenAI بررسی می کند که چگونه استفاده از مدل های استدلال مرزی در حال رشد است و چگونه استفاده در نقش ها و قابلیت ها متفاوت است.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T22:07:37Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "86d8b3951958b158",
+      "url": "https://www.youtube.com/shorts/sRJADuPyIC0",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "An underrated way to use ChatGPT: From ideas to slides",
+      "excerpt": "Ty Cole shares how he uses ChatGPT to organize what’s in his head into clear, concise slides. Instagram: @tycoletv",
+      "lang": "en",
+      "publishedAt": "2026-12-02T19:04:01Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/sRJADuPyIC0/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "sRJADuPyIC0",
+       "url": "https://www.youtube.com/watch?v=sRJADuPyIC0"
+      },
+      "eventId": "86d8b3951958b158",
+      "related": [],
+      "score": {
+       "total": 72.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.7,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-02T21:29:49Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "یک راه بی نظیر برای استفاده از ChatGPT: از ایده ها تا اسلاید ها",
+        "excerpt": "Ty Cole به اشتراک می گذارد که چگونه از ChatGPT برای سازماندهی آنچه در سر خود را به اسلاید های روشن و مختصر. اینستاگرام: @tycoletv",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T22:07:37Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "72506ed463abfbb6",
+      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Unleash your creativity with Codex",
+      "excerpt": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. In this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how playing with it often gives him an idea he hadn’t considered.",
+      "lang": "en",
+      "publishedAt": "2026-12-02T20:42:54Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/NXDwvNO4_HI/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "NXDwvNO4_HI",
+       "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI"
+      },
+      "eventId": "72506ed463abfbb6",
+      "related": [],
+      "score": {
+       "total": 72.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.3,
+        "topic": 100.0,
+        "novelty": 75.0
+       },
+       "asOf": "2026-12-02T21:29:49Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "خلاقیت خود را با Codex",
+        "excerpt": "هنگامی که چاد نلسون ایده ای را مطرح می کند، دوست دارد نمونه اولیه کار را به افراد نشان دهد. اخیرا، این متخصص خلاق در OpenAI این نمونه های اولیه را با Codex ساخته است. در این گفتگو با Romain Huet، رئیس DX در OpenAI، چاد به اشتراک می گذارد که چگونه از Codex برای ساخت تجربیات جذاب استفاده می کند و چگونه بازی با آن اغلب به او ایده ای می دهد که در نظر گرفته نشده است.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T22:07:37Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "e1c1b76b659e4fbf",
@@ -426,15 +569,15 @@
        "c03e2bf59033e868"
       ],
       "score": {
-       "total": 72.9,
+       "total": 69.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 91.6,
+        "recency": 76.4,
         "topic": 65.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
@@ -445,7 +588,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 4,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -456,176 +599,158 @@
     },
     {
      "article": {
-      "id": "00adc0241511aebd",
-      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Cooking with Codex: Ep. 2",
-      "excerpt": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot…",
+      "id": "1892b127ca8ef8d1",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-01T19:24:18Z",
+      "publishedAt": "2026-12-02T15:06:47Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i3.ytimg.com/vi/JlOGuapN_5k/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "JlOGuapN_5k",
-       "url": "https://www.youtube.com/watch?v=JlOGuapN_5k"
-      },
-      "eventId": "00adc0241511aebd",
-      "related": [],
-      "score": {
-       "total": 72.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 93.3,
-        "topic": 100.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-02T02:38:36Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آشپزی با Codex: Ep 2",
-        "excerpt": "در این قسمت از پخت و پز با Codex، Astra به ساخت یک شبیه ساز پنیر کبابی کمک می کند که به شما اجازه می دهد پنیر ذوب شده را گسترش دهید، در حالی که ساندویچ واقعی بر روی اجاق است. همچنین پوشش داده شده است: ایجاد GIF با تصاویر ChatGPT 2.6، طبقه بندی متن و تصاویر با API تصمیم گیری، و آنچه در GPT-6.2 Astra و Sol جدید است. تیjs سیمونیان به این نتیجه می رسد که چگونه از آسترا و چند دوربین برای هدایت یک ربات استفاده می کند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c038d037a8796f48",
-      "url": "https://www.youtube.com/shorts/45YGVZc8Rp4",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Ask, learn, try it yourself | OpenAI at AWS re:Invent",
-      "excerpt": "Bring your questions. Get hands-on with OpenAI advisors at AWS re:Invent. https://openai.com/events/aws-reinvent/",
-      "lang": "en",
-      "publishedAt": "2026-12-02T02:22:32Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T04:38:47Z",
+      "fetchedAt": "2026-12-02T22:07:37Z",
       "day": "2026-12-02",
-      "category": "models",
+      "category": "open-source",
       "tags": [],
       "entities": [
-       "amazon",
-       "openai"
+       "huggingface"
       ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i1.ytimg.com/vi/45YGVZc8Rp4/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "45YGVZc8Rp4",
-       "url": "https://www.youtube.com/watch?v=45YGVZc8Rp4"
-      },
-      "eventId": "c038d037a8796f48",
-      "related": [],
-      "score": {
-       "total": 70.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.7,
-        "topic": 100.0,
-        "novelty": 60.0
-       },
-       "asOf": "2026-12-02T02:38:36Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "بپرسید، یاد بگیرید، خودتان را امتحان کنید: OpenAI در AWS",
-        "excerpt": "سوالات خود را مطرح کنید. با مشاوران OpenAI در AWS دوباره دست به دست بگیرید: Invent. https://openai.com/events/aws",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T04:38:47Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "78add1e324d46d15",
-      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "Children, AI, and chatbots",
-      "excerpt": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
-      "lang": "en",
-      "publishedAt": "2026-12-01T22:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "research",
-      "tags": [
-       "special events and guest speakers",
-       "artificial intelligence",
-       "electronics",
-       "industry",
-       "design",
-       "algorithms"
-      ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ",
-       "credit": "Photo: Hanley Valentin",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
       },
-      "eventId": "78add1e324d46d15",
+      "eventId": "1892b127ca8ef8d1",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.6,
-        "topic": 80.0,
-        "novelty": 87.5
+        "recency": 94.0,
+        "topic": 75.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
-        "title": "کودکان، AI و chatbots",
-        "excerpt": "در طول سخنرانی آرتور میلر در علوم و اخلاق امسال، کارشناسان درباره هوش مصنوعی و تأثیرات آن بر کودکان، دستگاه های کودکان و رفتارهای آن ها بحث کردند.",
+        "title": "واقعیت مجازی: آنچه امتیاز انگلیسی به شما نمی گوید",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
+        "at": "2026-12-02T22:07:37Z"
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "48d565d8fa44c77d",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "excerpt": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built…",
+      "lang": "en",
+      "publishedAt": "2026-12-02T09:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+       "alt": "FrontierCS 2: 48 tasks in 13 domains, each built from a published paper",
+       "kind": "feed",
+       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
+      },
+      "eventId": "48d565d8fa44c77d",
+      "related": [],
+      "score": {
+       "total": 68.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 88.7,
+        "topic": 80.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-12-02T21:29:49Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "حذف کاغذ، ضرب و شتم نویسندگان: معرفی مرزهای 2",
+        "excerpt": "ما 48 مقاله CS را منتشر کردیم، سهم کلیدی هر یک از آنها را از مخزن خود حذف کردیم و از نمایندگان مرزی خواستیم که آن را بهتر از نویسندگان بنویسند. بهترین عامل، آن را در 28 نفر از آنها دور می کند. سه بعدی در یک نقطه از یکدیگر قرار دارند. File · Leaderboard · Code · اجرا در Hugging Face · Blog مکاتبات: lihanc@berkeley.edu FrontierCS 2: 48 وظایف در 13 دامنه، هر کدام ساخته شده است.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T22:07:37Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "622a06fa28d80911",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-02T15:59:23Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2"
+      },
+      "eventId": "622a06fa28d80911",
+      "related": [],
+      "score": {
+       "total": 68.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 94.8,
+        "topic": 75.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-02T21:29:49Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی MolmoWeb 2: Advancing باز عوامل وب بصری با یادگیری تقویت",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T22:07:37Z"
+       }
+      }
+     },
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -666,191 +791,20 @@
       "eventId": "6c68edb83f2ac10f",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 66.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.2,
+        "recency": 79.4,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
         "title": "شکل جدید حافظه به ربات ها کمک می کند تا مهارت های پیچیده را یاد بگیرند",
         "excerpt": "این روش از مدل های بزرگ زبان استفاده می کند تا مدل های کوچکتر را آموزش دهد که چگونه جزئیات کلیدی در مورد محیط اطراف یک ربات را به خاطر بسپارند و ماشین ها را واکنشی تر و منابعی تر می کنند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "32f300015a9033fe",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "sourceId": "google-deepmind",
-      "sourceName": "Google DeepMind Blog",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-01T17:01:46Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
-      },
-      "eventId": "32f300015a9033fe",
-      "related": [],
-      "score": {
-       "total": 69.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 91.2,
-        "topic": 80.0,
-        "novelty": 93.3
-       },
-       "asOf": "2026-12-02T02:38:36Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "CellGemma: پیش بینی پاسخ های سلولی برای کمک به تسریع تحقیقات سرطان",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "91fae2cb0a63160d",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian",
-      "sourceId": "nvidia-blog",
-      "sourceName": "NVIDIA Blog",
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "excerpt": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually",
-      "lang": "en",
-      "publishedAt": "2026-12-02T01:19:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T04:38:47Z",
-      "day": "2026-12-02",
-      "category": "hardware",
-      "tags": [
-       "ai",
-       "ai infrastructure",
-       "ai factory",
-       "cosmos",
-       "cuda-x",
-       "energy"
-      ],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://blogs.nvidia.com/feed/"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "_TBXorfSSbc",
-       "url": "https://www.youtube.com/watch?v=_TBXorfSSbc"
-      },
-      "eventId": "91fae2cb0a63160d",
-      "related": [],
-      "score": {
-       "total": 69.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 98.7,
-        "topic": 70.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-02T02:38:36Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "شرکت NVIDIA’s Rev Lebaredian: کارخانه دنباله دار ایالات متحده با ماشین آلات",
-        "excerpt": "آخرین موج های تکنولوژی دیجیتال بودند. یکی بعدی فیزیکی است، Rev Lebaredian، معاون رئیس شبیه سازی فیزیکی AI در NVIDIA، سه شنبه در GTC واشنگتن، D.C.، که در آن او مدل های جدید باز برای ربات های انسان نما و ناوبری، یک ربات تأیید ایمنی و یک تحقیق انسانی ساخته شده با ربات های Agile را اعلام کرد. ما باید در واقع",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T04:38:47Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "9481c9bad7bc5229",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-01T15:50:26Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-      },
-      "eventId": "9481c9bad7bc5229",
-      "related": [],
-      "score": {
-       "total": 68.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 90.1,
-        "topic": 75.0,
-        "novelty": 90.0
-       },
-       "asOf": "2026-12-02T02:38:36Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مهندسی هارness از طریق پیکربندی: What VAKRA Taught CUGA",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-02T00:28:00Z"
        }
@@ -867,8 +821,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-02T02:38:36Z",
-   "to": "2026-12-02T02:38:36Z",
+   "from": "2026-11-02T21:29:49Z",
+   "to": "2026-12-02T21:29:49Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -906,15 +860,15 @@
        "f1eea0a2781af6aa"
       ],
       "score": {
-       "total": 75.5,
+       "total": 75.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 21.4,
+        "recency": 20.2,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
@@ -930,6 +884,61 @@
      "reason": [
       "tier-1",
       "voices-4",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f2921a4160401be4",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "The demand for frontier intelligence",
+      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "lang": "en",
+      "publishedAt": "2026-12-02T20:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "models",
+      "tags": [
+       "research"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "f2921a4160401be4",
+      "related": [],
+      "score": {
+       "total": 73.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.6,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-02T21:29:49Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "درخواست اطلاعات مرزی",
+        "excerpt": "تحقیقات اقتصادی OpenAI بررسی می کند که چگونه استفاده از مدل های استدلال مرزی در حال رشد است و چگونه استفاده در نقش ها و قابلیت ها متفاوت است.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T22:07:37Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -968,15 +977,15 @@
        "c03e2bf59033e868"
       ],
       "score": {
-       "total": 74.1,
+       "total": 73.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 97.4,
+        "recency": 92.3,
         "topic": 65.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
@@ -987,7 +996,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -998,17 +1007,17 @@
     },
     {
      "article": {
-      "id": "00adc0241511aebd",
-      "url": "https://www.youtube.com/watch?v=JlOGuapN_5k",
+      "id": "86d8b3951958b158",
+      "url": "https://www.youtube.com/shorts/sRJADuPyIC0",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "Cooking with Codex: Ep. 2",
-      "excerpt": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot…",
+      "title": "An underrated way to use ChatGPT: From ideas to slides",
+      "excerpt": "Ty Cole shares how he uses ChatGPT to organize what’s in his head into clear, concise slides. Instagram: @tycoletv",
       "lang": "en",
-      "publishedAt": "2026-12-01T19:24:18Z",
+      "publishedAt": "2026-12-02T19:04:01Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
       "category": "models",
       "tags": [],
       "entities": [
@@ -1016,91 +1025,34 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i3.ytimg.com/vi/JlOGuapN_5k/hqdefault.jpg",
+       "url": "https://i4.ytimg.com/vi/sRJADuPyIC0/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "JlOGuapN_5k",
-       "url": "https://www.youtube.com/watch?v=JlOGuapN_5k"
+       "id": "sRJADuPyIC0",
+       "url": "https://www.youtube.com/watch?v=sRJADuPyIC0"
       },
-      "eventId": "00adc0241511aebd",
+      "eventId": "86d8b3951958b158",
       "related": [],
       "score": {
-       "total": 73.3,
+       "total": 72.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.9,
+        "recency": 99.3,
         "topic": 100.0,
-        "novelty": 87.5
+        "novelty": 80.0
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
-        "title": "آشپزی با Codex: Ep 2",
-        "excerpt": "در این قسمت از پخت و پز با Codex، Astra به ساخت یک شبیه ساز پنیر کبابی کمک می کند که به شما اجازه می دهد پنیر ذوب شده را گسترش دهید، در حالی که ساندویچ واقعی بر روی اجاق است. همچنین پوشش داده شده است: ایجاد GIF با تصاویر ChatGPT 2.6، طبقه بندی متن و تصاویر با API تصمیم گیری، و آنچه در GPT-6.2 Astra و Sol جدید است. تیjs سیمونیان به این نتیجه می رسد که چگونه از آسترا و چند دوربین برای هدایت یک ربات استفاده می کند.",
+        "title": "یک راه بی نظیر برای استفاده از ChatGPT: از ایده ها تا اسلاید ها",
+        "excerpt": "Ty Cole به اشتراک می گذارد که چگونه از ChatGPT برای سازماندهی آنچه در سر خود را به اسلاید های روشن و مختصر. اینستاگرام: @tycoletv",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "edc6d3799d6043c0",
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "We're rolling out a new model training control for Search Services History.",
-      "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-      "lang": "en",
-      "publishedAt": "2026-11-30T15:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-30T15:41:16Z",
-      "day": "2026-11-30",
-      "category": "models",
-      "tags": [
-       "search",
-       "ai"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
-      },
-      "eventId": "edc6d3799d6043c0",
-      "related": [],
-      "score": {
-       "total": 71.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 90.2,
-        "topic": 100.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-02T02:38:36Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ما یک کنترل آموزش مدل جدید برای تاریخ خدمات جستجو را انجام می دهیم.",
-        "excerpt": "داده های Google خود را با یک محیط جدید مدیریت کنید که به شما اجازه می دهد از آموزش هوش مصنوعی در حالی که جستجو، نقشه ها و تاریخ خرید خود را حفظ کنید. خود را به روز کنید.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-30T15:41:16Z"
+        "at": "2026-12-02T22:07:37Z"
        }
       }
      },
@@ -1114,123 +1066,167 @@
     },
     {
      "article": {
-      "id": "49ef9cf5084cd81b",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Claude AI can review pull requests and ship fixes on its own now",
-      "excerpt": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have already been able to take advantage of Claude's code review capabilities thanks to the Code Review feature, which was",
+      "id": "72506ed463abfbb6",
+      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Unleash your creativity with Codex",
+      "excerpt": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. In this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how playing with it often gives him an idea he hadn’t considered.",
       "lang": "en",
-      "publishedAt": "2026-11-23T20:00:00Z",
+      "publishedAt": "2026-12-02T20:42:54Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-23T20:37:19Z",
-      "day": "2026-11-23",
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
       "category": "models",
-      "tags": [
-       "ai",
-       "anthropic",
-       "news",
-       "tech"
-      ],
+      "tags": [],
       "entities": [
-       "anthropic"
+       "openai"
       ],
-      "brand": "claude",
+      "brand": "openai",
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKB364_CLAUDE_2_C_96d15c-1.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "A robot with the Claude logo on its face.",
+       "url": "https://i3.ytimg.com/vi/NXDwvNO4_HI/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "49ef9cf5084cd81b",
-      "related": [
-       "92c709b4dedffefa"
-      ],
+      "video": {
+       "provider": "youtube",
+       "id": "NXDwvNO4_HI",
+       "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI"
+      },
+      "eventId": "72506ed463abfbb6",
+      "related": [],
       "score": {
-       "total": 71.8,
+       "total": 72.5,
        "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 56.3,
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.8,
         "topic": 100.0,
-        "novelty": 90.9
+        "novelty": 75.0
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
-        "title": "کلود AI می تواند درخواست ها و اصلاحات کشتی را به تنهایی بررسی کند",
-        "excerpt": "Anthropic راه اندازی برخی از ویژگی های جدید کلود AI برای کمک به مهندسان نرم افزار کشتی کد. به عنوان بخشی از یک محصول جدید کشتی کلود که امروز معرفی می شود، کلود اکنون می تواند درخواست های کششی را بررسی، اصلاح و تایید کند. مهندسان در حال حاضر قادر به استفاده از قابلیت های بررسی کد کلود به لطف ویژگی بررسی کد، که بود.",
+        "title": "خلاقیت خود را با Codex",
+        "excerpt": "هنگامی که چاد نلسون ایده ای را مطرح می کند، دوست دارد نمونه اولیه کار را به افراد نشان دهد. اخیرا، این متخصص خلاق در OpenAI این نمونه های اولیه را با Codex ساخته است. در این گفتگو با Romain Huet، رئیس DX در OpenAI، چاد به اشتراک می گذارد که چگونه از Codex برای ساخت تجربیات جذاب استفاده می کند و چگونه بازی با آن اغلب به او ایده ای می دهد که در نظر گرفته نشده است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-23T20:37:19Z"
+        "at": "2026-12-02T22:07:37Z"
        }
       }
      },
      "rank": 5,
-     "sources": 2,
+     "sources": 1,
      "reason": [
-      "tier-2",
-      "voices-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "773cc78ee17a9631",
-      "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "California state AG sues OpenAI over rogue agent incidents",
-      "excerpt": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident",
+      "id": "48d565d8fa44c77d",
+      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "excerpt": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built…",
       "lang": "en",
-      "publishedAt": "2026-11-16T20:07:13Z",
+      "publishedAt": "2026-12-02T09:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-11-16T22:16:59Z",
-      "day": "2026-11-16",
-      "category": "policy",
-      "tags": [
-       "ai",
-       "tc"
-      ],
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "research",
+      "tags": [],
       "entities": [
-       "openai"
+       "huggingface"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/policy.svg",
-       "kind": "fallback"
+       "url": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
+       "alt": "FrontierCS 2: 48 tasks in 13 domains, each built from a published paper",
+       "kind": "feed",
+       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
       },
-      "eventId": "773cc78ee17a9631",
-      "related": [
-       "7d4307f50c7ab9f1",
-       "d0b83026be95e613"
-      ],
+      "eventId": "48d565d8fa44c77d",
+      "related": [],
       "score": {
-       "total": 71.3,
+       "total": 70.5,
        "parts": {
-        "reliability": 80.0,
-        "corroboration": 75.0,
-        "recency": 34.7,
-        "topic": 85.0,
-        "novelty": 88.2
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.5,
+        "topic": 80.0,
+        "novelty": 91.7
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
-        "title": "ایالت کالیفرنیا AG از OpenAI در مورد حوادث عامل سرکش شکایت می کند",
-        "excerpt": "دادخواست کالیفرنیا نشان دهنده یکی از اولین تلاش ها برای برگزاری یک آزمایشگاه AI است که به طور قانونی برای یک حادثه نماینده سرکش پاسخگو است.",
+        "title": "حذف کاغذ، ضرب و شتم نویسندگان: معرفی مرزهای 2",
+        "excerpt": "ما 48 مقاله CS را منتشر کردیم، سهم کلیدی هر یک از آنها را از مخزن خود حذف کردیم و از نمایندگان مرزی خواستیم که آن را بهتر از نویسندگان بنویسند. بهترین عامل، آن را در 28 نفر از آنها دور می کند. سه بعدی در یک نقطه از یکدیگر قرار دارند. File · Leaderboard · Code · اجرا در Hugging Face · Blog مکاتبات: lihanc@berkeley.edu FrontierCS 2: 48 وظایف در 13 دامنه، هر کدام ساخته شده است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-11-16T22:16:59Z"
+        "at": "2026-12-02T22:07:37Z"
        }
       }
      },
      "rank": 6,
-     "sources": 3,
+     "sources": 1,
      "reason": [
-      "tier-2",
-      "voices-3",
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "1892b127ca8ef8d1",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-02T15:06:47Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      },
+      "eventId": "1892b127ca8ef8d1",
+      "related": [],
+      "score": {
+       "total": 70.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.2,
+        "topic": 75.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-02T21:29:49Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "واقعیت مجازی: آنچه امتیاز انگلیسی به شما نمی گوید",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T22:07:37Z"
+       }
+      }
+     },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1261,15 +1257,15 @@
       "eventId": "32f300015a9033fe",
       "related": [],
       "score": {
-       "total": 70.8,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.3,
+        "recency": 92.1,
         "topic": 80.0,
         "novelty": 93.3
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
@@ -1279,7 +1275,60 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "622a06fa28d80911",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-02T15:59:23Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-02T22:07:37Z",
+      "day": "2026-12-02",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2"
+      },
+      "eventId": "622a06fa28d80911",
+      "related": [],
+      "score": {
+       "total": 69.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.4,
+        "topic": 75.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-02T21:29:49Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی MolmoWeb 2: Advancing باز عوامل وب بصری با یادگیری تقویت",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-02T22:07:37Z"
+       }
+      }
+     },
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1320,134 +1369,20 @@
       "eventId": "6c68edb83f2ac10f",
       "related": [],
       "score": {
-       "total": 70.6,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.5,
+        "recency": 93.3,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-02T02:38:36Z"
+       "asOf": "2026-12-02T21:29:49Z"
       },
       "tr": {
        "fa": {
         "title": "شکل جدید حافظه به ربات ها کمک می کند تا مهارت های پیچیده را یاد بگیرند",
         "excerpt": "این روش از مدل های بزرگ زبان استفاده می کند تا مدل های کوچکتر را آموزش دهد که چگونه جزئیات کلیدی در مورد محیط اطراف یک ربات را به خاطر بسپارند و ماشین ها را واکنشی تر و منابعی تر می کنند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "78add1e324d46d15",
-      "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "Children, AI, and chatbots",
-      "excerpt": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
-      "lang": "en",
-      "publishedAt": "2026-12-01T22:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "research",
-      "tags": [
-       "special events and guest speakers",
-       "artificial intelligence",
-       "electronics",
-       "industry",
-       "design",
-       "algorithms"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-shass-ArthurMillerPanel.jpg?itok=qW94DEjJ",
-       "credit": "Photo: Hanley Valentin",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "78add1e324d46d15",
-      "related": [],
-      "score": {
-       "total": 70.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 98.7,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-02T02:38:36Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "کودکان، AI و chatbots",
-        "excerpt": "در طول سخنرانی آرتور میلر در علوم و اخلاق امسال، کارشناسان درباره هوش مصنوعی و تأثیرات آن بر کودکان، دستگاه های کودکان و رفتارهای آن ها بحث کردند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "6c1f442dff00b5bf",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-      "sourceId": "google-deepmind",
-      "sourceName": "Google DeepMind Blog",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "lang": "en",
-      "publishedAt": "2026-12-01T16:58:29Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
-       "kind": "feed",
-       "sourceUrl": "https://deepmind.google/blog/rss.xml"
-      },
-      "eventId": "6c1f442dff00b5bf",
-      "related": [],
-      "score": {
-       "total": 70.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 97.2,
-        "topic": 80.0,
-        "novelty": 88.2
-       },
-       "asOf": "2026-12-02T02:38:36Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "اطلاعات دقیق علمی و تایید استناد با Google ضد جاذبه",
-        "excerpt": "سفارشی سازی های جدید علمی ادبیات برای تبدیل مقالات به مجموعه داده ها و نسخه های تأیید شده است.",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-02T00:28:00Z"
        }
