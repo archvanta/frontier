@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-03T05:01:31Z",
+ "asOf": "2026-12-03T21:38:30Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,46 +10,57 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-02T05:01:31Z",
-   "to": "2026-12-03T05:01:31Z",
+   "from": "2026-12-02T21:38:30Z",
+   "to": "2026-12-03T21:38:30Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "89c5d2b005a4a44c",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "excerpt": "",
+      "id": "36c7f1e7a273fa44",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "excerpt": "Mid-conversation instruction and tool changes preview",
       "lang": "en",
-      "publishedAt": "2026-12-03T05:01:31Z",
+      "publishedAt": "2026-12-03T18:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
+      "fetchedAt": "2026-12-03T21:51:36Z",
       "day": "2026-12-03",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
+      "category": "models",
+      "tags": [
+       "developer tools",
+       "ai"
       ],
-      "brand": null,
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "eventId": "89c5d2b005a4a44c",
+      "eventId": "36c7f1e7a273fa44",
       "related": [],
       "score": {
        "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 75.0,
+        "recency": 81.0,
+        "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی دستورالعمل های بینابینی در API Gemini",
+        "excerpt": "آموزش و تغییرات ابزار میانی",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-03T21:51:36Z"
+       }
       }
      },
      "rank": 1,
@@ -62,52 +73,53 @@
     },
     {
      "article": {
-      "id": "d8793150d1281733",
-      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Building Pico Cam with Codex",
-      "excerpt": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch. Sarah Perez, TechCrunch: https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/ Soon’s post…",
+      "id": "cf55e81e5da8aece",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Seeing the future with enterprise AI",
+      "excerpt": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
       "lang": "en",
-      "publishedAt": "2026-12-03T01:06:40Z",
+      "publishedAt": "2026-12-03T21:35:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
+      "fetchedAt": "2026-12-03T21:51:36Z",
       "day": "2026-12-03",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "category": "research",
+      "tags": [
+       "profile",
+       "staff",
+       "artificial intelligence",
+       "data",
+       "algorithms",
+       "machine learning"
       ],
-      "brand": "openai",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://i3.ytimg.com/vi/RF7Tv4AF4tU/hqdefault.jpg",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-lids-Veeramachaneni.jpg?itok=mh5z4Hli",
+       "credit": "Photo courtesy of the subject.",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "RF7Tv4AF4tU",
-       "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU"
-      },
-      "eventId": "d8793150d1281733",
+      "eventId": "cf55e81e5da8aece",
       "related": [],
       "score": {
-       "total": 69.0,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 79.8,
-        "topic": 100.0,
+        "recency": 99.7,
+        "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "ساخت Pico Cam با Codex",
-        "excerpt": "به زودی Tiac Ching به Pico Cam یک منظره یاب کوچک داد، بنابراین گرفتن یک خودی احساس ناراحتی کمتری داشت. او نشان می دهد که گابریل Chua چگونه صدای شماره فیلتر را ایجاد کرد: او یکی را در سراسر دندان های یک شانه ضبط کرد، سپس از Codex خواست تا کلیک ها را انتخاب کند و زمین خود را متفاوت کند. Sarah Perez، TechCrunch: https://techcrunch.com/2026/10 / این برنامه ها - نمایش-off-iphone-duential / پست به زودی",
+        "title": "مشاهده آینده با AI شرکت",
+        "excerpt": "برای بیش از یک دهه، دانشمند کامپیوتر MIT Kalyan Veeramachaneni کشف کرده است که چگونه AI می تواند به شرکت ها کمک کند تا پیش بینی کنند چه اتفاقی خواهد افتاد - همه در حالی که حل مشکلات گسترده تر است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T05:12:33Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -121,53 +133,46 @@
     },
     {
      "article": {
-      "id": "7914c3fb48a4aa4c",
-      "url": "https://www.youtube.com/shorts/4WYkWDsXSRI",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "One more round of ideas | OpenAI at AWS re:Invent",
-      "excerpt": "Good company. Plenty to talk about. Keeping the conversations going after hours at AWS re:Invent. https://openai.com/events/aws-reinvent/",
+      "id": "c794660dc50f3523",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-03T02:47:25Z",
+      "publishedAt": "2026-12-03T15:55:32Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
+      "fetchedAt": "2026-12-03T21:51:36Z",
       "day": "2026-12-03",
       "category": "models",
       "tags": [],
       "entities": [
-       "amazon",
-       "openai"
+       "huggingface"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "https://i1.ytimg.com/vi/4WYkWDsXSRI/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "4WYkWDsXSRI",
-       "url": "https://www.youtube.com/watch?v=4WYkWDsXSRI"
-      },
-      "eventId": "7914c3fb48a4aa4c",
+      "eventId": "c794660dc50f3523",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.9,
+        "recency": 71.9,
         "topic": 100.0,
-        "novelty": 55.6
+        "novelty": 88.2
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "یک دور دیگر از ایده ها: OpenAI در AWS Re: Invent",
-        "excerpt": "شرکت خوب چیزهای زیادی برای صحبت در مورد نگه داشتن مکالمات بعد از ساعت ها در AWS Re: Invent. https://openai.com/events/aws-re Innovation/",
+        "title": "Molmo 3: آوردن درک 3D و پایه گذاری به یک مدل چشم انداز باز",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T05:12:33Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -181,166 +186,165 @@
     },
     {
      "article": {
-      "id": "bec0b31d3104793f",
-      "url": "https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "AI boom in Europe could create as much annual pollution as Belgium",
-      "excerpt": "Large-scale investigation finds planned datacentres would produce extra 116m tonnes of pollution by 2035 Europe’s planned AI boom could pollute the atmosphere with as much planet-heating gas each year as the annual emissions of Belgium, an investigation has found. Carbon pollution from datacentres could increase eightfold if developers realise plans to build almost 800 chip-filled facilities, a…",
+      "id": "62820b412c1173c9",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
       "lang": "en",
-      "publishedAt": "2026-12-03T05:00:44Z",
+      "publishedAt": "2026-12-03T14:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
+      "fetchedAt": "2026-12-03T21:51:36Z",
       "day": "2026-12-03",
-      "category": "hardware",
+      "category": "models",
       "tags": [
-       "datacentres",
-       "europe",
-       "environment",
-       "environmental activism",
-       "world news",
-       "ai (artificial intelligence)"
+       "gemini app",
+       "gemini",
+       "ai"
       ],
-      "entities": [],
-      "brand": null,
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
       "image": {
-       "url": "https://i.guim.co.uk/img/media/56a04f1949f47c707b65244dfd378b036a7df02c/829_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=c73480fb840d6687b34f6792d237b9df",
-       "credit": "Photograph: Murdo MacLeod/The Guardian",
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "eventId": "bec0b31d3104793f",
+      "eventId": "62820b412c1173c9",
       "related": [],
       "score": {
-       "total": 63.8,
+       "total": 67.0,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.9,
-        "topic": 70.0,
-        "novelty": 92.9
+        "recency": 64.3,
+        "topic": 100.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "رونق هوش مصنوعی در اروپا می تواند آلودگی سالانه را به اندازه بلژیک ایجاد کند",
-        "excerpt": "تحقیقات گسترده نشان می دهد که مرکز داده های برنامه ریزی شده هر ساله 116 میلیون تن آلودگی تولید می کند تا سال 2035 رونق برنامه ریزی شده AI اروپا می تواند اتمسفر را با گاز گرم کننده سیاره در هر سال به عنوان انتشار سالانه بلژیک آلوده کند. آلودگی کربن از پایگاه های داده می تواند هشت برابر افزایش یابد اگر توسعه دهندگان متوجه شوند که قصد دارند تقریبا ۸۰۰ تاسیسات پر از تراشه را بسازند.",
+        "title": "3 روند تعطیلات Gemini – و باعث می شود سعی کنید",
+        "excerpt": "سه کارت زاویه دار در سمت چپ قرار می گیرد: تعطیلات پیچیده در زیر یک درخت در سمت چپ قرار می گیرد، شخصی که عکسی از مواد غذایی پخت و پز را با تلفن هوشمند در مرکز، و یک منظره از یک شهر از پنجره هواپیما با یک متن سریع در سمت راست.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T05:12:33Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
      "rank": 4,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "6e50bde3818874d4",
-      "url": "https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "China clamps down on flood of ‘vulgar’ and ‘homogeneous’ AI microdramas",
-      "excerpt": "Regulator introduces measures to improve quality as artificial intelligence sees hundreds of thousands of microdramas launched in less than a year The days of “domineering CEOs”, “underdog comebacks”, time travellers and reincarnated heroes may be numbered on China’s microdrama platforms after the state broadcasting regulator issued measures intended to reduce “vulgar” and “homogeneous” content…",
+      "id": "c2ec78321f24b375",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "AI, jobs and the future of the economy",
+      "excerpt": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researchers, Alex looks at what the evidence shows so far: why productivity gains take time to spread, what…",
       "lang": "en",
-      "publishedAt": "2026-12-03T03:00:38Z",
+      "publishedAt": "2026-12-03T18:09:58Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
+      "fetchedAt": "2026-12-03T21:51:36Z",
       "day": "2026-12-03",
-      "category": "policy",
-      "tags": [
-       "china",
-       "social media",
-       "ai (artificial intelligence)",
-       "digital media",
-       "asia pacific",
-       "computing"
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
       ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/181b937139ed74703f507acdab1e3177daeb9731/307_0_4341_3472/master/4341.jpg?width=700&quality=85&auto=format&fit=max&s=9d953ef5611678c62ddda2cf85c86437",
-       "credit": "Photograph: Liu Junfeng/Feature China/Future Publishing/Getty Images",
+       "url": "https://i1.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "6e50bde3818874d4",
+      "video": {
+       "provider": "youtube",
+       "id": "XIuZWuY_MB0",
+       "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0"
+      },
+      "eventId": "c2ec78321f24b375",
       "related": [],
       "score": {
-       "total": 63.8,
+       "total": 66.9,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.0,
-        "topic": 85.0,
-        "novelty": 92.3
+        "recency": 81.8,
+        "topic": 80.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "چین در سیل \"vulgar\" و \"homogenious AI microdramas",
-        "excerpt": "تنظیم کننده اقدامات برای بهبود کیفیت را معرفی می کند، زیرا هوش مصنوعی صدها هزار میکرودروم را در کمتر از یک سال راه اندازی کرده است: روزهای \"مدیران عامل اصلی\"، \"عقب نشینی های سگ\"، مسافران زمان و قهرمانان بازسازی شده ممکن است در سیستم عامل های میکرودمرام چین پس از انتشار دولتی اقدامات صادر شده برای کاهش \"vulgar\" و \"mogen\" محتوا.",
+        "title": "هوش مصنوعی، شغل و آینده اقتصاد",
+        "excerpt": "آیا AI شیوه کار، کسب درآمد و رشد اقتصاد را تغییر خواهد داد؟ در این قسمت از Google DeepMind: پادکست، پروفسور هانا فلای با الکس ایما، مدیر اقتصاد AGI و مشارکت کننده در موسسه DeepMind صحبت می کند. ارائه یک دیدگاه در یک بحث گسترده تر در میان اقتصاددانان و محققان، الکس به آنچه که شواهد نشان می دهد، نگاه می کند: چرا بهره وری زمان برای گسترش، چه ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T05:12:33Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "1892b127ca8ef8d1",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "excerpt": "",
+      "id": "ec02305e0a9f653f",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "How we measure alignment",
+      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "lang": "en",
-      "publishedAt": "2026-12-02T15:06:47Z",
+      "publishedAt": "2026-12-03T12:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T22:07:37Z",
-      "day": "2026-12-02",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
+      "category": "safety",
+      "tags": [
+       "safety and alignment"
       ],
-      "brand": null,
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+       "url": "images/fallbacks/safety.svg",
+       "kind": "fallback"
       },
-      "eventId": "1892b127ca8ef8d1",
+      "eventId": "ec02305e0a9f653f",
       "related": [],
       "score": {
-       "total": 59.3,
+       "total": 65.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 44.8,
-        "topic": 75.0,
-        "novelty": 90.9
+        "recency": 57.3,
+        "topic": 90.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "واقعیت مجازی: آنچه امتیاز انگلیسی به شما نمی گوید",
+        "title": "چگونگی اندازه گیری تعادل",
+        "excerpt": "ما هماهنگی را از طریق پارامترهای استاتیک، نظارت در طول آموزش و استقرار، و حسابرسی متقابل اندازه گیری می کنیم. ما توضیح می دهیم که هر رویکرد چه چیزی را می تواند آشکار کند و چه زمانی کوتاه می شود.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T22:07:37Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -355,52 +359,56 @@
    ]
   },
   "weekly": {
-   "from": "2026-11-26T05:01:31Z",
-   "to": "2026-12-03T05:01:31Z",
+   "from": "2026-11-26T21:38:30Z",
+   "to": "2026-12-03T21:38:30Z",
    "halfLifeHours": 72,
    "picks": [
     {
      "article": {
-      "id": "94e1925493f4c6d4",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "id": "36c7f1e7a273fa44",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "excerpt": "Mid-conversation instruction and tool changes preview",
       "lang": "en",
-      "publishedAt": "2026-12-02T20:00:00Z",
+      "publishedAt": "2026-12-03T18:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
-      "day": "2026-12-02",
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
       "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "tags": [
+       "developer tools",
+       "ai"
       ],
-      "brand": "openai",
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
       "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "eventId": "94e1925493f4c6d4",
+      "eventId": "36c7f1e7a273fa44",
       "related": [],
       "score": {
-       "total": 72.6,
+       "total": 73.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 96.6,
         "topic": 100.0,
-        "novelty": 92.3
+        "novelty": 87.5
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "How Leave a Nest's CIO یک اسلاید قدیمی با dot خود را",
-        "excerpt": "روز قبل از سمینار، dot George یوشیدا یک اسلاید قدیمی را کشف کرد. CIO ترک یک نستله به اشتراک می گذارد که چگونه dot او همچنین به او کمک می کند تا درخواست های IT را در Slack کنترل کند.",
+        "title": "معرفی دستورالعمل های بینابینی در API Gemini",
+        "excerpt": "آموزش و تغییرات ابزار میانی",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T05:12:33Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -414,52 +422,46 @@
     },
     {
      "article": {
-      "id": "d8793150d1281733",
-      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Building Pico Cam with Codex",
-      "excerpt": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch. Sarah Perez, TechCrunch: https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/ Soon’s post…",
+      "id": "c794660dc50f3523",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-03T01:06:40Z",
+      "publishedAt": "2026-12-03T15:55:32Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
+      "fetchedAt": "2026-12-03T21:51:36Z",
       "day": "2026-12-03",
       "category": "models",
       "tags": [],
       "entities": [
-       "openai"
+       "huggingface"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "https://i3.ytimg.com/vi/RF7Tv4AF4tU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "RF7Tv4AF4tU",
-       "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU"
-      },
-      "eventId": "d8793150d1281733",
+      "eventId": "c794660dc50f3523",
       "related": [],
       "score": {
-       "total": 72.3,
+       "total": 72.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.3,
+        "recency": 94.6,
         "topic": 100.0,
-        "novelty": 80.0
+        "novelty": 88.2
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "ساخت Pico Cam با Codex",
-        "excerpt": "به زودی Tiac Ching به Pico Cam یک منظره یاب کوچک داد، بنابراین گرفتن یک خودی احساس ناراحتی کمتری داشت. او نشان می دهد که گابریل Chua چگونه صدای شماره فیلتر را ایجاد کرد: او یکی را در سراسر دندان های یک شانه ضبط کرد، سپس از Codex خواست تا کلیک ها را انتخاب کند و زمین خود را متفاوت کند. Sarah Perez، TechCrunch: https://techcrunch.com/2026/10 / این برنامه ها - نمایش-off-iphone-duential / پست به زودی",
+        "title": "Molmo 3: آوردن درک 3D و پایه گذاری به یک مدل چشم انداز باز",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T05:12:33Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -473,48 +475,51 @@
     },
     {
      "article": {
-      "id": "f2921a4160401be4",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "The demand for frontier intelligence",
-      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "id": "62820b412c1173c9",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
       "lang": "en",
-      "publishedAt": "2026-12-02T20:00:00Z",
+      "publishedAt": "2026-12-03T14:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T22:07:37Z",
-      "day": "2026-12-02",
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
       "category": "models",
       "tags": [
-       "research"
+       "gemini app",
+       "gemini",
+       "ai"
       ],
       "entities": [
-       "openai"
+       "google"
       ],
-      "brand": "openai",
+      "brand": "gemini",
       "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "eventId": "f2921a4160401be4",
+      "eventId": "62820b412c1173c9",
       "related": [],
       "score": {
-       "total": 71.9,
+       "total": 72.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 92.9,
         "topic": 100.0,
-        "novelty": 85.7
+        "novelty": 90.9
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "درخواست اطلاعات مرزی",
-        "excerpt": "تحقیقات اقتصادی OpenAI بررسی می کند که چگونه استفاده از مدل های استدلال مرزی در حال رشد است و چگونه استفاده در نقش ها و قابلیت ها متفاوت است.",
+        "title": "3 روند تعطیلات Gemini – و باعث می شود سعی کنید",
+        "excerpt": "سه کارت زاویه دار در سمت چپ قرار می گیرد: تعطیلات پیچیده در زیر یک درخت در سمت چپ قرار می گیرد، شخصی که عکسی از مواد غذایی پخت و پز را با تلفن هوشمند در مرکز، و یک منظره از یک شهر از پنجره هواپیما با یک متن سریع در سمت راست.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T22:07:37Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -528,40 +533,49 @@
     },
     {
      "article": {
-      "id": "89c5d2b005a4a44c",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "excerpt": "",
+      "id": "ec02305e0a9f653f",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "How we measure alignment",
+      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "lang": "en",
-      "publishedAt": "2026-12-03T05:01:31Z",
+      "publishedAt": "2026-12-03T12:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
+      "fetchedAt": "2026-12-03T21:51:36Z",
       "day": "2026-12-03",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
+      "category": "safety",
+      "tags": [
+       "safety and alignment"
       ],
-      "brand": null,
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+       "url": "images/fallbacks/safety.svg",
+       "kind": "fallback"
       },
-      "eventId": "89c5d2b005a4a44c",
+      "eventId": "ec02305e0a9f653f",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 71.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 75.0,
-        "novelty": 87.5
+        "recency": 91.1,
+        "topic": 90.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونگی اندازه گیری تعادل",
+        "excerpt": "ما هماهنگی را از طریق پارامترهای استاتیک، نظارت در طول آموزش و استقرار، و حسابرسی متقابل اندازه گیری می کنیم. ما توضیح می دهیم که هر رویکرد چه چیزی را می تواند آشکار کند و چه زمانی کوتاه می شود.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-03T21:51:36Z"
+       }
       }
      },
      "rank": 4,
@@ -574,109 +588,112 @@
     },
     {
      "article": {
-      "id": "e1c1b76b659e4fbf",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "excerpt": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea",
+      "id": "cf55e81e5da8aece",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Seeing the future with enterprise AI",
+      "excerpt": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
       "lang": "en",
-      "publishedAt": "2026-12-01T17:34:13Z",
+      "publishedAt": "2026-12-03T21:35:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "products",
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
+      "category": "research",
       "tags": [
-       "ai",
-       "gadgets",
-       "meta",
-       "news",
-       "tech"
+       "profile",
+       "staff",
+       "artificial intelligence",
+       "data",
+       "algorithms",
+       "machine learning"
       ],
-      "entities": [
-       "meta"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,0,100,100",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-lids-Veeramachaneni.jpg?itok=mh5z4Hli",
+       "credit": "Photo courtesy of the subject.",
        "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "e1c1b76b659e4fbf",
-      "related": [
-       "c03e2bf59033e868"
-      ],
+      "eventId": "cf55e81e5da8aece",
+      "related": [],
       "score": {
-       "total": 68.8,
+       "total": 70.0,
        "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 71.1,
-        "topic": 65.0,
-        "novelty": 83.3
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.9,
+        "topic": 80.0,
+        "novelty": 80.0
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "Muse این هفته راه اندازی می شود و امروز در حال فروش است",
-        "excerpt": "متا نشان داده است که ابزار Muse AI 299 دلار هزینه دارد و شما می توانید یکی را در حال حاضر با درخواست عامل Muse AI سفارش دهید. در فروشگاه های متا در روز پنج شنبه با توجه به بلومبرگ راه اندازی خواهد شد. The Muse یک ابزار کوچک با صفحه نمایش است که شبیه چیزی مانند Tamagotchi مبتنی بر AI است. ایده",
+        "title": "مشاهده آینده با AI شرکت",
+        "excerpt": "برای بیش از یک دهه، دانشمند کامپیوتر MIT Kalyan Veeramachaneni کشف کرده است که چگونه AI می تواند به شرکت ها کمک کند تا پیش بینی کنند چه اتفاقی خواهد افتاد - همه در حالی که حل مشکلات گسترده تر است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
      "rank": 5,
-     "sources": 2,
+     "sources": 1,
      "reason": [
-      "tier-2",
-      "voices-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "1892b127ca8ef8d1",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "excerpt": "",
+      "id": "c2ec78321f24b375",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "AI, jobs and the future of the economy",
+      "excerpt": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researchers, Alex looks at what the evidence shows so far: why productivity gains take time to spread, what…",
       "lang": "en",
-      "publishedAt": "2026-12-02T15:06:47Z",
+      "publishedAt": "2026-12-03T18:09:58Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T22:07:37Z",
-      "day": "2026-12-02",
-      "category": "open-source",
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
+      "category": "research",
       "tags": [],
       "entities": [
-       "huggingface"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+       "url": "https://i1.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "1892b127ca8ef8d1",
+      "video": {
+       "provider": "youtube",
+       "id": "XIuZWuY_MB0",
+       "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0"
+      },
+      "eventId": "c2ec78321f24b375",
       "related": [],
       "score": {
-       "total": 67.8,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.5,
-        "topic": 75.0,
-        "novelty": 90.9
+        "recency": 96.7,
+        "topic": 80.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "واقعیت مجازی: آنچه امتیاز انگلیسی به شما نمی گوید",
+        "title": "هوش مصنوعی، شغل و آینده اقتصاد",
+        "excerpt": "آیا AI شیوه کار، کسب درآمد و رشد اقتصاد را تغییر خواهد داد؟ در این قسمت از Google DeepMind: پادکست، پروفسور هانا فلای با الکس ایما، مدیر اقتصاد AGI و مشارکت کننده در موسسه DeepMind صحبت می کند. ارائه یک دیدگاه در یک بحث گسترده تر در میان اقتصاددانان و محققان، الکس به آنچه که شواهد نشان می دهد، نگاه می کند: چرا بهره وری زمان برای گسترش، چه ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T22:07:37Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -690,48 +707,59 @@
     },
     {
      "article": {
-      "id": "48d565d8fa44c77d",
-      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2",
-      "sourceId": "bair",
-      "sourceName": "Berkeley AI Research (BAIR) Blog",
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "excerpt": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built…",
+      "id": "089844061e017c99",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+      "sourceId": "nvidia-blog",
+      "sourceName": "NVIDIA Blog",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "excerpt": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business",
       "lang": "en",
-      "publishedAt": "2026-12-02T09:00:00Z",
+      "publishedAt": "2026-12-03T16:00:33Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T22:07:37Z",
-      "day": "2026-12-02",
-      "category": "research",
-      "tags": [],
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
+      "category": "hardware",
+      "tags": [
+       "ai",
+       "agentic ai",
+       "ai for good",
+       "gtc 2026",
+       "healthcare and life sciences",
+       "science"
+      ],
       "entities": [
-       "huggingface"
+       "nvidia"
       ],
       "brand": null,
       "image": {
-       "url": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
-       "alt": "FrontierCS 2: 48 tasks in 13 domains, each built from a published paper",
+       "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg",
        "kind": "feed",
-       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
+       "sourceUrl": "https://blogs.nvidia.com/feed/"
       },
-      "eventId": "48d565d8fa44c77d",
+      "video": {
+       "provider": "file",
+       "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4",
+       "type": "video/mp4"
+      },
+      "eventId": "089844061e017c99",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.5,
-        "topic": 80.0,
-        "novelty": 91.7
+        "recency": 94.7,
+        "topic": 70.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "حذف کاغذ، ضرب و شتم نویسندگان: معرفی مرزهای 2",
-        "excerpt": "ما 48 مقاله CS را منتشر کردیم، سهم کلیدی هر یک از آنها را از مخزن خود حذف کردیم و از نمایندگان مرزی خواستیم که آن را بهتر از نویسندگان بنویسند. بهترین عامل، آن را در 28 نفر از آنها دور می کند. سه بعدی در یک نقطه از یکدیگر قرار دارند. File · Leaderboard · Code · اجرا در Hugging Face · Blog مکاتبات: lihanc@berkeley.edu FrontierCS 2: 48 وظایف در 13 دامنه، هر کدام ساخته شده است.",
+        "title": "Rory Kelleher NVIDIA: در بهداشت و درمان، عامل های AI به سمت Bedside و The Retail",
+        "excerpt": "در زمانی که انتظار می رود جهان با کمبود 11 میلیون کارگر بهداشتی تا سال 2030 مواجه شود، هوش فوق العاده می تواند به ارائه مراقبت های بیشتر و پیشرفت های بیشتر برای هر بیمار کمک کند، رای Kelleher NVIDIA در جلسه مراقبت های بهداشتی چهارشنبه در NVIDIA GTC واشنگتن، D.C. Kelleher، مدیر ارشد و رئیس جهانی کسب و کار",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T22:07:37Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -745,53 +773,51 @@
     },
     {
      "article": {
-      "id": "6c68edb83f2ac10f",
-      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "A new form of memory helps robots learn complex skills",
-      "excerpt": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "id": "9d51c1bcf21378c6",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "excerpt": "Generative AI",
       "lang": "en",
-      "publishedAt": "2026-12-01T21:35:00Z",
+      "publishedAt": "2026-12-03T17:11:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "research",
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
+      "category": "open-source",
       "tags": [
-       "research",
-       "computer vision",
-       "learning",
-       "robotics",
-       "algorithms",
-       "machine learning"
+       "generative ai",
+       "health & bioscience",
+       "machine intelligence"
       ],
-      "entities": [],
+      "entities": [
+       "google"
+      ],
       "brand": null,
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-csail-vlm-learning.jpg?itok=5w6sPdDl",
-       "credit": "Image: Alex Shipps/MIT CSAIL",
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
        "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "sourceUrl": "https://research.google/blog/rss/"
       },
-      "eventId": "6c68edb83f2ac10f",
+      "eventId": "9d51c1bcf21378c6",
       "related": [],
       "score": {
-       "total": 65.7,
+       "total": 68.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 73.9,
-        "topic": 80.0,
-        "novelty": 88.9
+        "recency": 95.8,
+        "topic": 75.0,
+        "novelty": 80.0
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "شکل جدید حافظه به ربات ها کمک می کند تا مهارت های پیچیده را یاد بگیرند",
-        "excerpt": "این روش از مدل های بزرگ زبان استفاده می کند تا مدل های کوچکتر را آموزش دهد که چگونه جزئیات کلیدی در مورد محیط اطراف یک ربات را به خاطر بسپارند و ماشین ها را واکنشی تر و منابعی تر می کنند.",
+        "title": "معرفی MedGemma 2: توانمندترین مدل باز برای توسعه دهندگان سلامت AI",
+        "excerpt": "هوش مصنوعی",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -806,8 +832,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-03T05:01:31Z",
-   "to": "2026-12-03T05:01:31Z",
+   "from": "2026-11-03T21:38:30Z",
+   "to": "2026-12-03T21:38:30Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -845,15 +871,15 @@
        "f1eea0a2781af6aa"
       ],
       "score": {
-       "total": 75.2,
+       "total": 75.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 19.8,
+        "recency": 18.9,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
@@ -874,46 +900,51 @@
     },
     {
      "article": {
-      "id": "94e1925493f4c6d4",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "id": "62820b412c1173c9",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
       "lang": "en",
-      "publishedAt": "2026-12-02T20:00:00Z",
+      "publishedAt": "2026-12-03T14:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
-      "day": "2026-12-02",
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
       "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "tags": [
+       "gemini app",
+       "gemini",
+       "ai"
       ],
-      "brand": "openai",
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
       "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "eventId": "94e1925493f4c6d4",
+      "eventId": "62820b412c1173c9",
       "related": [],
       "score": {
        "total": 73.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 97.8,
         "topic": 100.0,
-        "novelty": 92.3
+        "novelty": 90.9
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "How Leave a Nest's CIO یک اسلاید قدیمی با dot خود را",
-        "excerpt": "روز قبل از سمینار، dot George یوشیدا یک اسلاید قدیمی را کشف کرد. CIO ترک یک نستله به اشتراک می گذارد که چگونه dot او همچنین به او کمک می کند تا درخواست های IT را در Slack کنترل کند.",
+        "title": "3 روند تعطیلات Gemini – و باعث می شود سعی کنید",
+        "excerpt": "سه کارت زاویه دار در سمت چپ قرار می گیرد: تعطیلات پیچیده در زیر یک درخت در سمت چپ قرار می گیرد، شخصی که عکسی از مواد غذایی پخت و پز را با تلفن هوشمند در مرکز، و یک منظره از یک شهر از پنجره هواپیما با یک متن سریع در سمت راست.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T05:12:33Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -927,48 +958,50 @@
     },
     {
      "article": {
-      "id": "f2921a4160401be4",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "The demand for frontier intelligence",
-      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "id": "36c7f1e7a273fa44",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "excerpt": "Mid-conversation instruction and tool changes preview",
       "lang": "en",
-      "publishedAt": "2026-12-02T20:00:00Z",
+      "publishedAt": "2026-12-03T18:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T22:07:37Z",
-      "day": "2026-12-02",
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
       "category": "models",
       "tags": [
-       "research"
+       "developer tools",
+       "ai"
       ],
       "entities": [
-       "openai"
+       "google"
       ],
-      "brand": "openai",
+      "brand": "gemini",
       "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "eventId": "f2921a4160401be4",
+      "eventId": "36c7f1e7a273fa44",
       "related": [],
       "score": {
-       "total": 73.1,
+       "total": 73.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 99.0,
         "topic": 100.0,
-        "novelty": 85.7
+        "novelty": 87.5
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "درخواست اطلاعات مرزی",
-        "excerpt": "تحقیقات اقتصادی OpenAI بررسی می کند که چگونه استفاده از مدل های استدلال مرزی در حال رشد است و چگونه استفاده در نقش ها و قابلیت ها متفاوت است.",
+        "title": "معرفی دستورالعمل های بینابینی در API Gemini",
+        "excerpt": "آموزش و تغییرات ابزار میانی",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T22:07:37Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -982,56 +1015,105 @@
     },
     {
      "article": {
-      "id": "d8793150d1281733",
-      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Building Pico Cam with Codex",
-      "excerpt": "Soon Tiac Ching gave Pico Cam a tiny viewfinder so taking a selfie felt less awkward. He shows Gabriel Chua how he made the sound of the filter dial: he recorded one sweep across the teeth of a comb, then asked Codex to pick out the clicks and vary their pitch. Sarah Perez, TechCrunch: https://techcrunch.com/2026/10/24/these-clever-apps-show-off-the-iphone-duos-potential/ Soon’s post…",
+      "id": "c794660dc50f3523",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-03T01:06:40Z",
+      "publishedAt": "2026-12-03T15:55:32Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
+      "fetchedAt": "2026-12-03T21:51:36Z",
       "day": "2026-12-03",
       "category": "models",
       "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3"
+      },
+      "eventId": "c794660dc50f3523",
+      "related": [],
+      "score": {
+       "total": 73.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.4,
+        "topic": 100.0,
+        "novelty": 88.2
+       },
+       "asOf": "2026-12-03T21:38:30Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "Molmo 3: آوردن درک 3D و پایه گذاری به یک مدل چشم انداز باز",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-03T21:51:36Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "ec02305e0a9f653f",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "How we measure alignment",
+      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "lang": "en",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
+      "category": "safety",
+      "tags": [
+       "safety and alignment"
+      ],
       "entities": [
        "openai"
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i3.ytimg.com/vi/RF7Tv4AF4tU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "url": "images/fallbacks/safety.svg",
+       "kind": "fallback"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "RF7Tv4AF4tU",
-       "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU"
-      },
-      "eventId": "d8793150d1281733",
+      "eventId": "ec02305e0a9f653f",
       "related": [],
       "score": {
-       "total": 72.8,
+       "total": 73.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.9,
-        "topic": 100.0,
-        "novelty": 80.0
+        "recency": 97.3,
+        "topic": 90.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "ساخت Pico Cam با Codex",
-        "excerpt": "به زودی Tiac Ching به Pico Cam یک منظره یاب کوچک داد، بنابراین گرفتن یک خودی احساس ناراحتی کمتری داشت. او نشان می دهد که گابریل Chua چگونه صدای شماره فیلتر را ایجاد کرد: او یکی را در سراسر دندان های یک شانه ضبط کرد، سپس از Codex خواست تا کلیک ها را انتخاب کند و زمین خود را متفاوت کند. Sarah Perez، TechCrunch: https://techcrunch.com/2026/10 / این برنامه ها - نمایش-off-iphone-duential / پست به زودی",
+        "title": "چگونگی اندازه گیری تعادل",
+        "excerpt": "ما هماهنگی را از طریق پارامترهای استاتیک، نظارت در طول آموزش و استقرار، و حسابرسی متقابل اندازه گیری می کنیم. ما توضیح می دهیم که هر رویکرد چه چیزی را می تواند آشکار کند و چه زمانی کوتاه می شود.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T05:12:33Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1074,15 +1156,15 @@
        "c03e2bf59033e868"
       ],
       "score": {
-       "total": 72.6,
+       "total": 71.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 90.3,
+        "recency": 86.0,
         "topic": 65.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
@@ -1093,7 +1175,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -1104,94 +1186,52 @@
     },
     {
      "article": {
-      "id": "89c5d2b005a4a44c",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "excerpt": "",
+      "id": "c2ec78321f24b375",
+      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "AI, jobs and the future of the economy",
+      "excerpt": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researchers, Alex looks at what the evidence shows so far: why productivity gains take time to spread, what…",
       "lang": "en",
-      "publishedAt": "2026-12-03T05:01:31Z",
+      "publishedAt": "2026-12-03T18:09:58Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T05:12:33Z",
+      "fetchedAt": "2026-12-03T21:51:36Z",
       "day": "2026-12-03",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/651ed3351719ac0cec1e8991/SVoG1rAQtaQMihUK_P5RG.gif",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog"
-      },
-      "eventId": "89c5d2b005a4a44c",
-      "related": [],
-      "score": {
-       "total": 70.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 75.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-03T05:01:31Z"
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "48d565d8fa44c77d",
-      "url": "http://bair.berkeley.edu/blog/2026/12/02/fcs2",
-      "sourceId": "bair",
-      "sourceName": "Berkeley AI Research (BAIR) Blog",
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "excerpt": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built…",
-      "lang": "en",
-      "publishedAt": "2026-12-02T09:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T22:07:37Z",
-      "day": "2026-12-02",
       "category": "research",
       "tags": [],
       "entities": [
-       "huggingface"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://bair.berkeley.edu/static/blog/fcs2/fcs2-card.png",
-       "alt": "FrontierCS 2: 48 tasks in 13 domains, each built from a published paper",
+       "url": "https://i1.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "48d565d8fa44c77d",
+      "video": {
+       "provider": "youtube",
+       "id": "XIuZWuY_MB0",
+       "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0"
+      },
+      "eventId": "c2ec78321f24b375",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 70.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 99.0,
         "topic": 80.0,
-        "novelty": 91.7
+        "novelty": 85.7
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "حذف کاغذ، ضرب و شتم نویسندگان: معرفی مرزهای 2",
-        "excerpt": "ما 48 مقاله CS را منتشر کردیم، سهم کلیدی هر یک از آنها را از مخزن خود حذف کردیم و از نمایندگان مرزی خواستیم که آن را بهتر از نویسندگان بنویسند. بهترین عامل، آن را در 28 نفر از آنها دور می کند. سه بعدی در یک نقطه از یکدیگر قرار دارند. File · Leaderboard · Code · اجرا در Hugging Face · Blog مکاتبات: lihanc@berkeley.edu FrontierCS 2: 48 وظایف در 13 دامنه، هر کدام ساخته شده است.",
+        "title": "هوش مصنوعی، شغل و آینده اقتصاد",
+        "excerpt": "آیا AI شیوه کار، کسب درآمد و رشد اقتصاد را تغییر خواهد داد؟ در این قسمت از Google DeepMind: پادکست، پروفسور هانا فلای با الکس ایما، مدیر اقتصاد AGI و مشارکت کننده در موسسه DeepMind صحبت می کند. ارائه یک دیدگاه در یک بحث گسترده تر در میان اقتصاددانان و محققان، الکس به آنچه که شواهد نشان می دهد، نگاه می کند: چرا بهره وری زمان برای گسترش، چه ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T22:07:37Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -1205,98 +1245,113 @@
     },
     {
      "article": {
-      "id": "1892b127ca8ef8d1",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "excerpt": "",
+      "id": "773cc78ee17a9631",
+      "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "California state AG sues OpenAI over rogue agent incidents",
+      "excerpt": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident",
       "lang": "en",
-      "publishedAt": "2026-12-02T15:06:47Z",
+      "publishedAt": "2026-11-16T20:07:13Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T22:07:37Z",
-      "day": "2026-12-02",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
+      "fetchedAt": "2026-11-16T22:16:59Z",
+      "day": "2026-11-16",
+      "category": "policy",
+      "tags": [
+       "ai",
+       "tc"
       ],
-      "brand": null,
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
       },
-      "eventId": "1892b127ca8ef8d1",
-      "related": [],
+      "eventId": "773cc78ee17a9631",
+      "related": [
+       "7d4307f50c7ab9f1",
+       "d0b83026be95e613"
+      ],
       "score": {
-       "total": 69.6,
+       "total": 70.4,
        "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 96.1,
-        "topic": 75.0,
-        "novelty": 90.9
+        "reliability": 80.0,
+        "corroboration": 75.0,
+        "recency": 30.6,
+        "topic": 85.0,
+        "novelty": 88.2
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "واقعیت مجازی: آنچه امتیاز انگلیسی به شما نمی گوید",
+        "title": "ایالت کالیفرنیا AG از OpenAI در مورد حوادث عامل سرکش شکایت می کند",
+        "excerpt": "دادخواست کالیفرنیا نشان دهنده یکی از اولین تلاش ها برای برگزاری یک آزمایشگاه AI است که به طور قانونی برای یک حادثه نماینده سرکش پاسخگو است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T22:07:37Z"
+        "at": "2026-11-16T22:16:59Z"
        }
       }
      },
      "rank": 8,
-     "sources": 1,
+     "sources": 3,
      "reason": [
-      "tier-1",
+      "tier-2",
+      "voices-3",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "32f300015a9033fe",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "sourceId": "google-deepmind",
-      "sourceName": "Google DeepMind Blog",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "excerpt": "",
+      "id": "cf55e81e5da8aece",
+      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Seeing the future with enterprise AI",
+      "excerpt": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
       "lang": "en",
-      "publishedAt": "2026-12-01T17:01:46Z",
+      "publishedAt": "2026-12-03T21:35:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
       "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
+      "tags": [
+       "profile",
+       "staff",
+       "artificial intelligence",
+       "data",
+       "algorithms",
+       "machine learning"
       ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-lids-Veeramachaneni.jpg?itok=mh5z4Hli",
+       "credit": "Photo courtesy of the subject.",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "32f300015a9033fe",
+      "eventId": "cf55e81e5da8aece",
       "related": [],
       "score": {
-       "total": 69.3,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.1,
+        "recency": 100.0,
         "topic": 80.0,
-        "novelty": 93.3
+        "novelty": 80.0
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "CellGemma: پیش بینی پاسخ های سلولی برای کمک به تسریع تحقیقات سرطان",
+        "title": "مشاهده آینده با AI شرکت",
+        "excerpt": "برای بیش از یک دهه، دانشمند کامپیوتر MIT Kalyan Veeramachaneni کشف کرده است که چگونه AI می تواند به شرکت ها کمک کند تا پیش بینی کنند چه اتفاقی خواهد افتاد - همه در حالی که حل مشکلات گسترده تر است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -1310,53 +1365,59 @@
     },
     {
      "article": {
-      "id": "6c68edb83f2ac10f",
-      "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "A new form of memory helps robots learn complex skills",
-      "excerpt": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+      "id": "089844061e017c99",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare",
+      "sourceId": "nvidia-blog",
+      "sourceName": "NVIDIA Blog",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "excerpt": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business",
       "lang": "en",
-      "publishedAt": "2026-12-01T21:35:00Z",
+      "publishedAt": "2026-12-03T16:00:33Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "research",
+      "fetchedAt": "2026-12-03T21:51:36Z",
+      "day": "2026-12-03",
+      "category": "hardware",
       "tags": [
-       "research",
-       "computer vision",
-       "learning",
-       "robotics",
-       "algorithms",
-       "machine learning"
+       "ai",
+       "agentic ai",
+       "ai for good",
+       "gtc 2026",
+       "healthcare and life sciences",
+       "science"
       ],
-      "entities": [],
+      "entities": [
+       "nvidia"
+      ],
       "brand": null,
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-csail-vlm-learning.jpg?itok=5w6sPdDl",
-       "credit": "Image: Alex Shipps/MIT CSAIL",
+       "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61089-rrb-super-intelligence-si-for_SSA03413-scaled.jpg",
        "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "sourceUrl": "https://blogs.nvidia.com/feed/"
       },
-      "eventId": "6c68edb83f2ac10f",
+      "video": {
+       "provider": "file",
+       "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/UT_Virtual-Nurses.mp4",
+       "type": "video/mp4"
+      },
+      "eventId": "089844061e017c99",
       "related": [],
       "score": {
-       "total": 69.2,
+       "total": 69.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.3,
-        "topic": 80.0,
-        "novelty": 88.9
+        "recency": 98.4,
+        "topic": 70.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-03T05:01:31Z"
+       "asOf": "2026-12-03T21:38:30Z"
       },
       "tr": {
        "fa": {
-        "title": "شکل جدید حافظه به ربات ها کمک می کند تا مهارت های پیچیده را یاد بگیرند",
-        "excerpt": "این روش از مدل های بزرگ زبان استفاده می کند تا مدل های کوچکتر را آموزش دهد که چگونه جزئیات کلیدی در مورد محیط اطراف یک ربات را به خاطر بسپارند و ماشین ها را واکنشی تر و منابعی تر می کنند.",
+        "title": "Rory Kelleher NVIDIA: در بهداشت و درمان، عامل های AI به سمت Bedside و The Retail",
+        "excerpt": "در زمانی که انتظار می رود جهان با کمبود 11 میلیون کارگر بهداشتی تا سال 2030 مواجه شود، هوش فوق العاده می تواند به ارائه مراقبت های بیشتر و پیشرفت های بیشتر برای هر بیمار کمک کند، رای Kelleher NVIDIA در جلسه مراقبت های بهداشتی چهارشنبه در NVIDIA GTC واشنگتن، D.C. Kelleher، مدیر ارشد و رئیس جهانی کسب و کار",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
+        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
