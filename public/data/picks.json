@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-03T21:38:30Z",
+ "asOf": "2026-12-04T06:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,60 +10,235 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-02T21:38:30Z",
-   "to": "2026-12-03T21:38:30Z",
+   "from": "2026-12-03T06:00:00Z",
+   "to": "2026-12-04T06:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "36c7f1e7a273fa44",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "excerpt": "Mid-conversation instruction and tool changes preview",
+      "id": "0ec35e8f5e4ea492",
+      "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Build your first voice application with GPT-Live",
+      "excerpt": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s…",
       "lang": "en",
-      "publishedAt": "2026-12-03T18:00:00Z",
+      "publishedAt": "2026-12-04T02:50:20Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
       "category": "models",
-      "tags": [
-       "developer tools",
-       "ai"
-      ],
+      "tags": [],
       "entities": [
-       "google"
+       "openai"
       ],
-      "brand": "gemini",
+      "brand": "openai",
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+       "url": "https://i4.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "36c7f1e7a273fa44",
+      "video": {
+       "provider": "youtube",
+       "id": "KNXW7mRK0WE",
+       "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE"
+      },
+      "eventId": "0ec35e8f5e4ea492",
       "related": [],
       "score": {
        "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.0,
+        "recency": 83.3,
         "topic": 100.0,
-        "novelty": 87.5
+        "novelty": 83.3
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی دستورالعمل های بینابینی در API Gemini",
-        "excerpt": "آموزش و تغییرات ابزار میانی",
+        "title": "اولین برنامه صوتی خود را با GPT-Live بسازید",
+        "excerpt": "در این درس، ما اولین برنامه صوتی خود را با GPT-Live خواهیم ساخت. ما شروع به چگونه جریان های صوتی زنده بر روی یک اتصال، مقایسه WebSocket و WebRTC، و راه رفتن از طریق اتصال مرورگر و سرور برنامه به GPT-Live. 00:00:08 اتصال صوتی!",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
+        "at": "2026-12-04T06:03:44Z"
        }
       }
      },
      "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "9b6802ab7ec272e6",
+      "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Evolution of voice agents",
+      "excerpt": "In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial…",
+      "lang": "en",
+      "publishedAt": "2026-12-04T02:50:07Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/iuVLXY4x9ic/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "iuVLXY4x9ic",
+       "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic"
+      },
+      "eventId": "9b6802ab7ec272e6",
+      "related": [],
+      "score": {
+       "total": 70.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 83.3,
+        "topic": 100.0,
+        "novelty": 83.3
+       },
+       "asOf": "2026-12-04T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "تکامل عوامل صوتی",
+        "excerpt": "در این درس، ما بررسی خواهیم کرد که چگونه عوامل صوتی تکامل یافته اند، از سیستم های آبشاری گرفته تا GPT Realtime و GPT-Live. ما مقایسه خواهیم کرد که هر رویکرد چگونه گفتگو را مدیریت می کند و به تغییرات معماری که GPT-Live را متفاوت می کند، نگاه می کنیم. سیستم های صوتی 00:00:21 Realtime صدا مدل 02:20 GPT-Live دوره کامل را بررسی و آموزش تعاملی این درس را امتحان کنید.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-04T06:03:44Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "dbb2285f26a4166a",
+      "url": "https://huggingface.co/blog/qwen4",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "alibaba",
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/qwen4"
+      },
+      "eventId": "dbb2285f26a4166a",
+      "related": [],
+      "score": {
+       "total": 67.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 70.7,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-04T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "خوش آمدید Qwen 4: برش هوش در دستگاه",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-04T06:03:44Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "16b402df928cfce8",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "excerpt": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+      "lang": "en",
+      "publishedAt": "2026-12-03T22:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-03",
+      "category": "research",
+      "tags": [
+       "research",
+       "data",
+       "health",
+       "machine learning",
+       "medicine",
+       "health sciences and technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp",
+       "credit": "Image: AdobeStock",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "16b402df928cfce8",
+      "related": [],
+      "score": {
+       "total": 63.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 63.0,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-04T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آیا می توان از AI برای پیش بینی عوارض بارداری استفاده کرد؟",
+        "excerpt": "محققان MIT با استفاده از داده هایی که به طور معمول در طول ویزیت های دکتر جمع آوری شده اند، بررسی کردند که آیا AI می تواند به پیش بینی عوارض بارداری و نتایج نامطلوب تولد کمک کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-04T06:03:44Z"
+       }
+      }
+     },
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -104,15 +279,15 @@
       "eventId": "cf55e81e5da8aece",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 62.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.7,
+        "recency": 61.5,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -123,118 +298,7 @@
        }
       }
      },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c794660dc50f3523",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-03T15:55:32Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3"
-      },
-      "eventId": "c794660dc50f3523",
-      "related": [],
-      "score": {
-       "total": 68.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 71.9,
-        "topic": 100.0,
-        "novelty": 88.2
-       },
-       "asOf": "2026-12-03T21:38:30Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Molmo 3: آوردن درک 3D و پایه گذاری به یک مدل چشم انداز باز",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "62820b412c1173c9",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-      "lang": "en",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
-      "category": "models",
-      "tags": [
-       "gemini app",
-       "gemini",
-       "ai"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
-      },
-      "eventId": "62820b412c1173c9",
-      "related": [],
-      "score": {
-       "total": 67.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 64.3,
-        "topic": 100.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-03T21:38:30Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "3 روند تعطیلات Gemini – و باعث می شود سعی کنید",
-        "excerpt": "سه کارت زاویه دار در سمت چپ قرار می گیرد: تعطیلات پیچیده در زیر یک درخت در سمت چپ قرار می گیرد، شخصی که عکسی از مواد غذایی پخت و پز را با تلفن هوشمند در مرکز، و یک منظره از یک شهر از پنجره هواپیما با یک متن سریع در سمت راست.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
-       }
-      }
-     },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -274,75 +338,20 @@
       "eventId": "c2ec78321f24b375",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 60.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.8,
+        "recency": 50.5,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "هوش مصنوعی، شغل و آینده اقتصاد",
         "excerpt": "آیا AI شیوه کار، کسب درآمد و رشد اقتصاد را تغییر خواهد داد؟ در این قسمت از Google DeepMind: پادکست، پروفسور هانا فلای با الکس ایما، مدیر اقتصاد AGI و مشارکت کننده در موسسه DeepMind صحبت می کند. ارائه یک دیدگاه در یک بحث گسترده تر در میان اقتصاددانان و محققان، الکس به آنچه که شواهد نشان می دهد، نگاه می کند: چرا بهره وری زمان برای گسترش، چه ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "ec02305e0a9f653f",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "How we measure alignment",
-      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "lang": "en",
-      "publishedAt": "2026-12-03T12:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
-      "category": "safety",
-      "tags": [
-       "safety and alignment"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "ec02305e0a9f653f",
-      "related": [],
-      "score": {
-       "total": 65.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 57.3,
-        "topic": 90.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-03T21:38:30Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونگی اندازه گیری تعادل",
-        "excerpt": "ما هماهنگی را از طریق پارامترهای استاتیک، نظارت در طول آموزش و استقرار، و حسابرسی متقابل اندازه گیری می کنیم. ما توضیح می دهیم که هر رویکرد چه چیزی را می تواند آشکار کند و چه زمانی کوتاه می شود.",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-03T21:51:36Z"
        }
@@ -359,56 +368,58 @@
    ]
   },
   "weekly": {
-   "from": "2026-11-26T21:38:30Z",
-   "to": "2026-12-03T21:38:30Z",
+   "from": "2026-11-27T06:00:00Z",
+   "to": "2026-12-04T06:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
      "article": {
-      "id": "36c7f1e7a273fa44",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "excerpt": "Mid-conversation instruction and tool changes preview",
+      "id": "0ec35e8f5e4ea492",
+      "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Build your first voice application with GPT-Live",
+      "excerpt": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s…",
       "lang": "en",
-      "publishedAt": "2026-12-03T18:00:00Z",
+      "publishedAt": "2026-12-04T02:50:20Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
       "category": "models",
-      "tags": [
-       "developer tools",
-       "ai"
-      ],
+      "tags": [],
       "entities": [
-       "google"
+       "openai"
       ],
-      "brand": "gemini",
+      "brand": "openai",
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+       "url": "https://i4.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "36c7f1e7a273fa44",
+      "video": {
+       "provider": "youtube",
+       "id": "KNXW7mRK0WE",
+       "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE"
+      },
+      "eventId": "0ec35e8f5e4ea492",
       "related": [],
       "score": {
-       "total": 73.1,
+       "total": 72.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.6,
+        "recency": 97.0,
         "topic": 100.0,
-        "novelty": 87.5
+        "novelty": 83.3
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی دستورالعمل های بینابینی در API Gemini",
-        "excerpt": "آموزش و تغییرات ابزار میانی",
+        "title": "اولین برنامه صوتی خود را با GPT-Live بسازید",
+        "excerpt": "در این درس، ما اولین برنامه صوتی خود را با GPT-Live خواهیم ساخت. ما شروع به چگونه جریان های صوتی زنده بر روی یک اتصال، مقایسه WebSocket و WebRTC، و راه رفتن از طریق اتصال مرورگر و سرور برنامه به GPT-Live. 00:00:08 اتصال صوتی!",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
+        "at": "2026-12-04T06:03:44Z"
        }
       }
      },
@@ -422,46 +433,52 @@
     },
     {
      "article": {
-      "id": "c794660dc50f3523",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "excerpt": "",
+      "id": "9b6802ab7ec272e6",
+      "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Evolution of voice agents",
+      "excerpt": "In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial…",
       "lang": "en",
-      "publishedAt": "2026-12-03T15:55:32Z",
+      "publishedAt": "2026-12-04T02:50:07Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
       "category": "models",
       "tags": [],
       "entities": [
-       "huggingface"
+       "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3"
+       "url": "https://i2.ytimg.com/vi/iuVLXY4x9ic/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "c794660dc50f3523",
+      "video": {
+       "provider": "youtube",
+       "id": "iuVLXY4x9ic",
+       "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic"
+      },
+      "eventId": "9b6802ab7ec272e6",
       "related": [],
       "score": {
        "total": 72.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.6,
+        "recency": 97.0,
         "topic": 100.0,
-        "novelty": 88.2
+        "novelty": 83.3
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "Molmo 3: آوردن درک 3D و پایه گذاری به یک مدل چشم انداز باز",
+        "title": "تکامل عوامل صوتی",
+        "excerpt": "در این درس، ما بررسی خواهیم کرد که چگونه عوامل صوتی تکامل یافته اند، از سیستم های آبشاری گرفته تا GPT Realtime و GPT-Live. ما مقایسه خواهیم کرد که هر رویکرد چگونه گفتگو را مدیریت می کند و به تغییرات معماری که GPT-Live را متفاوت می کند، نگاه می کنیم. سیستم های صوتی 00:00:21 Realtime صدا مدل 02:20 GPT-Live دوره کامل را بررسی و آموزش تعاملی این درس را امتحان کنید.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
+        "at": "2026-12-04T06:03:44Z"
        }
       }
      },
@@ -475,51 +492,47 @@
     },
     {
      "article": {
-      "id": "62820b412c1173c9",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "id": "dbb2285f26a4166a",
+      "url": "https://huggingface.co/blog/qwen4",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-03T14:00:00Z",
+      "publishedAt": "2026-12-04T00:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
       "category": "models",
-      "tags": [
-       "gemini app",
-       "gemini",
-       "ai"
-      ],
+      "tags": [],
       "entities": [
-       "google"
+       "alibaba",
+       "huggingface"
       ],
-      "brand": "gemini",
+      "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/qwen4"
       },
-      "eventId": "62820b412c1173c9",
+      "eventId": "dbb2285f26a4166a",
       "related": [],
       "score": {
-       "total": 72.7,
+       "total": 72.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.9,
+        "recency": 94.4,
         "topic": 100.0,
-        "novelty": 90.9
+        "novelty": 85.7
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "3 روند تعطیلات Gemini – و باعث می شود سعی کنید",
-        "excerpt": "سه کارت زاویه دار در سمت چپ قرار می گیرد: تعطیلات پیچیده در زیر یک درخت در سمت چپ قرار می گیرد، شخصی که عکسی از مواد غذایی پخت و پز را با تلفن هوشمند در مرکز، و یک منظره از یک شهر از پنجره هواپیما با یک متن سریع در سمت راست.",
+        "title": "خوش آمدید Qwen 4: برش هوش در دستگاه",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
+        "at": "2026-12-04T06:03:44Z"
        }
       }
      },
@@ -559,15 +572,15 @@
       "eventId": "ec02305e0a9f653f",
       "related": [],
       "score": {
-       "total": 71.7,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.1,
+        "recency": 84.1,
         "topic": 90.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -579,6 +592,66 @@
       }
      },
      "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "16b402df928cfce8",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "excerpt": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+      "lang": "en",
+      "publishedAt": "2026-12-03T22:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-03",
+      "category": "research",
+      "tags": [
+       "research",
+       "data",
+       "health",
+       "machine learning",
+       "medicine",
+       "health sciences and technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp",
+       "credit": "Image: AdobeStock",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "16b402df928cfce8",
+      "related": [],
+      "score": {
+       "total": 69.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 92.6,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-04T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آیا می توان از AI برای پیش بینی عوارض بارداری استفاده کرد؟",
+        "excerpt": "محققان MIT با استفاده از داده هایی که به طور معمول در طول ویزیت های دکتر جمع آوری شده اند، بررسی کردند که آیا AI می تواند به پیش بینی عوارض بارداری و نتایج نامطلوب تولد کمک کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-04T06:03:44Z"
+       }
+      }
+     },
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -619,15 +692,15 @@
       "eventId": "cf55e81e5da8aece",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 68.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.9,
+        "recency": 92.2,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -638,7 +711,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -678,15 +751,15 @@
       "eventId": "c2ec78321f24b375",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 68.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.7,
+        "recency": 89.2,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -697,7 +770,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -744,78 +817,20 @@
       "eventId": "089844061e017c99",
       "related": [],
       "score": {
-       "total": 68.5,
+       "total": 67.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.7,
+        "recency": 87.4,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "Rory Kelleher NVIDIA: در بهداشت و درمان، عامل های AI به سمت Bedside و The Retail",
         "excerpt": "در زمانی که انتظار می رود جهان با کمبود 11 میلیون کارگر بهداشتی تا سال 2030 مواجه شود، هوش فوق العاده می تواند به ارائه مراقبت های بیشتر و پیشرفت های بیشتر برای هر بیمار کمک کند، رای Kelleher NVIDIA در جلسه مراقبت های بهداشتی چهارشنبه در NVIDIA GTC واشنگتن، D.C. Kelleher، مدیر ارشد و رئیس جهانی کسب و کار",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "9d51c1bcf21378c6",
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "excerpt": "Generative AI",
-      "lang": "en",
-      "publishedAt": "2026-12-03T17:11:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
-      "category": "open-source",
-      "tags": [
-       "generative ai",
-       "health & bioscience",
-       "machine intelligence"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "9d51c1bcf21378c6",
-      "related": [],
-      "score": {
-       "total": 68.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 95.8,
-        "topic": 75.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-03T21:38:30Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی MedGemma 2: توانمندترین مدل باز برای توسعه دهندگان سلامت AI",
-        "excerpt": "هوش مصنوعی",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-03T21:51:36Z"
        }
@@ -832,8 +847,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-03T21:38:30Z",
-   "to": "2026-12-03T21:38:30Z",
+   "from": "2026-11-04T06:00:00Z",
+   "to": "2026-12-04T06:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -871,15 +886,15 @@
        "f1eea0a2781af6aa"
       ],
       "score": {
-       "total": 75.0,
+       "total": 74.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 18.9,
+        "recency": 18.4,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -900,51 +915,52 @@
     },
     {
      "article": {
-      "id": "62820b412c1173c9",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+      "id": "0ec35e8f5e4ea492",
+      "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Build your first voice application with GPT-Live",
+      "excerpt": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s…",
       "lang": "en",
-      "publishedAt": "2026-12-03T14:00:00Z",
+      "publishedAt": "2026-12-04T02:50:20Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
       "category": "models",
-      "tags": [
-       "gemini app",
-       "gemini",
-       "ai"
-      ],
+      "tags": [],
       "entities": [
-       "google"
+       "openai"
       ],
-      "brand": "gemini",
+      "brand": "openai",
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+       "url": "https://i4.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "62820b412c1173c9",
+      "video": {
+       "provider": "youtube",
+       "id": "KNXW7mRK0WE",
+       "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE"
+      },
+      "eventId": "0ec35e8f5e4ea492",
       "related": [],
       "score": {
-       "total": 73.7,
+       "total": 73.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.8,
+        "recency": 99.1,
         "topic": 100.0,
-        "novelty": 90.9
+        "novelty": 83.3
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "3 روند تعطیلات Gemini – و باعث می شود سعی کنید",
-        "excerpt": "سه کارت زاویه دار در سمت چپ قرار می گیرد: تعطیلات پیچیده در زیر یک درخت در سمت چپ قرار می گیرد، شخصی که عکسی از مواد غذایی پخت و پز را با تلفن هوشمند در مرکز، و یک منظره از یک شهر از پنجره هواپیما با یک متن سریع در سمت راست.",
+        "title": "اولین برنامه صوتی خود را با GPT-Live بسازید",
+        "excerpt": "در این درس، ما اولین برنامه صوتی خود را با GPT-Live خواهیم ساخت. ما شروع به چگونه جریان های صوتی زنده بر روی یک اتصال، مقایسه WebSocket و WebRTC، و راه رفتن از طریق اتصال مرورگر و سرور برنامه به GPT-Live. 00:00:08 اتصال صوتی!",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
+        "at": "2026-12-04T06:03:44Z"
        }
       }
      },
@@ -958,50 +974,52 @@
     },
     {
      "article": {
-      "id": "36c7f1e7a273fa44",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "excerpt": "Mid-conversation instruction and tool changes preview",
+      "id": "9b6802ab7ec272e6",
+      "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Evolution of voice agents",
+      "excerpt": "In this lesson, we’ll explore how voice agents have evolved, from cascaded systems to GPT Realtime and GPT-Live. We’ll compare how each approach handles conversation and look at the architectural changes that make GPT-Live different. 00:00 Cascaded voice systems 01:21 Realtime voice models 02:20 GPT-Live Explore the full course and try this lesson’s interactive tutorial…",
       "lang": "en",
-      "publishedAt": "2026-12-03T18:00:00Z",
+      "publishedAt": "2026-12-04T02:50:07Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
       "category": "models",
-      "tags": [
-       "developer tools",
-       "ai"
-      ],
+      "tags": [],
       "entities": [
-       "google"
+       "openai"
       ],
-      "brand": "gemini",
+      "brand": "openai",
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+       "url": "https://i2.ytimg.com/vi/iuVLXY4x9ic/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "36c7f1e7a273fa44",
+      "video": {
+       "provider": "youtube",
+       "id": "iuVLXY4x9ic",
+       "url": "https://www.youtube.com/watch?v=iuVLXY4x9ic"
+      },
+      "eventId": "9b6802ab7ec272e6",
       "related": [],
       "score": {
-       "total": 73.5,
+       "total": 73.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 99.1,
         "topic": 100.0,
-        "novelty": 87.5
+        "novelty": 83.3
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی دستورالعمل های بینابینی در API Gemini",
-        "excerpt": "آموزش و تغییرات ابزار میانی",
+        "title": "تکامل عوامل صوتی",
+        "excerpt": "در این درس، ما بررسی خواهیم کرد که چگونه عوامل صوتی تکامل یافته اند، از سیستم های آبشاری گرفته تا GPT Realtime و GPT-Live. ما مقایسه خواهیم کرد که هر رویکرد چگونه گفتگو را مدیریت می کند و به تغییرات معماری که GPT-Live را متفاوت می کند، نگاه می کنیم. سیستم های صوتی 00:00:21 Realtime صدا مدل 02:20 GPT-Live دوره کامل را بررسی و آموزش تعاملی این درس را امتحان کنید.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
+        "at": "2026-12-04T06:03:44Z"
        }
       }
      },
@@ -1015,46 +1033,47 @@
     },
     {
      "article": {
-      "id": "c794660dc50f3523",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "id": "dbb2285f26a4166a",
+      "url": "https://huggingface.co/blog/qwen4",
       "sourceId": "huggingface-blog",
       "sourceName": "Hugging Face Blog",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-03T15:55:32Z",
+      "publishedAt": "2026-12-04T00:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
       "category": "models",
       "tags": [],
       "entities": [
+       "alibaba",
        "huggingface"
       ],
       "brand": null,
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+       "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
        "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3"
+       "sourceUrl": "https://huggingface.co/blog/qwen4"
       },
-      "eventId": "c794660dc50f3523",
+      "eventId": "dbb2285f26a4166a",
       "related": [],
       "score": {
-       "total": 73.5,
+       "total": 73.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.4,
+        "recency": 98.3,
         "topic": 100.0,
-        "novelty": 88.2
+        "novelty": 85.7
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "Molmo 3: آوردن درک 3D و پایه گذاری به یک مدل چشم انداز باز",
+        "title": "خوش آمدید Qwen 4: برش هوش در دستگاه",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
+        "at": "2026-12-04T06:03:44Z"
        }
       }
      },
@@ -1094,15 +1113,15 @@
       "eventId": "ec02305e0a9f653f",
       "related": [],
       "score": {
-       "total": 73.0,
+       "total": 72.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.3,
+        "recency": 94.9,
         "topic": 90.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1156,15 +1175,15 @@
        "c03e2bf59033e868"
       ],
       "score": {
-       "total": 71.8,
+       "total": 71.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 86.0,
+        "recency": 84.0,
         "topic": 65.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1180,6 +1199,66 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "16b402df928cfce8",
+      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "excerpt": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+      "lang": "en",
+      "publishedAt": "2026-12-03T22:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-03",
+      "category": "research",
+      "tags": [
+       "research",
+       "data",
+       "health",
+       "machine learning",
+       "medicine",
+       "health sciences and technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp",
+       "credit": "Image: AdobeStock",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "16b402df928cfce8",
+      "related": [],
+      "score": {
+       "total": 70.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.7,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-04T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آیا می توان از AI برای پیش بینی عوارض بارداری استفاده کرد؟",
+        "excerpt": "محققان MIT با استفاده از داده هایی که به طور معمول در طول ویزیت های دکتر جمع آوری شده اند، بررسی کردند که آیا AI می تواند به پیش بینی عوارض بارداری و نتایج نامطلوب تولد کمک کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-04T06:03:44Z"
+       }
+      }
+     },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1216,15 +1295,15 @@
       "eventId": "c2ec78321f24b375",
       "related": [],
       "score": {
-       "total": 70.4,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 96.6,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1235,70 +1314,10 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "773cc78ee17a9631",
-      "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "California state AG sues OpenAI over rogue agent incidents",
-      "excerpt": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident",
-      "lang": "en",
-      "publishedAt": "2026-11-16T20:07:13Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-11-16T22:16:59Z",
-      "day": "2026-11-16",
-      "category": "policy",
-      "tags": [
-       "ai",
-       "tc"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/policy.svg",
-       "kind": "fallback"
-      },
-      "eventId": "773cc78ee17a9631",
-      "related": [
-       "7d4307f50c7ab9f1",
-       "d0b83026be95e613"
-      ],
-      "score": {
-       "total": 70.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 75.0,
-        "recency": 30.6,
-        "topic": 85.0,
-        "novelty": 88.2
-       },
-       "asOf": "2026-12-03T21:38:30Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ایالت کالیفرنیا AG از OpenAI در مورد حوادث عامل سرکش شکایت می کند",
-        "excerpt": "دادخواست کالیفرنیا نشان دهنده یکی از اولین تلاش ها برای برگزاری یک آزمایشگاه AI است که به طور قانونی برای یک حادثه نماینده سرکش پاسخگو است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-11-16T22:16:59Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 3,
-     "reason": [
-      "tier-2",
-      "voices-3",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1336,15 +1355,15 @@
       "eventId": "cf55e81e5da8aece",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 97.6,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1402,15 +1421,15 @@
       "eventId": "089844061e017c99",
       "related": [],
       "score": {
-       "total": 69.3,
+       "total": 68.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.4,
+        "recency": 96.0,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-03T21:38:30Z"
+       "asOf": "2026-12-04T06:00:00Z"
       },
       "tr": {
        "fa": {
