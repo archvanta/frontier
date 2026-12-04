@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-04T06:00:00Z",
+ "asOf": "2026-12-04T11:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-03T06:00:00Z",
-   "to": "2026-12-04T06:00:00Z",
+   "from": "2026-12-03T11:00:00Z",
+   "to": "2026-12-04T11:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -46,15 +46,15 @@
       "eventId": "0ec35e8f5e4ea492",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 65.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.3,
+        "recency": 62.4,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -105,15 +105,15 @@
       "eventId": "9b6802ab7ec272e6",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 65.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.3,
+        "recency": 62.4,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -128,6 +128,127 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "7e06e320dd5c4ea9",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "AI Kids Toys Are Close to Extinction This Christmas",
+      "excerpt": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+      "lang": "en",
+      "publishedAt": "2026-12-04T11:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-04T11:19:05Z",
+      "day": "2026-12-04",
+      "category": "policy",
+      "tags": [
+       "gear",
+       "gear / gear news and events",
+       "artificial intelligence",
+       "chatbots",
+       "toys",
+       "parenting"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+      },
+      "eventId": "7e06e320dd5c4ea9",
+      "related": [],
+      "score": {
+       "total": 64.9,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 81.8
+       },
+       "asOf": "2026-12-04T11:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اسباب بازی های کودکان AI نزدیک به انقراض این کریسمس هستند",
+        "excerpt": "در آمازون، به زودی در نیویورک و کالیفرنیا ممنوع می شود و به سمت سالمندان می چرخد، سازندگان اسباب بازی هوش مصنوعی تعطیلات زیادی ندارند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-04T11:19:05Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "1e601d858bddd349",
+      "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+      "excerpt": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation and Development has warned. Against a febrile backdrop in markets, the Paris-based group of leading industrialised…",
+      "lang": "en",
+      "publishedAt": "2026-12-04T10:00:42Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-04T11:19:05Z",
+      "day": "2026-12-04",
+      "category": "policy",
+      "tags": [
+       "global economy",
+       "oecd",
+       "business",
+       "economics",
+       "energy",
+       "us-israel war on iran"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/540_0_4492_3592/master/4492.jpg?width=700&quality=85&auto=format&fit=max&s=4c598cb9e581513309f5303c7f661d14",
+       "credit": "Photograph: IR Stone/Shutterstock",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "1e601d858bddd349",
+      "related": [],
+      "score": {
+       "total": 64.7,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 94.5,
+        "topic": 85.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-04T11:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اقتصاد جهان با تهدید سقوط بازار مبتنی بر هوش مصنوعی و سقوط از جنگ خاورمیانه مواجه است، OECD هشدار می دهد",
+        "excerpt": "سازمان می گوید شوک قیمت انرژی ناشی از جنگ ایران و سقوط احتمالی بازار سهام می تواند رشد جهانی را کاهش دهد، اقتصاد جهانی در معرض خطر رو به رشد سقوط بازار سهام مرتبط با هوش مصنوعی و سقوط از جنگ در خاورمیانه، سازمان همکاری اقتصادی و توسعه هشدار داده است. در مقابل یک پس زمینه در بازارها، گروه مستقر در پاریس صنعتی شده اند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-04T11:19:05Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -160,141 +281,21 @@
       "eventId": "dbb2285f26a4166a",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 64.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 70.7,
+        "recency": 53.0,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "خوش آمدید Qwen 4: برش هوش در دستگاه",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-04T06:03:44Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "16b402df928cfce8",
-      "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "Could AI be used to predict pregnancy complications?",
-      "excerpt": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-      "lang": "en",
-      "publishedAt": "2026-12-03T22:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-04T06:03:44Z",
-      "day": "2026-12-03",
-      "category": "research",
-      "tags": [
-       "research",
-       "data",
-       "health",
-       "machine learning",
-       "medicine",
-       "health sciences and technology"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-jameel-clinic-pregnancy.jpg?itok=em8t5xOp",
-       "credit": "Image: AdobeStock",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "16b402df928cfce8",
-      "related": [],
-      "score": {
-       "total": 63.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 63.0,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-04T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آیا می توان از AI برای پیش بینی عوارض بارداری استفاده کرد؟",
-        "excerpt": "محققان MIT با استفاده از داده هایی که به طور معمول در طول ویزیت های دکتر جمع آوری شده اند، بررسی کردند که آیا AI می تواند به پیش بینی عوارض بارداری و نتایج نامطلوب تولد کمک کند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-04T06:03:44Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "cf55e81e5da8aece",
-      "url": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "Seeing the future with enterprise AI",
-      "excerpt": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
-      "lang": "en",
-      "publishedAt": "2026-12-03T21:35:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
-      "category": "research",
-      "tags": [
-       "profile",
-       "staff",
-       "artificial intelligence",
-       "data",
-       "algorithms",
-       "machine learning"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-lids-Veeramachaneni.jpg?itok=mh5z4Hli",
-       "credit": "Photo courtesy of the subject.",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "cf55e81e5da8aece",
-      "related": [],
-      "score": {
-       "total": 62.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 61.5,
-        "topic": 80.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-04T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مشاهده آینده با AI شرکت",
-        "excerpt": "برای بیش از یک دهه، دانشمند کامپیوتر MIT Kalyan Veeramachaneni کشف کرده است که چگونه AI می تواند به شرکت ها کمک کند تا پیش بینی کنند چه اتفاقی خواهد افتاد - همه در حالی که حل مشکلات گسترده تر است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
        }
       }
      },
@@ -308,59 +309,59 @@
     },
     {
      "article": {
-      "id": "c2ec78321f24b375",
-      "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "AI, jobs and the future of the economy",
-      "excerpt": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researchers, Alex looks at what the evidence shows so far: why productivity gains take time to spread, what…",
+      "id": "738188d055506d16",
+      "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+      "excerpt": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
       "lang": "en",
-      "publishedAt": "2026-12-03T18:09:58Z",
+      "publishedAt": "2026-12-04T10:30:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
+      "fetchedAt": "2026-12-04T11:19:05Z",
+      "day": "2026-12-04",
       "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
+      "tags": [
+       "science",
+       "science / physics and math",
+       "ai",
+       "artificial intelligence",
+       "openai",
+       "math"
       ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i1.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
+       "url": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "XIuZWuY_MB0",
-       "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0"
-      },
-      "eventId": "c2ec78321f24b375",
+      "eventId": "738188d055506d16",
       "related": [],
       "score": {
-       "total": 60.7,
+       "total": 64.0,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 50.5,
+        "recency": 97.2,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "هوش مصنوعی، شغل و آینده اقتصاد",
-        "excerpt": "آیا AI شیوه کار، کسب درآمد و رشد اقتصاد را تغییر خواهد داد؟ در این قسمت از Google DeepMind: پادکست، پروفسور هانا فلای با الکس ایما، مدیر اقتصاد AGI و مشارکت کننده در موسسه DeepMind صحبت می کند. ارائه یک دیدگاه در یک بحث گسترده تر در میان اقتصاددانان و محققان، الکس به آنچه که شواهد نشان می دهد، نگاه می کند: چرا بهره وری زمان برای گسترش، چه ...",
+        "title": "AI-Generated Math با مشکلات پر شده است. انسان ها سعی می کنند آن را با AI حل کنند",
+        "excerpt": "محققان یک سیستم به نام HumanLean ایجاد کرده اند که می تواند راه حل های ریاضی AI را بررسی کند و اطمینان حاصل کند که به راحتی برای انسان قابل هضم است.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
+        "at": "2026-12-04T11:19:05Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -368,8 +369,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-11-27T06:00:00Z",
-   "to": "2026-12-04T06:00:00Z",
+   "from": "2026-11-27T11:00:00Z",
+   "to": "2026-12-04T11:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -404,15 +405,15 @@
       "eventId": "0ec35e8f5e4ea492",
       "related": [],
       "score": {
-       "total": 72.7,
+       "total": 71.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.0,
+        "recency": 92.4,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -463,15 +464,15 @@
       "eventId": "9b6802ab7ec272e6",
       "related": [],
       "score": {
-       "total": 72.7,
+       "total": 71.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.0,
+        "recency": 92.4,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -518,15 +519,15 @@
       "eventId": "dbb2285f26a4166a",
       "related": [],
       "score": {
-       "total": 72.5,
+       "total": 71.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 90.0,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -572,15 +573,15 @@
       "eventId": "ec02305e0a9f653f",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.1,
+        "recency": 80.1,
         "topic": 90.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -632,15 +633,15 @@
       "eventId": "16b402df928cfce8",
       "related": [],
       "score": {
-       "total": 69.3,
+       "total": 68.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.6,
+        "recency": 88.2,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -692,15 +693,15 @@
       "eventId": "cf55e81e5da8aece",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.2,
+        "recency": 87.9,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -751,15 +752,15 @@
       "eventId": "c2ec78321f24b375",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.2,
+        "recency": 85.0,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -817,15 +818,15 @@
       "eventId": "089844061e017c99",
       "related": [],
       "score": {
-       "total": 67.1,
+       "total": 66.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.4,
+        "recency": 83.3,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -847,8 +848,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-04T06:00:00Z",
-   "to": "2026-12-04T06:00:00Z",
+   "from": "2026-11-04T11:00:00Z",
+   "to": "2026-12-04T11:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -890,11 +891,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 18.4,
+        "recency": 18.1,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -910,6 +911,60 @@
      "reason": [
       "tier-1",
       "voices-4",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "dbb2285f26a4166a",
+      "url": "https://huggingface.co/blog/qwen4",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-04T06:03:44Z",
+      "day": "2026-12-04",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "alibaba",
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/qwen4"
+      },
+      "eventId": "dbb2285f26a4166a",
+      "related": [],
+      "score": {
+       "total": 73.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.9,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-04T11:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "خوش آمدید Qwen 4: برش هوش در دستگاه",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-04T06:03:44Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -945,15 +1000,15 @@
       "eventId": "0ec35e8f5e4ea492",
       "related": [],
       "score": {
-       "total": 73.2,
+       "total": 72.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.1,
+        "recency": 97.7,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -964,7 +1019,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1004,74 +1059,20 @@
       "eventId": "9b6802ab7ec272e6",
       "related": [],
       "score": {
-       "total": 73.2,
+       "total": 72.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.1,
+        "recency": 97.7,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "تکامل عوامل صوتی",
         "excerpt": "در این درس، ما بررسی خواهیم کرد که چگونه عوامل صوتی تکامل یافته اند، از سیستم های آبشاری گرفته تا GPT Realtime و GPT-Live. ما مقایسه خواهیم کرد که هر رویکرد چگونه گفتگو را مدیریت می کند و به تغییرات معماری که GPT-Live را متفاوت می کند، نگاه می کنیم. سیستم های صوتی 00:00:21 Realtime صدا مدل 02:20 GPT-Live دوره کامل را بررسی و آموزش تعاملی این درس را امتحان کنید.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-04T06:03:44Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "dbb2285f26a4166a",
-      "url": "https://huggingface.co/blog/qwen4",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-04T06:03:44Z",
-      "day": "2026-12-04",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "alibaba",
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/qwen4"
-      },
-      "eventId": "dbb2285f26a4166a",
-      "related": [],
-      "score": {
-       "total": 73.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 98.3,
-        "topic": 100.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-04T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "خوش آمدید Qwen 4: برش هوش در دستگاه",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-04T06:03:44Z"
        }
@@ -1113,15 +1114,15 @@
       "eventId": "ec02305e0a9f653f",
       "related": [],
       "score": {
-       "total": 72.5,
+       "total": 72.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.9,
+        "recency": 93.6,
         "topic": 90.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1175,15 +1176,15 @@
        "c03e2bf59033e868"
       ],
       "score": {
-       "total": 71.4,
+       "total": 71.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 84.0,
+        "recency": 82.8,
         "topic": 65.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1236,15 +1237,15 @@
       "eventId": "16b402df928cfce8",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.7,
+        "recency": 96.3,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1295,15 +1296,15 @@
       "eventId": "c2ec78321f24b375",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.6,
+        "recency": 95.3,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1355,15 +1356,15 @@
       "eventId": "cf55e81e5da8aece",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.6,
+        "recency": 96.2,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1421,15 +1422,15 @@
       "eventId": "089844061e017c99",
       "related": [],
       "score": {
-       "total": 68.8,
+       "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.0,
+        "recency": 94.7,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-04T06:00:00Z"
+       "asOf": "2026-12-04T11:00:00Z"
       },
       "tr": {
        "fa": {
