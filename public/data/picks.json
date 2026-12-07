@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-07T15:37:59Z",
+ "asOf": "2026-12-07T23:21:34Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,669 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-06T15:37:59Z",
-   "to": "2026-12-07T15:37:59Z",
+   "from": "2026-12-06T23:21:34Z",
+   "to": "2026-12-07T23:21:34Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "e322cab39407504d",
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "excerpt": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They…",
+      "lang": "en",
+      "publishedAt": "2026-12-07T20:26:37Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/rS0mS78XcGY/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "rS0mS78XcGY",
+       "url": "https://www.youtube.com/watch?v=rS0mS78XcGY"
+      },
+      "eventId": "e322cab39407504d",
+      "related": [],
+      "score": {
+       "total": 70.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 84.5,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "How MoreAI برای بیمه با GPT-6",
+        "excerpt": "بیشتر AI از GPT-6 و OpenAI Agents SDK برای ساخت عوامل AI برای بیمه استفاده می کند. آنها می توانند آدرس مشتری را به تمام راه به یک سیاست به روز شده، کار در داخل بیمه گران نرم افزار در حال حاضر استفاده می کنند. یکی از بنیانگذاران شرکت Aman Gour و ساشاnk Gondala تخصص فنی عمیقی برای بیمه به ارمغان آورد. برای یادگیری جایی که آنها می توانند کمک کنند، آنها در اطراف منطقه خلیج با یک جعبه دونات رانندگی کردند. آنها ...",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "d081aecc0d0f2cbd",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "excerpt": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+      "lang": "en",
+      "publishedAt": "2026-12-07T21:20:42Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "research",
+      "tags": [
+       "amazon sagemaker hyperpod",
+       "amazon sagemaker studio",
+       "announcements",
+       "foundational (100)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22379-1.png",
+       "alt": "SageMaker Studio interface showing the Training table on the HyperPod Workloads tab, with the task type menu set to PyTorch - HyperPod training operator and a Create button.",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "d081aecc0d0f2cbd",
+      "related": [],
+      "score": {
+       "total": 69.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 89.0,
+        "topic": 80.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی آموزش، استقرار مدل و قابلیت های حفاظتی برای SageMaker HyperPod EKS در SageMaker Studio",
+        "excerpt": "Amazon SageMaker HyperPod در حال حاضر ارائه خدمات شغلی، استقرار مدل و قابلیت اطمینان در Amazon SageMaker Studio را به ارمغان می آورد. دانشمندان داده می توانند شغل های آموزشی PyTorch و Ray را ارائه دهند، مدل ها را گسترش دهند و حجم کار را از طریق فرم های تک صفحه ای و معیارهای جاسازی شده و log ها بدون نوشتن Kubernetes آشکار یا اجرای دستورات kubectl تشخیص دهند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "cda57030a0e50e9f",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "sourceId": "nvidia-blog",
+      "sourceName": "NVIDIA Blog",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "excerpt": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta",
+      "lang": "en",
+      "publishedAt": "2026-12-07T22:09:17Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "research",
+      "tags": [
+       "ai",
+       "research",
+       "robotics",
+       "agentic ai",
+       "ai training",
+       "artificial intelligence"
+      ],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://blogs.nvidia.com/feed/"
+      },
+      "eventId": "cda57030a0e50e9f",
+      "related": [],
+      "score": {
+       "total": 68.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 93.3,
+        "topic": 80.0,
+        "novelty": 81.2
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "NVIDIA Open Models از محققان دعوت می کند تا زمین را در سراسر زمین بشکنند",
+        "excerpt": "محققان بهترین مجهز به حل مشکلاتی هستند که زمینه های خود را طولانی کرده اند. در NeurIPS، یکی از کنفرانس های یادگیری ماشین برتر جهان، NVIDIA محققان را با مدل های باز تجهیز می کند که می توانند برای مقابله با این چالش ها خود و سازگار شوند. این کنفرانس روز شنبه برگزار می شود. 12 در سیدنی با حوادث ماهواره ای در آتلانتا",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "82294e998224bc71",
+      "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Securing AI Agents With Open Models and Real-Time Controls",
+      "excerpt": "\"How can teams control what AI agents access and do? This GTC Washington, D.C. panel explores limited permissions, real-time monitoring, and intervention to stop unsafe actions and how open models can give cyber defenders a speed and cost advantage. Watch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/\"",
+      "lang": "en",
+      "publishedAt": "2026-12-07T22:57:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i3.ytimg.com/vi/Jc46W--7qZ8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Jc46W--7qZ8",
+       "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8"
+      },
+      "eventId": "82294e998224bc71",
+      "related": [],
+      "score": {
+       "total": 68.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.7,
+        "topic": 70.0,
+        "novelty": 81.8
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "عوامل هوش مصنوعی با مدل های باز و کنترل های زمان واقعی",
+        "excerpt": "چگونه تیم ها می توانند کنترل کنند که عوامل هوش مصنوعی چه دسترسی دارند و چه می کنند؟ این پانل GTC واشنگتن، مجوز های محدود، نظارت بر زمان واقعی و مداخله برای متوقف کردن اقدامات ناامن را بررسی می کند و اینکه چگونه مدل های باز می توانند مزایای سرعت و هزینه را به مدافعان سایبری ارائه دهند. Watch More GTC Washington, D.C. مذاکره: httpswww.nvidia.com/en-us/on-Request/playlist/playList-6b4dea08-8ea0-25f-9d6f-17c0abbb90/",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "9670c5327bcff901",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "excerpt": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
+      "lang": "en",
+      "publishedAt": "2026-12-07T16:20:50Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "safety",
+      "tags": [
+       "advanced (300)",
+       "best practices"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21467-1.png",
+       "alt": "Four-stage evaluation pipeline: dataset assembly, development and test split, inference per configuration, and three-judge scoring",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "9670c5327bcff901",
+      "related": [],
+      "score": {
+       "total": 66.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 66.7,
+        "topic": 90.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بهترین شیوه ها برای کاهش هزینه های خلاصه تصویر با استراتژی های مهندسی سریع",
+        "excerpt": "این استراتژی های مهندسی سریع کاهش هزینه های استنتاج تصویر در حالی که بهبود کیفیت: تقسیم کار، محافظان ضد انعقاد و تنظیم سریع خاص لایه. این پست همچنین یک چارچوب ارزیابی چند قضاوتی را برای اعتبار بهبود کیفیت در خط لوله چشم انداز زبان به اشتراک می گذارد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "efa09eb4f9bb97af",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "excerpt": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "lang": "en",
+      "publishedAt": "2026-12-07T21:23:35Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "policy",
+      "tags": [
+       "ai",
+       "jensen huang",
+       "nvidia"
+      ],
+      "entities": [
+       "deepseek",
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
+      },
+      "eventId": "efa09eb4f9bb97af",
+      "related": [],
+      "score": {
+       "total": 63.9,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 89.3,
+        "topic": 85.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معامله مخفی Nvidia با رگولاتورهای پکن به آزمایشگاه های AI چین کمک کرد",
+        "excerpt": "DeepSeek گفت که از تکنولوژی به عنوان یک معامله مخفی بین Nvidia و دولت چین برای آموزش LLM مرزی در سال 2024 استفاده می کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    }
+   ]
+  },
+  "weekly": {
+   "from": "2026-11-30T23:21:34Z",
+   "to": "2026-12-07T23:21:34Z",
+   "halfLifeHours": 72,
+   "picks": [
+    {
+     "article": {
+      "id": "e322cab39407504d",
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "excerpt": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They…",
+      "lang": "en",
+      "publishedAt": "2026-12-07T20:26:37Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/rS0mS78XcGY/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "rS0mS78XcGY",
+       "url": "https://www.youtube.com/watch?v=rS0mS78XcGY"
+      },
+      "eventId": "e322cab39407504d",
+      "related": [],
+      "score": {
+       "total": 73.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.2,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "How MoreAI برای بیمه با GPT-6",
+        "excerpt": "بیشتر AI از GPT-6 و OpenAI Agents SDK برای ساخت عوامل AI برای بیمه استفاده می کند. آنها می توانند آدرس مشتری را به تمام راه به یک سیاست به روز شده، کار در داخل بیمه گران نرم افزار در حال حاضر استفاده می کنند. یکی از بنیانگذاران شرکت Aman Gour و ساشاnk Gondala تخصص فنی عمیقی برای بیمه به ارمغان آورد. برای یادگیری جایی که آنها می توانند کمک کنند، آنها در اطراف منطقه خلیج با یک جعبه دونات رانندگی کردند. آنها ...",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "9670c5327bcff901",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "excerpt": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
+      "lang": "en",
+      "publishedAt": "2026-12-07T16:20:50Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "safety",
+      "tags": [
+       "advanced (300)",
+       "best practices"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21467-1.png",
+       "alt": "Four-stage evaluation pipeline: dataset assembly, development and test split, inference per configuration, and three-judge scoring",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "9670c5327bcff901",
+      "related": [],
+      "score": {
+       "total": 71.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 93.5,
+        "topic": 90.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بهترین شیوه ها برای کاهش هزینه های خلاصه تصویر با استراتژی های مهندسی سریع",
+        "excerpt": "این استراتژی های مهندسی سریع کاهش هزینه های استنتاج تصویر در حالی که بهبود کیفیت: تقسیم کار، محافظان ضد انعقاد و تنظیم سریع خاص لایه. این پست همچنین یک چارچوب ارزیابی چند قضاوتی را برای اعتبار بهبود کیفیت در خط لوله چشم انداز زبان به اشتراک می گذارد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "d081aecc0d0f2cbd",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "excerpt": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+      "lang": "en",
+      "publishedAt": "2026-12-07T21:20:42Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "research",
+      "tags": [
+       "amazon sagemaker hyperpod",
+       "amazon sagemaker studio",
+       "announcements",
+       "foundational (100)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22379-1.png",
+       "alt": "SageMaker Studio interface showing the Training table on the HyperPod Workloads tab, with the task type menu set to PyTorch - HyperPod training operator and a Create button.",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "d081aecc0d0f2cbd",
+      "related": [],
+      "score": {
+       "total": 70.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.1,
+        "topic": 80.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی آموزش، استقرار مدل و قابلیت های حفاظتی برای SageMaker HyperPod EKS در SageMaker Studio",
+        "excerpt": "Amazon SageMaker HyperPod در حال حاضر ارائه خدمات شغلی، استقرار مدل و قابلیت اطمینان در Amazon SageMaker Studio را به ارمغان می آورد. دانشمندان داده می توانند شغل های آموزشی PyTorch و Ray را ارائه دهند، مدل ها را گسترش دهند و حجم کار را از طریق فرم های تک صفحه ای و معیارهای جاسازی شده و log ها بدون نوشتن Kubernetes آشکار یا اجرای دستورات kubectl تشخیص دهند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "645fe2caf6cf49d6",
+      "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "How NTT DATA Builds Sovereign AI With NVIDIA",
+      "excerpt": "Daiki Nozaki, Senior Vice President and Head of Technology Business Sector at NTT DATA Japan, explains how NTT DATA builds secure, sovereign AI infrastructure for regulated industries with NVIDIA to operationalize AI at scale. Learn more about how our customers across industries have achieved AI breakthroughs with #NVIDIADGX…",
+      "lang": "en",
+      "publishedAt": "2026-12-07T17:00:01Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "policy",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i4.ytimg.com/vi/WZJYnB_Xme8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "WZJYnB_Xme8",
+       "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8"
+      },
+      "eventId": "645fe2caf6cf49d6",
+      "related": [],
+      "score": {
+       "total": 70.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 94.1,
+        "topic": 85.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه NTT DATA AI را با NVIDIA می سازد",
+        "excerpt": "Daiki Nozaki، معاون ارشد و رئیس بخش کسب و کار فناوری در NTT DATA ژاپن، توضیح می دهد که چگونه NTT DATA ساخت زیرساخت های امن و مستقل AI برای صنایع تنظیم شده با NVIDIA برای عملیاتی کردن AI در مقیاس. بیشتر بدانید که چگونه مشتریان ما در سراسر صنایع به پیشرفت های AI با #NVIDIADGX دست یافته اند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "cda57030a0e50e9f",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "sourceId": "nvidia-blog",
+      "sourceName": "NVIDIA Blog",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "excerpt": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta",
+      "lang": "en",
+      "publishedAt": "2026-12-07T22:09:17Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "research",
+      "tags": [
+       "ai",
+       "research",
+       "robotics",
+       "agentic ai",
+       "ai training",
+       "artificial intelligence"
+      ],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://blogs.nvidia.com/feed/"
+      },
+      "eventId": "cda57030a0e50e9f",
+      "related": [],
+      "score": {
+       "total": 69.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.8,
+        "topic": 80.0,
+        "novelty": 81.2
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "NVIDIA Open Models از محققان دعوت می کند تا زمین را در سراسر زمین بشکنند",
+        "excerpt": "محققان بهترین مجهز به حل مشکلاتی هستند که زمینه های خود را طولانی کرده اند. در NeurIPS، یکی از کنفرانس های یادگیری ماشین برتر جهان، NVIDIA محققان را با مدل های باز تجهیز می کند که می توانند برای مقابله با این چالش ها خود و سازگار شوند. این کنفرانس روز شنبه برگزار می شود. 12 در سیدنی با حوادث ماهواره ای در آتلانتا",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "e5c74e5545c13653",
@@ -51,11 +710,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.0,
+        "recency": 91.4,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-07T15:37:59Z"
+       "asOf": "2026-12-07T23:21:34Z"
       },
       "tr": {
        "fa": {
@@ -66,7 +725,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -76,702 +735,52 @@
     },
     {
      "article": {
-      "id": "4c56423b6e981330",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service",
-      "sourceId": "ars-ai",
-      "sourceName": "Ars Technica — AI",
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "excerpt": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+      "id": "82294e998224bc71",
+      "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Securing AI Agents With Open Models and Real-Time Controls",
+      "excerpt": "\"How can teams control what AI agents access and do? This GTC Washington, D.C. panel explores limited permissions, real-time monitoring, and intervention to stop unsafe actions and how open models can give cyber defenders a speed and cost advantage. Watch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/\"",
       "lang": "en",
-      "publishedAt": "2026-12-07T14:27:44Z",
+      "publishedAt": "2026-12-07T22:57:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
+      "fetchedAt": "2026-12-07T23:22:42Z",
       "day": "2026-12-07",
-      "category": "research",
-      "tags": [
-       "ai",
-       "tech",
-       "ai music",
-       "ai slop",
-       "music",
-       "streaming music"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
-       "credit": "Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://arstechnica.com/ai/feed/"
-      },
-      "eventId": "4c56423b6e981330",
-      "related": [],
-      "score": {
-       "total": 63.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 93.5,
-        "topic": 80.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Tidal در حال خلاص شدن از 29 میلیون آهنگ AI است که هیچ کس درخواست نکرده است",
-        "excerpt": "در حدود 85،000 آهنگ AI روزانه Tidal را اجرا می کنند و 96٪ هرگز یک گوش دریافت نمی کنند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "969bf6af002b9e01",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "AI is raising concerns over digital security: tell us how you are responding",
-      "excerpt": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions, warnings that AI is adding to the threat and fears about future vulnerabilities in encryption. Areas that are at…",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:16:42Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
-      "day": "2026-12-07",
-      "category": "policy",
-      "tags": [
-       "hacking",
-       "ai (artificial intelligence)",
-       "computing",
-       "cybercrime",
-       "data and computer security",
-       "internet"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/559_0_5031_4024/master/5031.jpg?width=700&quality=85&auto=format&fit=max&s=8b9587084d7200377f6f2e3192776008",
-       "credit": "Photograph: Omar Marques/SOPA Images/REX/Shutterstock",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "969bf6af002b9e01",
-      "related": [],
-      "score": {
-       "total": 63.1,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 87.3,
-        "topic": 85.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "هوش مصنوعی نگرانی های امنیتی دیجیتال را افزایش می دهد: به ما بگویید که چگونه پاسخ می دهید",
-        "excerpt": "در مورد اجرای اخیر حملات سایبری و هشدارها چه احساسی دارید؟ آیا رفتار خود را تغییر داده اید؟ آیا از گزینه های کم تکنولوژی استفاده می کنید؟ نگرانی ها در مورد تهدیدات امنیت سیستم های دیجیتال در میان حملات سایبری در کسب و کارهای با مشخصات بالا و موسسات، هشدار می دهد که AI به تهدید و ترس در مورد آسیب پذیری های آینده در رمزگذاری اضافه می کند. مناطقی که در ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "9f4d02c551338741",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
-      "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
-      "day": "2026-12-07",
-      "category": "open-source",
-      "tags": [
-       "ai",
-       "cohere",
-       "transcription",
-       "voice ai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/open-source.svg",
-       "kind": "fallback"
-      },
-      "eventId": "9f4d02c551338741",
-      "related": [],
-      "score": {
-       "total": 62.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 91.0,
-        "topic": 75.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Cohere مدل رونویسی منبع باز خود را به روز می کند، یک نسخه نانو را راه اندازی می کند",
-        "excerpt": "مدل تراکشن Cohere دارای یک حالت برای تمیز کردن سخنرانی است که برای دیکته مناسب است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "779e4d3c7eb952a0",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
-      "sourceId": "mit-tech-review-ai",
-      "sourceName": "MIT Technology Review — AI",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-      "lang": "en",
-      "publishedAt": "2026-12-07T11:21:08Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
-      "day": "2026-12-07",
-      "category": "research",
-      "tags": [
-       "artificial intelligence",
-       "app",
-       "summary"
-      ],
+      "category": "hardware",
+      "tags": [],
       "entities": [
-       "openai"
+       "nvidia"
       ],
-      "brand": "openai",
-      "image": {
-       "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
-       "alt": "Jakub Pachocki",
-       "kind": "feed",
-       "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
-      },
-      "eventId": "779e4d3c7eb952a0",
-      "related": [],
-      "score": {
-       "total": 60.8,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 78.1,
-        "topic": 80.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "دانشمند ارشد OpenAI: \"ما باید یک نقطه توقف ایجاد کنیم\"",
-        "excerpt": "هر بار که با دانشمند ارشد OpenAI، Jakub Pachocki صحبت می کنم، به نظر می رسد او در مورد آینده نگران تر از زمان قبل است. سناریویی که من بیشتر نگران آن هستم این است که وارد مسابقه تسلیحاتی بر روی هوش مصنوعی خواهیم شد.» من نگران هستم که توسعه بدون کنترل می تواند منجر به سیستم هایی شود که ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "2d20729840891fb5",
-      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
-      "excerpt": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue major AI providers if they fail on security. The article Burj Khalifa builder bets on AI agents and…",
-      "lang": "en",
-      "publishedAt": "2026-12-07T15:37:59Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
-      "day": "2026-12-07",
-      "category": "policy",
-      "tags": [
-       "ai in practice",
-       "artificial intelligence",
-       "emaar",
-       "gitex"
-      ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-Emaar-scaled.jpg",
+       "url": "https://i3.ytimg.com/vi/Jc46W--7qZ8/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
       },
-      "eventId": "2d20729840891fb5",
+      "video": {
+       "provider": "youtube",
+       "id": "Jc46W--7qZ8",
+       "url": "https://www.youtube.com/watch?v=Jc46W--7qZ8"
+      },
+      "eventId": "82294e998224bc71",
       "related": [],
       "score": {
-       "total": 59.8,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 85.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "سازنده برج خلیفه بر روی عوامل هوش مصنوعی شرط بندی می کند و به آزمایشگاه ها هشدار می دهد که اگر آنها نتوانند مدل های خود را در چک نگه دارند، با دادخواست مواجه خواهند شد.",
-        "excerpt": "بنیانگذار Emaar، محمد علی آل Alabbar دارای آژانس های AI است که مصاحبه های شغلی را انجام می دهند و نوسازی هتل ها را برای هزینه های غیر ضروری بررسی می کنند و او توصیه می کند که بررسی های کارکنان مبتنی بر هوش مصنوعی با \"نظرسنجشی\" در همان زمان، او از موجی از حملات سایبری خصمانه در شرکت های خود شکایت می کند و تهدید به شکایت از ارائه دهندگان اصلی هوش مصنوعی اگر آنها در امنیت شکست بخورد. مقاله سازنده برج خلیفه بر روی عوامل هوش مصنوعی و ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-recency"
-     ]
-    }
-   ]
-  },
-  "weekly": {
-   "from": "2026-11-30T15:37:59Z",
-   "to": "2026-12-07T15:37:59Z",
-   "halfLifeHours": 72,
-   "picks": [
-    {
-     "article": {
-      "id": "e5c74e5545c13653",
-      "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "What does it mean to be a scientist in a world with AI?",
-      "excerpt": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
-      "day": "2026-12-07",
-      "category": "research",
-      "tags": [
-       "special events and guest speakers",
-       "artificial intelligence",
-       "machine learning",
-       "community",
-       "industry",
-       "technology and society"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hassabis-Kornbluth-01-press.jpg?itok=voa8b4st",
-       "credit": "Credit: Steph Stevens",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "e5c74e5545c13653",
-      "related": [],
-      "score": {
-       "total": 70.2,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.4,
-        "topic": 80.0,
-        "novelty": 85.7
+        "recency": 99.6,
+        "topic": 70.0,
+        "novelty": 81.8
        },
-       "asOf": "2026-12-07T15:37:59Z"
+       "asOf": "2026-12-07T23:21:34Z"
       },
       "tr": {
        "fa": {
-        "title": "منظور از یک دانشمند در دنیایی با هوش مصنوعی چیست؟",
-        "excerpt": "برندگان جایزه نوبل Demis Hassabis در مورد پتانسیل تکنولوژی برای تبدیل کشف علمی در یک مکالمه با رئیس جمهور MIT سالی کورنبل حقیقت بحث کردند.",
+        "title": "عوامل هوش مصنوعی با مدل های باز و کنترل های زمان واقعی",
+        "excerpt": "چگونه تیم ها می توانند کنترل کنند که عوامل هوش مصنوعی چه دسترسی دارند و چه می کنند؟ این پانل GTC واشنگتن، مجوز های محدود، نظارت بر زمان واقعی و مداخله برای متوقف کردن اقدامات ناامن را بررسی می کند و اینکه چگونه مدل های باز می توانند مزایای سرعت و هزینه را به مدافعان سایبری ارائه دهند. Watch More GTC Washington, D.C. مذاکره: httpswww.nvidia.com/en-us/on-Request/playlist/playList-6b4dea08-8ea0-25f-9d6f-17c0abbb90/",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "969bf6af002b9e01",
-      "url": "https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "AI is raising concerns over digital security: tell us how you are responding",
-      "excerpt": "How do you feel about the recent run of cyber-attacks and warnings? Have you changed your behaviour? Are you using low-tech alternatives? Concerns are growing about threats to the security of digital systems, amid a spate of cyber-attacks on high-profile businesses and institutions, warnings that AI is adding to the threat and fears about future vulnerabilities in encryption. Areas that are at…",
-      "lang": "en",
-      "publishedAt": "2026-12-07T13:16:42Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
-      "day": "2026-12-07",
-      "category": "policy",
-      "tags": [
-       "hacking",
-       "ai (artificial intelligence)",
-       "computing",
-       "cybercrime",
-       "data and computer security",
-       "internet"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/559_0_5031_4024/master/5031.jpg?width=700&quality=85&auto=format&fit=max&s=8b9587084d7200377f6f2e3192776008",
-       "credit": "Photograph: Omar Marques/SOPA Images/REX/Shutterstock",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "969bf6af002b9e01",
-      "related": [],
-      "score": {
-       "total": 65.2,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 97.8,
-        "topic": 85.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "هوش مصنوعی نگرانی های امنیتی دیجیتال را افزایش می دهد: به ما بگویید که چگونه پاسخ می دهید",
-        "excerpt": "در مورد اجرای اخیر حملات سایبری و هشدارها چه احساسی دارید؟ آیا رفتار خود را تغییر داده اید؟ آیا از گزینه های کم تکنولوژی استفاده می کنید؟ نگرانی ها در مورد تهدیدات امنیت سیستم های دیجیتال در میان حملات سایبری در کسب و کارهای با مشخصات بالا و موسسات، هشدار می دهد که AI به تهدید و ترس در مورد آسیب پذیری های آینده در رمزگذاری اضافه می کند. مناطقی که در ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4c56423b6e981330",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service",
-      "sourceId": "ars-ai",
-      "sourceName": "Ars Technica — AI",
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "excerpt": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:27:44Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
-      "day": "2026-12-07",
-      "category": "research",
-      "tags": [
-       "ai",
-       "tech",
-       "ai music",
-       "ai slop",
-       "music",
-       "streaming music"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
-       "credit": "Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://arstechnica.com/ai/feed/"
-      },
-      "eventId": "4c56423b6e981330",
-      "related": [],
-      "score": {
-       "total": 65.0,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 98.9,
-        "topic": 80.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Tidal در حال خلاص شدن از 29 میلیون آهنگ AI است که هیچ کس درخواست نکرده است",
-        "excerpt": "در حدود 85،000 آهنگ AI روزانه Tidal را اجرا می کنند و 96٪ هرگز یک گوش دریافت نمی کنند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "5a151e2f5a66f2c9",
-      "url": "https://www.theguardian.com/books/2026/dec/07/magnifica-humanitas-by-pope-leo-review-an-urgent-message-on-ai-that-everyone-should-hear",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Magnifica Humanitas by Pope Leo review – an urgent message on AI that everyone should hear",
-      "excerpt": "The Pope shows leadership that extends far beyond the church in this profound, necessary document Conversations about AI often take on a religious flavour. Developing AI is like “summoning a demon,” said Elon Musk in 2014 before establishing Open AI a year later and deciding that AI would bring us an “age of abundance”, a land of milk and honey. The world of tech is aglow with messiahs and…",
-      "lang": "en",
-      "publishedAt": "2026-12-07T07:00:18Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T09:03:04Z",
-      "day": "2026-12-07",
-      "category": "policy",
-      "tags": [
-       "technology books",
-       "religion",
-       "books",
-       "ai (artificial intelligence)",
-       "pope leo xiv",
-       "culture"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/1d2cb4f96b2a07356ffa1583e034f263f5aa632f/0_0_3903_3122/master/3903.jpg?width=700&quality=85&auto=format&fit=max&s=eb7fa8388f203402a5d4ea484cb0e9b5",
-       "credit": "Photograph: Benoît Tessier/AFP/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "5a151e2f5a66f2c9",
-      "related": [],
-      "score": {
-       "total": 64.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 92.0,
-        "topic": 85.0,
-        "novelty": 93.3
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Magnifica Humanitas توسط پاپ لئو بررسی - یک پیام فوری در مورد AI که همه باید شنیدن",
-        "excerpt": "پاپ نشان می دهد که رهبری که به مراتب فراتر از کلیسا در این گفتگوی عمیق و ضروری در مورد AI گسترش می یابد، اغلب طعم مذهبی را می گیرد. در حال توسعه AI شبیه به “مصرف یک شیطان” است، ایلان ماسک در سال 2014 قبل از ایجاد هوش مصنوعی باز در سال بعد و تصمیم گیری در مورد AI ما را به یک “جبر فراوانی”، سرزمینی از شیر و عسل می رساند. دنیای تکنولوژی با هرج و مرج و ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T09:03:04Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "779e4d3c7eb952a0",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
-      "sourceId": "mit-tech-review-ai",
-      "sourceName": "MIT Technology Review — AI",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "excerpt": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-      "lang": "en",
-      "publishedAt": "2026-12-07T11:21:08Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
-      "day": "2026-12-07",
-      "category": "research",
-      "tags": [
-       "artificial intelligence",
-       "app",
-       "summary"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/241107_OAI_ExecPortraits_JakubPachocki_2422.jpg?w=840",
-       "alt": "Jakub Pachocki",
-       "kind": "feed",
-       "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
-      },
-      "eventId": "779e4d3c7eb952a0",
-      "related": [],
-      "score": {
-       "total": 64.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 96.0,
-        "topic": 80.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "دانشمند ارشد OpenAI: \"ما باید یک نقطه توقف ایجاد کنیم\"",
-        "excerpt": "هر بار که با دانشمند ارشد OpenAI، Jakub Pachocki صحبت می کنم، به نظر می رسد او در مورد آینده نگران تر از زمان قبل است. سناریویی که من بیشتر نگران آن هستم این است که وارد مسابقه تسلیحاتی بر روی هوش مصنوعی خواهیم شد.» من نگران هستم که توسعه بدون کنترل می تواند منجر به سیستم هایی شود که ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "9f4d02c551338741",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Cohere updates its open-source transcription model, launches a nano version",
-      "excerpt": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
-      "lang": "en",
-      "publishedAt": "2026-12-07T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T15:39:01Z",
-      "day": "2026-12-07",
-      "category": "open-source",
-      "tags": [
-       "ai",
-       "cohere",
-       "transcription",
-       "voice ai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/open-source.svg",
-       "kind": "fallback"
-      },
-      "eventId": "9f4d02c551338741",
-      "related": [],
-      "score": {
-       "total": 64.0,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 98.4,
-        "topic": 75.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Cohere مدل رونویسی منبع باز خود را به روز می کند، یک نسخه نانو را راه اندازی می کند",
-        "excerpt": "مدل تراکشن Cohere دارای یک حالت برای تمیز کردن سخنرانی است که برای دیکته مناسب است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T15:39:01Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "9d20888656615720",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "Expanding AI access for California’s public servants",
-      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "lang": "en",
-      "publishedAt": "2026-12-04T16:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-04T19:55:27Z",
-      "day": "2026-12-04",
-      "category": "models",
-      "tags": [
-       "global affairs"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "9d20888656615720",
-      "related": [],
-      "score": {
-       "total": 64.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 50.2,
-        "topic": 100.0,
-        "novelty": 90.0
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "گسترش دسترسی AI به کارمندان عمومی کالیفرنیا",
-        "excerpt": "ایالت کالیفرنیا واجد شرایط و سازمان های محلی می توانند شرکت ChatGPT را بدون هیچ هزینه پلت فرم ماهانه در هر کاربر و 50٪ استفاده از آن دریافت کنند. یاد بگیرید که چگونه یک نقل قول را درخواست کنید.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-04T19:55:27Z"
+        "at": "2026-12-07T23:22:42Z"
        }
       }
      },
@@ -785,52 +794,53 @@
     },
     {
      "article": {
-      "id": "0ec35e8f5e4ea492",
-      "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Build your first voice application with GPT-Live",
-      "excerpt": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s…",
+      "id": "84c676fec84ae494",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "excerpt": "Abstract intersecting boxes",
       "lang": "en",
-      "publishedAt": "2026-12-04T02:50:20Z",
+      "publishedAt": "2026-12-07T18:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-04T06:03:44Z",
-      "day": "2026-12-04",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "products",
+      "tags": [
+       "developer tools",
+       "ai",
+       "gemini models",
+       "google cloud",
+       "google deepmind"
       ],
-      "brand": "openai",
+      "entities": [
+       "google"
+      ],
+      "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "KNXW7mRK0WE",
-       "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE"
-      },
-      "eventId": "0ec35e8f5e4ea492",
+      "eventId": "84c676fec84ae494",
       "related": [],
       "score": {
-       "total": 62.2,
+       "total": 67.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 44.2,
-        "topic": 100.0,
-        "novelty": 83.3
+        "recency": 95.0,
+        "topic": 65.0,
+        "novelty": 86.7
        },
-       "asOf": "2026-12-07T15:37:59Z"
+       "asOf": "2026-12-07T23:21:34Z"
       },
       "tr": {
        "fa": {
-        "title": "اولین برنامه صوتی خود را با GPT-Live بسازید",
-        "excerpt": "در این درس، ما اولین برنامه صوتی خود را با GPT-Live خواهیم ساخت. ما شروع به چگونه جریان های صوتی زنده بر روی یک اتصال، مقایسه WebSocket و WebRTC، و راه رفتن از طریق اتصال مرورگر و سرور برنامه به GPT-Live. 00:00:08 اتصال صوتی!",
+        "title": "پیوستن به Google و Kaggle جدید ارزیابی هوش مصنوعی فشرده",
+        "excerpt": "جعبه های متقاطع",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-04T06:03:44Z"
+        "at": "2026-12-07T23:22:42Z"
        }
       }
      },
@@ -845,8 +855,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-07T15:37:59Z",
-   "to": "2026-12-07T15:37:59Z",
+   "from": "2026-11-07T23:21:34Z",
+   "to": "2026-12-07T23:21:34Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -884,15 +894,15 @@
        "f1eea0a2781af6aa"
       ],
       "score": {
-       "total": 74.2,
+       "total": 74.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 14.5,
+        "recency": 14.2,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-12-07T15:37:59Z"
+       "asOf": "2026-12-07T23:21:34Z"
       },
       "tr": {
        "fa": {
@@ -908,6 +918,302 @@
      "reason": [
       "tier-1",
       "voices-4",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "e322cab39407504d",
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "excerpt": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They…",
+      "lang": "en",
+      "publishedAt": "2026-12-07T20:26:37Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/rS0mS78XcGY/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "rS0mS78XcGY",
+       "url": "https://www.youtube.com/watch?v=rS0mS78XcGY"
+      },
+      "eventId": "e322cab39407504d",
+      "related": [],
+      "score": {
+       "total": 73.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.2,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "How MoreAI برای بیمه با GPT-6",
+        "excerpt": "بیشتر AI از GPT-6 و OpenAI Agents SDK برای ساخت عوامل AI برای بیمه استفاده می کند. آنها می توانند آدرس مشتری را به تمام راه به یک سیاست به روز شده، کار در داخل بیمه گران نرم افزار در حال حاضر استفاده می کنند. یکی از بنیانگذاران شرکت Aman Gour و ساشاnk Gondala تخصص فنی عمیقی برای بیمه به ارمغان آورد. برای یادگیری جایی که آنها می توانند کمک کنند، آنها در اطراف منطقه خلیج با یک جعبه دونات رانندگی کردند. آنها ...",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "9670c5327bcff901",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "excerpt": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
+      "lang": "en",
+      "publishedAt": "2026-12-07T16:20:50Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "safety",
+      "tags": [
+       "advanced (300)",
+       "best practices"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21467-1.png",
+       "alt": "Four-stage evaluation pipeline: dataset assembly, development and test split, inference per configuration, and three-judge scoring",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "9670c5327bcff901",
+      "related": [],
+      "score": {
+       "total": 72.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.0,
+        "topic": 90.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بهترین شیوه ها برای کاهش هزینه های خلاصه تصویر با استراتژی های مهندسی سریع",
+        "excerpt": "این استراتژی های مهندسی سریع کاهش هزینه های استنتاج تصویر در حالی که بهبود کیفیت: تقسیم کار، محافظان ضد انعقاد و تنظیم سریع خاص لایه. این پست همچنین یک چارچوب ارزیابی چند قضاوتی را برای اعتبار بهبود کیفیت در خط لوله چشم انداز زبان به اشتراک می گذارد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "edd33ae5f1c4203b",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "excerpt": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.",
+      "lang": "en",
+      "publishedAt": "2026-12-07T16:22:10Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "safety",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock agentcore",
+       "technical how-to"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21763-1.png",
+       "alt": "Amazon Bedrock Guardrails enforced natively at the AgentCore Gateway boundary",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "edd33ae5f1c4203b",
+      "related": [],
+      "score": {
+       "total": 71.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.0,
+        "topic": 90.0,
+        "novelty": 84.6
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "امنیت محتوا با محافظان با سیاست در Amazon Bedrock AgentCore",
+        "excerpt": "یاد بگیرید که چگونه ایمنی محتوا را در یک عامل و یک ابزار پشت یک دروازه عامل BedrockCore آمازون اجرا کنید. با سیاست در AgentCore و Guardrail های بومی آمازون، شما درخواست ها و خروجی های ابزار را در مرز دروازه ارزیابی می کنید و محتوای مضر را قبل از رسیدن به عامل بدون اضافه کردن کد عامل مسدود می کنید.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "645fe2caf6cf49d6",
+      "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "How NTT DATA Builds Sovereign AI With NVIDIA",
+      "excerpt": "Daiki Nozaki, Senior Vice President and Head of Technology Business Sector at NTT DATA Japan, explains how NTT DATA builds secure, sovereign AI infrastructure for regulated industries with NVIDIA to operationalize AI at scale. Learn more about how our customers across industries have achieved AI breakthroughs with #NVIDIADGX…",
+      "lang": "en",
+      "publishedAt": "2026-12-07T17:00:01Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "policy",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i4.ytimg.com/vi/WZJYnB_Xme8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "WZJYnB_Xme8",
+       "url": "https://www.youtube.com/watch?v=WZJYnB_Xme8"
+      },
+      "eventId": "645fe2caf6cf49d6",
+      "related": [],
+      "score": {
+       "total": 71.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.2,
+        "topic": 85.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه NTT DATA AI را با NVIDIA می سازد",
+        "excerpt": "Daiki Nozaki، معاون ارشد و رئیس بخش کسب و کار فناوری در NTT DATA ژاپن، توضیح می دهد که چگونه NTT DATA ساخت زیرساخت های امن و مستقل AI برای صنایع تنظیم شده با NVIDIA برای عملیاتی کردن AI در مقیاس. بیشتر بدانید که چگونه مشتریان ما در سراسر صنایع به پیشرفت های AI با #NVIDIADGX دست یافته اند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "cda57030a0e50e9f",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research",
+      "sourceId": "nvidia-blog",
+      "sourceName": "NVIDIA Blog",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "excerpt": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta",
+      "lang": "en",
+      "publishedAt": "2026-12-07T22:09:17Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "research",
+      "tags": [
+       "ai",
+       "research",
+       "robotics",
+       "agentic ai",
+       "ai training",
+       "artificial intelligence"
+      ],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://blogs.nvidia.com/feed/"
+      },
+      "eventId": "cda57030a0e50e9f",
+      "related": [],
+      "score": {
+       "total": 70.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.7,
+        "topic": 80.0,
+        "novelty": 81.2
+       },
+       "asOf": "2026-12-07T23:21:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "NVIDIA Open Models از محققان دعوت می کند تا زمین را در سراسر زمین بشکنند",
+        "excerpt": "محققان بهترین مجهز به حل مشکلاتی هستند که زمینه های خود را طولانی کرده اند. در NeurIPS، یکی از کنفرانس های یادگیری ماشین برتر جهان، NVIDIA محققان را با مدل های باز تجهیز می کند که می توانند برای مقابله با این چالش ها خود و سازگار شوند. این کنفرانس روز شنبه برگزار می شود. 12 در سیدنی با حوادث ماهواره ای در آتلانتا",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-07T23:22:42Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -944,15 +1250,15 @@
       "eventId": "e5c74e5545c13653",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.5,
+        "recency": 97.3,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-07T15:37:59Z"
+       "asOf": "2026-12-07T23:21:34Z"
       },
       "tr": {
        "fa": {
@@ -963,7 +1269,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -999,15 +1305,15 @@
       "eventId": "9d20888656615720",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.3,
+        "recency": 79.5,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-07T15:37:59Z"
+       "asOf": "2026-12-07T23:21:34Z"
       },
       "tr": {
        "fa": {
@@ -1018,120 +1324,7 @@
        }
       }
      },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "62820b412c1173c9",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-      "lang": "en",
-      "publishedAt": "2026-12-03T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-03T21:51:36Z",
-      "day": "2026-12-03",
-      "category": "models",
-      "tags": [
-       "gemini app",
-       "gemini",
-       "ai"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
-      },
-      "eventId": "62820b412c1173c9",
-      "related": [],
-      "score": {
-       "total": 69.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 75.4,
-        "topic": 100.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "3 روند تعطیلات Gemini – و باعث می شود سعی کنید",
-        "excerpt": "سه کارت زاویه دار در سمت چپ قرار می گیرد: تعطیلات پیچیده در زیر یک درخت در سمت چپ قرار می گیرد، شخصی که عکسی از مواد غذایی پخت و پز را با تلفن هوشمند در مرکز، و یک منظره از یک شهر از پنجره هواپیما با یک متن سریع در سمت راست.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-03T21:51:36Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "6c7d117aaa8ba0fc",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "excerpt": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "lang": "en",
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-05T02:41:27Z",
-      "day": "2026-12-04",
-      "category": "models",
-      "tags": [
-       "startup"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "6c7d117aaa8ba0fc",
-      "related": [],
-      "score": {
-       "total": 69.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 77.6,
-        "topic": 100.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "سیرا 3 ماه کار را در 2 روز با Codex تکمیل می کند",
-        "excerpt": "سیرا از Codex برای ساخت و مقیاس یک پلت فرم AI داخلی استفاده می کند که به کارکنان کمک می کند تا پاسخ ها را پیدا کنند، برای جلسات، کد کشتی و موارد دیگر آماده شوند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-05T02:41:27Z"
-       }
-      }
-     },
-     "rank": 5,
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1171,15 +1364,15 @@
        "d0b83026be95e613"
       ],
       "score": {
-       "total": 69.0,
+       "total": 68.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 75.0,
-        "recency": 23.6,
+        "recency": 23.1,
         "topic": 85.0,
         "novelty": 88.2
        },
-       "asOf": "2026-12-07T15:37:59Z"
+       "asOf": "2026-12-07T23:21:34Z"
       },
       "tr": {
        "fa": {
@@ -1190,7 +1383,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 9,
      "sources": 3,
      "reason": [
       "tier-2",
@@ -1201,225 +1394,46 @@
     },
     {
      "article": {
-      "id": "44c0526242f46b2a",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml",
-      "sourceId": "bair",
-      "sourceName": "Berkeley AI Research (BAIR) Blog",
-      "title": "Fantastic ML Discoveries and Where to Find Them",
-      "excerpt": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI research. Nor does it come mainly from a…",
-      "lang": "en",
-      "publishedAt": "2026-12-05T09:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-05T11:14:31Z",
-      "day": "2026-12-05",
-      "category": "research",
-      "tags": [],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://bair.berkeley.edu/static/blog/fantasticml/overview.png",
-       "alt": "Map of the 48 FantasticML tasks and their reference methods",
-       "kind": "feed",
-       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
-      },
-      "eventId": "44c0526242f46b2a",
-      "related": [],
-      "score": {
-       "total": 68.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 85.4,
-        "topic": 80.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "کشف های شگفت انگیز ML و جایی برای پیدا کردن Them",
-        "excerpt": "مدل های زبان بزرگ در حال حاضر پیشرفت فوق العاده انسانی در زمینه هایی که پیشرفت می تواند به طور قابل اعتماد تایید، حل مشکلات باز در ریاضیات و علوم کامپیوتر نظری. در یادگیری ماشینی تجربی، آنها هیچ پیشرفت قابل مقایسه ای نداشتند. این شکاف از کمبود علاقه ناشی نمی شود، زیرا آزمایشگاه های مرزی پیگیری می کنند که آیا مدل های آنها می توانند تحقیقات AI را خودکار کنند. و به طور عمده از یک ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-05T11:14:31Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e1c1b76b659e4fbf",
-      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Muse Charm launches this week, and it’s going on sale today",
-      "excerpt": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea",
-      "lang": "en",
-      "publishedAt": "2026-12-01T17:34:13Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-02T00:28:00Z",
-      "day": "2026-12-01",
-      "category": "products",
-      "tags": [
-       "ai",
-       "gadgets",
-       "meta",
-       "news",
-       "tech"
-      ],
-      "entities": [
-       "meta"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,0,100,100",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "e1c1b76b659e4fbf",
-      "related": [
-       "c03e2bf59033e868"
-      ],
-      "score": {
-       "total": 67.8,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 66.3,
-        "topic": 65.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Muse این هفته راه اندازی می شود و امروز در حال فروش است",
-        "excerpt": "متا نشان داده است که ابزار Muse AI 299 دلار هزینه دارد و شما می توانید یکی را در حال حاضر با درخواست عامل Muse AI سفارش دهید. در فروشگاه های متا در روز پنج شنبه با توجه به بلومبرگ راه اندازی خواهد شد. The Muse یک ابزار کوچک با صفحه نمایش است که شبیه چیزی مانند Tamagotchi مبتنی بر AI است. ایده",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-02T00:28:00Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 2,
-     "reason": [
-      "tier-2",
-      "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "d4d2789220556bd7",
-      "url": "https://www.youtube.com/shorts/3fdXzARBH3s",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "How 1 photo can teach a robot a brand-new task",
+      "id": "40bcf391c440e771",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Harness Adapters for All, Now!",
       "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-04T14:51:39Z",
+      "publishedAt": "2026-12-07T00:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-04T15:00:28Z",
-      "day": "2026-12-04",
-      "category": "research",
+      "fetchedAt": "2026-12-07T23:22:42Z",
+      "day": "2026-12-07",
+      "category": "open-source",
       "tags": [],
       "entities": [
-       "google"
+       "huggingface"
       ],
       "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/3fdXzARBH3s/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "url": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "3fdXzARBH3s",
-       "url": "https://www.youtube.com/watch?v=3fdXzARBH3s"
-      },
-      "eventId": "d4d2789220556bd7",
+      "eventId": "40bcf391c440e771",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 68.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.0,
-        "topic": 80.0,
-        "novelty": 90.9
+        "recency": 93.5,
+        "topic": 75.0,
+        "novelty": 88.9
        },
-       "asOf": "2026-12-07T15:37:59Z"
+       "asOf": "2026-12-07T23:21:34Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه یک عکس می تواند یک ربات را به یک کار جدید آموزش دهد",
+        "title": "برای همه، حالا!",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-04T15:00:28Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "2f4c9c47f44a3342",
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Commitment tuning: Training reasoning models without annotated rationales",
-      "excerpt": "General Science",
-      "lang": "en",
-      "publishedAt": "2026-12-04T16:05:12Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-04T19:55:27Z",
-      "day": "2026-12-04",
-      "category": "research",
-      "tags": [
-       "general science",
-       "machine intelligence",
-       "natural language processing"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "2f4c9c47f44a3342",
-      "related": [],
-      "score": {
-       "total": 66.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 81.3,
-        "topic": 80.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-07T15:37:59Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تنظیم تعهد: آموزش مدل های استدلال بدون منطق مشخص",
-        "excerpt": "علوم عمومی",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-04T19:55:27Z"
+        "at": "2026-12-07T23:22:42Z"
        }
       }
      },
