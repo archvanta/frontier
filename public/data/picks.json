@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-09T06:00:05Z",
+ "asOf": "2026-12-09T16:42:25Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,59 +10,54 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-08T06:00:05Z",
-   "to": "2026-12-09T06:00:05Z",
+   "from": "2026-12-08T16:42:25Z",
+   "to": "2026-12-09T16:42:25Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "b5c44bff1a21e0b1",
-      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "Designing deep-learning models that require less memory and power when deployed",
-      "excerpt": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+      "id": "cb517d005a384349",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "lang": "en",
-      "publishedAt": "2026-12-09T05:00:00Z",
+      "publishedAt": "2026-12-09T16:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-09T06:13:19Z",
+      "fetchedAt": "2026-12-09T16:58:16Z",
       "day": "2026-12-09",
-      "category": "research",
+      "category": "models",
       "tags": [
-       "research",
-       "computer science and technology",
-       "artificial intelligence",
-       "machine learning",
-       "algorithms",
-       "data"
+       "ai adoption"
       ],
-      "entities": [],
-      "brand": null,
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-TheseusNetwork-01-press.jpg?itok=nN4Q4a_9",
-       "credit": "Credit: MIT News; Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
       },
-      "eventId": "b5c44bff1a21e0b1",
+      "eventId": "cb517d005a384349",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 73.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
-        "topic": 80.0,
-        "novelty": 86.7
+        "recency": 96.0,
+        "topic": 100.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
-        "title": "طراحی مدل های یادگیری عمیق که نیاز به حافظه و قدرت کمتری دارند",
-        "excerpt": "با یک تکنیک جدید، مهندسان می توانند مقدار زمان، پول و برق مورد نیاز برای آموزش هوش مصنوعی را کاهش دهند در حالی که مدل های مناسب برای وظایف مورد نظر خود را توسعه می دهند.",
+        "title": "چگونه مزدا و OpenAI در حال تجدید طراحی خودرو با Astra هستند",
+        "excerpt": "مزدا و OpenAI به بررسی عوامل AI برای طراحی خودرو، با استفاده از شبیه سازی برای تست قطعات تصادف، بهبود آئرودینامیک و اطلاع رسانی به تحقیقات آینده.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T06:13:19Z"
+        "at": "2026-12-09T16:58:16Z"
        }
       }
      },
@@ -76,52 +71,53 @@
     },
     {
      "article": {
-      "id": "629f34a395210439",
-      "url": "https://www.youtube.com/watch?v=wr_RP850CIY",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "What Googlers built with Gemini 4 Neon",
-      "excerpt": "Jack and Sam walk through seven builds Googlers made with Gemini 4 Neon, from 3D worlds and generative art to knowledge work in Google Sheets and Drive. Try Gemini 4 Neon today in Google AI Studio and Google Antigravity. What the video covers: *An alpine ski simulator built from Mont Blanc elevation data, with no pre-made 3D models or audio files *Alan Turing's 1936 study at King's College…",
+      "id": "2466cfc30e40e056",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "excerpt": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
       "lang": "en",
-      "publishedAt": "2026-12-09T00:00:37Z",
+      "publishedAt": "2026-12-09T16:25:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-09T02:43:29Z",
+      "fetchedAt": "2026-12-09T16:58:16Z",
       "day": "2026-12-09",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
+      "category": "research",
+      "tags": [
+       "research",
+       "algorithms",
+       "machine learning",
+       "artificial intelligence",
+       "depression",
+       "mental health"
       ],
-      "brand": "gemini",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/wr_RP850CIY/hqdefault.jpg",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_",
+       "credit": "Image: MIT News; Getty Images",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "wr_RP850CIY",
-       "url": "https://www.youtube.com/watch?v=wr_RP850CIY"
-      },
-      "eventId": "629f34a395210439",
+      "eventId": "2466cfc30e40e056",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 70.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 70.7,
-        "topic": 100.0,
-        "novelty": 85.7
+        "recency": 98.3,
+        "topic": 80.0,
+        "novelty": 92.3
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
-        "title": "Googlers با Gemini 4 نئون ساخته شده است",
-        "excerpt": "جک و سام از طریق هفت پیاده روی می کنند و Googlers ساخته شده با Gemini 4 نئون، از دنیای 3D و هنر عمومی برای دانش کار در Google Sheets و Drive. امروز سعی کنید Gemini 4 نئون را در Google AI Studio و Google ضد جاذبه امتحان کنید. آنچه این ویدیو را پوشش می دهد: * شبیه ساز اسکی آلپ ساخته شده از داده های ارتفاع مونت بلان، بدون هیچ مدل های سه بعدی و یا فایل های صوتی * مطالعه ۱۹۳۶ تورینگ در کالج کینگ ...",
+        "title": "یک سنسور هوش مصنوعی می تواند از هوای نازک بگوید زمانی که کسی داروهای ضد افسردگی مصرف می کند.",
+        "excerpt": "یک مدل AI از MIT CSAIL علائم استفاده از داروهای ضد افسردگی را از تنفس در هنگام خواب تشخیص می دهد که می تواند به پزشکان کمک کند تا قبل از بازگشت علائم، عود در درمان را تشخیص دهند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T02:43:29Z"
+        "at": "2026-12-09T16:58:16Z"
        }
       }
      },
@@ -135,112 +131,111 @@
     },
     {
      "article": {
-      "id": "867a41f06b1b4556",
-      "url": "https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Nine influencer ads on TikTok promoting AI study tools banned over exam claims",
-      "excerpt": "ASA says promotions did not make clear they were advertising and made misleading claims about exam results A series of influencer adverts on TikTok promoting AI study tools for students have been banned for making extravagant promises about dramatic improvements in exam results. The nine ads featured young influencers promoting AI-powered revision tools to GCSE and A-level students. They form…",
+      "id": "5f5eb70518eaa038",
+      "url": "https://www.youtube.com/shorts/1gU7bYJtAag",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "How is AI changing molecular discovery?",
+      "excerpt": "Boltz’s Gabriele Corso joins the NVIDIA AI Podcast for a conversation on AI-driven molecular design and open science. Explore a perspective on bringing molecular AI into research workflows and helping scientists choose what to test next.",
       "lang": "en",
-      "publishedAt": "2026-12-09T05:00:04Z",
+      "publishedAt": "2026-12-09T16:41:34Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-09T06:13:19Z",
+      "fetchedAt": "2026-12-09T16:58:16Z",
       "day": "2026-12-09",
-      "category": "policy",
-      "tags": [
-       "tiktok",
-       "advertising standards authority",
-       "ai (artificial intelligence)",
-       "advertising",
-       "business",
-       "technology sector"
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "nvidia"
       ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/29254633c8437e10085608753412019e537118ef/1008_65_4755_3807/master/4755.jpg?width=700&quality=85&auto=format&fit=max&s=6b8d4a7f8ae3d7d11589674e488b1a21",
-       "credit": "Photograph: Neil Hall/EPA",
+       "url": "https://i2.ytimg.com/vi/1gU7bYJtAag/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
       },
-      "eventId": "867a41f06b1b4556",
+      "video": {
+       "provider": "youtube",
+       "id": "1gU7bYJtAag",
+       "url": "https://www.youtube.com/watch?v=1gU7bYJtAag"
+      },
+      "eventId": "5f5eb70518eaa038",
       "related": [],
       "score": {
-       "total": 64.9,
+       "total": 70.0,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
-        "topic": 85.0,
-        "novelty": 92.9
+        "recency": 99.9,
+        "topic": 80.0,
+        "novelty": 80.0
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
-        "title": "۹ تبلیغات تأثیرگذار در TikTok ترویج ابزارهای مطالعه AI ممنوع بر ادعاهای امتحان",
-        "excerpt": "ASA می گوید که تبلیغات روشن نمی کند که آنها تبلیغات هستند و ادعاهای گمراه کننده در مورد نتایج امتحان، مجموعه ای از آگهی های تأثیرگذار در TikTok ترویج ابزارهای مطالعه هوش مصنوعی برای دانش آموزان برای ایجاد وعده های عجیب و غریب در مورد بهبود چشمگیر در نتایج امتحان ممنوع شده است. این 9 آگهی شامل تأثیرگذاران جوان است که ابزارهای تجدید نظر AI را برای GCSE و دانشجویان سطح A ارتقاء می دهند. شکل می دهند ...",
+        "title": "چگونه AI کشف مولکولی را تغییر می دهد؟",
+        "excerpt": "گابریل کورسو به پادکست هوش مصنوعی NVIDIA برای گفتگو در طراحی مولکولی مبتنی بر هوش مصنوعی و علوم باز ملحق می شود. یک دیدگاه در مورد آوردن هوش مصنوعی مولکولی به جریان های کاری تحقیقاتی و کمک به دانشمندان برای انتخاب آنچه که در آینده آزمایش می کنند، کاوش کنید.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T06:13:19Z"
+        "at": "2026-12-09T16:58:16Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "dd694cc3ffee148b",
-      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "excerpt": "Climate & Sustainability",
+      "id": "64653d88a8e3a0cd",
+      "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
+      "excerpt": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He covers why most drugs still fail in clinical trials, how protein-folding models work, and why we might one day do the clinical trials on the model itself. 0:00 Why drug discovery takes so long 2:08 How Boltz started, from AlphaFold to open…",
       "lang": "en",
-      "publishedAt": "2026-12-08T22:34:04Z",
+      "publishedAt": "2026-12-09T16:15:32Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-09T02:43:29Z",
-      "day": "2026-12-08",
-      "category": "research",
-      "tags": [
-       "climate & sustainability",
-       "earth ai",
-       "machine intelligence",
-       "open source models & datasets"
-      ],
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "google"
+       "nvidia"
       ],
       "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
+       "url": "https://i1.ytimg.com/vi/dZ47mLPSqGY/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
       },
-      "eventId": "dd694cc3ffee148b",
+      "video": {
+       "provider": "youtube",
+       "id": "dZ47mLPSqGY",
+       "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY"
+      },
+      "eventId": "64653d88a8e3a0cd",
       "related": [],
       "score": {
-       "total": 64.2,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 65.1,
-        "topic": 80.0,
-        "novelty": 92.3
+        "recency": 97.4,
+        "topic": 75.0,
+        "novelty": 90.0
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
-        "title": "مدل های جهانی، رودخانه های محلی: خلبان پیش بینی سیل ما با WMO",
-        "excerpt": "آب و هوا و پایداری",
+        "title": "چرا اکثر نامزدها شکست می خورند و چگونه AI می تواند کمک کند",
+        "excerpt": "Gabriele Corso، بنیانگذار بولتz به پادکست هوش مصنوعی NVIDIA در GTC برلین ملحق می شود تا توضیح دهد که چگونه مدل های AI منبع باز در حال سرعت بخشیدن به کشف مواد مخدر هستند. او پوشش می دهد که چرا اکثر داروها هنوز در آزمایشات بالینی شکست می خورند، چگونه مدل های پروتئینی کار می کنند و چرا ممکن است یک روز آزمایشات بالینی را بر روی مدل خود انجام دهیم. 0:00 چرا کشف مواد مخدر طول می کشد 2:08 چگونه بولتz شروع، از AlphaFold به باز کردن.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T02:43:29Z"
+        "at": "2026-12-09T16:58:16Z"
        }
       }
      },
@@ -254,120 +249,126 @@
     },
     {
      "article": {
-      "id": "53922b003b306edc",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-      "excerpt": "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040 Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040, newly unearthed analysis by Scotland’s national economic development agency indicates. The analysis of a previously unseen Scottish Enterprise impact evaluation from 2025…",
+      "id": "aa34c30b27d2190d",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "excerpt": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
       "lang": "en",
-      "publishedAt": "2026-12-09T06:00:05Z",
+      "publishedAt": "2026-12-09T11:30:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-09T06:13:19Z",
+      "fetchedAt": "2026-12-09T16:58:16Z",
       "day": "2026-12-09",
-      "category": "hardware",
+      "category": "research",
       "tags": [
-       "datacentres - uk",
-       "scotland",
-       "ai (artificial intelligence)",
-       "technology",
-       "computing",
-       "uk news"
+       "quantum computing",
+       "cambridge, boston and region",
+       "facilities",
+       "campus buildings and architecture",
+       "physics",
+       "energy"
       ],
-      "entities": [],
+      "entities": [
+       "google"
+      ],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/d834b5b1e67024fd960eec3e30e7377b0fac9c32/681_0_6830_5464/master/6830.jpg?width=700&quality=85&auto=format&fit=max&s=6fec4e2820e7723465394fa98a2217e4",
-       "credit": "Photograph: Murdo MacLeod/The Guardian",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/QSL-View-from-Innovation-Corridor.jpg?itok=oPguZUn9",
+       "credit": "Image credit: Courtesy of HGA",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "53922b003b306edc",
+      "video": {
+       "provider": "youtube",
+       "id": "qyOICw0p2BI",
+       "url": "https://www.youtube.com/watch?v=qyOICw0p2BI"
+      },
+      "eventId": "aa34c30b27d2190d",
       "related": [],
       "score": {
-       "total": 63.8,
+       "total": 65.8,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 70.0,
-        "novelty": 92.9
+        "recency": 74.0,
+        "topic": 80.0,
+        "novelty": 90.0
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
-        "title": "یک شغل برای هر 13 میلیون پوند: تجزیه و تحلیل سوالات را در مورد مزایای محلی سرمایه گذاری مرکز داده ها مطرح می کند",
-        "excerpt": "آمار از گزارش شرکت اسکاتلندی برآورد می کند که 43.8 میلیارد پوند سرمایه گذاری تنها 3،240 شغل تمام وقت را تا سال 2040 ایجاد خواهد کرد، تنها یک کار تمام وقت برای هر 13 میلیون پوند سرمایه گذاری در مراکز داده های مقیاس بالا تا 2040 ایجاد خواهد شد، که به تازگی توسط سازمان توسعه اقتصادی ملی اسکاتلند کشف شده است. تجزیه و تحلیل یک ارزیابی تاثیر شرکت اسکاتلندی از سال 2025",
+        "title": "MIT برای قرار دادن یک کامپیوتر کوانتومی گوگل در آزمایشگاه سیستم های کوانتومی جدید خود",
+        "excerpt": "سیستم محاسباتی کوانتومی محققان را قادر می سازد تا با سخت افزار پیش بینی شده کار کنند تا پتانسیل کامل تحول علم و مهندسی کوانتومی را کشف کنند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T06:13:19Z"
+        "at": "2026-12-09T16:58:16Z"
        }
       }
      },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "607e59b8f630af6c",
-      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
-      "excerpt": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
+      "id": "05cea067717200d7",
+      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Google is rolling out its Gemini AI agent for work",
+      "excerpt": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning",
       "lang": "en",
-      "publishedAt": "2026-12-08T21:50:00Z",
+      "publishedAt": "2026-12-09T14:30:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-09T02:43:29Z",
-      "day": "2026-12-08",
-      "category": "research",
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "models",
       "tags": [
-       "special events and guest speakers",
-       "awards, honors and fellowships",
-       "artificial intelligence",
-       "physics",
-       "ctp-li",
-       "laboratory for nuclear science"
+       "ai",
+       "google",
+       "news",
+       "tech"
       ],
-      "entities": [],
-      "brand": null,
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-ctp-Leinweber-fellows.jpg?itok=p-zgKTWl",
-       "credit": "Photo: Reshma Ramaiah Rice",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
        "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "607e59b8f630af6c",
+      "eventId": "05cea067717200d7",
       "related": [],
       "score": {
-       "total": 63.6,
+       "total": 64.6,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 62.4,
-        "topic": 80.0,
-        "novelty": 91.7
+        "recency": 88.0,
+        "topic": 100.0,
+        "novelty": 80.0
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
-        "title": "MIT میزبان اولین گردهمایی سالانه از همکاران Leinweber Physics Post دکترا برای بحث در مورد آینده فیزیک",
-        "excerpt": "مرکز فیزیک نظری MIT - موسسه Leinweber از تمام 9 موسسه Leinweber و انجمن در سراسر کشور دعوت کرد.",
+        "title": "گوگل عامل هوش مصنوعی Gemini خود را برای کار کردن آماده می کند",
+        "excerpt": "گوگل در حال حاضر در سطح جهانی عامل Gemini، یک عامل AI مبتنی بر کار است که می تواند وظایف را در محصولات Google Workspace و سایر سرویس های متصل مانند Slack انجام دهد و همچنین اعلام می کند که مردم قادر به ایجاد عوامل تخصصی هوش مصنوعی برای استفاده فردی یا تیمی خواهند بود. عامل Gemini در ابر اجرا می شود، یعنی",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T02:43:29Z"
+        "at": "2026-12-09T16:58:16Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -375,10 +376,65 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-02T06:00:05Z",
-   "to": "2026-12-09T06:00:05Z",
+   "from": "2026-12-02T16:42:25Z",
+   "to": "2026-12-09T16:42:25Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "cb517d005a384349",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "lang": "en",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "models",
+      "tags": [
+       "ai adoption"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "cb517d005a384349",
+      "related": [],
+      "score": {
+       "total": 73.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.3,
+        "topic": 100.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-09T16:42:25Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه مزدا و OpenAI در حال تجدید طراحی خودرو با Astra هستند",
+        "excerpt": "مزدا و OpenAI به بررسی عوامل AI برای طراحی خودرو، با استفاده از شبیه سازی برای تست قطعات تصادف، بهبود آئرودینامیک و اطلاع رسانی به تحقیقات آینده.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-09T16:58:16Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "fc62cb2742f4d022",
@@ -416,15 +472,15 @@
        "f5057674b7581418"
       ],
       "score": {
-       "total": 73.8,
+       "total": 72.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 80.1,
+        "recency": 72.2,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
@@ -435,11 +491,71 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 2,
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "2466cfc30e40e056",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "excerpt": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
+      "lang": "en",
+      "publishedAt": "2026-12-09T16:25:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "research",
+      "tags": [
+       "research",
+       "algorithms",
+       "machine learning",
+       "artificial intelligence",
+       "depression",
+       "mental health"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_",
+       "credit": "Image: MIT News; Getty Images",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "2466cfc30e40e056",
+      "related": [],
+      "score": {
+       "total": 71.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.7,
+        "topic": 80.0,
+        "novelty": 92.3
+       },
+       "asOf": "2026-12-09T16:42:25Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "یک سنسور هوش مصنوعی می تواند از هوای نازک بگوید زمانی که کسی داروهای ضد افسردگی مصرف می کند.",
+        "excerpt": "یک مدل AI از MIT CSAIL علائم استفاده از داروهای ضد افسردگی را از تنفس در هنگام خواب تشخیص می دهد که می تواند به پزشکان کمک کند تا قبل از بازگشت علائم، عود در درمان را تشخیص دهند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-09T16:58:16Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -476,15 +592,15 @@
       "eventId": "629f34a395210439",
       "related": [],
       "score": {
-       "total": 72.5,
+       "total": 70.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 85.2,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
@@ -495,7 +611,192 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "64653d88a8e3a0cd",
+      "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
+      "excerpt": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He covers why most drugs still fail in clinical trials, how protein-folding models work, and why we might one day do the clinical trials on the model itself. 0:00 Why drug discovery takes so long 2:08 How Boltz started, from AlphaFold to open…",
+      "lang": "en",
+      "publishedAt": "2026-12-09T16:15:32Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i1.ytimg.com/vi/dZ47mLPSqGY/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "dZ47mLPSqGY",
+       "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY"
+      },
+      "eventId": "64653d88a8e3a0cd",
+      "related": [],
+      "score": {
+       "total": 70.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.6,
+        "topic": 75.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-09T16:42:25Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چرا اکثر نامزدها شکست می خورند و چگونه AI می تواند کمک کند",
+        "excerpt": "Gabriele Corso، بنیانگذار بولتz به پادکست هوش مصنوعی NVIDIA در GTC برلین ملحق می شود تا توضیح دهد که چگونه مدل های AI منبع باز در حال سرعت بخشیدن به کشف مواد مخدر هستند. او پوشش می دهد که چرا اکثر داروها هنوز در آزمایشات بالینی شکست می خورند، چگونه مدل های پروتئینی کار می کنند و چرا ممکن است یک روز آزمایشات بالینی را بر روی مدل خود انجام دهیم. 0:00 چرا کشف مواد مخدر طول می کشد 2:08 چگونه بولتz شروع، از AlphaFold به باز کردن.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-09T16:58:16Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "5f5eb70518eaa038",
+      "url": "https://www.youtube.com/shorts/1gU7bYJtAag",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "How is AI changing molecular discovery?",
+      "excerpt": "Boltz’s Gabriele Corso joins the NVIDIA AI Podcast for a conversation on AI-driven molecular design and open science. Explore a perspective on bringing molecular AI into research workflows and helping scientists choose what to test next.",
+      "lang": "en",
+      "publishedAt": "2026-12-09T16:41:34Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/1gU7bYJtAag/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "1gU7bYJtAag",
+       "url": "https://www.youtube.com/watch?v=1gU7bYJtAag"
+      },
+      "eventId": "5f5eb70518eaa038",
+      "related": [],
+      "score": {
+       "total": 70.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 80.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-09T16:42:25Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه AI کشف مولکولی را تغییر می دهد؟",
+        "excerpt": "گابریل کورسو به پادکست هوش مصنوعی NVIDIA برای گفتگو در طراحی مولکولی مبتنی بر هوش مصنوعی و علوم باز ملحق می شود. یک دیدگاه در مورد آوردن هوش مصنوعی مولکولی به جریان های کاری تحقیقاتی و کمک به دانشمندان برای انتخاب آنچه که در آینده آزمایش می کنند، کاوش کنید.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-09T16:58:16Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "aa34c30b27d2190d",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "excerpt": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "lang": "en",
+      "publishedAt": "2026-12-09T11:30:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "research",
+      "tags": [
+       "quantum computing",
+       "cambridge, boston and region",
+       "facilities",
+       "campus buildings and architecture",
+       "physics",
+       "energy"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/QSL-View-from-Innovation-Corridor.jpg?itok=oPguZUn9",
+       "credit": "Image credit: Courtesy of HGA",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "qyOICw0p2BI",
+       "url": "https://www.youtube.com/watch?v=qyOICw0p2BI"
+      },
+      "eventId": "aa34c30b27d2190d",
+      "related": [],
+      "score": {
+       "total": 70.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 95.1,
+        "topic": 80.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-09T16:42:25Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "MIT برای قرار دادن یک کامپیوتر کوانتومی گوگل در آزمایشگاه سیستم های کوانتومی جدید خود",
+        "excerpt": "سیستم محاسباتی کوانتومی محققان را قادر می سازد تا با سخت افزار پیش بینی شده کار کنند تا پتانسیل کامل تحول علم و مهندسی کوانتومی را کشف کنند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-09T16:58:16Z"
+       }
+      }
+     },
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -534,318 +835,20 @@
       "eventId": "04cd69e36341112a",
       "related": [],
       "score": {
-       "total": 71.5,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.2,
+        "recency": 79.6,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
         "title": "ببینید چه چیزی در سال 2026 قبل از برنامه ریزی 2027 با Ask Advisor در Google Analytics کار می کند.",
         "excerpt": "نتایج 2026 خود را با Ask Advisor در Google Analytics مرور کنید. از بینش های مکالمه Gemini برای تشخیص عملکرد استفاده کنید. جزئیات را دریافت کنید.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-08T20:56:25Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "a9f52dcfcf70566c",
-      "url": "https://www.youtube.com/shorts/bZEEQGVNAdA",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How ChatGPT saved my wedding",
-      "excerpt": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites. Learn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/",
-      "lang": "en",
-      "publishedAt": "2026-12-08T15:42:57Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-08T16:51:28Z",
-      "day": "2026-12-08",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i3.ytimg.com/vi/bZEEQGVNAdA/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "bZEEQGVNAdA",
-       "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA"
-      },
-      "eventId": "a9f52dcfcf70566c",
-      "related": [],
-      "score": {
-       "total": 70.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 87.2,
-        "topic": 100.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-12-09T06:00:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه ChatGPT عروسی من را نجات داد",
-        "excerpt": "یک وب سایت عروسی ایجاد کنید که می گویید “من انجام می دهم”. آن را با سایت های ChatGPT بسازید. یاد بگیرید چگونه با سایت های ChatGPT بسازید: https://openai.com/academy/chatgpt",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-08T16:51:28Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "b5c44bff1a21e0b1",
-      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "Designing deep-learning models that require less memory and power when deployed",
-      "excerpt": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-      "lang": "en",
-      "publishedAt": "2026-12-09T05:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-09T06:13:19Z",
-      "day": "2026-12-09",
-      "category": "research",
-      "tags": [
-       "research",
-       "computer science and technology",
-       "artificial intelligence",
-       "machine learning",
-       "algorithms",
-       "data"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-TheseusNetwork-01-press.jpg?itok=nN4Q4a_9",
-       "credit": "Credit: MIT News; Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "b5c44bff1a21e0b1",
-      "related": [],
-      "score": {
-       "total": 70.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.0,
-        "topic": 80.0,
-        "novelty": 86.7
-       },
-       "asOf": "2026-12-09T06:00:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "طراحی مدل های یادگیری عمیق که نیاز به حافظه و قدرت کمتری دارند",
-        "excerpt": "با یک تکنیک جدید، مهندسان می توانند مقدار زمان، پول و برق مورد نیاز برای آموزش هوش مصنوعی را کاهش دهند در حالی که مدل های مناسب برای وظایف مورد نظر خود را توسعه می دهند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T06:13:19Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "dd694cc3ffee148b",
-      "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-      "excerpt": "Climate & Sustainability",
-      "lang": "en",
-      "publishedAt": "2026-12-08T22:34:04Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-09T02:43:29Z",
-      "day": "2026-12-08",
-      "category": "research",
-      "tags": [
-       "climate & sustainability",
-       "earth ai",
-       "machine intelligence",
-       "open source models & datasets"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/WMOFloodPilots1_RiverNetwork.png",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "dd694cc3ffee148b",
-      "related": [],
-      "score": {
-       "total": 69.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 93.1,
-        "topic": 80.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-09T06:00:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مدل های جهانی، رودخانه های محلی: خلبان پیش بینی سیل ما با WMO",
-        "excerpt": "آب و هوا و پایداری",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T02:43:29Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "607e59b8f630af6c",
-      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
-      "excerpt": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
-      "lang": "en",
-      "publishedAt": "2026-12-08T21:50:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-09T02:43:29Z",
-      "day": "2026-12-08",
-      "category": "research",
-      "tags": [
-       "special events and guest speakers",
-       "awards, honors and fellowships",
-       "artificial intelligence",
-       "physics",
-       "ctp-li",
-       "laboratory for nuclear science"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-ctp-Leinweber-fellows.jpg?itok=p-zgKTWl",
-       "credit": "Photo: Reshma Ramaiah Rice",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "607e59b8f630af6c",
-      "related": [],
-      "score": {
-       "total": 69.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 92.4,
-        "topic": 80.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-09T06:00:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "MIT میزبان اولین گردهمایی سالانه از همکاران Leinweber Physics Post دکترا برای بحث در مورد آینده فیزیک",
-        "excerpt": "مرکز فیزیک نظری MIT - موسسه Leinweber از تمام 9 موسسه Leinweber و انجمن در سراسر کشور دعوت کرد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T02:43:29Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "9bf174e0440515a4",
-      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
-      "excerpt": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
-      "lang": "en",
-      "publishedAt": "2026-12-08T19:17:05Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-08T20:56:25Z",
-      "day": "2026-12-08",
-      "category": "policy",
-      "tags": [
-       "amazon bedrock agentcore",
-       "announcements",
-       "intermediate (200)"
-      ],
-      "entities": [
-       "amazon",
-       "microsoft"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22474-1-2.png",
-       "alt": "Request flow through Strands Box on AgentCore runtime: a client reaches the agent in a Box inside a microVM, and allowed traffic exits through AgentCore Gateway",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "9bf174e0440515a4",
-      "related": [],
-      "score": {
-       "total": 68.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 90.2,
-        "topic": 85.0,
-        "novelty": 81.2
-       },
-       "asOf": "2026-12-09T06:00:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "عوامل AI را با انزوای لایه بندی شده، سیاست گذاری شده با استفاده از Strands Box در Amazon Bedrock AgentCore Runtime",
-        "excerpt": "Strands Box در حال حاضر بر روی Amazon Bedrock AgentCore اجرا می شود، بنابراین شما می توانید نماینده خود را در همان جعبه ماسه ای به صورت محلی و در تولید اجرا کنید. این پست از طریق ایجاد یک عامل با عامل CLICore، آزمایش آن به صورت محلی، اضافه کردن یک ابزار GitHub از طریق دروازه، و استقرار آن به AgentCore Runtime - بدون عامل که همیشه دارای اعتبار ابزار است.",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-08T20:56:25Z"
        }
@@ -862,8 +865,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-09T06:00:05Z",
-   "to": "2026-12-09T06:00:05Z",
+   "from": "2026-11-09T16:42:25Z",
+   "to": "2026-12-09T16:42:25Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -903,15 +906,15 @@
        "f5057674b7581418"
       ],
       "score": {
-       "total": 76.5,
+       "total": 76.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 93.5,
+        "recency": 90.7,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
@@ -966,15 +969,15 @@
        "f1eea0a2781af6aa"
       ],
       "score": {
-       "total": 73.9,
+       "total": 73.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 87.5,
-        "recency": 13.0,
+        "recency": 12.6,
         "topic": 100.0,
         "novelty": 43.8
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
@@ -990,6 +993,61 @@
      "reason": [
       "tier-1",
       "voices-4",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "cb517d005a384349",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "excerpt": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "lang": "en",
+      "publishedAt": "2026-12-09T16:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "models",
+      "tags": [
+       "ai adoption"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "cb517d005a384349",
+      "related": [],
+      "score": {
+       "total": 73.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.8,
+        "topic": 100.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-09T16:42:25Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه مزدا و OpenAI در حال تجدید طراحی خودرو با Astra هستند",
+        "excerpt": "مزدا و OpenAI به بررسی عوامل AI برای طراحی خودرو، با استفاده از شبیه سازی برای تست قطعات تصادف، بهبود آئرودینامیک و اطلاع رسانی به تحقیقات آینده.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-09T16:58:16Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -1025,15 +1083,15 @@
       "eventId": "629f34a395210439",
       "related": [],
       "score": {
-       "total": 73.2,
+       "total": 72.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.3,
+        "recency": 95.3,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
@@ -1044,7 +1102,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1083,15 +1141,15 @@
       "eventId": "04cd69e36341112a",
       "related": [],
       "score": {
-       "total": 73.2,
+       "total": 72.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.3,
+        "recency": 93.4,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
@@ -1102,7 +1160,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1112,56 +1170,243 @@
     },
     {
      "article": {
-      "id": "a9f52dcfcf70566c",
-      "url": "https://www.youtube.com/shorts/bZEEQGVNAdA",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How ChatGPT saved my wedding",
-      "excerpt": "Make a wedding website you would say “I do” to. Build it with ChatGPT Sites. Learn how to build with ChatGPT Sites: https://openai.com/academy/chatgpt-sites/",
+      "id": "2466cfc30e40e056",
+      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "excerpt": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
       "lang": "en",
-      "publishedAt": "2026-12-08T15:42:57Z",
+      "publishedAt": "2026-12-09T16:25:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-08T16:51:28Z",
-      "day": "2026-12-08",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "research",
+      "tags": [
+       "research",
+       "algorithms",
+       "machine learning",
+       "artificial intelligence",
+       "depression",
+       "mental health"
       ],
-      "brand": "openai",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://i3.ytimg.com/vi/bZEEQGVNAdA/hqdefault.jpg",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_",
+       "credit": "Image: MIT News; Getty Images",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "bZEEQGVNAdA",
-       "url": "https://www.youtube.com/watch?v=bZEEQGVNAdA"
-      },
-      "eventId": "a9f52dcfcf70566c",
+      "eventId": "2466cfc30e40e056",
       "related": [],
       "score": {
-       "total": 72.5,
+       "total": 71.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.0,
-        "topic": 100.0,
-        "novelty": 83.3
+        "recency": 99.9,
+        "topic": 80.0,
+        "novelty": 92.3
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه ChatGPT عروسی من را نجات داد",
-        "excerpt": "یک وب سایت عروسی ایجاد کنید که می گویید “من انجام می دهم”. آن را با سایت های ChatGPT بسازید. یاد بگیرید چگونه با سایت های ChatGPT بسازید: https://openai.com/academy/chatgpt",
+        "title": "یک سنسور هوش مصنوعی می تواند از هوای نازک بگوید زمانی که کسی داروهای ضد افسردگی مصرف می کند.",
+        "excerpt": "یک مدل AI از MIT CSAIL علائم استفاده از داروهای ضد افسردگی را از تنفس در هنگام خواب تشخیص می دهد که می تواند به پزشکان کمک کند تا قبل از بازگشت علائم، عود در درمان را تشخیص دهند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-08T16:51:28Z"
+        "at": "2026-12-09T16:58:16Z"
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "aa34c30b27d2190d",
+      "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "excerpt": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+      "lang": "en",
+      "publishedAt": "2026-12-09T11:30:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "research",
+      "tags": [
+       "quantum computing",
+       "cambridge, boston and region",
+       "facilities",
+       "campus buildings and architecture",
+       "physics",
+       "energy"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/QSL-View-from-Innovation-Corridor.jpg?itok=oPguZUn9",
+       "credit": "Image credit: Courtesy of HGA",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "qyOICw0p2BI",
+       "url": "https://www.youtube.com/watch?v=qyOICw0p2BI"
+      },
+      "eventId": "aa34c30b27d2190d",
+      "related": [],
+      "score": {
+       "total": 70.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.5,
+        "topic": 80.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-09T16:42:25Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "MIT برای قرار دادن یک کامپیوتر کوانتومی گوگل در آزمایشگاه سیستم های کوانتومی جدید خود",
+        "excerpt": "سیستم محاسباتی کوانتومی محققان را قادر می سازد تا با سخت افزار پیش بینی شده کار کنند تا پتانسیل کامل تحول علم و مهندسی کوانتومی را کشف کنند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-09T16:58:16Z"
+       }
+      }
+     },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "5b1833f70796cba7",
+      "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "A better way to identify unknown molecules",
+      "excerpt": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+      "lang": "en",
+      "publishedAt": "2026-12-09T10:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "research",
+      "tags": [
+       "research",
+       "computer science and technology",
+       "artificial intelligence",
+       "machine learning",
+       "chemistry",
+       "drug development"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-SpectralPrediction-01-press.jpg?itok=G3vrQYX6",
+       "credit": "Credit: MIT News; Getty Images",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "5b1833f70796cba7",
+      "related": [],
+      "score": {
+       "total": 70.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.1,
+        "topic": 80.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-09T16:42:25Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "یک راه بهتر برای شناسایی مولکول های ناشناخته",
+        "excerpt": "مدل یادگیری عمیق \"ICEBERG\" می تواند کشف مواد مخدر را تسریع کند، تشخیص بیماری را بهبود بخشد یا نظارت بر آلودگی را افزایش دهد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-09T16:58:16Z"
+       }
+      }
+     },
+     "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "64653d88a8e3a0cd",
+      "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Why Most Drug Candidates Fail, and How AI Can Help | NVIDIA AI Podcast",
+      "excerpt": "Boltz co-founder and CEO Gabriele Corso joins the NVIDIA AI Podcast at GTC Berlin to explain how open source AI models are speeding up drug discovery. He covers why most drugs still fail in clinical trials, how protein-folding models work, and why we might one day do the clinical trials on the model itself. 0:00 Why drug discovery takes so long 2:08 How Boltz started, from AlphaFold to open…",
+      "lang": "en",
+      "publishedAt": "2026-12-09T16:15:32Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-09T16:58:16Z",
+      "day": "2026-12-09",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i1.ytimg.com/vi/dZ47mLPSqGY/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "dZ47mLPSqGY",
+       "url": "https://www.youtube.com/watch?v=dZ47mLPSqGY"
+      },
+      "eventId": "64653d88a8e3a0cd",
+      "related": [],
+      "score": {
+       "total": 70.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.9,
+        "topic": 75.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-09T16:42:25Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چرا اکثر نامزدها شکست می خورند و چگونه AI می تواند کمک کند",
+        "excerpt": "Gabriele Corso، بنیانگذار بولتz به پادکست هوش مصنوعی NVIDIA در GTC برلین ملحق می شود تا توضیح دهد که چگونه مدل های AI منبع باز در حال سرعت بخشیدن به کشف مواد مخدر هستند. او پوشش می دهد که چرا اکثر داروها هنوز در آزمایشات بالینی شکست می خورند، چگونه مدل های پروتئینی کار می کنند و چرا ممکن است یک روز آزمایشات بالینی را بر روی مدل خود انجام دهیم. 0:00 چرا کشف مواد مخدر طول می کشد 2:08 چگونه بولتz شروع، از AlphaFold به باز کردن.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-09T16:58:16Z"
+       }
+      }
+     },
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1201,15 +1446,15 @@
       "eventId": "dd694cc3ffee148b",
       "related": [],
       "score": {
-       "total": 70.8,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.9,
+        "recency": 94.9,
         "topic": 80.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-09T06:00:05Z"
+       "asOf": "2026-12-09T16:42:25Z"
       },
       "tr": {
        "fa": {
@@ -1217,244 +1462,6 @@
         "excerpt": "آب و هوا و پایداری",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-09T02:43:29Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "607e59b8f630af6c",
-      "url": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
-      "excerpt": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
-      "lang": "en",
-      "publishedAt": "2026-12-08T21:50:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-09T02:43:29Z",
-      "day": "2026-12-08",
-      "category": "research",
-      "tags": [
-       "special events and guest speakers",
-       "awards, honors and fellowships",
-       "artificial intelligence",
-       "physics",
-       "ctp-li",
-       "laboratory for nuclear science"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/mit-ctp-Leinweber-fellows.jpg?itok=p-zgKTWl",
-       "credit": "Photo: Reshma Ramaiah Rice",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "607e59b8f630af6c",
-      "related": [],
-      "score": {
-       "total": 70.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 97.7,
-        "topic": 80.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-09T06:00:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "MIT میزبان اولین گردهمایی سالانه از همکاران Leinweber Physics Post دکترا برای بحث در مورد آینده فیزیک",
-        "excerpt": "مرکز فیزیک نظری MIT - موسسه Leinweber از تمام 9 موسسه Leinweber و انجمن در سراسر کشور دعوت کرد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T02:43:29Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "b5c44bff1a21e0b1",
-      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "Designing deep-learning models that require less memory and power when deployed",
-      "excerpt": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-      "lang": "en",
-      "publishedAt": "2026-12-09T05:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-09T06:13:19Z",
-      "day": "2026-12-09",
-      "category": "research",
-      "tags": [
-       "research",
-       "computer science and technology",
-       "artificial intelligence",
-       "machine learning",
-       "algorithms",
-       "data"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-TheseusNetwork-01-press.jpg?itok=nN4Q4a_9",
-       "credit": "Credit: MIT News; Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "b5c44bff1a21e0b1",
-      "related": [],
-      "score": {
-       "total": 70.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.7,
-        "topic": 80.0,
-        "novelty": 86.7
-       },
-       "asOf": "2026-12-09T06:00:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "طراحی مدل های یادگیری عمیق که نیاز به حافظه و قدرت کمتری دارند",
-        "excerpt": "با یک تکنیک جدید، مهندسان می توانند مقدار زمان، پول و برق مورد نیاز برای آموزش هوش مصنوعی را کاهش دهند در حالی که مدل های مناسب برای وظایف مورد نظر خود را توسعه می دهند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-09T06:13:19Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "9670c5327bcff901",
-      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
-      "excerpt": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
-      "lang": "en",
-      "publishedAt": "2026-12-07T16:20:50Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-07T23:22:42Z",
-      "day": "2026-12-07",
-      "category": "safety",
-      "tags": [
-       "advanced (300)",
-       "best practices"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/27/ML-21467-1.png",
-       "alt": "Four-stage evaluation pipeline: dataset assembly, development and test split, inference per configuration, and three-judge scoring",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "9670c5327bcff901",
-      "related": [],
-      "score": {
-       "total": 70.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 89.7,
-        "topic": 90.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-09T06:00:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "بهترین شیوه ها برای کاهش هزینه های خلاصه تصویر با استراتژی های مهندسی سریع",
-        "excerpt": "این استراتژی های مهندسی سریع کاهش هزینه های استنتاج تصویر در حالی که بهبود کیفیت: تقسیم کار، محافظان ضد انعقاد و تنظیم سریع خاص لایه. این پست همچنین یک چارچوب ارزیابی چند قضاوتی را برای اعتبار بهبود کیفیت در خط لوله چشم انداز زبان به اشتراک می گذارد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-07T23:22:42Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "9bf174e0440515a4",
-      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
-      "excerpt": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
-      "lang": "en",
-      "publishedAt": "2026-12-08T19:17:05Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-08T20:56:25Z",
-      "day": "2026-12-08",
-      "category": "policy",
-      "tags": [
-       "amazon bedrock agentcore",
-       "announcements",
-       "intermediate (200)"
-      ],
-      "entities": [
-       "amazon",
-       "microsoft"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-22474-1-2.png",
-       "alt": "Request flow through Strands Box on AgentCore runtime: a client reaches the agent in a Box inside a microVM, and allowed traffic exits through AgentCore Gateway",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "9bf174e0440515a4",
-      "related": [],
-      "score": {
-       "total": 70.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 97.0,
-        "topic": 85.0,
-        "novelty": 81.2
-       },
-       "asOf": "2026-12-09T06:00:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "عوامل AI را با انزوای لایه بندی شده، سیاست گذاری شده با استفاده از Strands Box در Amazon Bedrock AgentCore Runtime",
-        "excerpt": "Strands Box در حال حاضر بر روی Amazon Bedrock AgentCore اجرا می شود، بنابراین شما می توانید نماینده خود را در همان جعبه ماسه ای به صورت محلی و در تولید اجرا کنید. این پست از طریق ایجاد یک عامل با عامل CLICore، آزمایش آن به صورت محلی، اضافه کردن یک ابزار GitHub از طریق دروازه، و استقرار آن به AgentCore Runtime - بدون عامل که همیشه دارای اعتبار ابزار است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-08T20:56:25Z"
        }
       }
      },
