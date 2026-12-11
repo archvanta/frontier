@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-11T16:19:10Z",
+ "asOf": "2026-12-11T21:26:27Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,82 +10,22 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-10T16:19:10Z",
-   "to": "2026-12-11T16:19:10Z",
+   "from": "2026-12-10T21:26:27Z",
+   "to": "2026-12-11T21:26:27Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "4763bfe7d1fae129",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "excerpt": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
-      "lang": "en",
-      "publishedAt": "2026-12-11T16:12:47Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
-      "category": "models",
-      "tags": [
-       "amazon bedrock",
-       "announcements",
-       "intermediate (200)"
-      ],
-      "entities": [
-       "amazon",
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-1.png",
-       "alt": "Agent loop: the application sends a task, the model requests a tool, the tool runner returns a result, and the model answers",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "4763bfe7d1fae129",
-      "related": [],
-      "score": {
-       "total": 72.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.4,
-        "topic": 100.0,
-        "novelty": 78.6
-       },
-       "asOf": "2026-12-11T16:19:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی نمایندگان مدیریت شده کلود برای آمازون Bedrock (پیش بینی)",
-        "excerpt": "نمایندگان کلود مدیریت شده برای آمازون Bedrock در حال حاضر در پیش نمایش است. حلقه عامل Anthropic به عنوان یک سرویس AWS اجرا می شود: تماس های مدل تحت یک نقش IAM در حساب شما اجرا می شود، ابزارهایی که در محیطی که کنترل می کنید اجرا می شوند و سیستم های خصوصی از طریق دروازه AgentCore به دست می آیند. ما توضیح می دهیم که چگونه کار می کند و از طریق ساخت اولین نماینده خود راه می رود.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fce75094d39a1142",
-      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
+      "id": "2ec07fa7e26ffbe6",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "Breaking world records with ChatGPT",
-      "excerpt": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to give it a go. His first attempt didn’t work out, so he turned to ChatGPT to help rethink his training plan. It recommended the metronome method: practicing to a beat and gradually picking up the pace. Joshua kept at it. And what once seemed impossible became 453 punches in…",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "excerpt": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
       "lang": "en",
-      "publishedAt": "2026-12-11T15:14:45Z",
+      "publishedAt": "2026-12-11T21:07:55Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
+      "fetchedAt": "2026-12-11T22:28:19Z",
       "day": "2026-12-11",
       "category": "models",
       "tags": [],
@@ -94,34 +34,95 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i3.ytimg.com/vi/bh7FcWQdr7A/hqdefault.jpg",
+       "url": "https://i1.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "bh7FcWQdr7A",
-       "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A"
+       "id": "DGDYHz6j2-8",
+       "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
       },
-      "eventId": "fce75094d39a1142",
-      "related": [],
+      "eventId": "b981da76d36a5bc0",
+      "related": [
+       "b981da76d36a5bc0"
+      ],
       "score": {
-       "total": 72.4,
+       "total": 79.1,
        "parts": {
         "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 94.0,
+        "corroboration": 50.0,
+        "recency": 98.2,
         "topic": 100.0,
-        "novelty": 85.7
+        "novelty": 20.0
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
-        "title": "شکستن رکوردهای جهانی با ChatGPT",
-        "excerpt": "هنگامی که جاشوا ایالا برای اولین بار در مورد رکورد جهانی سرعت و مجازات شنیده بود، فکر می کرد برای انسان های فوق العاده است. سپس تصمیم گرفت که به آن یک برود. اولین تلاش او انجام نشد، بنابراین او به ChatGPT مراجعه کرد تا به برنامه آموزشی خود تجدید نظر کند. این روش metronome را توصیه می کند: تمرین برای ضرب و شتم و به تدریج برداشتن سرعت. جاشوا آن را نگه داشت. و چیزی که یک بار غیر ممکن به نظر می رسید 453 مشت در ...",
+        "title": "درک صدا و ویدئو در GPT-6.3 Astra",
+        "excerpt": "حالا چه خواهید ساخت که پروژه های شما می توانند ببینند و بشنوند؟ GPT-6.3 Astra درک صوتی و ویدئویی را به Codex، API پاسخ، و Agents API ارائه می دهد. Astra می تواند درک کند که چگونه گفتار، صدا و حرکت در طول زمان مناسب است. HTTPS://openai.com/index/iend 6-3-astra /",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-11T22:28:19Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 2,
+     "reason": [
+      "tier-1",
+      "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "a0a51b8ee884af83",
+      "url": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+      "excerpt": "“I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a detailed video walkthrough instead. Watch Anton share his “holy moly” moment and his first impressions of GPT-6.3 Astra…",
+      "lang": "en",
+      "publishedAt": "2026-12-11T21:26:27Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-11T22:28:19Z",
+      "day": "2026-12-11",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/w8gtRpm40QA/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "w8gtRpm40QA",
+       "url": "https://www.youtube.com/watch?v=w8gtRpm40QA"
+      },
+      "eventId": "a0a51b8ee884af83",
+      "related": [],
+      "score": {
+       "total": 71.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 100.0,
+        "novelty": 66.7
+       },
+       "asOf": "2026-12-11T21:26:27Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "GPT-6.3 Astra: اولین عکس با آنتونی بیوکوف در Ramp",
+        "excerpt": "من تا به حال ندیده ام که یک مدل این کار را قبل از آن انجام دهد.»آنتون بییوکوف در Ramp از GPT-6.3 Astra برای ساخت یک بازی پازل فیزیک برای آزمایش چگونگی حل مشکلات و یادگیری از اشتباهات استفاده کرد. هنگامی که او از آسترا خواست تا بخشی از بازی را توضیح دهد، انتظار پاسخ متن را داشت. آسترا در عوض یک پیاده روی ویدیویی دقیق ایجاد کرد. به آنتون نگاه کنید تا لحظه ی “هولی مو” و اولین برداشت او از GPT-6.3 Astra را به اشتراک بگذارد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
@@ -135,52 +136,52 @@
     },
     {
      "article": {
-      "id": "370056f87e28457c",
-      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
-      "sourceId": "anthropic-youtube",
-      "sourceName": "Anthropic (YouTube)",
-      "title": "Inside Anthropic: Our new podcast",
-      "excerpt": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way. Learn more: https://anthropic.com/podcast Spotify…",
+      "id": "542e0d8bba75c894",
+      "url": "https://www.youtube.com/watch?v=E02Hngge0zI",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "Make fast multimodal decisions with the Gemini Decisions API",
+      "excerpt": "Thor Schaeff and Jack Wotherspoon from Google DeepMind introduced the Gemini Decisions API, a dedicated endpoint for fast, calibrated decisions across text, images, audio, video, and PDFs. Their conversation covers: *The three question types: yes/no, choice, and score *Calibrated confidence scores for routing unclear cases to a fallback or a human reviewer *Getting started with the Google GenAI…",
       "lang": "en",
-      "publishedAt": "2026-12-11T14:41:51Z",
+      "publishedAt": "2026-12-11T20:00:05Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
+      "fetchedAt": "2026-12-11T22:28:19Z",
       "day": "2026-12-11",
       "category": "models",
       "tags": [],
       "entities": [
-       "anthropic"
+       "google"
       ],
-      "brand": "claude",
+      "brand": "gemini",
       "image": {
-       "url": "https://i2.ytimg.com/vi/qLA1x2ytak8/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/E02Hngge0zI/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
       },
       "video": {
        "provider": "youtube",
-       "id": "qLA1x2ytak8",
-       "url": "https://www.youtube.com/watch?v=qLA1x2ytak8"
+       "id": "E02Hngge0zI",
+       "url": "https://www.youtube.com/watch?v=E02Hngge0zI"
       },
-      "eventId": "370056f87e28457c",
+      "eventId": "542e0d8bba75c894",
       "related": [],
       "score": {
-       "total": 71.8,
+       "total": 70.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.1,
+        "recency": 92.0,
         "topic": 100.0,
-        "novelty": 85.7
+        "novelty": 75.0
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
-        "title": "داخل Anthropic: پادکست جدید ما",
-        "excerpt": "چگونه AI می تواند زندگی ما را بهتر کند؟ چگونه می تواند اشتباه کند؟ چگونه می توانیم مطمئن شویم که آن را با خیال راحت بسازیم؟ ما Anthropic را برای پاسخ به سوالات مانند این شروع کردیم. در داخل Anthropic، شما با افرادی که در حال تحقیق و ساخت AI هستند ملاقات خواهید کرد. ما اکتشافاتی را که می سازیم و بحث هایی که در راه داریم به اشتراک می گذاریم. بیشتر بدانید: https://humanic.com/podcast Spotify",
+        "title": "تصمیم گیری های سریع چند منظوره با سیستم تصمیم گیری Gemini",
+        "excerpt": "ثور Schaeff و جک Wotherspoon از Google DeepMind API تصمیمات Gemini را معرفی کردند، یک نقطه پایانی اختصاصی برای تصمیمات سریع و کالیبره شده در سراسر متن، تصاویر، صوتی، ویدئو و PDF. مکالمه آنها را پوشش می دهد: * سه نوع سوال: بله / نه، انتخاب و امتیاز * امتیازات اعتماد به نفس کالیبر برای مسیریابی موارد نامشخص به عقب یا یک بررسی انسانی * شروع با Google GenAI ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
@@ -194,47 +195,52 @@
     },
     {
      "article": {
-      "id": "dd771960aa9cfc89",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "sourceId": "google-deepmind",
-      "sourceName": "Google DeepMind Blog",
-      "title": "Easing power grid congestion",
-      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "id": "abb6860184e94b98",
+      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+      "excerpt": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooling, and collaboration across the energy and technology industries can support more flexible, efficient AI factories. Watch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "lang": "en",
-      "publishedAt": "2026-12-11T14:59:34Z",
+      "publishedAt": "2026-12-11T20:30:17Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
+      "fetchedAt": "2026-12-11T22:28:19Z",
       "day": "2026-12-11",
       "category": "hardware",
       "tags": [],
       "entities": [
-       "google"
+       "nvidia"
       ],
       "brand": null,
       "image": {
-       "url": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+       "url": "https://i2.ytimg.com/vi/UbFxwXOqi9Y/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://deepmind.google/blog/rss.xml"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
       },
-      "eventId": "dd771960aa9cfc89",
+      "video": {
+       "provider": "youtube",
+       "id": "UbFxwXOqi9Y",
+       "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y"
+      },
+      "eventId": "abb6860184e94b98",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.6,
+        "recency": 94.7,
         "topic": 70.0,
-        "novelty": 83.3
+        "novelty": 91.7
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
-        "title": "ترافیک شبکه برق",
-        "excerpt": "CANOS-PST و CANOS-Switch به اپراتورهای شبکه کمک می کنند تا تراکم شبکه برق را در میلی ثانیه کاهش دهند.",
+        "title": "قدرت SIies: باز کردن ظرفیت شبکه، نوآوری و استقلال انرژی",
+        "excerpt": "چگونه کارخانه های AI می توانند محاسبات بیشتری را در هنگام استفاده بهتر از شبکه برق ارائه دهند؟ بررسی کنید که چگونه NVIDIA DSX، پیشرفت در قدرت و خنک سازی و همکاری در صنایع انرژی و تکنولوژی می تواند از کارخانه های AI انعطاف پذیر تر و کارآمد تر پشتیبانی کند. بررسی بیشتر GTC واشنگتن، D.C. مذاکرات: httpswww.nvidia.com/en-us/on-Request/playlist/playList-6b4dea08-8ea0-25f-9d6f-17c0abbb90 / pdfb90/",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
@@ -248,51 +254,50 @@
     },
     {
      "article": {
-      "id": "c57e7530f0df667a",
-      "url": "https://www.youtube.com/shorts/660frlJUsBM",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Why a messy table is harder for a robot than a backflip",
-      "excerpt": "",
+      "id": "6bfe8dfb4e397151",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "excerpt": "Health & Bioscience",
       "lang": "en",
-      "publishedAt": "2026-12-11T12:24:09Z",
+      "publishedAt": "2026-12-11T17:00:02Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
+      "fetchedAt": "2026-12-11T22:28:19Z",
       "day": "2026-12-11",
       "category": "research",
-      "tags": [],
+      "tags": [
+       "health & bioscience",
+       "machine intelligence"
+      ],
       "entities": [
        "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://i3.ytimg.com/vi/660frlJUsBM/hqdefault.jpg",
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "sourceUrl": "https://research.google/blog/rss/"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "660frlJUsBM",
-       "url": "https://www.youtube.com/watch?v=660frlJUsBM"
-      },
-      "eventId": "c57e7530f0df667a",
+      "eventId": "6bfe8dfb4e397151",
       "related": [],
       "score": {
        "total": 66.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 79.8,
+        "recency": 77.4,
         "topic": 80.0,
-        "novelty": 88.9
+        "novelty": 92.9
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
-        "title": "چرا یک میز کثیف برای یک ربات سخت تر از یک گل پشتی است؟",
+        "title": "10 سال: از یک مقاله برجسته تا یک میلیون غربالگری چشم AI",
+        "excerpt": "سلامت و علوم زیستی",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
@@ -306,49 +311,53 @@
     },
     {
      "article": {
-      "id": "fd1350157aecac81",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "excerpt": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "id": "485471e41fc548fa",
+      "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "excerpt": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the…",
       "lang": "en",
-      "publishedAt": "2026-12-11T16:05:06Z",
+      "publishedAt": "2026-12-11T21:17:05Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
+      "fetchedAt": "2026-12-11T22:28:19Z",
       "day": "2026-12-11",
-      "category": "research",
+      "category": "policy",
       "tags": [
-       "ai",
-       "government & policy",
-       "ai safety",
-       "national security"
+       "maryland",
+       "data and computer security",
+       "hacking",
+       "cybercrime",
+       "ai (artificial intelligence)",
+       "us politics"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
+       "url": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=700&quality=85&auto=format&fit=max&s=aa907a83d5be5f3be94400d08acb22a0",
+       "credit": "Photograph: Jamie Sabau/Getty Images",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "fd1350157aecac81",
+      "eventId": "485471e41fc548fa",
       "related": [],
       "score": {
-       "total": 64.9,
+       "total": 65.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 98.7,
-        "topic": 80.0,
-        "novelty": 91.7
+        "recency": 99.1,
+        "topic": 85.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
-        "title": "جنسیت، داروها و ترخیص های امنیتی: مشکل با ملی کردن AI",
-        "excerpt": "مقامات ایالات متحده در حال بررسی \" ملی سازی نرم\" AI هستند، اما شهروندی خارجی، استفاده از مواد مخدر و سبک زندگی غیر متعارف می تواند بسته های امنیتی را برای برخی از محققان دره سیلیکون پس از آن پیچیده کند.",
+        "title": "مریلند اعلام وضعیت اضطراری به عنوان حملات سایبری بر وب سایت های دولتی در سراسر آمریکا",
+        "excerpt": "فرماندار Wes Moore اعلام وضعیت اضطراری به عنوان دولت تعطیل پورتال بیمه بیکاری مریلند فرماندار، Wes Moore، اعلام وضعیت اضطراری در روز جمعه در پاسخ به موجی از حملات سایبری که چندین ایالت را در سراسر ایالات متحده مجبور به بستن وب سایت های دولتی در روزهای گذشته. مور، یک دموکرات، اولین فرمانداری شد که در پاسخ به ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
@@ -363,22 +372,22 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-04T16:19:10Z",
-   "to": "2026-12-11T16:19:10Z",
+   "from": "2026-12-04T21:26:27Z",
+   "to": "2026-12-11T21:26:27Z",
    "halfLifeHours": 72,
    "picks": [
     {
      "article": {
-      "id": "fce75094d39a1142",
-      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
+      "id": "2ec07fa7e26ffbe6",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "Breaking world records with ChatGPT",
-      "excerpt": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to give it a go. His first attempt didn’t work out, so he turned to ChatGPT to help rethink his training plan. It recommended the metronome method: practicing to a beat and gradually picking up the pace. Joshua kept at it. And what once seemed impossible became 453 punches in…",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "excerpt": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
       "lang": "en",
-      "publishedAt": "2026-12-11T15:14:45Z",
+      "publishedAt": "2026-12-11T21:07:55Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
+      "fetchedAt": "2026-12-11T22:28:19Z",
       "day": "2026-12-11",
       "category": "models",
       "tags": [],
@@ -387,38 +396,99 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i3.ytimg.com/vi/bh7FcWQdr7A/hqdefault.jpg",
+       "url": "https://i1.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "bh7FcWQdr7A",
-       "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A"
+       "id": "DGDYHz6j2-8",
+       "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
       },
-      "eventId": "fce75094d39a1142",
-      "related": [],
+      "eventId": "b981da76d36a5bc0",
+      "related": [
+       "b981da76d36a5bc0"
+      ],
       "score": {
-       "total": 73.4,
+       "total": 79.4,
        "parts": {
         "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.0,
+        "corroboration": 50.0,
+        "recency": 99.7,
         "topic": 100.0,
-        "novelty": 85.7
+        "novelty": 20.0
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
-        "title": "شکستن رکوردهای جهانی با ChatGPT",
-        "excerpt": "هنگامی که جاشوا ایالا برای اولین بار در مورد رکورد جهانی سرعت و مجازات شنیده بود، فکر می کرد برای انسان های فوق العاده است. سپس تصمیم گرفت که به آن یک برود. اولین تلاش او انجام نشد، بنابراین او به ChatGPT مراجعه کرد تا به برنامه آموزشی خود تجدید نظر کند. این روش metronome را توصیه می کند: تمرین برای ضرب و شتم و به تدریج برداشتن سرعت. جاشوا آن را نگه داشت. و چیزی که یک بار غیر ممکن به نظر می رسید 453 مشت در ...",
+        "title": "درک صدا و ویدئو در GPT-6.3 Astra",
+        "excerpt": "حالا چه خواهید ساخت که پروژه های شما می توانند ببینند و بشنوند؟ GPT-6.3 Astra درک صوتی و ویدئویی را به Codex، API پاسخ، و Agents API ارائه می دهد. Astra می تواند درک کند که چگونه گفتار، صدا و حرکت در طول زمان مناسب است. HTTPS://openai.com/index/iend 6-3-astra /",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
      "rank": 1,
+     "sources": 2,
+     "reason": [
+      "tier-1",
+      "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "ae17217419e68159",
+      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Introducing GPT-6.3 Astra",
+      "excerpt": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. https://openai.com/index/introducing-gpt-6-3-astra/",
+      "lang": "en",
+      "publishedAt": "2026-12-11T18:59:32Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-11T22:28:19Z",
+      "day": "2026-12-11",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i1.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "DqJv5m-Tr6s",
+       "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
+      },
+      "eventId": "ae17217419e68159",
+      "related": [],
+      "score": {
+       "total": 73.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.7,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-11T21:26:27Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی GPT-6.3 Astra",
+        "excerpt": "GPT-6.3 Astra در حال ساخت چیزهایی است که به پایان می رسد هیچ مدلی نمی تواند قبل از آن تکمیل شود. از جمله این ویدئو این مرزها را در سراسر برنامه نویسی، طراحی بصری و کار حرفه ای پیشرفت می کند و یک همکار بهتر در طول راه است. رولینگ امروز، با استفاده از 3x بیشتر برای Plus، Pro، و کسب و کار در مقابل GPT-6.2 Astra در همان برنامه. https://openai.com/index/gpt-6-3-astra/",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-11T22:28:19Z"
+       }
+      }
+     },
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -458,15 +528,15 @@
       "eventId": "370056f87e28457c",
       "related": [],
       "score": {
-       "total": 73.3,
+       "total": 72.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.5,
+        "recency": 93.7,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
@@ -477,7 +547,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -487,57 +557,113 @@
     },
     {
      "article": {
-      "id": "4763bfe7d1fae129",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "excerpt": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
+      "id": "6bfe8dfb4e397151",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "excerpt": "Health & Bioscience",
       "lang": "en",
-      "publishedAt": "2026-12-11T16:12:47Z",
+      "publishedAt": "2026-12-11T17:00:02Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
+      "fetchedAt": "2026-12-11T22:28:19Z",
       "day": "2026-12-11",
-      "category": "models",
+      "category": "research",
       "tags": [
-       "amazon bedrock",
-       "announcements",
-       "intermediate (200)"
+       "health & bioscience",
+       "machine intelligence"
       ],
       "entities": [
-       "amazon",
-       "anthropic"
+       "google"
       ],
-      "brand": "claude",
+      "brand": null,
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-1.png",
-       "alt": "Agent loop: the application sends a task, the model requests a tool, the tool runner returns a result, and the model answers",
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://research.google/blog/rss/"
       },
-      "eventId": "4763bfe7d1fae129",
+      "eventId": "6bfe8dfb4e397151",
       "related": [],
       "score": {
-       "total": 72.8,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.9,
-        "topic": 100.0,
-        "novelty": 78.6
+        "recency": 95.8,
+        "topic": 80.0,
+        "novelty": 92.9
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی نمایندگان مدیریت شده کلود برای آمازون Bedrock (پیش بینی)",
-        "excerpt": "نمایندگان کلود مدیریت شده برای آمازون Bedrock در حال حاضر در پیش نمایش است. حلقه عامل Anthropic به عنوان یک سرویس AWS اجرا می شود: تماس های مدل تحت یک نقش IAM در حساب شما اجرا می شود، ابزارهایی که در محیطی که کنترل می کنید اجرا می شوند و سیستم های خصوصی از طریق دروازه AgentCore به دست می آیند. ما توضیح می دهیم که چگونه کار می کند و از طریق ساخت اولین نماینده خود راه می رود.",
+        "title": "10 سال: از یک مقاله برجسته تا یک میلیون غربالگری چشم AI",
+        "excerpt": "سلامت و علوم زیستی",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "abb6860184e94b98",
+      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+      "excerpt": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooling, and collaboration across the energy and technology industries can support more flexible, efficient AI factories. Watch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
+      "lang": "en",
+      "publishedAt": "2026-12-11T20:30:17Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-11T22:28:19Z",
+      "day": "2026-12-11",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/UbFxwXOqi9Y/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "UbFxwXOqi9Y",
+       "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y"
+      },
+      "eventId": "abb6860184e94b98",
+      "related": [],
+      "score": {
+       "total": 69.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.1,
+        "topic": 70.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-12-11T21:26:27Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "قدرت SIies: باز کردن ظرفیت شبکه، نوآوری و استقلال انرژی",
+        "excerpt": "چگونه کارخانه های AI می توانند محاسبات بیشتری را در هنگام استفاده بهتر از شبکه برق ارائه دهند؟ بررسی کنید که چگونه NVIDIA DSX، پیشرفت در قدرت و خنک سازی و همکاری در صنایع انرژی و تکنولوژی می تواند از کارخانه های AI انعطاف پذیر تر و کارآمد تر پشتیبانی کند. بررسی بیشتر GTC واشنگتن، D.C. مذاکرات: httpswww.nvidia.com/en-us/on-Request/playlist/playList-6b4dea08-8ea0-25f-9d6f-17c0abbb90 / pdfb90/",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-11T22:28:19Z"
+       }
+      }
+     },
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -577,15 +703,15 @@
       "eventId": "c57e7530f0df667a",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.3,
+        "recency": 91.7,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
@@ -595,7 +721,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -635,15 +761,15 @@
       "eventId": "f769d315430a29ce",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 68.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.5,
+        "recency": 93.8,
         "topic": 80.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
@@ -654,7 +780,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -689,133 +815,20 @@
       "eventId": "dd771960aa9cfc89",
       "related": [],
       "score": {
-       "total": 68.6,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.7,
+        "recency": 94.0,
         "topic": 70.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
         "title": "ترافیک شبکه برق",
         "excerpt": "CANOS-PST و CANOS-Switch به اپراتورهای شبکه کمک می کنند تا تراکم شبکه برق را در میلی ثانیه کاهش دهند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "1718595812387b25",
-      "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
-      "excerpt": "See how NVIDIA Earth-2 and geospatial AI can bring together weather forecasts, Earth observation, and infrastructure data to help communities prepare for disasters. This GTC Washington, D.C. panel explores how researchers, government, and industry can adapt open models to local needs and help people make better-informed decisions. Watch more GTC Washington, D.C. talks…",
-      "lang": "en",
-      "publishedAt": "2026-12-10T18:45:59Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T00:19:59Z",
-      "day": "2026-12-10",
-      "category": "policy",
-      "tags": [],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i2.ytimg.com/vi/aR-FiR0kMeQ/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "aR-FiR0kMeQ",
-       "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ"
-      },
-      "eventId": "1718595812387b25",
-      "related": [],
-      "score": {
-       "total": 68.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 81.3,
-        "topic": 85.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-12-11T16:19:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "پیش بینی در عمل: SI برای Readiness فاجعه",
-        "excerpt": "ببینید که چگونه NVIDIA Earth-2 و geospatial AI می توانند پیش بینی آب و هوا، مشاهده زمین و داده های زیربنایی را برای کمک به جوامع آماده برای بلایای طبیعی گرد هم آورند. این پانل GTC واشنگتن، D.C. بررسی می کند که چگونه محققان، دولت و صنعت می توانند مدل های باز را با نیازهای محلی سازگار کنند و به مردم کمک کنند تا تصمیمات بهتری بگیرند. نگاهی به GTC واشنگتن، D.C.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T00:19:59Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "347d71f1c41d10e8",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "amazon",
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/hf-s3ream"
-      },
-      "eventId": "347d71f1c41d10e8",
-      "related": [],
-      "score": {
-       "total": 67.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 85.5,
-        "topic": 75.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-11T16:19:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "Petabyte-scale جریان نسخه از Amazon S3 به Hugging Face Buckets",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-11T16:30:58Z"
        }
@@ -832,10 +845,130 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-11T16:19:10Z",
-   "to": "2026-12-11T16:19:10Z",
+   "from": "2026-11-11T21:26:27Z",
+   "to": "2026-12-11T21:26:27Z",
    "halfLifeHours": 240,
    "picks": [
+    {
+     "article": {
+      "id": "2ec07fa7e26ffbe6",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "excerpt": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+      "lang": "en",
+      "publishedAt": "2026-12-11T21:07:55Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-11T22:28:19Z",
+      "day": "2026-12-11",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i1.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "DGDYHz6j2-8",
+       "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
+      },
+      "eventId": "b981da76d36a5bc0",
+      "related": [
+       "b981da76d36a5bc0"
+      ],
+      "score": {
+       "total": 79.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 50.0,
+        "recency": 99.9,
+        "topic": 100.0,
+        "novelty": 20.0
+       },
+       "asOf": "2026-12-11T21:26:27Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "درک صدا و ویدئو در GPT-6.3 Astra",
+        "excerpt": "حالا چه خواهید ساخت که پروژه های شما می توانند ببینند و بشنوند؟ GPT-6.3 Astra درک صوتی و ویدئویی را به Codex، API پاسخ، و Agents API ارائه می دهد. Astra می تواند درک کند که چگونه گفتار، صدا و حرکت در طول زمان مناسب است. HTTPS://openai.com/index/iend 6-3-astra /",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-11T22:28:19Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 2,
+     "reason": [
+      "tier-1",
+      "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "ae17217419e68159",
+      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Introducing GPT-6.3 Astra",
+      "excerpt": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. https://openai.com/index/introducing-gpt-6-3-astra/",
+      "lang": "en",
+      "publishedAt": "2026-12-11T18:59:32Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-11T22:28:19Z",
+      "day": "2026-12-11",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i1.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "DqJv5m-Tr6s",
+       "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
+      },
+      "eventId": "ae17217419e68159",
+      "related": [],
+      "score": {
+       "total": 73.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.3,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-11T21:26:27Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی GPT-6.3 Astra",
+        "excerpt": "GPT-6.3 Astra در حال ساخت چیزهایی است که به پایان می رسد هیچ مدلی نمی تواند قبل از آن تکمیل شود. از جمله این ویدئو این مرزها را در سراسر برنامه نویسی، طراحی بصری و کار حرفه ای پیشرفت می کند و یک همکار بهتر در طول راه است. رولینگ امروز، با استفاده از 3x بیشتر برای Plus، Pro، و کسب و کار در مقابل GPT-6.2 Astra در همان برنامه. https://openai.com/index/gpt-6-3-astra/",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-11T22:28:19Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "fc62cb2742f4d022",
@@ -873,15 +1006,15 @@
        "f5057674b7581418"
       ],
       "score": {
-       "total": 73.6,
+       "total": 73.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 79.0,
+        "recency": 77.9,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
@@ -892,7 +1025,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 3,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -933,15 +1066,15 @@
       "eventId": "fce75094d39a1142",
       "related": [],
       "score": {
-       "total": 73.5,
+       "total": 73.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.7,
+        "recency": 98.2,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
@@ -952,7 +1085,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -992,15 +1125,15 @@
       "eventId": "370056f87e28457c",
       "related": [],
       "score": {
-       "total": 73.5,
+       "total": 73.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.5,
+        "recency": 98.1,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
@@ -1011,126 +1144,64 @@
        }
       }
      },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4763bfe7d1fae129",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "excerpt": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how it works and walk through building your first agent.",
-      "lang": "en",
-      "publishedAt": "2026-12-11T16:12:47Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
-      "category": "models",
-      "tags": [
-       "amazon bedrock",
-       "announcements",
-       "intermediate (200)"
-      ],
-      "entities": [
-       "amazon",
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-1.png",
-       "alt": "Agent loop: the application sends a task, the model requests a tool, the tool runner returns a result, and the model answers",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "4763bfe7d1fae129",
-      "related": [],
-      "score": {
-       "total": 72.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 100.0,
-        "novelty": 78.6
-       },
-       "asOf": "2026-12-11T16:19:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی نمایندگان مدیریت شده کلود برای آمازون Bedrock (پیش بینی)",
-        "excerpt": "نمایندگان کلود مدیریت شده برای آمازون Bedrock در حال حاضر در پیش نمایش است. حلقه عامل Anthropic به عنوان یک سرویس AWS اجرا می شود: تماس های مدل تحت یک نقش IAM در حساب شما اجرا می شود، ابزارهایی که در محیطی که کنترل می کنید اجرا می شوند و سیستم های خصوصی از طریق دروازه AgentCore به دست می آیند. ما توضیح می دهیم که چگونه کار می کند و از طریق ساخت اولین نماینده خود راه می رود.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "a36a9395b1a0c374",
-      "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
-      "sourceId": "anthropic-youtube",
-      "sourceName": "Anthropic (YouTube)",
-      "title": "Welcome to Anthropic",
-      "excerpt": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark. Join us for orientation and listen for yourself. What do you want to ask us? Send your questions to podcast@anthropic.com. https://www.anthropic.com/podcast/welcome-to-anthropic",
-      "lang": "en",
-      "publishedAt": "2026-12-11T14:43:36Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://i3.ytimg.com/vi/RgXOg5SzkWM/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "RgXOg5SzkWM",
-       "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM"
-      },
-      "eventId": "a36a9395b1a0c374",
-      "related": [],
-      "score": {
-       "total": 72.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.5,
-        "topic": 100.0,
-        "novelty": 75.0
-       },
-       "asOf": "2026-12-11T16:19:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "خوش آمدید به Anthropic",
-        "excerpt": "یکی از اولین چیزهایی که هر کارمند جدید می شنود این است که “آنتروپییک یک شرکت عادی نیست” در یک سخنرانی مشترک ما، جک کلارک. به ما برای جهت گیری و گوش دادن به خودتان بپیوندید. چه می خواهید از ما بپرسید؟ سوالات خود را به پادکست@humanic.com ارسال کنید. https://www.humanic.com/podcast/welcome-to-humanic",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
      "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "6bfe8dfb4e397151",
+      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "10 years: From a landmark paper to one million AI eye screenings",
+      "excerpt": "Health & Bioscience",
+      "lang": "en",
+      "publishedAt": "2026-12-11T17:00:02Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-11T22:28:19Z",
+      "day": "2026-12-11",
+      "category": "research",
+      "tags": [
+       "health & bioscience",
+       "machine intelligence"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
+      },
+      "eventId": "6bfe8dfb4e397151",
+      "related": [],
+      "score": {
+       "total": 71.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.7,
+        "topic": 80.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-11T21:26:27Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "10 سال: از یک مقاله برجسته تا یک میلیون غربالگری چشم AI",
+        "excerpt": "سلامت و علوم زیستی",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-11T22:28:19Z"
+       }
+      }
+     },
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1170,15 +1241,15 @@
       "eventId": "1718595812387b25",
       "related": [],
       "score": {
-       "total": 70.8,
+       "total": 70.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.0,
+        "recency": 92.6,
         "topic": 85.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
@@ -1189,7 +1260,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1229,75 +1300,21 @@
       "eventId": "c57e7530f0df667a",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 70.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.9,
+        "recency": 97.4,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
         "title": "چرا یک میز کثیف برای یک ربات سخت تر از یک گل پشتی است؟",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "309d0c9ecfc1484b",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "sourceId": "google-deepmind",
-      "sourceName": "Google DeepMind Blog",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "lang": "en",
-      "publishedAt": "2026-12-10T13:59:25Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T00:19:59Z",
-      "day": "2026-12-10",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-       "kind": "feed",
-       "sourceUrl": "https://deepmind.google/blog/rss.xml"
-      },
-      "eventId": "309d0c9ecfc1484b",
-      "related": [],
-      "score": {
-       "total": 69.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 92.7,
-        "topic": 80.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-12-11T16:19:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "AlphaFold Kinome: استفاده از سیم کشی داخلی سلول",
-        "excerpt": "AlphaFold Kinome از ساختار پروتئین 3D برای نقشه برداری چگونگی ارسال سیگنال ها در شش گونه استفاده می کند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T00:19:59Z"
        }
       }
      },
@@ -1311,45 +1328,52 @@
     },
     {
      "article": {
-      "id": "2ec9060bd9533f2e",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
-      "sourceId": "google-deepmind",
-      "sourceName": "Google DeepMind Blog",
-      "title": "Accurate, robust transcription for real-world audio",
-      "excerpt": "",
+      "id": "f769d315430a29ce",
+      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+      "sourceId": "anthropic-youtube",
+      "sourceName": "Anthropic (YouTube)",
+      "title": "What could AI help us discover?",
+      "excerpt": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/what-could-ai-help-us-discover",
       "lang": "en",
-      "publishedAt": "2026-12-10T17:06:40Z",
+      "publishedAt": "2026-12-11T14:44:44Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T00:19:59Z",
-      "day": "2026-12-10",
+      "fetchedAt": "2026-12-11T16:30:58Z",
+      "day": "2026-12-11",
       "category": "research",
       "tags": [],
       "entities": [
-       "google"
+       "anthropic"
       ],
-      "brand": null,
+      "brand": "claude",
       "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
+       "url": "https://i2.ytimg.com/vi/eog15BLdmh4/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
       },
-      "eventId": "2ec9060bd9533f2e",
+      "video": {
+       "provider": "youtube",
+       "id": "eog15BLdmh4",
+       "url": "https://www.youtube.com/watch?v=eog15BLdmh4"
+      },
+      "eventId": "f769d315430a29ce",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.5,
+        "recency": 98.1,
         "topic": 80.0,
-        "novelty": 90.0
+        "novelty": 81.8
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
-        "title": "متن دقیق و قوی برای صدای دنیای واقعی",
+        "title": "AI چه چیزی می تواند به ما کمک کند تا کشف کنیم؟",
+        "excerpt": "آیا AI می تواند یک قرن پیشرفت علمی را به یک دهه فشرده کند؟ با دانشمندانی که سعی دارند این اتفاق را بزنند آشنا شوید و داستان پشت یکی از اولین یافته های آنها را بشنوید. در مورد AI چه می دانید؟ سوالات خود را به پادکست@humanic.com ارسال کنید. https://humanic.com/podcast / What-is-help-us-cover",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T00:19:59Z"
+        "at": "2026-12-11T16:30:58Z"
        }
       }
      },
@@ -1363,47 +1387,52 @@
     },
     {
      "article": {
-      "id": "347d71f1c41d10e8",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "excerpt": "",
+      "id": "abb6860184e94b98",
+      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
+      "excerpt": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooling, and collaboration across the energy and technology industries can support more flexible, efficient AI factories. Watch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
       "lang": "en",
-      "publishedAt": "2026-12-11T00:00:00Z",
+      "publishedAt": "2026-12-11T20:30:17Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
+      "fetchedAt": "2026-12-11T22:28:19Z",
       "day": "2026-12-11",
-      "category": "open-source",
+      "category": "hardware",
       "tags": [],
       "entities": [
-       "amazon",
-       "huggingface"
+       "nvidia"
       ],
       "brand": null,
       "image": {
-       "url": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/hf-s3ream"
+       "url": "https://i2.ytimg.com/vi/UbFxwXOqi9Y/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
       },
-      "eventId": "347d71f1c41d10e8",
+      "video": {
+       "provider": "youtube",
+       "id": "UbFxwXOqi9Y",
+       "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y"
+      },
+      "eventId": "abb6860184e94b98",
       "related": [],
       "score": {
        "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.4,
-        "topic": 75.0,
-        "novelty": 92.3
+        "recency": 99.7,
+        "topic": 70.0,
+        "novelty": 91.7
        },
-       "asOf": "2026-12-11T16:19:10Z"
+       "asOf": "2026-12-11T21:26:27Z"
       },
       "tr": {
        "fa": {
-        "title": "Petabyte-scale جریان نسخه از Amazon S3 به Hugging Face Buckets",
+        "title": "قدرت SIies: باز کردن ظرفیت شبکه، نوآوری و استقلال انرژی",
+        "excerpt": "چگونه کارخانه های AI می توانند محاسبات بیشتری را در هنگام استفاده بهتر از شبکه برق ارائه دهند؟ بررسی کنید که چگونه NVIDIA DSX، پیشرفت در قدرت و خنک سازی و همکاری در صنایع انرژی و تکنولوژی می تواند از کارخانه های AI انعطاف پذیر تر و کارآمد تر پشتیبانی کند. بررسی بیشتر GTC واشنگتن، D.C. مذاکرات: httpswww.nvidia.com/en-us/on-Request/playlist/playList-6b4dea08-8ea0-25f-9d6f-17c0abbb90 / pdfb90/",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
