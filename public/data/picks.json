@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-13T13:22:12Z",
+ "asOf": "2026-12-13T19:33:17Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,63 +10,292 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-12T13:22:12Z",
-   "to": "2026-12-13T13:22:12Z",
+   "from": "2026-12-12T19:33:17Z",
+   "to": "2026-12-13T19:33:17Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "560b7ce49ff46592",
-      "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
-      "excerpt": "Racking up millions of views, the schmaltzy One Day, Little Viking recreates Norse stereotypes in order to celebrate a ‘hypermasculine’ white identity Susan Sontag once wrote that “real art has the capacity to make us nervous.” By that definition, One Day, Little Viking may be the definitive work of our time. The AI-generated music video, in which a Norseman sings to his son about his future as…",
+      "id": "009ee34a540fc704",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Claude users’ biggest request is AI safety",
+      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "lang": "en",
-      "publishedAt": "2026-12-13T13:00:06Z",
+      "publishedAt": "2026-12-13T19:33:17Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-13T14:34:23Z",
+      "fetchedAt": "2026-12-13T20:26:05Z",
       "day": "2026-12-13",
-      "category": "policy",
+      "category": "safety",
       "tags": [
-       "ai (artificial intelligence)",
-       "music",
-       "culture",
-       "youtube",
-       "tiktok",
-       "facebook"
+       "ai",
+       "anthropic"
       ],
-      "entities": [],
-      "brand": null,
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
       "image": {
-       "url": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=183373f56444531a7adc17a9c69430e0",
-       "credit": "Computer-generated: Iron Peak via YouTube",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "url": "images/fallbacks/safety.svg",
+       "kind": "fallback"
       },
-      "eventId": "560b7ce49ff46592",
+      "eventId": "009ee34a540fc704",
       "related": [],
       "score": {
-       "total": 65.4,
+       "total": 66.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 97.9,
-        "topic": 85.0,
-        "novelty": 90.9
+        "recency": 100.0,
+        "topic": 90.0,
+        "novelty": 88.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
-        "title": "\"این سنگ جادویی اما نه\" است: چرا این فیلم هوش مصنوعی وایکینگ را بر روی اینترنت برنده شده است؟",
-        "excerpt": "با استفاده از میلیون ها چشم انداز، یک روز اسکیمزی، وایکینگ کوچولو کلیشه های نوآرتری را بازسازی می کند تا هویت سفید «هیپرmasculine» را که سوزان سوناگ نوشته بود «هنر واقعی توانایی عصبی کردن ما را دارد، جشن بگیرد.» ویدیو موسیقی تولید شده AI که در آن یک نورمن به پسرش در مورد آینده اش آواز می خواند.",
+        "title": "بزرگترین درخواست کاربران کلود امنیت AI است",
+        "excerpt": "Anthropic از 490،074 کلود و کلود کد کاربران در مورد چگونگی تاثیر هوش مصنوعی بر زندگی خود و آنچه که آنها از شرکت می خواهند، پرسید.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T14:34:23Z"
+        "at": "2026-12-13T20:26:05Z"
        }
       }
      },
      "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "7157eb73c62e52f5",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/13/jason-white-irresistible-lure-ai-cartoon",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Jason White on the irresistible lure of AI – cartoon",
+      "excerpt": "Continue reading...",
+      "lang": "en",
+      "publishedAt": "2026-12-13T18:20:47Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-13T20:26:05Z",
+      "day": "2026-12-13",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "technology",
+       "business",
+       "world news",
+       "stanley kubrick",
+       "film"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/fc02b2f2d7b8b2ec0c2fa295c69adc09046c898a/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4ed5fbbb1310e6cbd3b1b92b522d4d90",
+       "credit": "Illustration: Jason White/The Guardian",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "7157eb73c62e52f5",
+      "related": [],
+      "score": {
+       "total": 64.3,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 93.3,
+        "topic": 85.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-13T19:33:17Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "جیسون وایت در مورد وسوسه غیرقابل مقاومت AI - کارتون",
+        "excerpt": "ادامه خواندن ...",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-13T20:26:05Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f8b6790da116c730",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/13/how-to-mitigate-the-impact-of-datacentres",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "How to mitigate the impact of datacentres | Letters",
+      "excerpt": "Philip Oliver points to some solutions to the problems caused by datacentres, while Elizabeth Grist questions the idea that humanity needs them John Harris recites the familiar objections to datacentres (As datacentres multiply, so does the people’s anger. The rebellion I witnessed is just the start, 6 December). Where are the solutions? In Falun, Sweden, a datacentre is built largely from…",
+      "lang": "en",
+      "publishedAt": "2026-12-13T17:56:30Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-13T20:26:05Z",
+      "day": "2026-12-13",
+      "category": "hardware",
+      "tags": [
+       "datacentres - uk",
+       "rural affairs",
+       "ai (artificial intelligence)",
+       "computing",
+       "climate crisis",
+       "environment"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/c64b9c9e1f6e62f8b1061cc565543311aca43b51/369_0_3910_3128/master/3910.jpg?width=700&quality=85&auto=format&fit=max&s=4b07662328a45747c625bf70b8e0ce6f",
+       "credit": "Photograph: Thomas Trutschel/Photothek/Getty Images",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "f8b6790da116c730",
+      "related": [],
+      "score": {
+       "total": 61.6,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 91.1,
+        "topic": 70.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-13T19:33:17Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونگی کاهش تاثیر دیتامحورها",
+        "excerpt": "فیلیپ اولیور به برخی از راه حل ها برای مشکلات ناشی از پایگاه های داده اشاره می کند، در حالی که الیزابت Grist این ایده را مورد سوال قرار می دهد که بشریت به آنها جان هریس نیاز دارد اعتراض های آشنا به مراکز داده را بخواند (همانطور که داده ها تکثیر می شوند، خشم مردم را نیز به همراه می آورد. شورشی که شاهد آن بودم، تنها آغاز، ۶ دسامبر است. راه حل ها کجاست؟ در فالون، سوئد، مرکز داده ها عمدتا از ...",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-13T20:26:05Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "3e65dc8e5205f8ea",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "excerpt": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on…",
+      "lang": "en",
+      "publishedAt": "2026-12-13T19:15:52Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-13T20:26:05Z",
+      "day": "2026-12-13",
+      "category": "models",
+      "tags": [
+       "ai in practice",
+       "artificial intelligence",
+       "anthropic",
+       "claude"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+       "kind": "feed",
+       "sourceUrl": "https://the-decoder.com/feed/"
+      },
+      "eventId": "3e65dc8e5205f8ea",
+      "related": [],
+      "score": {
+       "total": 61.2,
+       "parts": {
+        "reliability": 60.0,
+        "corroboration": 0.0,
+        "recency": 98.3,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-13T19:33:17Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مردم نگران هستند که فراموش کنند که چگونه برای خودشان فکر کنند، نظرسنجی Anthropic پیدا می کند",
+        "excerpt": "Anthropic حدود 500،000 کاربر کلود را در 180 کشور مورد بررسی قرار داد. حدود 215،000 نفر وابستگی به AI را بدون تایید ایجاد کردند. از این تعداد، 62 درصد گفتند که متوجه شده اند که آنها یا دیگران به شدت به هوش مصنوعی متکی هستند. برای بسیاری، بزرگترین نگرانی، از دست دادن توانایی فکر کردن برای خودشان است. مقاله ای که مردم نگران آن هستند، فراموش می کنند که چگونه برای خودشان فکر کنند، بررسی آنتروپیک در ابتدا ظاهر شد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-13T20:26:05Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-3",
+      "first-report",
+      "top-factor-recency"
+     ]
+    },
+    {
+     "article": {
+      "id": "19c6a327d78a4daf",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "excerpt": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "lang": "en",
+      "publishedAt": "2026-12-13T15:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-13T20:26:05Z",
+      "day": "2026-12-13",
+      "category": "research",
+      "tags": [
+       "security",
+       "ai"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/research.svg",
+       "kind": "fallback"
+      },
+      "eventId": "19c6a327d78a4daf",
+      "related": [],
+      "score": {
+       "total": 56.9,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 76.9,
+        "topic": 80.0,
+        "novelty": 55.6
+       },
+       "asOf": "2026-12-13T19:33:17Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "محققان دریافتند که بازی های ویدئویی مانند Tetris می توانند مانع حملات سایبری AI شوند",
+        "excerpt": "محققان یک ابزار غیر معمول را شناسایی کردند که می تواند به مبارزه با تهدید رو به رشد حملات سایبری مبتنی بر هوش مصنوعی کمک کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-13T20:26:05Z"
+       }
+      }
+     },
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -103,15 +332,15 @@
       "eventId": "e312fcc5c2ec2d03",
       "related": [],
       "score": {
-       "total": 62.1,
+       "total": 56.1,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 70.0,
         "topic": 100.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -122,249 +351,10 @@
        }
       }
      },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-recency"
-     ]
-    },
-    {
-     "article": {
-      "id": "697858ac0b67e3aa",
-      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
-      "excerpt": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article…",
-      "lang": "en",
-      "publishedAt": "2026-12-13T11:22:52Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-13T14:34:23Z",
-      "day": "2026-12-13",
-      "category": "models",
-      "tags": [
-       "ai research",
-       "artificial intelligence"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
-      },
-      "eventId": "697858ac0b67e3aa",
-      "related": [],
-      "score": {
-       "total": 59.6,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 89.1,
-        "topic": 100.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-13T13:22:12Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "استاد ریاضی، فرضیه جدید Riemann OpenAI را به نام \"یک رویای روانگردان که توسط یک هوش مصنوعی فوق العاده انسانی مطرح شده است\" می نامد.",
-        "excerpt": "OpenAI 12 نسخه ریاضی جدید را منتشر کرده است، از جمله یک اثبات پیشنهادی تقریبا 150 صفحه ای از فرضیه Riemann. پروفسور ریاضی Abhishek Saha می گوید که این مدرک مانند \"یک رویای روانگردان که توسط یک هوش مصنوعی فوق العاده انسانی مطرح شده است، با شباهت کمی به ریاضیات انسانی قابل تشخیص،\" ریاضیدان MIT اندرو Sutherland گزارش می دهد که شواهد پیشنهادی آزمون های ناب را گذرانده است. مقاله ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T14:34:23Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "d159efe47ae92b1d",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here",
-      "sourceId": "wired-ai",
-      "sourceName": "WIRED — AI",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "excerpt": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "lang": "en",
-      "publishedAt": "2026-12-13T11:30:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-13T14:34:23Z",
-      "day": "2026-12-13",
-      "category": "business",
-      "tags": [
-       "gear",
-       "gear / gear news and events",
-       "artificial intelligence",
-       "generative ai",
-       "google",
-       "google gemini"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4",
-       "kind": "feed",
-       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
-      },
-      "eventId": "d159efe47ae92b1d",
-      "related": [],
-      "score": {
-       "total": 57.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 89.8,
-        "topic": 55.0,
-        "novelty": 73.3
-       },
-       "asOf": "2026-12-13T13:22:12Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "I Tried Google's Nano موز 3 - و عصر ویرایش هوش مصنوعی به طور رسمی در اینجا است",
-        "excerpt": "آخرین مدل تصویر گوگل به شما اجازه می دهد نور، لایه های جداگانه را تنظیم کنید و متن را با دقت جراحی ویرایش کنید – و آن را آسان تر از همیشه برای عبور از تنظیمات مصنوعی به عنوان چیز واقعی است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T14:34:23Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "564005f230ad7667",
-      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
-      "excerpt": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to the G20 leaders’ summit, hosted across two of the US president’s own properties in Florida. The prime minister touched…",
-      "lang": "en",
-      "publishedAt": "2026-12-13T03:46:04Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-13T04:56:24Z",
-      "day": "2026-12-13",
-      "category": "policy",
-      "tags": [
-       "australian foreign policy",
-       "g20",
-       "anthony albanese",
-       "donald trump",
-       "cybercrime",
-       "ai (artificial intelligence)"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=700&quality=85&auto=format&fit=max&s=706b139fdbf5be968254ad0d15ce11ce",
-       "credit": "Photograph: Lukas Coch/AAP",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "564005f230ad7667",
-      "related": [],
-      "score": {
-       "total": 57.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 57.4,
-        "topic": 85.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-12-13T13:22:12Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آنتونی آلبانز به رهبران کسب و کار AI می گوید که آنها باید یک راه حل برای حملات سایبری باشند، نه یک accelerant.",
-        "excerpt": "نخست وزیر در میامی برای G20 میزبانی شده توسط دونالد ترامپ رئیس جمهور ایالات متحده در دو مورد از املاک فلوریدا خود آنتونی آلبانز به رؤسای فناوری می گوید که شرکت های خود باید \"راه حلی باشند، نه تبرئه\" به موج جهانی حملات سایبری، به عنوان رئیس نخست وزیر به اجلاس سران G20، که در سراسر دو ویژگی رئیس جمهور ایالات متحده در فلوریدا میزبانی شده است. نخست وزیر لمس کرد ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T04:56:24Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "77fc56c4ac3c2f61",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "lang": "en",
-      "publishedAt": "2026-12-12T18:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-13T01:17:19Z",
-      "day": "2026-12-12",
-      "category": "safety",
-      "tags": [
-       "ai",
-       "government & policy",
-       "whistleblower",
-       "openai",
-       "anthropic",
-       "ai safety"
-      ],
-      "entities": [
-       "anthropic",
-       "openai"
-      ],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "77fc56c4ac3c2f61",
-      "related": [],
-      "score": {
-       "total": 52.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 32.7,
-        "topic": 90.0,
-        "novelty": 88.2
-       },
-       "asOf": "2026-12-13T13:22:12Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "نیروهای امنیتی سابق OpenAI و Anthropic به قانونگذاران تبدیل می شوند تا در کارفرمایان سابق شرکت کنند",
-        "excerpt": "کارکنان ایمنی سابق OpenAI و Anthropic تلاش می کنند تا قوانینی را برای کاهش توسعه هوش مصنوعی مرزهای آهسته ایجاد کنند، با توجه به نگرانی هایی که فشارهای رقابتی در داخل آزمایشگاه ها تلاش برای اطمینان از ایمنی AI را تضعیف کرده اند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T01:17:19Z"
-       }
-      }
-     },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-3",
       "first-report",
       "top-factor-reliability"
      ]
@@ -372,8 +362,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-06T13:22:12Z",
-   "to": "2026-12-13T13:22:12Z",
+   "from": "2026-12-06T19:33:17Z",
+   "to": "2026-12-13T19:33:17Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -410,15 +400,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 73.1,
+       "total": 72.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 67.9,
+        "recency": 64.0,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -434,6 +424,62 @@
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "009ee34a540fc704",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Claude users’ biggest request is AI safety",
+      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "lang": "en",
+      "publishedAt": "2026-12-13T19:33:17Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-13T20:26:05Z",
+      "day": "2026-12-13",
+      "category": "safety",
+      "tags": [
+       "ai",
+       "anthropic"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "images/fallbacks/safety.svg",
+       "kind": "fallback"
+      },
+      "eventId": "009ee34a540fc704",
+      "related": [],
+      "score": {
+       "total": 66.4,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 90.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-13T19:33:17Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بزرگترین درخواست کاربران کلود امنیت AI است",
+        "excerpt": "Anthropic از 490،074 کلود و کلود کد کاربران در مورد چگونگی تاثیر هوش مصنوعی بر زندگی خود و آنچه که آنها از شرکت می خواهند، پرسید.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-13T20:26:05Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -469,15 +515,15 @@
       "eventId": "ae17217419e68159",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 66.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 66.5,
+        "recency": 62.7,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -488,7 +534,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -528,15 +574,15 @@
       "eventId": "370056f87e28457c",
       "related": [],
       "score": {
-       "total": 66.3,
+       "total": 65.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 63.8,
+        "recency": 60.1,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -547,7 +593,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -557,57 +603,57 @@
     },
     {
      "article": {
-      "id": "560b7ce49ff46592",
-      "url": "https://www.theguardian.com/technology/2026/dec/13/one-day-little-viking-ai-video",
+      "id": "7157eb73c62e52f5",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/13/jason-white-irresistible-lure-ai-cartoon",
       "sourceId": "guardian-ai",
       "sourceName": "The Guardian — Artificial intelligence",
-      "title": "‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?",
-      "excerpt": "Racking up millions of views, the schmaltzy One Day, Little Viking recreates Norse stereotypes in order to celebrate a ‘hypermasculine’ white identity Susan Sontag once wrote that “real art has the capacity to make us nervous.” By that definition, One Day, Little Viking may be the definitive work of our time. The AI-generated music video, in which a Norseman sings to his son about his future as…",
+      "title": "Jason White on the irresistible lure of AI – cartoon",
+      "excerpt": "Continue reading...",
       "lang": "en",
-      "publishedAt": "2026-12-13T13:00:06Z",
+      "publishedAt": "2026-12-13T18:20:47Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-13T14:34:23Z",
+      "fetchedAt": "2026-12-13T20:26:05Z",
       "day": "2026-12-13",
       "category": "policy",
       "tags": [
        "ai (artificial intelligence)",
-       "music",
-       "culture",
-       "youtube",
-       "tiktok",
-       "facebook"
+       "technology",
+       "business",
+       "world news",
+       "stanley kubrick",
+       "film"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/c679bdc4e703765a82a3b9af8f4f4e0f229ecb11/0_0_3000_2400/master/3000.jpg?width=700&quality=85&auto=format&fit=max&s=183373f56444531a7adc17a9c69430e0",
-       "credit": "Computer-generated: Iron Peak via YouTube",
+       "url": "https://i.guim.co.uk/img/media/fc02b2f2d7b8b2ec0c2fa295c69adc09046c898a/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=4ed5fbbb1310e6cbd3b1b92b522d4d90",
+       "credit": "Illustration: Jason White/The Guardian",
        "kind": "feed",
        "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "560b7ce49ff46592",
+      "eventId": "7157eb73c62e52f5",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 65.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 99.6,
+        "recency": 98.8,
         "topic": 85.0,
-        "novelty": 90.9
+        "novelty": 88.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
-        "title": "\"این سنگ جادویی اما نه\" است: چرا این فیلم هوش مصنوعی وایکینگ را بر روی اینترنت برنده شده است؟",
-        "excerpt": "با استفاده از میلیون ها چشم انداز، یک روز اسکیمزی، وایکینگ کوچولو کلیشه های نوآرتری را بازسازی می کند تا هویت سفید «هیپرmasculine» را که سوزان سوناگ نوشته بود «هنر واقعی توانایی عصبی کردن ما را دارد، جشن بگیرد.» ویدیو موسیقی تولید شده AI که در آن یک نورمن به پسرش در مورد آینده اش آواز می خواند.",
+        "title": "جیسون وایت در مورد وسوسه غیرقابل مقاومت AI - کارتون",
+        "excerpt": "ادامه خواندن ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T14:34:23Z"
+        "at": "2026-12-13T20:26:05Z"
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -617,57 +663,57 @@
     },
     {
      "article": {
-      "id": "564005f230ad7667",
-      "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "id": "c47aaf8789a7f648",
+      "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
       "sourceId": "guardian-ai",
       "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Anthony Albanese tells AI business leaders they must be a solution to cyber-attacks, ‘not an accelerant’",
-      "excerpt": "Prime minister lands in Miami for the G20 hosted by US president Donald Trump across two of his Florida properties Anthony Albanese will tell tech chiefs their companies must “be a solution, not an accelerant” to the global wave of cyber-attacks, as the prime minister heads to the G20 leaders’ summit, hosted across two of the US president’s own properties in Florida. The prime minister touched…",
+      "title": "AI keeps stranding hikers in the wilderness: ‘Talk to a human’",
+      "excerpt": "Search and rescue personnel worldwide are responding to incidents where people planned using chatbots – and got stuck This July, emergency responders rescued a hiker off Carson Peak after he had fallen 25 ft down the slope, breaking half of his ribs. A month later, a search and rescue team helped three college students down Mount Shasta after the climbers’ planned 8-hr hike stretched into a…",
       "lang": "en",
-      "publishedAt": "2026-12-13T03:46:04Z",
+      "publishedAt": "2026-12-13T15:00:07Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-13T04:56:24Z",
+      "fetchedAt": "2026-12-13T20:26:05Z",
       "day": "2026-12-13",
       "category": "policy",
       "tags": [
-       "australian foreign policy",
-       "g20",
-       "anthony albanese",
-       "donald trump",
-       "cybercrime",
-       "ai (artificial intelligence)"
+       "ai (artificial intelligence)",
+       "adventure travel",
+       "environment",
+       "mountains",
+       "mountaineering",
+       "technology"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=700&quality=85&auto=format&fit=max&s=706b139fdbf5be968254ad0d15ce11ce",
-       "credit": "Photograph: Lukas Coch/AAP",
+       "url": "https://i.guim.co.uk/img/media/53b4adc55447df568921879bf9a45d5d7d8861b7/0_0_2359_1888/master/2359.jpg?width=700&quality=85&auto=format&fit=max&s=9d14b915b5879b01c8d417d6fcbe2bd5",
+       "credit": "Photograph: Charlie Riedel/AP",
        "kind": "feed",
        "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "564005f230ad7667",
+      "eventId": "c47aaf8789a7f648",
       "related": [],
       "score": {
-       "total": 64.3,
+       "total": 64.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 91.2,
+        "recency": 95.7,
         "topic": 85.0,
-        "novelty": 92.9
+        "novelty": 88.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
-        "title": "آنتونی آلبانز به رهبران کسب و کار AI می گوید که آنها باید یک راه حل برای حملات سایبری باشند، نه یک accelerant.",
-        "excerpt": "نخست وزیر در میامی برای G20 میزبانی شده توسط دونالد ترامپ رئیس جمهور ایالات متحده در دو مورد از املاک فلوریدا خود آنتونی آلبانز به رؤسای فناوری می گوید که شرکت های خود باید \"راه حلی باشند، نه تبرئه\" به موج جهانی حملات سایبری، به عنوان رئیس نخست وزیر به اجلاس سران G20، که در سراسر دو ویژگی رئیس جمهور ایالات متحده در فلوریدا میزبانی شده است. نخست وزیر لمس کرد ...",
+        "title": "هوش مصنوعی همچنان در بیابان قدم می زند: «با انسان صحبت کنید»",
+        "excerpt": "پرسنل جستجو و نجات در سراسر جهان به حوادثی پاسخ می دهند که در آن مردم با استفاده از chatbots برنامه ریزی کرده اند و در ماه ژوئیه گیر افتاده اند، پاسخ دهندگان اضطراری یک کوهنورد را از کارسون پیک پس از اینکه او 25 فوت پایین شیب سقوط کرده بود نجات دادند و نیمی از دنده های او را پاره کردند. یک ماه بعد، یک تیم جستجو و نجات به سه دانش آموز دانشگاه کمک کرد تا پس از برنامه صعود 8hr به یک ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T04:56:24Z"
+        "at": "2026-12-13T20:26:05Z"
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -705,15 +751,15 @@
       "eventId": "6bfe8dfb4e397151",
       "related": [],
       "score": {
-       "total": 64.3,
+       "total": 63.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 65.2,
+        "recency": 61.5,
         "topic": 80.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -724,7 +770,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -764,80 +810,21 @@
       "eventId": "c57e7530f0df667a",
       "related": [],
       "score": {
-       "total": 63.4,
+       "total": 62.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 62.4,
+        "recency": 58.8,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
         "title": "چرا یک میز کثیف برای یک ربات سخت تر از یک گل پشتی است؟",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "abb6860184e94b98",
-      "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "Powering SI Factories: Unlocking Grid Capacity, Innovation, and Energy Independence",
-      "excerpt": "How can AI factories deliver more computing while making better use of the power grid? Explore how NVIDIA DSX, advances in power and cooling, and collaboration across the energy and technology industries can support more flexible, efficient AI factories. Watch more GTC Washington, D.C. talks: https://www.nvidia.com/en-us/on-demand/playlist/playList-6b4dea08-8ea0-425f-9d6f-17c0abbdfb90/",
-      "lang": "en",
-      "publishedAt": "2026-12-11T20:30:17Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T22:28:19Z",
-      "day": "2026-12-11",
-      "category": "hardware",
-      "tags": [],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i2.ytimg.com/vi/UbFxwXOqi9Y/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "UbFxwXOqi9Y",
-       "url": "https://www.youtube.com/watch?v=UbFxwXOqi9Y"
-      },
-      "eventId": "abb6860184e94b98",
-      "related": [],
-      "score": {
-       "total": 63.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 67.5,
-        "topic": 70.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-13T13:22:12Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "قدرت SIies: باز کردن ظرفیت شبکه، نوآوری و استقلال انرژی",
-        "excerpt": "چگونه کارخانه های AI می توانند محاسبات بیشتری را در هنگام استفاده بهتر از شبکه برق ارائه دهند؟ بررسی کنید که چگونه NVIDIA DSX، پیشرفت در قدرت و خنک سازی و همکاری در صنایع انرژی و تکنولوژی می تواند از کارخانه های AI انعطاف پذیر تر و کارآمد تر پشتیبانی کند. بررسی بیشتر GTC واشنگتن، D.C. مذاکرات: httpswww.nvidia.com/en-us/on-Request/playlist/playList-6b4dea08-8ea0-25f-9d6f-17c0abbb90 / pdfb90/",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
@@ -852,8 +839,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-13T13:22:12Z",
-   "to": "2026-12-13T13:22:12Z",
+   "from": "2026-11-13T19:33:17Z",
+   "to": "2026-12-13T19:33:17Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -890,15 +877,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 77.3,
+       "total": 77.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 89.0,
+        "recency": 87.5,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -954,15 +941,15 @@
        "f5057674b7581418"
       ],
       "score": {
-       "total": 71.7,
+       "total": 71.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 69.4,
+        "recency": 68.2,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -1014,15 +1001,15 @@
       "eventId": "ae17217419e68159",
       "related": [],
       "score": {
-       "total": 71.3,
+       "total": 71.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.5,
+        "recency": 86.9,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -1073,15 +1060,15 @@
       "eventId": "fce75094d39a1142",
       "related": [],
       "score": {
-       "total": 71.1,
+       "total": 70.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.5,
+        "recency": 86.0,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -1132,15 +1119,15 @@
       "eventId": "370056f87e28457c",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.4,
+        "recency": 85.8,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -1189,15 +1176,15 @@
       "eventId": "6bfe8dfb4e397151",
       "related": [],
       "score": {
-       "total": 68.9,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.0,
+        "recency": 86.4,
         "topic": 80.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -1248,15 +1235,15 @@
       "eventId": "1718595812387b25",
       "related": [],
       "score": {
-       "total": 68.5,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.5,
+        "recency": 81.0,
         "topic": 85.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -1307,15 +1294,15 @@
       "eventId": "c57e7530f0df667a",
       "related": [],
       "score": {
-       "total": 68.2,
+       "total": 68.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.8,
+        "recency": 85.3,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -1365,15 +1352,15 @@
       "eventId": "f769d315430a29ce",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 67.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.4,
+        "recency": 85.9,
         "topic": 80.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
@@ -1419,15 +1406,15 @@
       "eventId": "309d0c9ecfc1484b",
       "related": [],
       "score": {
-       "total": 67.6,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.4,
+        "recency": 79.9,
         "topic": 80.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-13T13:22:12Z"
+       "asOf": "2026-12-13T19:33:17Z"
       },
       "tr": {
        "fa": {
