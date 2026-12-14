@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-14T05:10:05Z",
+ "asOf": "2026-12-14T09:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-13T05:10:05Z",
-   "to": "2026-12-14T05:10:05Z",
+   "from": "2026-12-13T09:00:00Z",
+   "to": "2026-12-14T09:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -50,15 +50,15 @@
       "eventId": "30e0c28c816b8c48",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 61.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 80.1,
         "topic": 85.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -107,15 +107,15 @@
       "eventId": "4af47e0c2739536e",
       "related": [],
       "score": {
-       "total": 64.0,
+       "total": 60.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 73.5,
         "topic": 85.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -136,49 +136,52 @@
     },
     {
      "article": {
-      "id": "fec62d7103d73807",
-      "url": "https://arxiv.org/abs/2612.17386",
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI (new submissions)",
-      "title": "You're Not a Doctor! Understanding VLM Refusal Invariance across Demographic and Interface Framings of Unanswerable Clinical Queries",
-      "excerpt": "Vision-language models (VLMs) increasingly answer questions about people in images, including questions that no model should answer. We audit abstention on autism spectrum disorder (ASD) and major depressive disorder (MDD) attribution from facial images. Neither condition can be diagnosed from a face, apparent demographics, or a brief self-description, so every trial should return \"Cannot…",
+      "id": "a815763063e68075",
+      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "sourceId": "two-minute-papers",
+      "sourceName": "Two Minute Papers (YouTube)",
+      "title": "DeepMind's New AI Just Changed Medicine Forever",
+      "excerpt": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts Pushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM 📝 The AlphaFold Kinome paper is available here…",
       "lang": "en",
-      "publishedAt": "2026-12-14T05:00:00Z",
+      "publishedAt": "2026-12-14T08:23:10Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-14T05:44:01Z",
+      "fetchedAt": "2026-12-14T09:12:19Z",
       "day": "2026-12-14",
-      "category": "research",
-      "tags": [
-       "cs.hc",
-       "cs.ai",
-       "cs.cv",
-       "cs.cy"
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "google"
       ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
+       "url": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg"
       },
-      "eventId": "fec62d7103d73807",
+      "video": {
+       "provider": "youtube",
+       "id": "pcAHBLaR3jY",
+       "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY"
+      },
+      "eventId": "a815763063e68075",
       "related": [],
       "score": {
-       "total": 59.2,
+       "total": 57.8,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 99.0,
-        "topic": 80.0,
-        "novelty": 94.1
+        "recency": 96.5,
+        "topic": 70.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "تو دکتر نیستی! درک VLM Refusal Invariance در Demographic و Interface Framings of Unanswerable Clinical Queries",
-        "excerpt": "مدل های چشم انداز زبان (VLMs) به طور فزاینده ای به سوالات در مورد افراد در تصاویر پاسخ می دهند، از جمله سوالاتی که هیچ مدلی نباید پاسخ دهد. ما توجه به اختلال طیف اوتیسم (ASD) و اختلال افسردگی عمده (MDD) را از تصاویر صورت بررسی می کنیم. هیچ شرایطی را نمی توان از یک صورت، جمعیت شناسی آشکار یا یک توصیف مختصر خود تشخیص داد، بنابراین هر کارآزمایی باید \"نمی تواند ...",
+        "title": "هوش مصنوعی جدید DeepMind فقط پزشکی را برای همیشه تغییر داد",
+        "excerpt": "بازبینی شده در ۲۱ سپتامبر ۲۰۱۱. ↑ ۱۰٫۰ ۲٫۰ ۲٫۱٫۰ ۲٫۱٫۰ ۲٫۱٫۰ ۲٫۱٫۰٫۱٫۰ ۲٫۰ ۲٫۰ ۲٫۰ ۲٫۱٫۰٫۱٫۱٫۱٫۰ ۲٫۱٫۱٫۰ ۲٫۱٫۱٫۱٫۰٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۰٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۰٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T05:44:01Z"
+        "at": "2026-12-14T09:12:19Z"
        }
       }
      },
@@ -192,51 +195,101 @@
     },
     {
      "article": {
-      "id": "fd34b8431af85ab6",
-      "url": "https://arxiv.org/abs/2612.18370",
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI (new submissions)",
-      "title": "TNI-Seg: Textual Non-Interference for Medical Vision-Language Segmentation under Prompt Interventions (Extended Version)",
-      "excerpt": "Medical vision-language segmentation uses textual prompts to guide pixel-level prediction, yet many existing methods encode the entire prompt as a unified condition, allowing heterogeneous textual attributes to jointly affect the predicted mask. When the image and annotated target remain fixed, however, changes to diagnostic, uncertainty, severity, or redundant descriptions should not…",
+      "id": "147ad6f720aa56d9",
+      "url": "https://www.datacenterdynamics.com/en/marketwatch/have-you-considered-a-microgrid-strategy-to-address-power-constraints",
+      "sourceId": "datacenter-dynamics",
+      "sourceName": "DatacenterDynamics",
+      "title": "Sponsored: Have you considered a microgrid strategy to address power constraints?",
+      "excerpt": "Power is becoming a pace-setting factor for AI adoption. Microgrids could help data centers unlock capacity and accelerate time-to-power",
       "lang": "en",
-      "publishedAt": "2026-12-14T05:00:00Z",
+      "publishedAt": "2026-12-14T09:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-14T05:44:01Z",
+      "fetchedAt": "2026-12-14T09:12:19Z",
       "day": "2026-12-14",
-      "category": "research",
-      "tags": [
-       "cs.cv",
-       "cs.ai"
-      ],
+      "category": "hardware",
+      "tags": [],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
+       "url": "https://media.datacenterdynamics.com/media/images/GettyImages-2301093455.2e16d0ba.fill-750x500.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.datacenterdynamics.com/en/rss/"
       },
-      "eventId": "fd34b8431af85ab6",
+      "eventId": "147ad6f720aa56d9",
       "related": [],
       "score": {
-       "total": 59.1,
+       "total": 57.6,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 99.0,
-        "topic": 80.0,
-        "novelty": 93.3
+        "recency": 100.0,
+        "topic": 70.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "TNI-Seg: Textual Non-interference for Medical Vision- Language Segmentation تحت مداخلات سریع (Extended Version)",
-        "excerpt": "تقسیم بندی چشم انداز پزشکی زبان از محرک های متنی برای هدایت پیش بینی سطح پیکسل استفاده می کند، اما بسیاری از روش های موجود کل را به عنوان یک وضعیت یکپارچه رمزگذاری می کنند، که به ویژگی های متنی ناهمگن اجازه می دهد به طور مشترک بر ماسک پیش بینی شده تأثیر بگذارند. هنگامی که تصویر و هدف مشخص ثابت باقی می ماند، با این حال، تغییرات در تشخیص، عدم اطمینان، شدت یا شرح اضافی نباید ثابت شود.",
+        "title": "حمایت: آیا شما یک استراتژی ریزشبکه برای رسیدگی به محدودیت های قدرت در نظر گرفته اید؟",
+        "excerpt": "قدرت در حال تبدیل شدن به یک عامل سرعت برای پذیرش AI است. Microgrids می تواند به مراکز داده کمک کند تا ظرفیت را باز کنند و زمان به قدرت را تسریع کنند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T05:44:01Z"
+        "at": "2026-12-14T09:12:19Z"
        }
       }
      },
      "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-3",
+      "first-report",
+      "top-factor-recency"
+     ]
+    },
+    {
+     "article": {
+      "id": "7d36bf785611dcc9",
+      "url": "https://www.datacenterdynamics.com/en/product-news/huawei-cloud-latam-spark-2026-unveils-agentic-cloud-product-portfolio-to-accelerate-production-scale-ai-across-latin-america",
+      "sourceId": "datacenter-dynamics",
+      "sourceName": "DatacenterDynamics",
+      "title": "Sponsored: Huawei Cloud LATAM Spark 2026 unveils agentic cloud product portfolio to accelerate production-scale AI across Latin America",
+      "excerpt": "Huawei Cloud will continue to deepen its presence in Latin America, advance agentic cloud innovation, and strengthen collaboration with ecosystem partners across industries",
+      "lang": "en",
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-14T09:12:19Z",
+      "day": "2026-12-14",
+      "category": "hardware",
+      "tags": [],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://media.datacenterdynamics.com/media/images/Another_Huawei.2e16d0ba.fill-750x500.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.datacenterdynamics.com/en/rss/"
+      },
+      "eventId": "7d36bf785611dcc9",
+      "related": [],
+      "score": {
+       "total": 56.8,
+       "parts": {
+        "reliability": 60.0,
+        "corroboration": 0.0,
+        "recency": 94.4,
+        "topic": 70.0,
+        "novelty": 94.1
+       },
+       "asOf": "2026-12-14T09:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "پشتیبانی شده: Huawei Cloud LATAM Spark 2026 از نمونه کارها Cloud Agentic رونمایی می کند تا هوش مصنوعی را در سراسر آمریکای لاتین تسریع کند.",
+        "excerpt": "Huawei Cloud همچنان حضور خود را در آمریکای لاتین، نوآوری ابر عامل و تقویت همکاری با شرکای اکوسیستم در سراسر صنایع ادامه خواهد داد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-14T09:12:19Z"
+       }
+      }
+     },
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-3",
@@ -273,15 +326,15 @@
       "eventId": "009ee34a540fc704",
       "related": [],
       "score": {
-       "total": 57.9,
+       "total": 55.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 57.4,
+        "recency": 46.0,
         "topic": 90.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -289,64 +342,6 @@
         "excerpt": "Anthropic از 490،074 کلود و کلود کد کاربران در مورد چگونگی تاثیر هوش مصنوعی بر زندگی خود و آنچه که آنها از شرکت می خواهند، پرسید.",
         "engine": "argos-en_fa-1.5",
         "at": "2026-12-13T20:26:05Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e92df6d024851bca",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "excerpt": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "lang": "en",
-      "publishedAt": "2026-12-13T21:51:05Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-14T05:44:01Z",
-      "day": "2026-12-13",
-      "category": "products",
-      "tags": [
-       "ai",
-       "gadgets",
-       "hardware",
-       "apple"
-      ],
-      "entities": [
-       "apple"
-      ],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/products.svg",
-       "kind": "fallback"
-      },
-      "eventId": "e92df6d024851bca",
-      "related": [],
-      "score": {
-       "total": 55.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 65.5,
-        "topic": 65.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-14T05:10:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "در سال 2027، اپل می تواند عینک های هوشمند و بسیاری از آیفون ها را پرتاب کند.",
-        "excerpt": "اپل ۲۰ ساله آیفون را با انبوهی از محصولات جدید علامت گذاری خواهد کرد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T05:44:01Z"
        }
       }
      },
@@ -361,8 +356,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-07T05:10:05Z",
-   "to": "2026-12-14T05:10:05Z",
+   "from": "2026-12-07T09:00:00Z",
+   "to": "2026-12-14T09:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -399,15 +394,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 71.2,
+       "total": 70.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 58.3,
+        "recency": 56.2,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -462,15 +457,15 @@
       "eventId": "30e0c28c816b8c48",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 65.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 96.4,
         "topic": 85.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -519,15 +514,15 @@
       "eventId": "4af47e0c2739536e",
       "related": [],
       "score": {
-       "total": 65.4,
+       "total": 64.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 98.6,
+        "recency": 95.0,
         "topic": 85.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -578,15 +573,15 @@
       "eventId": "ae17217419e68159",
       "related": [],
       "score": {
-       "total": 65.0,
+       "total": 64.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 57.1,
+        "recency": 55.0,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -601,62 +596,6 @@
      "sources": 1,
      "reason": [
       "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "009ee34a540fc704",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Claude users’ biggest request is AI safety",
-      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "lang": "en",
-      "publishedAt": "2026-12-13T19:33:17Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-13T20:26:05Z",
-      "day": "2026-12-13",
-      "category": "safety",
-      "tags": [
-       "ai",
-       "anthropic"
-      ],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "009ee34a540fc704",
-      "related": [],
-      "score": {
-       "total": 64.6,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 91.2,
-        "topic": 90.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-14T05:10:05Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "بزرگترین درخواست کاربران کلود امنیت AI است",
-        "excerpt": "Anthropic از 490،074 کلود و کلود کد کاربران در مورد چگونگی تاثیر هوش مصنوعی بر زندگی خود و آنچه که آنها از شرکت می خواهند، پرسید.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T20:26:05Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -693,15 +632,15 @@
       "eventId": "370056f87e28457c",
       "related": [],
       "score": {
-       "total": 64.5,
+       "total": 64.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 54.8,
+        "recency": 52.8,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -712,10 +651,66 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "009ee34a540fc704",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Claude users’ biggest request is AI safety",
+      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "lang": "en",
+      "publishedAt": "2026-12-13T19:33:17Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-13T20:26:05Z",
+      "day": "2026-12-13",
+      "category": "safety",
+      "tags": [
+       "ai",
+       "anthropic"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "images/fallbacks/safety.svg",
+       "kind": "fallback"
+      },
+      "eventId": "009ee34a540fc704",
+      "related": [],
+      "score": {
+       "total": 64.0,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 87.9,
+        "topic": 90.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-14T09:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بزرگترین درخواست کاربران کلود امنیت AI است",
+        "excerpt": "Anthropic از 490،074 کلود و کلود کد کاربران در مورد چگونگی تاثیر هوش مصنوعی بر زندگی خود و آنچه که آنها از شرکت می خواهند، پرسید.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-13T20:26:05Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -750,15 +745,15 @@
       "eventId": "6bfe8dfb4e397151",
       "related": [],
       "score": {
-       "total": 62.5,
+       "total": 62.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 56.0,
+        "recency": 54.0,
         "topic": 80.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -809,15 +804,15 @@
       "eventId": "c57e7530f0df667a",
       "related": [],
       "score": {
-       "total": 61.6,
+       "total": 61.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 53.6,
+        "recency": 51.7,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -838,8 +833,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-14T05:10:05Z",
-   "to": "2026-12-14T05:10:05Z",
+   "from": "2026-11-14T09:00:00Z",
+   "to": "2026-12-14T09:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -876,15 +871,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 76.5,
+       "total": 76.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 85.1,
+        "recency": 84.1,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -940,15 +935,15 @@
        "f5057674b7581418"
       ],
       "score": {
-       "total": 71.1,
+       "total": 70.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 66.3,
+        "recency": 65.6,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1000,15 +995,15 @@
       "eventId": "ae17217419e68159",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.5,
+        "recency": 83.6,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1059,15 +1054,15 @@
       "eventId": "fce75094d39a1142",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.6,
+        "recency": 82.7,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1118,15 +1113,15 @@
       "eventId": "370056f87e28457c",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.5,
+        "recency": 82.6,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1175,15 +1170,15 @@
       "eventId": "6bfe8dfb4e397151",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.0,
+        "recency": 83.1,
         "topic": 80.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1234,15 +1229,15 @@
       "eventId": "1718595812387b25",
       "related": [],
       "score": {
-       "total": 67.8,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 78.8,
+        "recency": 78.0,
         "topic": 85.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1293,15 +1288,15 @@
       "eventId": "c57e7530f0df667a",
       "related": [],
       "score": {
-       "total": 67.5,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.9,
+        "recency": 82.0,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1351,15 +1346,15 @@
       "eventId": "f769d315430a29ce",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 66.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.5,
+        "recency": 82.6,
         "topic": 80.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1405,15 +1400,15 @@
       "eventId": "309d0c9ecfc1484b",
       "related": [],
       "score": {
-       "total": 66.8,
+       "total": 66.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.7,
+        "recency": 76.9,
         "topic": 80.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-14T05:10:05Z"
+       "asOf": "2026-12-14T09:00:00Z"
       },
       "tr": {
        "fa": {
