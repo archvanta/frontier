@@ -51,6 +51,10 @@ test('the account menu works with the keyboard', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
   await signIn(page);
   await expect(page).toHaveURL(/\/frontier\/(fa\/)?welcome\/$/);
+  // The address bar changes before the view transition swaps the page in; the route change and
+  // the onboarding heading taking focus both close the menu, so wait for the page itself.
+  await expect(page.getByTestId('onboarding')).toBeVisible();
+  await expect(page.locator('.ob-title')).toBeFocused();
   const trigger = page.getByRole('button', { name: /Account menu/ });
   await trigger.focus();
   await page.keyboard.press('ArrowDown');
