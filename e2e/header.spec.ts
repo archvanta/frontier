@@ -153,6 +153,7 @@ test('the site is called FRONTIER in the tab title, the wordmark and the footer,
   await expect(page.locator('.footer-name')).toHaveText('FRONTIER');
   await page.getByRole('button', { name: 'فارسی (Persian)' }).click();
   await expect(page.getByRole('link', { name: 'فرانتیر' }).first()).toBeVisible();
+  await expect(page).toHaveTitle('فرانتیر');
   await expect(page.locator('body')).not.toContainText('SIGNAL AI');
 });
 
@@ -202,7 +203,7 @@ for (const theme of ['dark', 'light'] as const) {
 }
 
 test('the source code link opens the repository in a new tab from the footer and the phone menu, in both languages', async ({ page }) => {
-  const repo = 'https://github.com/sadeghimohammadamin83-ship-it/frontier';
+  const repo = 'https://github.com/archvanta/frontier';
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto('./#/');
   const footer = page.locator('.site-footer').getByRole('link', { name: 'GitHub' });

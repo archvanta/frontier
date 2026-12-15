@@ -12,6 +12,7 @@ import { DataProvider } from './lib/dataContext';
 import { focusSection } from './lib/focus';
 import { useAsync } from './lib/hooks';
 import { useI18n } from './lib/i18n';
+import { routeTitle, useDocumentTitle } from './lib/pageTitle';
 import { href, parseHash, routePath, useHash, type Route } from './lib/router';
 import { AboutPage } from './pages/AboutPage';
 import { AccountPage } from './pages/account/AccountPage';
@@ -88,9 +89,10 @@ function Page({ route, now, meta, heroSlot }: { route: Route; now: Date; meta: i
 
 export function App({ source, account }: { source?: DataSource; account?: { config?: AccountConfig; backend?: AccountBackend } }) {
   const data = useMemo(() => source ?? createDataSource(), [source]);
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const hash = useHash();
   const route = useMemo(() => parseHash(hash), [hash]);
+  useDocumentTitle(routeTitle(route, locale, t));
   const now = useNow();
   const [heroSlot, setHeroSlot] = useState<HTMLElement | null>(null);
   const meta = useAsync(() => data.meta(), [data]);
