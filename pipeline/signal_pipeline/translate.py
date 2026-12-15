@@ -26,6 +26,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Callable, Protocol
 
+from .fa_text import normalize_fa
+
 ENGINE = "argos-en_fa-1.5"
 MODEL_URL = "https://argos-net.com/v1/translate-en_fa-1_5.argosmodel"
 # Pin the package checksum once verified on a runner; empty means "record but do not enforce".
@@ -250,7 +252,19 @@ class TranslateStep:
     def wanted(a: dict[str, Any]) -> bool:
         return a.get("lang") == "en" and not ((a.get("tr") or {}).get("fa") or {}).get("title")
 
+    @staticmethod
+    def tidy(pool: list[dict[str, Any]]) -> None:
+        """Re-applies the Persian clean-up to cached translations (idempotent, so stored text converges)."""
+        for a in pool:
+            fa = (a.get("tr") or {}).get("fa")
+            if not fa:
+                continue
+            for key in ("title", "excerpt"):
+                if fa.get(key):
+                    fa[key] = normalize_fa(fa[key])
+
     def __call__(self, new: list[dict[str, Any]], pool: list[dict[str, Any]], _sources: Any, now: datetime) -> None:
+        self.tidy(pool)
         if not self.enabled:
             return
         new_ids = {a["id"] for a in new}
@@ -274,9 +288,9 @@ class TranslateStep:
                 if not acceptable(a["title"], t):
                     self.rejected += 1
                     continue
-                fa: dict[str, str] = {"title": t.strip()}
+                fa: dict[str, str] = {"title": normalize_fa(t)}
                 if a.get("excerpt") and acceptable(a["excerpt"], x):
-                    fa["excerpt"] = x.strip()
+                    fa["excerpt"] = normalize_fa(x)
                 fa["engine"] = ENGINE
                 fa["at"] = _iso(now)
                 a["tr"] = {**(a.get("tr") or {}), "fa": fa}

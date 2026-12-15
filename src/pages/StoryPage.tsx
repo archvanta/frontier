@@ -10,6 +10,7 @@ import { useData } from '../lib/dataContext';
 import { formatDateTime, formatDay } from '../lib/dates';
 import { useAsync } from '../lib/hooks';
 import { categoryLabel, useI18n } from '../lib/i18n';
+import { composeTitle, useDocumentTitle } from '../lib/pageTitle';
 import { href } from '../lib/router';
 import type { CardFit } from '../lib/imageFit';
 import type { Article, ArticleVideo, SearchEntry } from '../lib/types';
@@ -79,6 +80,10 @@ export function StoryPage({ day, id }: { day: string; id: string }) {
     const related = (article?.related ?? []).map((rid) => byId.get(rid)).filter((e): e is SearchEntry => Boolean(e));
     return { article, related, weights: picks?.weights };
   }, [data, day, id]);
+  const loaded = res.status === 'ready' ? res.data.article : undefined;
+  useDocumentTitle(
+    res.status === 'ready' ? composeTitle(locale, loaded ? displayTitle(loaded, locale).text : t('not_found')) : null,
+  );
 
   if (res.status === 'loading') return <Loading rows={1} />;
   if (res.status === 'error') return <ErrorState onRetry={res.reload} />;
