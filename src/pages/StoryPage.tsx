@@ -5,12 +5,13 @@ import { EmptyState, ErrorState, Loading } from '../components/States';
 import { BookmarkButton } from '../components/StoryCard';
 import { StoryImage } from '../components/StoryImage';
 import { VideoPlayer } from '../components/VideoPlayer';
-import { displayExcerpt, displayTitle, hostOf, persianDigits, safeUrl } from '../lib/article';
+import { displayExcerpt, displayTitle, hostOf, persianDigits, safeUrl, translationOk } from '../lib/article';
 import { useData } from '../lib/dataContext';
-import { formatDateTime, formatDay } from '../lib/dates';
+import { formatDateTime, formatDay, relativeTime } from '../lib/dates';
 import { useAsync } from '../lib/hooks';
 import { categoryLabel, useI18n } from '../lib/i18n';
 import { composeTitle, useDocumentTitle } from '../lib/pageTitle';
+import { pickRelated } from '../lib/related';
 import { href } from '../lib/router';
 import type { CardFit } from '../lib/imageFit';
 import type { Article, ArticleVideo, SearchEntry } from '../lib/types';
@@ -80,13 +81,15 @@ export function StoryPage({ day, id }: { day: string; id: string }) {
   }, [data, day, id]);
   // Related stories come from the search index (~2 MB). It is fetched after the story is on screen,
   // and only when the story has related ids, so it never delays the headline.
-  const relatedIds = res.status === 'ready' ? (res.data.article?.related ?? []) : [];
-  const relatedKey = relatedIds.join(',');
+  // Same-event stories first (`related`), then up to four that share the most named entities with
+  // this one (ties: same category, newest first).
+  const story = res.status === 'ready' ? res.data.article : undefined;
+  const relatedKey = story ? [story.id, (story.related ?? []).join(','), (story.entities ?? []).join(','), story.category].join('|') : '';
   const relatedRes = useAsync(async () => {
     if (!relatedKey) return [] as SearchEntry[];
+    const [selfId, ids, ents, cat] = relatedKey.split('|') as [string, string, string, string];
     const index = await data.searchIndex().catch(() => null);
-    const byId = new Map<string, SearchEntry>((index?.entries ?? []).map((e) => [e.id, e]));
-    return relatedKey.split(',').map((rid) => byId.get(rid)).filter((e): e is SearchEntry => Boolean(e));
+    return pickRelated(index?.entries ?? [], selfId, ids ? ids.split(',') : [], ents ? ents.split(',') : [], cat);
   }, [data, relatedKey]);
   const related = relatedRes.status === 'ready' ? relatedRes.data : [];
   const loaded = res.status === 'ready' ? res.data.article : undefined;
@@ -137,6 +140,9 @@ export function StoryPage({ day, id }: { day: string; id: string }) {
             </a>
           )}
           <span className="kicker-source">{a.sourceName}</span>
+          <time className="kicker-time" dateTime={a.publishedAt} data-testid="story-relative-time">
+            {relativeTime(a.publishedAt, new Date(), locale)}
+          </time>
         </div>
         <h1 className="story-headline" lang={title.lang} dir="auto">
           {title.text}
@@ -182,7 +188,7 @@ export function StoryPage({ day, id }: { day: string; id: string }) {
               <ul>
                 {related.map((r) => (
                   <li key={r.id}>
-                    <a href={href(`/story/${r.d}/${r.id}`)}>{locale === 'fa' && r.tf ? persianDigits(r.tf) : r.t}</a>
+                    <a href={href(`/story/${r.d}/${r.id}`)}>{locale === 'fa' && r.tf && translationOk(r.t, r.tf) ? persianDigits(r.tf) : r.t}</a>
                     <span className="kicker-source"> — {r.sn}</span>
                   </li>
                 ))}

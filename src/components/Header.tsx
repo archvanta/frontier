@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type FocusEvent, type FormEvent, type KeyboardEvent } from 'react';
 import { categoryDescription, categoryLabel, useI18n } from '../lib/i18n';
+import { relativeTime } from '../lib/dates';
 import { iconArt, type IconArtId } from '../lib/iconArt';
 import { DUR, runTransition, usePresence, useSlidingIndicator } from '../lib/motion';
 import { href, navigate, type Route } from '../lib/router';
@@ -221,7 +222,7 @@ function NavGroup({ group, open, onToggle, onClose }: { group: MenuGroup; open: 
   );
 }
 
-export function Header({ route }: { route: Route }) {
+export function Header({ route, updatedAt = null }: { route: Route; updatedAt?: string | null }) {
   const { t, locale } = useI18n();
   const [mobileOpen, setMobileOpen] = useState(false);
   const mobile = usePresence(mobileOpen, DUR.press);
@@ -426,6 +427,13 @@ export function Header({ route }: { route: Route }) {
           </ul>
         </nav>
         <div className="header-actions">
+          {updatedAt && (
+            <p className="header-updated" data-testid="header-updated" title={t('last_update')}>
+              <span className="live-dot" aria-hidden="true" />
+              <span className="visually-hidden">{t('last_update')}: </span>
+              <time dateTime={updatedAt}>{relativeTime(updatedAt, new Date(), locale)}</time>
+            </p>
+          )}
           <form className="header-search" role="search" onSubmit={submit} onClick={() => searchRef.current?.focus()}>
             <label className="visually-hidden" htmlFor="site-search">
               {t('search_label')}

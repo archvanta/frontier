@@ -11,6 +11,13 @@ test('story deep link survives a hard reload and shows attribution + times', asy
   await expect(page.getByText('Published', { exact: true })).toBeVisible();
   await expect(page.getByText('Collected', { exact: true })).toBeVisible();
   await expect(page.getByRole('link', { name: /Read at source/ })).toHaveAttribute('rel', 'noopener noreferrer');
+  await expect(page.getByTestId('story-relative-time')).toHaveText(/ago|now|yesterday|tomorrow|in /);
+});
+
+test('the header shows when the news was last collected', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto('./');
+  await expect(page.getByTestId('header-updated').locator('time')).toHaveAttribute('datetime', /^\d{4}-\d{2}-\d{2}T/);
 });
 
 test('archive pages hold different stories and page 1 is today + yesterday', async ({ page }) => {
