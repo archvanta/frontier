@@ -722,3 +722,11 @@ html[lang="fa"] .carousel-item .story-card.is-tile.is-text-only .story-excerpt {
 .home-video-interlude::before {
   opacity: 0.12;
 }
+
+/* While the first stories load, the hero keeps roughly its loaded height (measured 2026-12-15: 600–700 px on
+   phones, 545–630 px on desktops) so the feed below is not pushed down a whole screen when they arrive
+   (mobile CLS 0.27 in the baseline). */
+.news-hero[aria-busy='true'] { min-block-size: 600px; }
+@media (min-width: 1000px) {
+  .news-hero[aria-busy='true'] { min-block-size: 560px; }
+}

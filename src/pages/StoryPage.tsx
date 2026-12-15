@@ -74,12 +74,21 @@ export function StoryPage({ day, id }: { day: string; id: string }) {
   const data = useData();
   const { t, locale } = useI18n();
   const res = useAsync(async () => {
-    const [file, picks, index] = await Promise.all([data.day(day), data.picks(), data.searchIndex().catch(() => null)]);
+    const [file, picks] = await Promise.all([data.day(day), data.picks()]);
     const article = file?.articles.find((a) => a.id === id) ?? null;
-    const byId = new Map<string, SearchEntry>((index?.entries ?? []).map((e) => [e.id, e]));
-    const related = (article?.related ?? []).map((rid) => byId.get(rid)).filter((e): e is SearchEntry => Boolean(e));
-    return { article, related, weights: picks?.weights };
+    return { article, weights: picks?.weights };
   }, [data, day, id]);
+  // Related stories come from the search index (~2 MB). It is fetched after the story is on screen,
+  // and only when the story has related ids, so it never delays the headline.
+  const relatedIds = res.status === 'ready' ? (res.data.article?.related ?? []) : [];
+  const relatedKey = relatedIds.join(',');
+  const relatedRes = useAsync(async () => {
+    if (!relatedKey) return [] as SearchEntry[];
+    const index = await data.searchIndex().catch(() => null);
+    const byId = new Map<string, SearchEntry>((index?.entries ?? []).map((e) => [e.id, e]));
+    return relatedKey.split(',').map((rid) => byId.get(rid)).filter((e): e is SearchEntry => Boolean(e));
+  }, [data, relatedKey]);
+  const related = relatedRes.status === 'ready' ? relatedRes.data : [];
   const loaded = res.status === 'ready' ? res.data.article : undefined;
   useDocumentTitle(
     res.status === 'ready' ? composeTitle(locale, loaded ? displayTitle(loaded, locale).text : t('not_found')) : null,
@@ -87,7 +96,7 @@ export function StoryPage({ day, id }: { day: string; id: string }) {
 
   if (res.status === 'loading') return <Loading rows={1} />;
   if (res.status === 'error') return <ErrorState onRetry={res.reload} />;
-  const { article: a, related, weights } = res.data;
+  const { article: a, weights } = res.data;
   if (!a) {
     return (
       <div className="page container-narrow">

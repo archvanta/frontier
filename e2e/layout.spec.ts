@@ -306,6 +306,8 @@ test('reduced motion: no autoplay until asked', async ({ browser }) => {
 
 test('keyboard: skip link and picks tabs are operable', async ({ page }) => {
   await page.goto('./#/');
+  // Wait for the app to mount; a Tab pressed before that lands on the bare document (flaky on busy runners).
+  await expect(page.getByRole('button', { name: 'Skip to news' })).toBeAttached();
   await page.keyboard.press('Tab');
   await expect(page.getByRole('button', { name: 'Skip to news' })).toBeFocused();
   const tab = page.getByRole('tab', { name: 'Daily' });

@@ -1,9 +1,9 @@
-import { useEffect, useLayoutEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useLayoutEffect, useMemo, useState } from 'react';
 import { AccountToast } from './components/account/AccountToast';
 import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { SiteIntro } from './components/SiteIntro';
-import { EmptyState } from './components/States';
+import { EmptyState, Loading } from './components/States';
 import { AccountProvider } from './lib/account/AccountProvider';
 import type { AccountConfig } from './lib/account/config';
 import type { AccountBackend } from './lib/account/types';
@@ -14,20 +14,23 @@ import { useAsync } from './lib/hooks';
 import { useI18n } from './lib/i18n';
 import { routeTitle, useDocumentTitle } from './lib/pageTitle';
 import { href, parseHash, routePath, useHash, type Route } from './lib/router';
-import { AboutPage } from './pages/AboutPage';
-import { AccountPage } from './pages/account/AccountPage';
-import { ForYouPage } from './pages/account/ForYouPage';
-import { OnboardingPage } from './pages/account/OnboardingPage';
-import { PrivacyPage } from './pages/account/PrivacyPage';
-import { SignInPage } from './pages/account/SignInPage';
-import { ArchivePage, DayPage } from './pages/ArchivePage';
-import { ExplorePage } from './pages/ExplorePage';
 import { HomePage } from './pages/HomePage';
-import { PicksPage } from './pages/PicksPage';
-import { SavedPage } from './pages/SavedPage';
-import { SectionPage } from './pages/SectionPage';
-import { SourcesPage } from './pages/SourcesPage';
-import { StoryPage } from './pages/StoryPage';
+
+// Every page but Home is its own chunk, so the first visit downloads only what Home needs.
+const AboutPage = lazy(() => import('./pages/AboutPage').then((m) => ({ default: m.AboutPage })));
+const AccountPage = lazy(() => import('./pages/account/AccountPage').then((m) => ({ default: m.AccountPage })));
+const ForYouPage = lazy(() => import('./pages/account/ForYouPage').then((m) => ({ default: m.ForYouPage })));
+const OnboardingPage = lazy(() => import('./pages/account/OnboardingPage').then((m) => ({ default: m.OnboardingPage })));
+const PrivacyPage = lazy(() => import('./pages/account/PrivacyPage').then((m) => ({ default: m.PrivacyPage })));
+const SignInPage = lazy(() => import('./pages/account/SignInPage').then((m) => ({ default: m.SignInPage })));
+const ExplorePage = lazy(() => import('./pages/ExplorePage').then((m) => ({ default: m.ExplorePage })));
+const PicksPage = lazy(() => import('./pages/PicksPage').then((m) => ({ default: m.PicksPage })));
+const SavedPage = lazy(() => import('./pages/SavedPage').then((m) => ({ default: m.SavedPage })));
+const SectionPage = lazy(() => import('./pages/SectionPage').then((m) => ({ default: m.SectionPage })));
+const SourcesPage = lazy(() => import('./pages/SourcesPage').then((m) => ({ default: m.SourcesPage })));
+const StoryPage = lazy(() => import('./pages/StoryPage').then((m) => ({ default: m.StoryPage })));
+const ArchivePage = lazy(() => import('./pages/ArchivePage').then((m) => ({ default: m.ArchivePage })));
+const DayPage = lazy(() => import('./pages/ArchivePage').then((m) => ({ default: m.DayPage })));
 
 function useNow(intervalMs = 60_000): Date {
   const [now, setNow] = useState(() => new Date());
@@ -119,7 +122,9 @@ export function App({ source, account }: { source?: DataSource; account?: { conf
         <div ref={setHeroSlot} className="hero-slot" />
         {/* Keyed by page: without view transitions the new page plays a short CSS entrance instead (styles/motion.css). */}
         <div key={routePath(hash)} className="container site-main route-view">
-          <Page route={route} now={now} meta={meta.status === 'ready' ? meta.data : null} heroSlot={heroSlot} />
+          <Suspense fallback={<Loading rows={2} />}>
+            <Page route={route} now={now} meta={meta.status === 'ready' ? meta.data : null} heroSlot={heroSlot} />
+          </Suspense>
         </div>
       </main>
       <Footer meta={meta.status === 'ready' ? meta.data : null} />
