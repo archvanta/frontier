@@ -234,3 +234,56 @@ def test_real_ctranslate2_engine_path(tmp_path):
     out = engine.translate(["Open model released. Regulators publish draft rules!", "", "A chip"])
     assert len(out) == 3 and out[1] == ""
     assert all(isinstance(o, str) and o for o in (out[0], out[2]))
+
+
+def test_nllb_replaces_argos_translations_but_never_the_reverse():
+    from signal_pipeline.translate import ENGINE, NLLB_ENGINE, TranslateStep
+
+    argos = {"lang": "en", "tr": {"fa": {"title": "x", "engine": ENGINE}}}
+    nllb = {"lang": "en", "tr": {"fa": {"title": "x", "engine": NLLB_ENGINE}}}
+    assert TranslateStep.wanted(argos, NLLB_ENGINE)
+    assert not TranslateStep.wanted(nllb, NLLB_ENGINE)
+    assert not TranslateStep.wanted(nllb, ENGINE)
+    assert not TranslateStep.wanted(argos, ENGINE)
+    assert TranslateStep.wanted({"lang": "en"}, ENGINE)
+    assert not TranslateStep.wanted({"lang": "fa"}, NLLB_ENGINE)
+
+
+def test_nllb_engine_tags_source_and_target(tmp_path, monkeypatch):
+    import sys
+    import types
+
+    from signal_pipeline.translate import NllbEngine
+
+    (tmp_path / "model.bin").write_bytes(b"")
+    (tmp_path / "sentencepiece.bpe.model").write_bytes(b"")
+    seen = {}
+
+    class SP:
+        def __init__(self, model_file):
+            pass
+
+        def encode(self, s, out_type=str):
+            return s.split()
+
+        def decode(self, pieces):
+            return " ".join(pieces)
+
+    class Result:
+        def __init__(self, toks):
+            self.hypotheses = [toks]
+
+    class Translator:
+        def __init__(self, *a, **k):
+            pass
+
+        def translate_batch(self, batch, target_prefix, **k):
+            seen["batch"], seen["prefix"] = batch, target_prefix
+            return [Result(["pes_Arab", "سلام"]) for _ in batch]
+
+    monkeypatch.setitem(sys.modules, "sentencepiece", types.SimpleNamespace(SentencePieceProcessor=SP))
+    monkeypatch.setitem(sys.modules, "ctranslate2", types.SimpleNamespace(Translator=Translator))
+    out = NllbEngine(tmp_path).translate(["Hello world"])
+    assert seen["batch"] == [["eng_Latn", "Hello", "world", "</s>"]]
+    assert seen["prefix"] == [["pes_Arab"]]
+    assert out == ["سلام"]
