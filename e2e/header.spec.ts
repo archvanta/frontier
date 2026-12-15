@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test';
 
 test('header is a full-width bar that stays at the top while scrolling', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   const header = page.locator('.site-header');
   const box = await header.boundingBox();
   expect(box!.x).toBeLessThanOrEqual(0.5);
@@ -13,7 +13,7 @@ test('header is a full-width bar that stays at the top while scrolling', async (
 
 test('drop-downs open on click, move with the arrow keys and close with Escape, outside click and navigation', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   const trigger = page.getByRole('button', { name: 'Categories' });
   const panel = page.getByRole('list', { name: 'Categories' });
   await expect(trigger).toHaveAttribute('aria-expanded', 'false');
@@ -47,7 +47,7 @@ test('drop-downs open on click, move with the arrow keys and close with Escape, 
   // Choosing a row navigates and closes the panel.
   await trigger.click();
   await panel.getByRole('link', { name: /Policy/ }).click();
-  await expect(page).toHaveURL(/#\/explore\?c=policy$/);
+  await expect(page).toHaveURL(/\/frontier\/(fa\/)?explore\/\?c=policy$/);
   await expect(panel).toBeHidden();
   await trigger.click();
   await expect(panel.getByRole('link', { name: /Policy/ })).toHaveAttribute('aria-current', 'page');
@@ -56,7 +56,7 @@ test('drop-downs open on click, move with the arrow keys and close with Escape, 
 test('Persian header mirrors: wordmark on the right, call-to-action on the left, drop-down stays on screen', async ({ page }) => {
   await page.addInitScript(() => window.localStorage.setItem('signal-ai:locale', 'fa'));
   await page.setViewportSize({ width: 1280, height: 800 });
-  await page.goto('./#/');
+  await page.goto('./');
   const word = await page.locator('.wordmark').boundingBox();
   const cta = await page.locator('.header-cta').boundingBox();
   expect(word!.x).toBeGreaterThan(640);
@@ -72,7 +72,7 @@ test('no horizontal overflow or clipped header between 1181px and the mobile bre
     await page.addInitScript((l) => window.localStorage.setItem('signal-ai:locale', l), locale);
     for (const width of [1181, 1280]) {
       await page.setViewportSize({ width, height: 800 });
-      await page.goto('./#/');
+      await page.goto('./');
       await expect(page.locator('.header-cta')).toBeVisible();
       const over = await page.evaluate(() => {
         const bar = document.querySelector('.header-bar')!;
@@ -85,7 +85,7 @@ test('no horizontal overflow or clipped header between 1181px and the mobile bre
 
 test.describe('theme', () => {
   test('dark is the default, the toggle switches to light and the choice survives reloads and language changes', async ({ page }) => {
-    await page.goto('./#/');
+    await page.goto('./');
     const html = page.locator('html');
     await expect(html).toHaveAttribute('data-theme', 'dark');
     await page.getByRole('button', { name: 'Switch to light theme' }).click();
@@ -104,7 +104,7 @@ test.describe('theme', () => {
   test('the saved theme is applied before the app loads, so there is no flash', async ({ page }) => {
     await page.addInitScript(() => window.localStorage.setItem('signal-ai:theme', 'light'));
     await page.route('**/assets/*.js', (route) => route.abort()); // the app bundle never runs
-    await page.goto('./#/', { waitUntil: 'domcontentloaded' });
+    await page.goto('./', { waitUntil: 'domcontentloaded' });
     await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
     expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe('rgb(255, 255, 255)');
   });
@@ -113,7 +113,7 @@ test.describe('theme', () => {
     await page.addInitScript(() => window.localStorage.setItem('signal-ai:theme', 'light'));
     for (const width of [375, 1440]) {
       await page.setViewportSize({ width, height: 900 });
-      for (const route of ['#/', '#/explore', '#/saved', '#/about']) {
+      for (const route of ['', 'explore/', 'saved/', 'about/']) {
         await page.goto(`./${route}`);
         await expect(page.locator('main')).toBeVisible();
         const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
@@ -121,7 +121,7 @@ test.describe('theme', () => {
       }
     }
     await page.setViewportSize({ width: 1440, height: 900 });
-    await page.goto('./#/');
+    await page.goto('./');
     await expect(page.getByTestId('hero-slide').first()).toBeAttached();
     // The hero stays a dark stage in the light theme: its title is white.
     expect(await page.locator('.nh-slide.is-active .nh-title').evaluate((el) => getComputedStyle(el).color)).toBe('rgb(255, 255, 255)');
@@ -146,7 +146,7 @@ test.describe('theme', () => {
 });
 
 test('the site is called FRONTIER in the tab title, the wordmark and the footer, in both languages', async ({ page }) => {
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page).toHaveTitle(/FRONTIER/);
   await expect(page.locator('.wordmark-text')).toHaveText('FRONTIER');
   await expect(page.getByRole('link', { name: 'FRONTIER' }).first()).toBeVisible();
@@ -160,7 +160,7 @@ test('the site is called FRONTIER in the tab title, the wordmark and the footer,
 for (const theme of ['dark', 'light'] as const) {
   test(`the logo is the bare arrow glyph, no tile behind it, and stands out from the header — ${theme}`, async ({ page }) => {
     await page.addInitScript((t) => localStorage.setItem('signal-ai:theme', t), theme);
-    await page.goto('./#/');
+    await page.goto('./');
     const glyph = page.locator('.wordmark-glyph');
     await expect(glyph).toBeVisible();
     const m = await page.evaluate(() => {
@@ -205,7 +205,7 @@ for (const theme of ['dark', 'light'] as const) {
 test('the source code link opens the repository in a new tab from the footer and the phone menu, in both languages', async ({ page }) => {
   const repo = 'https://github.com/archvanta/frontier';
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   const footer = page.locator('.site-footer').getByRole('link', { name: 'GitHub' });
   await expect(footer).toHaveAttribute('href', repo);
   await expect(footer).toHaveAttribute('target', '_blank');

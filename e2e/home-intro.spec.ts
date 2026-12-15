@@ -4,7 +4,7 @@ const KEY = 'signal-ai:followed-topics:v1';
 
 test('homepage order: short masthead, hero, story rows, topics to follow, Latest News', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   const h1 = page.getByRole('heading', { level: 1 });
   await expect(h1).toHaveText('FRONTIER');
   await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1);
@@ -38,7 +38,7 @@ test('homepage order: short masthead, hero, story rows, topics to follow, Latest
 test('"Today’s top stories" on the masthead brings the hero into view', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('./#/');
+  await page.goto('./');
   await page.locator('.hm-cta').click();
   await expect(page.locator('.nh-main')).toBeInViewport({ ratio: 0.8 });
 });
@@ -46,7 +46,7 @@ test('"Today’s top stories" on the masthead brings the hero into view', async 
 test('"Skip to the news" under the topics goes to Latest News', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('./#/');
+  await page.goto('./');
   await page.locator('#follow').scrollIntoViewIfNeeded();
   await page.getByRole('button', { name: /Skip to the news/ }).click();
   await expect(page.locator('#latest .section-title')).toBeInViewport();
@@ -54,7 +54,7 @@ test('"Skip to the news" under the topics goes to Latest News', async ({ page })
 
 test('choosing topics is saved on this device and puts those stories first', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
-  await page.goto('./#/');
+  await page.goto('./');
   const order = () =>
     page
       .locator('.day-section [data-testid=story-card]')
@@ -86,7 +86,7 @@ test('choosing topics is saved on this device and puts those stories first', asy
 test('Persian: intro and topics are right-to-left with a Latin wordmark', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('signal-ai:locale', 'fa'));
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
   const h1 = page.getByRole('heading', { level: 1 });
   await expect(h1).toHaveText('FRONTIER');
@@ -98,7 +98,7 @@ test('Persian: intro and topics are right-to-left with a Latin wordmark', async 
 
 test('four desks sit under the masthead, each with a small icon, and lead to their pages', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   const desks = page.locator('.hm-desks .hm-desk');
   await expect(desks).toHaveCount(4);
   await expect(desks.nth(0)).toContainText('AI News');
@@ -122,26 +122,26 @@ test('four desks sit under the masthead, each with a small icon, and lead to the
     ['videos', 'videos'],
   ] as const) {
     await page.locator(`.hm-desk[data-desk=${desk}]`).click();
-    await expect(page).toHaveURL(new RegExp(`#/${route}$`));
+    await expect(page).toHaveURL(new RegExp(`/${route}/$`));
     await page.goBack();
   }
 });
 
 test('the Sections menu also lists AI News', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   await page.getByRole('button', { name: 'Sections' }).click();
   const item = page.locator('.site-header').getByRole('link', { name: /AI News/ });
   await expect(item).toBeVisible();
   await expect(item).toContainText('slideshow');
   await item.click();
-  await expect(page).toHaveURL(/#\/ai-news$/);
+  await expect(page).toHaveURL(/\/frontier\/(fa\/)?ai-news\/$/);
 });
 
 test('masthead film: loads nothing up front, has a poster, and stands still under reduced motion', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
-  await page.goto('./#/');
+  await page.goto('./');
   const film = page.locator('.hm-film');
   await expect(film).toHaveAttribute('preload', 'none');
   await expect(film).toHaveAttribute('aria-hidden', 'true');
@@ -153,7 +153,7 @@ test('masthead film: loads nothing up front, has a poster, and stands still unde
 
 test('AI News page is the news front page: slideshow, then the feed, no masthead', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/ai-news');
+  await page.goto('./ai-news/');
   await expect(page.locator('.home-masthead')).toHaveCount(0);
   await expect(page.locator('#follow')).toHaveCount(0);
   await expect(page.getByRole('heading', { level: 1 })).toHaveCount(1);
@@ -165,7 +165,7 @@ test('AI News page is the news front page: slideshow, then the feed, no masthead
 
 test('home feed labels stories of AI Games, Data Centers and Videos and can filter to them', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   const badge = page.locator('#latest .sec-badge').first();
   await expect(badge).toBeVisible();
   const name = (await badge.textContent())!.trim();
@@ -183,7 +183,7 @@ test('home feed labels stories of AI Games, Data Centers and Videos and can filt
 
 test('masthead numbers come from the stored feed: last update, stories in 24 hours, active sources', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   const stats = page.locator('.hm-stats .hm-stat');
   await expect(stats).toHaveCount(3);
   await expect(stats.nth(0).locator('dt')).toHaveText('Updated');
@@ -197,7 +197,7 @@ test('masthead numbers come from the stored feed: last update, stories in 24 hou
 
 test('desks carry the count of stories from the last 24 hours, and nothing is shown when there are none', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.locator('.hm-stats .hm-stat').nth(1).locator('dd')).toHaveText(/\d/);
   const news = page.locator('.hm-desk[data-desk=ai-news] .hm-desk-count');
   await expect(news).toHaveText(/^\+\d+/);
@@ -207,7 +207,7 @@ test('desks carry the count of stories from the last 24 hours, and nothing is sh
 test('Persian masthead: right-to-left numbers and desks, on a phone without sideways scroll', async ({ page }) => {
   await page.addInitScript(() => localStorage.setItem('signal-ai:locale', 'fa'));
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.locator('.hm-stats .hm-stat').nth(1).locator('dt')).toHaveText('تازهٔ ۲۴ ساعت');
   await expect(page.locator('.hm-stats .hm-stat').nth(1).locator('dd')).toHaveText(/^[۰-۹٬,]+$/);
   await expect(page.locator('.hm-desk')).toHaveCount(4);

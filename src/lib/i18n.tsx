@@ -1,5 +1,7 @@
-import { createContext, useCallback, useContext, useLayoutEffect, useMemo, useState, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { runTransition } from './motion';
+import { localeFromPath, pathFor, routeFromLocation, setLinkLocale } from './paths';
+import { go, NAV_EVENT } from './router';
 import type { CategoryId, Locale, PickWindow, SectionId } from './types';
 
 const en = {
@@ -591,11 +593,22 @@ interface I18nValue {
 
 const I18nContext = createContext<I18nValue | null>(null);
 
+/**
+ * The language comes from the address: `/fa/...` is Persian, everything else English. Switching language moves to
+ * the same page in the other language (a real URL, so both versions can be shared and found). `initial` pins the
+ * language (tests, and pages outside the router).
+ */
 export function I18nProvider({ children, initial }: { children: ReactNode; initial?: Locale }) {
-  const [locale, setLocaleState] = useState<Locale>(() => initial ?? initialLocale());
+  const [locale, setLocaleState] = useState<Locale>(
+    () => initial ?? (typeof window !== 'undefined' ? localeFromPath(window.location.pathname) : 'en'),
+  );
+  // Links rendered below this point are written in this language (lib/paths.ts brandHref).
+  setLinkLocale(locale);
+  const current = useRef(locale);
 
   // Layout effect: inside a language view transition the new direction must be on <html> before the new snapshot.
   useLayoutEffect(() => {
+    current.current = locale;
     const root = document.documentElement;
     root.lang = locale;
     root.dir = dirFor(locale);
@@ -606,9 +619,30 @@ export function I18nProvider({ children, initial }: { children: ReactNode; initi
     }
   }, [locale]);
 
-  // A short cross-fade between the two layouts (RTL ↔ LTR) instead of a jump; instant without view transitions.
-  const setLocale = useCallback((l: Locale) => runTransition(() => setLocaleState(l), 'lang'), []);
-  const toggle = useCallback(() => runTransition(() => setLocaleState((l) => (l === 'en' ? 'fa' : 'en')), 'lang'), []);
+  // Follow the address: links, Back and Forward can change the language.
+  useEffect(() => {
+    if (initial !== undefined) return;
+    const sync = () => {
+      const next = localeFromPath(window.location.pathname);
+      // A short cross-fade between the two layouts (RTL ↔ LTR) instead of a jump; instant without view transitions.
+      if (next !== current.current) runTransition(() => setLocaleState(next), 'lang');
+    };
+    window.addEventListener('popstate', sync);
+    window.addEventListener(NAV_EVENT, sync);
+    return () => {
+      window.removeEventListener('popstate', sync);
+      window.removeEventListener(NAV_EVENT, sync);
+    };
+  }, [initial]);
+
+  const setLocale = useCallback(
+    (l: Locale) => {
+      if (initial === undefined && typeof window !== 'undefined') go(pathFor(routeFromLocation(window.location), l));
+      else runTransition(() => setLocaleState(l), 'lang');
+    },
+    [initial],
+  );
+  const toggle = useCallback(() => setLocale(locale === 'en' ? 'fa' : 'en'), [locale, setLocale]);
   const value = useMemo<I18nValue>(
     () => ({ locale, dir: dirFor(locale), t: (k, v) => translate(locale, k, v), setLocale, toggle }),
     [locale, setLocale, toggle],

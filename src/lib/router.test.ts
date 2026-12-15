@@ -1,6 +1,7 @@
 import { act, renderHook } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { href, parseHash, useHash } from './router';
+import { go as goTo, href, parseHash, useHash } from './router';
+import { BASE, pathFor } from './paths';
 
 describe('parseHash', () => {
   it('parses home with page', () => {
@@ -38,7 +39,7 @@ describe('parseHash', () => {
     expect(parseHash('#/privacy')).toEqual({ name: 'privacy' });
   });
   it('builds hrefs without empty params', () => {
-    expect(href('/explore', { q: 'claude', c: '', page: undefined })).toBe('#/explore?q=claude');
+    expect(href('/explore', { q: 'claude', c: '', page: undefined })).toBe(`${BASE}explore/?q=claude`);
   });
 });
 
@@ -46,24 +47,23 @@ describe('useHash', () => {
   type Doc = { startViewTransition?: unknown };
   afterEach(() => {
     delete (document as unknown as Doc).startViewTransition;
-    history.replaceState(null, '', '#/');
+    history.replaceState(null, '', pathFor('/', 'en'));
   });
 
   const go = (hash: string) =>
     act(() => {
-      history.pushState(null, '', hash);
-      window.dispatchEvent(new HashChangeEvent('hashchange'));
+      goTo(pathFor(hash.replace(/^#/, ''), 'en'));
     });
 
   it('follows the URL at once when the browser has no view transitions', () => {
-    history.replaceState(null, '', '#/');
+    history.replaceState(null, '', pathFor('/', 'en'));
     const { result } = renderHook(() => useHash());
     go('#/archive');
     expect(result.current).toBe('#/archive');
   });
 
   it('keeps the old page on screen until the transition captures it, and skips the transition for query changes', () => {
-    history.replaceState(null, '', '#/explore');
+    history.replaceState(null, '', pathFor('/explore', 'en'));
     const pending: (() => void)[] = [];
     const start = vi.fn((cb: () => void) => {
       pending.push(cb);
@@ -84,7 +84,7 @@ describe('useHash', () => {
   });
 
   it('folds a query added during a transition into it, and lets a newer page change win', () => {
-    history.replaceState(null, '', '#/');
+    history.replaceState(null, '', pathFor('/', 'en'));
     const pending: (() => void)[] = [];
     const start = vi.fn((cb: () => void) => {
       pending.push(cb);

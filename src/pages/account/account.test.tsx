@@ -1,3 +1,5 @@
+import { href } from '../../lib/router';
+import { currentRoute, setRoute } from '../../test/route';
 import { act, cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { App } from '../../App';
@@ -12,7 +14,7 @@ import type { Article, Locale } from '../../lib/types';
 const TEST_PASSWORD = 'frontier-pass-123';
 
 function renderApp(hash: string, backend?: AccountBackend, locale: Locale = 'en') {
-  window.location.hash = hash;
+  setRoute(hash);
   const account = backend
     ? { backend }
     : { config: { mode: 'off' as const, url: '', key: '', problems: ['VITE_SUPABASE_URL', 'VITE_SUPABASE_PUBLISHABLE_KEY'] } };
@@ -25,7 +27,7 @@ function renderApp(hash: string, backend?: AccountBackend, locale: Locale = 'en'
 
 async function go(hash: string) {
   await act(async () => {
-    window.location.hash = hash;
+    setRoute(hash);
     window.dispatchEvent(new HashChangeEvent('hashchange'));
   });
 }
@@ -53,7 +55,7 @@ beforeEach(() => {
 });
 afterEach(() => {
   cleanup();
-  window.location.hash = '';
+  setRoute('');
 });
 
 describe('public browsing', () => {
@@ -75,7 +77,7 @@ describe('public browsing', () => {
     expect(await screen.findByRole('link', { name: 'Sign in' })).toBeInTheDocument();
     await go('#/for-you');
     expect(await screen.findByText('Sign in to see this page')).toBeInTheDocument();
-    expect(within(screen.getByRole('main')).getByRole('link', { name: 'Sign in' })).toHaveAttribute('href', '#/signin?next=%2Ffor-you');
+    expect(within(screen.getByRole('main')).getByRole('link', { name: 'Sign in' })).toHaveAttribute('href', href('/signin', { next: '/for-you' }));
   });
 });
 
@@ -95,7 +97,7 @@ describe('username and password sign-in', () => {
 
     typePassword(TEST_PASSWORD);
     submitAuth('Create account');
-    await waitFor(() => expect(window.location.hash).toBe('#/welcome'));
+    await waitFor(() => expect(currentRoute()).toBe('#/welcome'));
     expect(await screen.findByTestId('onboarding')).toHaveAttribute('data-step', '1');
   });
 
@@ -109,7 +111,7 @@ describe('username and password sign-in', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('username or password is incorrect');
     typePassword(TEST_PASSWORD);
     submitAuth('Sign in');
-    await waitFor(() => expect(window.location.hash).toBe('#/welcome'));
+    await waitFor(() => expect(currentRoute()).toBe('#/welcome'));
   });
 
   it('renders RTL while credential inputs stay LTR', async () => {
@@ -187,7 +189,7 @@ describe('profile and onboarding', () => {
     expect((await backend.getProfile()).onboardingCompletedAt).toBeNull();
 
     fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
-    await waitFor(() => expect(window.location.hash).toBe('#/for-you'));
+    await waitFor(() => expect(currentRoute()).toBe('#/for-you'));
     const p = await backend.getProfile();
     expect(p.displayName).toBe('Ada');
     expect(p.onboardingCompletedAt).not.toBeNull();
@@ -202,7 +204,7 @@ describe('profile and onboarding', () => {
     await waitFor(() => expect(screen.getByTestId('onboarding')).toHaveAttribute('data-step', '4'));
     fireEvent.click(screen.getByRole('button', { name: 'Finish' }));
     expect(await screen.findByRole('alert')).toHaveTextContent('Couldn’t reach the sign-in service');
-    expect(window.location.hash).toBe('#/welcome');
+    expect(currentRoute()).toBe('#/welcome');
     expect((await base.getProfile()).onboardingCompletedAt).toBeNull();
   });
 
@@ -211,7 +213,7 @@ describe('profile and onboarding', () => {
     fireEvent.change(await screen.findByLabelText('نام کاربری'), { target: { value: 'newuser' } });
     fireEvent.change(screen.getByLabelText('رمز عبور'), { target: { value: TEST_PASSWORD } });
     fireEvent.click(screen.getByRole('button', { name: 'ساخت حساب' }));
-    await waitFor(() => expect(window.location.hash).toBe('#/welcome'));
+    await waitFor(() => expect(currentRoute()).toBe('#/welcome'));
     await screen.findByTestId('onboarding');
     expect(document.documentElement.lang).toBe('fa');
     view.unmount();
@@ -233,7 +235,7 @@ describe('profile and onboarding', () => {
     typeUsername('ada');
     typePassword(TEST_PASSWORD);
     submitAuth('Sign in');
-    await waitFor(() => expect(window.location.hash).toBe('#/for-you'));
+    await waitFor(() => expect(currentRoute()).toBe('#/for-you'));
   });
 
   it('updates the profile and preferences from account settings', async () => {
@@ -261,7 +263,7 @@ describe('profile and onboarding', () => {
     expect(go).toBeDisabled();
     fireEvent.change(screen.getByLabelText('Type your username to confirm'), { target: { value: 'ada' } });
     fireEvent.click(go);
-    await waitFor(() => expect(window.location.hash).toBe('#/'));
+    await waitFor(() => expect(currentRoute()).toBe('#/'));
     expect(await screen.findByRole('link', { name: 'Sign in' })).toBeInTheDocument();
     expect(await backend.currentUser()).toBeNull();
   });

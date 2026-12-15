@@ -1,3 +1,4 @@
+import { routeFromLocation } from '../lib/paths';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { sortNewestFirst, uniqueById } from '../lib/archive';
 import { useData } from '../lib/dataContext';
@@ -16,7 +17,7 @@ const LEAVE_MS = 520;
 const CARDS = 12;
 
 function shouldRun(): boolean {
-  return INTRO_ENABLED && motionMode() !== 'reduced' && !introSeen() && parseHash(window.location.hash).name === 'home';
+  return INTRO_ENABLED && motionMode() !== 'reduced' && !introSeen() && parseHash(routeFromLocation(window.location)).name === 'home';
 }
 
 /**
