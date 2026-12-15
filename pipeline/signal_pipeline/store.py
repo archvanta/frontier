@@ -13,6 +13,7 @@ from pathlib import Path
 from typing import Any
 
 from . import config
+from .feeds import build_feed
 from .normalize import to_iso
 from .schema import SCHEMA_VERSION, ordered_article
 
@@ -135,6 +136,10 @@ class Store:
             self.out / "search-index.json",
             dumps({"schemaVersion": SCHEMA_VERSION, "windowDays": config.SEARCH_WINDOW_DAYS, "entries": entries}),
         )
+
+        newest = sort_newest_first([a for a in articles if a["day"] >= start])
+        changed |= write_if_changed(self.out / "feed.xml", build_feed(newest, fa=False))
+        changed |= write_if_changed(self.out / "feed.fa.xml", build_feed(newest, fa=True))
 
         changed |= write_if_changed(self.out / "sources.json", dumps({"schemaVersion": SCHEMA_VERSION, "sources": sources}))
         if picks is not None:

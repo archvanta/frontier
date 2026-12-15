@@ -120,7 +120,7 @@ export function App({ source, account }: { source?: DataSource; account?: { conf
           {t('mock_banner')}
         </p>
       )}
-      <Header route={route} />
+      <Header route={route} updatedAt={meta.status === 'ready' ? (meta.data?.dataUpdatedAt ?? null) : null} />
       <main id="main">
         {/* Edge-to-edge slot for the homepage hero, which lives outside the width-limited column. */}
         <div ref={setHeroSlot} className="hero-slot" />

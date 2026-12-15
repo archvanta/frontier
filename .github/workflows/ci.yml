@@ -28,6 +28,14 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Data freshness (warning only)
+        run: |
+          node -e '
+            const m = require("./public/data/meta.json");
+            const h = (Date.now() - Date.parse(m.dataUpdatedAt)) / 36e5;
+            const msg = `News data last updated ${m.dataUpdatedAt} (${h.toFixed(1)} h ago)`;
+            console.log(h > 3 ? `::warning title=Stale news data::${msg}; the collector should run at least every 3 h.` : msg);
+          '
       - run: npm run typecheck
       - run: npm run lint
       - run: npm test
