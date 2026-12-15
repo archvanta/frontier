@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-14T09:00:00Z",
+ "asOf": "2026-12-15T00:46:47Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,345 +10,361 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-13T09:00:00Z",
-   "to": "2026-12-14T09:00:00Z",
+   "from": "2026-12-14T00:46:47Z",
+   "to": "2026-12-15T00:46:47Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "30e0c28c816b8c48",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-      "excerpt": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email, free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with…",
+      "id": "a814d064536f0399",
+      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+      "excerpt": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19. The piano introduces the melody, and the cello picks it up a few bars later. We asked GPT-6.3 Astra in Codex to follow that melody as it passes between the two musicians…",
       "lang": "en",
-      "publishedAt": "2026-12-14T05:10:05Z",
+      "publishedAt": "2026-12-15T00:13:44Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-14T05:44:01Z",
-      "day": "2026-12-14",
-      "category": "policy",
-      "tags": [
-       "australian politics",
-       "australia news",
-       "ai (artificial intelligence)",
-       "technology",
-       "openai",
-       "anthropic"
-      ],
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-15",
+      "category": "models",
+      "tags": [],
       "entities": [
-       "anthropic",
        "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://i.guim.co.uk/img/media/863258d7460bf1f312c0b664e482ea8e3d774314/259_0_2953_2363/master/2953.jpg?width=700&quality=85&auto=format&fit=max&s=21615e4be1b946d0fccdd94fa56ea6bf",
-       "credit": "Photograph: Hilary Wardhaugh/Getty Images",
+       "url": "https://i4.ytimg.com/vi/kqCv05HrLrU/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "30e0c28c816b8c48",
+      "video": {
+       "provider": "youtube",
+       "id": "kqCv05HrLrU",
+       "url": "https://www.youtube.com/watch?v=kqCv05HrLrU"
+      },
+      "eventId": "a814d064536f0399",
       "related": [],
       "score": {
-       "total": 61.8,
+       "total": 74.4,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.1,
-        "topic": 85.0,
-        "novelty": 90.0
+        "recency": 96.9,
+        "topic": 100.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "رقابت با بقای ما: سبزها خواستار کنترل های فوری هوش مصنوعی هستند زیرا آلبانز با OpenAI و Anthropic سر و کار دارد.",
-        "excerpt": "منحصر به فرد: دیوید پاپل اصلاحات کپی رایت را رد می کند، به طور بالقوه برنامه های هوش مصنوعی آن را دریافت ایمیل سیاسی روزانه ما، برنامه آزاد یا پادکست اخبار روزانه است که دولت کار باید فورا کنترل های دقیق در فن آوری هوش مصنوعی پیشرفته، رهبر سبزها، دیوید پولبری، هشدار داده است که انجام این کار \"به همراه ...",
+        "title": "Rachmaninoff - Andante از Cello Sonata، Op. ۱۹- یونس کیم و کریستین مک ترکی",
+        "excerpt": "از شما خواسته شد تا عملکرد کامل را از نسخه GPT-6.3 Astra انجام دهید. اینجاست! جونا کیم و کریستین مک ترکی، سومین حرکت سرجی راچیوف برای سونتا و پیانو در G Minor، Op. 19 پیانو melody را معرفی می کند و Cello آن را چند بار بعد انتخاب می کند. ما از GPT-6.3 Astra در Codex خواستیم که ملودی را همانطور که بین دو موسیقیدان می گذرد، دنبال کند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T05:44:01Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
      "rank": 1,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "4af47e0c2739536e",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-companies-running-mafia-style-protection-racket-we-need-urgent-government-action-now-australia-cyberattacks",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Frontier AI companies are running a mafia-style protection racket - we need urgent government action now | Alan Finkel",
-      "excerpt": "The role of the government is to protect its citizens, including their data. Tech firms must be held accountable In the first half of December, we have seen an explosion of AI weaponisation to hack government and corporate databases to steal sensitive information for sale or blackmail. Just this month, hacking attacks in Australia have reached a crescendo, with major data breaches affecting…",
+      "id": "b9eb9198d5406156",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
       "lang": "en",
-      "publishedAt": "2026-12-14T03:39:58Z",
+      "publishedAt": "2026-12-14T17:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-14T05:44:01Z",
+      "fetchedAt": "2026-12-15T02:06:23Z",
       "day": "2026-12-14",
-      "category": "policy",
+      "category": "models",
       "tags": [
-       "ai (artificial intelligence)",
-       "hacking",
-       "cybercrime"
+       "ai",
+       "apps",
+       "google",
+       "instinct"
       ],
-      "entities": [],
-      "brand": null,
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
       "image": {
-       "url": "https://i.guim.co.uk/img/media/c0aac45b57e67a2c562f39beeb39c46239c4466e/837_0_5646_4517/master/5646.jpg?width=700&quality=85&auto=format&fit=max&s=3b3864d173beadd9a161a6f1c0eb374c",
-       "credit": "Photograph: Kin Cheung/AP",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
       },
-      "eventId": "4af47e0c2739536e",
-      "related": [],
+      "eventId": "b9eb9198d5406156",
+      "related": [
+       "77921cb5c7b3b91b"
+      ],
       "score": {
-       "total": 60.3,
+       "total": 72.0,
        "parts": {
         "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 73.5,
-        "topic": 85.0,
-        "novelty": 88.9
+        "corroboration": 50.0,
+        "recency": 63.8,
+        "topic": 100.0,
+        "novelty": 77.8
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "شرکت های امنیتی مرزی یک راکت محافظت از سبک مافیایی را اجرا می کنند – ما اکنون به اقدام فوری دولت نیاز داریم – الن فینکل",
-        "excerpt": "نقش دولت این است که از شهروندان خود، از جمله داده هایشان محافظت کند. شرکت های فناوری باید در نیمه اول ماه دسامبر پاسخگو باشند، ما شاهد انفجار سلاح های هوش مصنوعی برای هک کردن دولت و پایگاه داده های شرکتی برای سرقت اطلاعات حساس برای فروش یا ایمیل های سیاه هستیم. فقط در ماه جاری، حملات هک در استرالیا به یک نتیجه رسیده است، با نقض داده های عمده ای که بر ...",
+        "title": "عامل جدید Google Gemini در Muse و Instinct",
+        "excerpt": "گوگل عامل جدید Gemini را در دسترس کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی قرار می دهد.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T05:44:01Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
      "rank": 2,
-     "sources": 1,
+     "sources": 2,
      "reason": [
       "tier-2",
+      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "a815763063e68075",
-      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "sourceId": "two-minute-papers",
-      "sourceName": "Two Minute Papers (YouTube)",
-      "title": "DeepMind's New AI Just Changed Medicine Forever",
-      "excerpt": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers My earlier interviews with the creators: Demis Hassabis: https://www.youtube.com/watch?v=huAwz_BR8WM John Jumper: https://www.youtube.com/watch?v=Vhcwjzeukts Pushmeet Kohli: https://www.youtube.com/watch?v=Wkaw03p3BrM 📝 The AlphaFold Kinome paper is available here…",
+      "id": "7bdf2308ef136778",
+      "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+      "excerpt": "“If I had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.” - Steve Way to Danny Kurtzman of THEGOODBADTHINGS when he tried Skydive in ChatGPT for the first time. https://openai.com/index/meet-skydive/",
       "lang": "en",
-      "publishedAt": "2026-12-14T08:23:10Z",
+      "publishedAt": "2026-12-14T22:52:47Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-14T09:12:19Z",
+      "fetchedAt": "2026-12-15T02:06:23Z",
       "day": "2026-12-14",
-      "category": "hardware",
+      "category": "models",
       "tags": [],
       "entities": [
-       "google"
+       "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg",
+       "url": "https://i1.ytimg.com/vi/HyCI00V-rDA/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "pcAHBLaR3jY",
-       "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY"
+       "id": "HyCI00V-rDA",
+       "url": "https://www.youtube.com/watch?v=HyCI00V-rDA"
       },
-      "eventId": "a815763063e68075",
+      "eventId": "7bdf2308ef136778",
       "related": [],
       "score": {
-       "total": 57.8,
+       "total": 70.4,
        "parts": {
-        "reliability": 60.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.5,
-        "topic": 70.0,
-        "novelty": 100.0
+        "recency": 89.6,
+        "topic": 100.0,
+        "novelty": 75.0
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "هوش مصنوعی جدید DeepMind فقط پزشکی را برای همیشه تغییر داد",
-        "excerpt": "بازبینی شده در ۲۱ سپتامبر ۲۰۱۱. ↑ ۱۰٫۰ ۲٫۰ ۲٫۱٫۰ ۲٫۱٫۰ ۲٫۱٫۰ ۲٫۱٫۰٫۱٫۰ ۲٫۰ ۲٫۰ ۲٫۰ ۲٫۱٫۰٫۱٫۱٫۱٫۰ ۲٫۱٫۱٫۰ ۲٫۱٫۱٫۱٫۰٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۰٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۰٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫۱٫",
+        "title": "استیو راه + دنی کورتزمن React به Skydive در ChatGPT",
+        "excerpt": "اگر وقتی بدنم شروع به کاهش کرد، تمام غم و اندوه ذهنی و خود توضیحی که داشتم نداشتم. اما من بسیار سپاسگزارم که در 35 سالگی، من اکنون چیزی را برای همیشه از دست داده ام.” – استیو راه برای دنی کورتزمن از TheGOODBADT SchGS زمانی که او Skydive را در ChatGPT برای اولین بار امتحان کرد.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T09:12:19Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-3",
+      "tier-1",
       "first-report",
-      "top-factor-recency"
+      "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "147ad6f720aa56d9",
-      "url": "https://www.datacenterdynamics.com/en/marketwatch/have-you-considered-a-microgrid-strategy-to-address-power-constraints",
-      "sourceId": "datacenter-dynamics",
-      "sourceName": "DatacenterDynamics",
-      "title": "Sponsored: Have you considered a microgrid strategy to address power constraints?",
-      "excerpt": "Power is becoming a pace-setting factor for AI adoption. Microgrids could help data centers unlock capacity and accelerate time-to-power",
+      "id": "568ba423a4c2f3bd",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson",
       "lang": "en",
-      "publishedAt": "2026-12-14T09:00:00Z",
+      "publishedAt": "2026-12-14T18:16:12Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-14T09:12:19Z",
+      "fetchedAt": "2026-12-15T02:06:23Z",
       "day": "2026-12-14",
-      "category": "hardware",
-      "tags": [],
-      "entities": [],
+      "category": "products",
+      "tags": [
+       "ai",
+       "apple",
+       "gadgets",
+       "news",
+       "privacy",
+       "tech"
+      ],
+      "entities": [
+       "apple"
+      ],
       "brand": null,
       "image": {
-       "url": "https://media.datacenterdynamics.com/media/images/GettyImages-2301093455.2e16d0ba.fill-750x500.jpg",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100",
        "kind": "feed",
-       "sourceUrl": "https://www.datacenterdynamics.com/en/rss/"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "147ad6f720aa56d9",
-      "related": [],
+      "eventId": "568ba423a4c2f3bd",
+      "related": [
+       "359b4009f9ec8ec6"
+      ],
       "score": {
-       "total": 57.6,
+       "total": 68.2,
        "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 70.0,
-        "novelty": 90.9
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 68.7,
+        "topic": 65.0,
+        "novelty": 81.8
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "حمایت: آیا شما یک استراتژی ریزشبکه برای رسیدگی به محدودیت های قدرت در نظر گرفته اید؟",
-        "excerpt": "قدرت در حال تبدیل شدن به یک عامل سرعت برای پذیرش AI است. Microgrids می تواند به مراکز داده کمک کند تا ظرفیت را باز کنند و زمان به قدرت را تسریع کنند.",
+        "title": "اپل به تاخیر انداختن Siri Recap و Live Rewind",
+        "excerpt": "اپل به تاخیر انداختن Siri Recap و Live Rewind، دو ویژگی که به کاربران اجازه می دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه های همیشه لیست تبدیل کنند. ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می اندازیم در حالی که ما همچنان به اصلاح آنها و پاسخ دادن به بازخورد از مشتریان و جامعه گسترده تر ادامه می دهیم.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T09:12:19Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
      "rank": 4,
-     "sources": 1,
+     "sources": 2,
      "reason": [
-      "tier-3",
+      "tier-2",
+      "voices-2",
       "first-report",
-      "top-factor-recency"
+      "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "7d36bf785611dcc9",
-      "url": "https://www.datacenterdynamics.com/en/product-news/huawei-cloud-latam-spark-2026-unveils-agentic-cloud-product-portfolio-to-accelerate-production-scale-ai-across-latin-america",
-      "sourceId": "datacenter-dynamics",
-      "sourceName": "DatacenterDynamics",
-      "title": "Sponsored: Huawei Cloud LATAM Spark 2026 unveils agentic cloud product portfolio to accelerate production-scale AI across Latin America",
-      "excerpt": "Huawei Cloud will continue to deepen its presence in Latin America, advance agentic cloud innovation, and strengthen collaboration with ecosystem partners across industries",
+      "id": "91f25bb73689731a",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-14T08:00:00Z",
+      "publishedAt": "2026-12-14T21:49:44Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-14T09:12:19Z",
+      "fetchedAt": "2026-12-15T02:06:23Z",
       "day": "2026-12-14",
-      "category": "hardware",
+      "category": "open-source",
       "tags": [],
-      "entities": [],
+      "entities": [
+       "huggingface"
+      ],
       "brand": null,
       "image": {
-       "url": "https://media.datacenterdynamics.com/media/images/Another_Huawei.2e16d0ba.fill-750x500.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.datacenterdynamics.com/en/rss/"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference"
       },
-      "eventId": "7d36bf785611dcc9",
+      "eventId": "91f25bb73689731a",
       "related": [],
       "score": {
-       "total": 56.8,
+       "total": 67.2,
        "parts": {
-        "reliability": 60.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
-        "topic": 70.0,
-        "novelty": 94.1
+        "recency": 84.3,
+        "topic": 75.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "پشتیبانی شده: Huawei Cloud LATAM Spark 2026 از نمونه کارها Cloud Agentic رونمایی می کند تا هوش مصنوعی را در سراسر آمریکای لاتین تسریع کند.",
-        "excerpt": "Huawei Cloud همچنان حضور خود را در آمریکای لاتین، نوآوری ابر عامل و تقویت همکاری با شرکای اکوسیستم در سراسر صنایع ادامه خواهد داد.",
+        "title": "Inference: تکمیل درخواست ها در برنامه های خود روشنگری",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T09:12:19Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-3",
+      "tier-1",
       "first-report",
-      "top-factor-recency"
+      "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "009ee34a540fc704",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Claude users’ biggest request is AI safety",
-      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "id": "bec84e6e9fc191ee",
+      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Behind the scenes of Dear Upstairs Neighbors",
+      "excerpt": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel https://www.youtube.com/@googledeepmind Find us on X https://twitter.com/GoogleDeepMind Follow us on Instagram…",
       "lang": "en",
-      "publishedAt": "2026-12-13T19:33:17Z",
+      "publishedAt": "2026-12-14T21:03:59Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-13T20:26:05Z",
-      "day": "2026-12-13",
-      "category": "safety",
-      "tags": [
-       "ai",
-       "anthropic"
-      ],
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "research",
+      "tags": [],
       "entities": [
-       "anthropic"
+       "google"
       ],
-      "brand": "claude",
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
+       "url": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "009ee34a540fc704",
+      "video": {
+       "provider": "youtube",
+       "id": "PG61RxSb-Sk",
+       "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk"
+      },
+      "eventId": "bec84e6e9fc191ee",
       "related": [],
       "score": {
-       "total": 55.6,
+       "total": 67.0,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 46.0,
-        "topic": 90.0,
+        "recency": 80.7,
+        "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "بزرگترین درخواست کاربران کلود امنیت AI است",
-        "excerpt": "Anthropic از 490،074 کلود و کلود کد کاربران در مورد چگونگی تاثیر هوش مصنوعی بر زندگی خود و آنچه که آنها از شرکت می خواهند، پرسید.",
+        "title": "پشت صحنه های همسایه های عزیز",
+        "excerpt": "کاوش فرایند خلاق پشت یک فیلم متحرک ایجاد شده توسط پیکسار و DreamWorks alums، یک برنده جایزه آکادمی و محققان AI در Google DeepMind. ... نگاه به اجتماعی برای اطلاعات بیشتر در مورد Neighbor. مشترک به کانال ما https://www.youtube.com/@googledeep Mind Find us on X://twitter.com/GoogleDeepMind ما را در اینستاگرام دنبال می کند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T20:26:05Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -356,204 +372,84 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-07T09:00:00Z",
-   "to": "2026-12-14T09:00:00Z",
+   "from": "2026-12-08T00:46:47Z",
+   "to": "2026-12-15T00:46:47Z",
    "halfLifeHours": 72,
    "picks": [
     {
      "article": {
-      "id": "2ec07fa7e26ffbe6",
-      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Audio and Video Understanding in GPT-6.3 Astra",
-      "excerpt": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+      "id": "b9eb9198d5406156",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
       "lang": "en",
-      "publishedAt": "2026-12-11T21:07:55Z",
+      "publishedAt": "2026-12-14T17:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T22:28:19Z",
-      "day": "2026-12-11",
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
       "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "tags": [
+       "ai",
+       "apps",
+       "google",
+       "instinct"
       ],
-      "brand": "openai",
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
       "image": {
-       "url": "https://i1.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "DGDYHz6j2-8",
-       "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
-      },
-      "eventId": "b981da76d36a5bc0",
+      "eventId": "b9eb9198d5406156",
       "related": [
-       "b981da76d36a5bc0"
+       "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 70.7,
+       "total": 77.8,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 56.2,
+        "recency": 92.8,
         "topic": 100.0,
-        "novelty": 20.0
+        "novelty": 77.8
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "درک صدا و ویدئو در GPT-6.3 Astra",
-        "excerpt": "حالا چه خواهید ساخت که پروژه های شما می توانند ببینند و بشنوند؟ GPT-6.3 Astra درک صوتی و ویدئویی را به Codex، API پاسخ، و Agents API ارائه می دهد. Astra می تواند درک کند که چگونه گفتار، صدا و حرکت در طول زمان مناسب است. HTTPS://openai.com/index/iend 6-3-astra /",
+        "title": "عامل جدید Google Gemini در Muse و Instinct",
+        "excerpt": "گوگل عامل جدید Gemini را در دسترس کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی قرار می دهد.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T22:28:19Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
      "rank": 1,
      "sources": 2,
      "reason": [
-      "tier-1",
+      "tier-2",
       "voices-2",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "30e0c28c816b8c48",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets OpenAI and Anthropic bosses",
-      "excerpt": "Exclusive: David Shoebridge rejects Labor’s mooted copyright reforms, potentially dooming its artificial intelligence plans Get our daily political email, free app or daily news podcast The Labor government must urgently implement strict controls on advanced artificial intelligence technology, the Greens leader, David Shoebridge, has demanded, warning that not doing so would be “gambling with…",
-      "lang": "en",
-      "publishedAt": "2026-12-14T05:10:05Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-14T05:44:01Z",
-      "day": "2026-12-14",
-      "category": "policy",
-      "tags": [
-       "australian politics",
-       "australia news",
-       "ai (artificial intelligence)",
-       "technology",
-       "openai",
-       "anthropic"
-      ],
-      "entities": [
-       "anthropic",
-       "openai"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/863258d7460bf1f312c0b664e482ea8e3d774314/259_0_2953_2363/master/2953.jpg?width=700&quality=85&auto=format&fit=max&s=21615e4be1b946d0fccdd94fa56ea6bf",
-       "credit": "Photograph: Hilary Wardhaugh/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "30e0c28c816b8c48",
-      "related": [],
-      "score": {
-       "total": 65.0,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 96.4,
-        "topic": 85.0,
-        "novelty": 90.0
-       },
-       "asOf": "2026-12-14T09:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "رقابت با بقای ما: سبزها خواستار کنترل های فوری هوش مصنوعی هستند زیرا آلبانز با OpenAI و Anthropic سر و کار دارد.",
-        "excerpt": "منحصر به فرد: دیوید پاپل اصلاحات کپی رایت را رد می کند، به طور بالقوه برنامه های هوش مصنوعی آن را دریافت ایمیل سیاسی روزانه ما، برنامه آزاد یا پادکست اخبار روزانه است که دولت کار باید فورا کنترل های دقیق در فن آوری هوش مصنوعی پیشرفته، رهبر سبزها، دیوید پولبری، هشدار داده است که انجام این کار \"به همراه ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T05:44:01Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "4af47e0c2739536e",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-companies-running-mafia-style-protection-racket-we-need-urgent-government-action-now-australia-cyberattacks",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Frontier AI companies are running a mafia-style protection racket - we need urgent government action now | Alan Finkel",
-      "excerpt": "The role of the government is to protect its citizens, including their data. Tech firms must be held accountable In the first half of December, we have seen an explosion of AI weaponisation to hack government and corporate databases to steal sensitive information for sale or blackmail. Just this month, hacking attacks in Australia have reached a crescendo, with major data breaches affecting…",
-      "lang": "en",
-      "publishedAt": "2026-12-14T03:39:58Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-14T05:44:01Z",
-      "day": "2026-12-14",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "hacking",
-       "cybercrime"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/c0aac45b57e67a2c562f39beeb39c46239c4466e/837_0_5646_4517/master/5646.jpg?width=700&quality=85&auto=format&fit=max&s=3b3864d173beadd9a161a6f1c0eb374c",
-       "credit": "Photograph: Kin Cheung/AP",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "4af47e0c2739536e",
-      "related": [],
-      "score": {
-       "total": 64.6,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 95.0,
-        "topic": 85.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-14T09:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "شرکت های امنیتی مرزی یک راکت محافظت از سبک مافیایی را اجرا می کنند – ما اکنون به اقدام فوری دولت نیاز داریم – الن فینکل",
-        "excerpt": "نقش دولت این است که از شهروندان خود، از جمله داده هایشان محافظت کند. شرکت های فناوری باید در نیمه اول ماه دسامبر پاسخگو باشند، ما شاهد انفجار سلاح های هوش مصنوعی برای هک کردن دولت و پایگاه داده های شرکتی برای سرقت اطلاعات حساس برای فروش یا ایمیل های سیاه هستیم. فقط در ماه جاری، حملات هک در استرالیا به یک نتیجه رسیده است، با نقض داده های عمده ای که بر ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-14T05:44:01Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "ae17217419e68159",
-      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "id": "a814d064536f0399",
+      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "Introducing GPT-6.3 Astra",
-      "excerpt": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+      "excerpt": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19. The piano introduces the melody, and the cello picks it up a few bars later. We asked GPT-6.3 Astra in Codex to follow that melody as it passes between the two musicians…",
       "lang": "en",
-      "publishedAt": "2026-12-11T18:59:32Z",
+      "publishedAt": "2026-12-15T00:13:44Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T22:28:19Z",
-      "day": "2026-12-11",
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-15",
       "category": "models",
       "tags": [],
       "entities": [
@@ -561,38 +457,38 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i1.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+       "url": "https://i4.ytimg.com/vi/kqCv05HrLrU/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "DqJv5m-Tr6s",
-       "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
+       "id": "kqCv05HrLrU",
+       "url": "https://www.youtube.com/watch?v=kqCv05HrLrU"
       },
-      "eventId": "ae17217419e68159",
+      "eventId": "a814d064536f0399",
       "related": [],
       "score": {
-       "total": 64.6,
+       "total": 74.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 55.0,
+        "recency": 99.5,
         "topic": 100.0,
-        "novelty": 85.7
+        "novelty": 100.0
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی GPT-6.3 Astra",
-        "excerpt": "GPT-6.3 Astra در حال ساخت چیزهایی است که به پایان می رسد هیچ مدلی نمی تواند قبل از آن تکمیل شود. از جمله این ویدئو این مرزها را در سراسر برنامه نویسی، طراحی بصری و کار حرفه ای پیشرفت می کند و یک همکار بهتر در طول راه است. رولینگ امروز، با استفاده از 3x بیشتر برای Plus، Pro، و کسب و کار در مقابل GPT-6.2 Astra در همان برنامه. https://openai.com/index/gpt-6-3-astra/",
+        "title": "Rachmaninoff - Andante از Cello Sonata، Op. ۱۹- یونس کیم و کریستین مک ترکی",
+        "excerpt": "از شما خواسته شد تا عملکرد کامل را از نسخه GPT-6.3 Astra انجام دهید. اینجاست! جونا کیم و کریستین مک ترکی، سومین حرکت سرجی راچیوف برای سونتا و پیانو در G Minor، Op. 19 پیانو melody را معرفی می کند و Cello آن را چند بار بعد انتخاب می کند. ما از GPT-6.3 Astra در Codex خواستیم که ملودی را همانطور که بین دو موسیقیدان می گذرد، دنبال کند.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T22:28:19Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
-     "rank": 4,
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -602,52 +498,169 @@
     },
     {
      "article": {
-      "id": "370056f87e28457c",
-      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
-      "sourceId": "anthropic-youtube",
-      "sourceName": "Anthropic (YouTube)",
-      "title": "Inside Anthropic: Our new podcast",
-      "excerpt": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way. Learn more: https://anthropic.com/podcast Spotify…",
+      "id": "596894ac2d3e333e",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "lang": "en",
-      "publishedAt": "2026-12-11T14:41:51Z",
+      "publishedAt": "2026-12-14T20:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
       "category": "models",
       "tags": [],
       "entities": [
-       "anthropic"
+       "openai"
       ],
-      "brand": "claude",
+      "brand": "openai",
       "image": {
-       "url": "https://i2.ytimg.com/vi/qLA1x2ytak8/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "qLA1x2ytak8",
-       "url": "https://www.youtube.com/watch?v=qLA1x2ytak8"
-      },
-      "eventId": "370056f87e28457c",
+      "eventId": "596894ac2d3e333e",
       "related": [],
       "score": {
-       "total": 64.1,
+       "total": 73.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 52.8,
+        "recency": 95.5,
         "topic": 100.0,
-        "novelty": 85.7
+        "novelty": 90.9
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "داخل Anthropic: پادکست جدید ما",
-        "excerpt": "چگونه AI می تواند زندگی ما را بهتر کند؟ چگونه می تواند اشتباه کند؟ چگونه می توانیم مطمئن شویم که آن را با خیال راحت بسازیم؟ ما Anthropic را برای پاسخ به سوالات مانند این شروع کردیم. در داخل Anthropic، شما با افرادی که در حال تحقیق و ساخت AI هستند ملاقات خواهید کرد. ما اکتشافاتی را که می سازیم و بحث هایی که در راه داریم به اشتراک می گذاریم. بیشتر بدانید: https://humanic.com/podcast Spotify",
+        "title": "OpenAI و NORAD سحر و جادو تعطیلات بیشتری را برای \"NORAD Tracks Santa\" به ارمغان می آورد.",
+        "excerpt": "بررسی سه فعالیت تعطیلات از OpenAI و NORAD در کارگاه تعطیلات. لباس را بپوشید، اسباب بازی خود را طراحی کنید یا خود را در یک داستان تعطیلات کلاسیک قرار دهید.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-15T02:06:23Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "568ba423a4c2f3bd",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson",
+      "lang": "en",
+      "publishedAt": "2026-12-14T18:16:12Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "products",
+      "tags": [
+       "ai",
+       "apple",
+       "gadgets",
+       "news",
+       "privacy",
+       "tech"
+      ],
+      "entities": [
+       "apple"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "568ba423a4c2f3bd",
+      "related": [
+       "359b4009f9ec8ec6"
+      ],
+      "score": {
+       "total": 73.2,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 93.9,
+        "topic": 65.0,
+        "novelty": 81.8
+       },
+       "asOf": "2026-12-15T00:46:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اپل به تاخیر انداختن Siri Recap و Live Rewind",
+        "excerpt": "اپل به تاخیر انداختن Siri Recap و Live Rewind، دو ویژگی که به کاربران اجازه می دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه های همیشه لیست تبدیل کنند. ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می اندازیم در حالی که ما همچنان به اصلاح آنها و پاسخ دادن به بازخورد از مشتریان و جامعه گسترده تر ادامه می دهیم.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-15T02:06:23Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "bec84e6e9fc191ee",
+      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Behind the scenes of Dear Upstairs Neighbors",
+      "excerpt": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel https://www.youtube.com/@googledeepmind Find us on X https://twitter.com/GoogleDeepMind Follow us on Instagram…",
+      "lang": "en",
+      "publishedAt": "2026-12-14T21:03:59Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "PG61RxSb-Sk",
+       "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk"
+      },
+      "eventId": "bec84e6e9fc191ee",
+      "related": [],
+      "score": {
+       "total": 70.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.5,
+        "topic": 80.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-15T00:46:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "پشت صحنه های همسایه های عزیز",
+        "excerpt": "کاوش فرایند خلاق پشت یک فیلم متحرک ایجاد شده توسط پیکسار و DreamWorks alums، یک برنده جایزه آکادمی و محققان AI در Google DeepMind. ... نگاه به اجتماعی برای اطلاعات بیشتر در مورد Neighbor. مشترک به کانال ما https://www.youtube.com/@googledeep Mind Find us on X://twitter.com/GoogleDeepMind ما را در اینستاگرام دنبال می کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
@@ -661,106 +674,106 @@
     },
     {
      "article": {
-      "id": "009ee34a540fc704",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Claude users’ biggest request is AI safety",
-      "excerpt": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "id": "91f25bb73689731a",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-13T19:33:17Z",
+      "publishedAt": "2026-12-14T21:49:44Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-13T20:26:05Z",
-      "day": "2026-12-13",
-      "category": "safety",
-      "tags": [
-       "ai",
-       "anthropic"
-      ],
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "anthropic"
+       "huggingface"
       ],
-      "brand": "claude",
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference"
       },
-      "eventId": "009ee34a540fc704",
+      "eventId": "91f25bb73689731a",
       "related": [],
       "score": {
-       "total": 64.0,
+       "total": 69.8,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.9,
-        "topic": 90.0,
-        "novelty": 88.9
+        "recency": 97.2,
+        "topic": 75.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "بزرگترین درخواست کاربران کلود امنیت AI است",
-        "excerpt": "Anthropic از 490،074 کلود و کلود کد کاربران در مورد چگونگی تاثیر هوش مصنوعی بر زندگی خود و آنچه که آنها از شرکت می خواهند، پرسید.",
+        "title": "Inference: تکمیل درخواست ها در برنامه های خود روشنگری",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-13T20:26:05Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "6bfe8dfb4e397151",
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "excerpt": "Health & Bioscience",
+      "id": "7f52488a4b75ce2e",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "excerpt": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
       "lang": "en",
-      "publishedAt": "2026-12-11T17:00:02Z",
+      "publishedAt": "2026-12-14T18:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T22:28:19Z",
-      "day": "2026-12-11",
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
       "category": "research",
       "tags": [
-       "health & bioscience",
-       "machine intelligence"
+       "faculty",
+       "alumni/ae",
+       "mit administration",
+       "leadership",
+       "electrical engineering and computer scie",
+       "computer science and technology"
       ],
-      "entities": [
-       "google"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Huttenlocher-01-press.jpg?itok=7KcKWk_5",
+       "credit": "Credit: M. Scott Brauer",
        "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "6bfe8dfb4e397151",
+      "eventId": "7f52488a4b75ce2e",
       "related": [],
       "score": {
-       "total": 62.1,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 54.0,
+        "recency": 93.7,
         "topic": 80.0,
-        "novelty": 92.9
+        "novelty": 90.0
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "10 سال: از یک مقاله برجسته تا یک میلیون غربالگری چشم AI",
-        "excerpt": "سلامت و علوم زیستی",
+        "title": "Dan Huttenlocher به عنوان کالج محاسبات MIT Schwarzman",
+        "excerpt": "به عنوان افتتاحیه دانشگاه، Huttenlocher برنامه های تحقیقاتی و آموزشی پیشرفته در خط مقدم محاسبات و AI، به طور گسترده در سراسر موسسه به دست آورد.",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T22:28:19Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
@@ -774,51 +787,44 @@
     },
     {
      "article": {
-      "id": "c57e7530f0df667a",
-      "url": "https://www.youtube.com/shorts/660frlJUsBM",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Why a messy table is harder for a robot than a backflip",
-      "excerpt": "",
+      "id": "659e6e336bb9205b",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "excerpt": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons (Dravid*, Gandelsman* et al., 2023): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow…",
       "lang": "en",
-      "publishedAt": "2026-12-11T12:24:09Z",
+      "publishedAt": "2026-12-14T08:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
-      "category": "research",
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "policy",
       "tags": [],
-      "entities": [
-       "google"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i3.ytimg.com/vi/660frlJUsBM/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "660frlJUsBM",
-       "url": "https://www.youtube.com/watch?v=660frlJUsBM"
-      },
-      "eventId": "c57e7530f0df667a",
+      "eventId": "659e6e336bb9205b",
       "related": [],
       "score": {
-       "total": 61.2,
+       "total": 68.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 51.7,
-        "topic": 80.0,
-        "novelty": 88.9
+        "recency": 85.1,
+        "topic": 85.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "چرا یک میز کثیف برای یک ربات سخت تر از یک گل پشتی است؟",
+        "title": "قوانین مقیاس برای رزتا نورون: جهانی شدن، Superposition و تخصص",
+        "excerpt": "شکل 1 قانون مقیاس پذیری سطح نورون ما مطالعه می کنیم که چگونه جمعیت های عصبی با استفاده از Rosetta Neurons (Dravid *، Gandelsman * et al.، 2023: \" نورون های جهانی\" MLP که در مدل های مختلف عود می کنند. ما این نورون ها را به طور جداگانه در مدل های زبان و بینایی شناسایی می کنیم و مشاهده می کنیم که جمعیت آنها از یک قانون قدرت زیر خطی در اندازه مدل (تعداد کل نورون های MLP) پیروی می کند. این بدان معنی است که آنها رشد می کنند ...",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
@@ -833,10 +839,71 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-14T09:00:00Z",
-   "to": "2026-12-14T09:00:00Z",
+   "from": "2026-11-15T00:46:47Z",
+   "to": "2026-12-15T00:46:47Z",
    "halfLifeHours": 240,
    "picks": [
+    {
+     "article": {
+      "id": "b9eb9198d5406156",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "lang": "en",
+      "publishedAt": "2026-12-14T17:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "models",
+      "tags": [
+       "ai",
+       "apps",
+       "google",
+       "instinct"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "b9eb9198d5406156",
+      "related": [
+       "77921cb5c7b3b91b"
+      ],
+      "score": {
+       "total": 78.8,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 97.8,
+        "topic": 100.0,
+        "novelty": 77.8
+       },
+       "asOf": "2026-12-15T00:46:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "عامل جدید Google Gemini در Muse و Instinct",
+        "excerpt": "گوگل عامل جدید Gemini را در دسترس کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی قرار می دهد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-15T02:06:23Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "2ec07fa7e26ffbe6",
@@ -871,15 +938,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 76.3,
+       "total": 75.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 84.1,
+        "recency": 80.4,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
@@ -890,11 +957,357 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 2,
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "a814d064536f0399",
+      "url": "https://www.youtube.com/watch?v=kqCv05HrLrU",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Rachmaninoff – Andante from the Cello Sonata, Op. 19 | Jonah Kim & Christine McLeavey",
+      "excerpt": "You asked for the full performance from our GPT-6.3 Astra demo. Here it is! Jonah Kim and Christine McLeavey perform the Andante, the third movement of Sergei Rachmaninoff’s Sonata for Cello and Piano in G minor, Op. 19. The piano introduces the melody, and the cello picks it up a few bars later. We asked GPT-6.3 Astra in Codex to follow that melody as it passes between the two musicians…",
+      "lang": "en",
+      "publishedAt": "2026-12-15T00:13:44Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-15",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/kqCv05HrLrU/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "kqCv05HrLrU",
+       "url": "https://www.youtube.com/watch?v=kqCv05HrLrU"
+      },
+      "eventId": "a814d064536f0399",
+      "related": [],
+      "score": {
+       "total": 75.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.8,
+        "topic": 100.0,
+        "novelty": 100.0
+       },
+       "asOf": "2026-12-15T00:46:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "Rachmaninoff - Andante از Cello Sonata، Op. ۱۹- یونس کیم و کریستین مک ترکی",
+        "excerpt": "از شما خواسته شد تا عملکرد کامل را از نسخه GPT-6.3 Astra انجام دهید. اینجاست! جونا کیم و کریستین مک ترکی، سومین حرکت سرجی راچیوف برای سونتا و پیانو در G Minor، Op. 19 پیانو melody را معرفی می کند و Cello آن را چند بار بعد انتخاب می کند. ما از GPT-6.3 Astra در Codex خواستیم که ملودی را همانطور که بین دو موسیقیدان می گذرد، دنبال کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-15T02:06:23Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "568ba423a4c2f3bd",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson",
+      "lang": "en",
+      "publishedAt": "2026-12-14T18:16:12Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "products",
+      "tags": [
+       "ai",
+       "apple",
+       "gadgets",
+       "news",
+       "privacy",
+       "tech"
+      ],
+      "entities": [
+       "apple"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "568ba423a4c2f3bd",
+      "related": [
+       "359b4009f9ec8ec6"
+      ],
+      "score": {
+       "total": 74.0,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 98.1,
+        "topic": 65.0,
+        "novelty": 81.8
+       },
+       "asOf": "2026-12-15T00:46:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اپل به تاخیر انداختن Siri Recap و Live Rewind",
+        "excerpt": "اپل به تاخیر انداختن Siri Recap و Live Rewind، دو ویژگی که به کاربران اجازه می دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه های همیشه لیست تبدیل کنند. ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می اندازیم در حالی که ما همچنان به اصلاح آنها و پاسخ دادن به بازخورد از مشتریان و جامعه گسترده تر ادامه می دهیم.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-15T02:06:23Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "596894ac2d3e333e",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "lang": "en",
+      "publishedAt": "2026-12-14T20:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "596894ac2d3e333e",
+      "related": [],
+      "score": {
+       "total": 73.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.6,
+        "topic": 100.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-15T00:46:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "OpenAI و NORAD سحر و جادو تعطیلات بیشتری را برای \"NORAD Tracks Santa\" به ارمغان می آورد.",
+        "excerpt": "بررسی سه فعالیت تعطیلات از OpenAI و NORAD در کارگاه تعطیلات. لباس را بپوشید، اسباب بازی خود را طراحی کنید یا خود را در یک داستان تعطیلات کلاسیک قرار دهید.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-15T02:06:23Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "659e6e336bb9205b",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
+      "excerpt": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons (Dravid*, Gandelsman* et al., 2023): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow…",
+      "lang": "en",
+      "publishedAt": "2026-12-14T08:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "policy",
+      "tags": [],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
+      },
+      "eventId": "659e6e336bb9205b",
+      "related": [],
+      "score": {
+       "total": 70.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 95.3,
+        "topic": 85.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-15T00:46:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "قوانین مقیاس برای رزتا نورون: جهانی شدن، Superposition و تخصص",
+        "excerpt": "شکل 1 قانون مقیاس پذیری سطح نورون ما مطالعه می کنیم که چگونه جمعیت های عصبی با استفاده از Rosetta Neurons (Dravid *، Gandelsman * et al.، 2023: \" نورون های جهانی\" MLP که در مدل های مختلف عود می کنند. ما این نورون ها را به طور جداگانه در مدل های زبان و بینایی شناسایی می کنیم و مشاهده می کنیم که جمعیت آنها از یک قانون قدرت زیر خطی در اندازه مدل (تعداد کل نورون های MLP) پیروی می کند. این بدان معنی است که آنها رشد می کنند ...",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-15T02:06:23Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "bec84e6e9fc191ee",
+      "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Behind the scenes of Dear Upstairs Neighbors",
+      "excerpt": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel https://www.youtube.com/@googledeepmind Find us on X https://twitter.com/GoogleDeepMind Follow us on Instagram…",
+      "lang": "en",
+      "publishedAt": "2026-12-14T21:03:59Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i1.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "PG61RxSb-Sk",
+       "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk"
+      },
+      "eventId": "bec84e6e9fc191ee",
+      "related": [],
+      "score": {
+       "total": 70.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.9,
+        "topic": 80.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-15T00:46:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "پشت صحنه های همسایه های عزیز",
+        "excerpt": "کاوش فرایند خلاق پشت یک فیلم متحرک ایجاد شده توسط پیکسار و DreamWorks alums، یک برنده جایزه آکادمی و محققان AI در Google DeepMind. ... نگاه به اجتماعی برای اطلاعات بیشتر در مورد Neighbor. مشترک به کانال ما https://www.youtube.com/@googledeep Mind Find us on X://twitter.com/GoogleDeepMind ما را در اینستاگرام دنبال می کند.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-15T02:06:23Z"
+       }
+      }
+     },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "7f52488a4b75ce2e",
+      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "excerpt": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
+      "lang": "en",
+      "publishedAt": "2026-12-14T18:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "research",
+      "tags": [
+       "faculty",
+       "alumni/ae",
+       "mit administration",
+       "leadership",
+       "electrical engineering and computer scie",
+       "computer science and technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Huttenlocher-01-press.jpg?itok=7KcKWk_5",
+       "credit": "Credit: M. Scott Brauer",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "7f52488a4b75ce2e",
+      "related": [],
+      "score": {
+       "total": 70.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.1,
+        "topic": 80.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-15T00:46:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "Dan Huttenlocher به عنوان کالج محاسبات MIT Schwarzman",
+        "excerpt": "به عنوان افتتاحیه دانشگاه، Huttenlocher برنامه های تحقیقاتی و آموزشی پیشرفته در خط مقدم محاسبات و AI، به طور گسترده در سراسر موسسه به دست آورد.",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-15T02:06:23Z"
+       }
+      }
+     },
+     "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -935,15 +1348,15 @@
        "f5057674b7581418"
       ],
       "score": {
-       "total": 70.9,
+       "total": 70.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 65.6,
+        "recency": 62.7,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
@@ -954,7 +1367,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 9,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -965,457 +1378,46 @@
     },
     {
      "article": {
-      "id": "ae17217419e68159",
-      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Introducing GPT-6.3 Astra",
-      "excerpt": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across coding, visual design, and professional work—and is a better collaborator along the way. Rolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan. https://openai.com/index/introducing-gpt-6-3-astra/",
-      "lang": "en",
-      "publishedAt": "2026-12-11T18:59:32Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T22:28:19Z",
-      "day": "2026-12-11",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i1.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "DqJv5m-Tr6s",
-       "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s"
-      },
-      "eventId": "ae17217419e68159",
-      "related": [],
-      "score": {
-       "total": 70.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 83.6,
-        "topic": 100.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-14T09:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی GPT-6.3 Astra",
-        "excerpt": "GPT-6.3 Astra در حال ساخت چیزهایی است که به پایان می رسد هیچ مدلی نمی تواند قبل از آن تکمیل شود. از جمله این ویدئو این مرزها را در سراسر برنامه نویسی، طراحی بصری و کار حرفه ای پیشرفت می کند و یک همکار بهتر در طول راه است. رولینگ امروز، با استفاده از 3x بیشتر برای Plus، Pro، و کسب و کار در مقابل GPT-6.2 Astra در همان برنامه. https://openai.com/index/gpt-6-3-astra/",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T22:28:19Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fce75094d39a1142",
-      "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Breaking world records with ChatGPT",
-      "excerpt": "When Joshua Iyalla first heard about the speed-punching world record, he thought it was for superhumans. Then he decided to give it a go. His first attempt didn’t work out, so he turned to ChatGPT to help rethink his training plan. It recommended the metronome method: practicing to a beat and gradually picking up the pace. Joshua kept at it. And what once seemed impossible became 453 punches in…",
-      "lang": "en",
-      "publishedAt": "2026-12-11T15:14:45Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i3.ytimg.com/vi/bh7FcWQdr7A/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "bh7FcWQdr7A",
-       "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A"
-      },
-      "eventId": "fce75094d39a1142",
-      "related": [],
-      "score": {
-       "total": 70.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 82.7,
-        "topic": 100.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-14T09:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "شکستن رکوردهای جهانی با ChatGPT",
-        "excerpt": "هنگامی که جاشوا ایالا برای اولین بار در مورد رکورد جهانی سرعت و مجازات شنیده بود، فکر می کرد برای انسان های فوق العاده است. سپس تصمیم گرفت که به آن یک برود. اولین تلاش او انجام نشد، بنابراین او به ChatGPT مراجعه کرد تا به برنامه آموزشی خود تجدید نظر کند. این روش metronome را توصیه می کند: تمرین برای ضرب و شتم و به تدریج برداشتن سرعت. جاشوا آن را نگه داشت. و چیزی که یک بار غیر ممکن به نظر می رسید 453 مشت در ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "370056f87e28457c",
-      "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
-      "sourceId": "anthropic-youtube",
-      "sourceName": "Anthropic (YouTube)",
-      "title": "Inside Anthropic: Our new podcast",
-      "excerpt": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way. Learn more: https://anthropic.com/podcast Spotify…",
-      "lang": "en",
-      "publishedAt": "2026-12-11T14:41:51Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/qLA1x2ytak8/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "qLA1x2ytak8",
-       "url": "https://www.youtube.com/watch?v=qLA1x2ytak8"
-      },
-      "eventId": "370056f87e28457c",
-      "related": [],
-      "score": {
-       "total": 70.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 82.6,
-        "topic": 100.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-14T09:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "داخل Anthropic: پادکست جدید ما",
-        "excerpt": "چگونه AI می تواند زندگی ما را بهتر کند؟ چگونه می تواند اشتباه کند؟ چگونه می توانیم مطمئن شویم که آن را با خیال راحت بسازیم؟ ما Anthropic را برای پاسخ به سوالات مانند این شروع کردیم. در داخل Anthropic، شما با افرادی که در حال تحقیق و ساخت AI هستند ملاقات خواهید کرد. ما اکتشافاتی را که می سازیم و بحث هایی که در راه داریم به اشتراک می گذاریم. بیشتر بدانید: https://humanic.com/podcast Spotify",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "6bfe8dfb4e397151",
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "10 years: From a landmark paper to one million AI eye screenings",
-      "excerpt": "Health & Bioscience",
-      "lang": "en",
-      "publishedAt": "2026-12-11T17:00:02Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T22:28:19Z",
-      "day": "2026-12-11",
-      "category": "research",
-      "tags": [
-       "health & bioscience",
-       "machine intelligence"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "6bfe8dfb4e397151",
-      "related": [],
-      "score": {
-       "total": 67.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 83.1,
-        "topic": 80.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-12-14T09:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "10 سال: از یک مقاله برجسته تا یک میلیون غربالگری چشم AI",
-        "excerpt": "سلامت و علوم زیستی",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T22:28:19Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "1718595812387b25",
-      "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "Turn Forecasts Into Action: SI for Disaster Readiness",
-      "excerpt": "See how NVIDIA Earth-2 and geospatial AI can bring together weather forecasts, Earth observation, and infrastructure data to help communities prepare for disasters. This GTC Washington, D.C. panel explores how researchers, government, and industry can adapt open models to local needs and help people make better-informed decisions. Watch more GTC Washington, D.C. talks…",
-      "lang": "en",
-      "publishedAt": "2026-12-10T18:45:59Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T00:19:59Z",
-      "day": "2026-12-10",
-      "category": "policy",
-      "tags": [],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i2.ytimg.com/vi/aR-FiR0kMeQ/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "aR-FiR0kMeQ",
-       "url": "https://www.youtube.com/watch?v=aR-FiR0kMeQ"
-      },
-      "eventId": "1718595812387b25",
-      "related": [],
-      "score": {
-       "total": 67.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 78.0,
-        "topic": 85.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-12-14T09:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "پیش بینی در عمل: SI برای Readiness فاجعه",
-        "excerpt": "ببینید که چگونه NVIDIA Earth-2 و geospatial AI می توانند پیش بینی آب و هوا، مشاهده زمین و داده های زیربنایی را برای کمک به جوامع آماده برای بلایای طبیعی گرد هم آورند. این پانل GTC واشنگتن، D.C. بررسی می کند که چگونه محققان، دولت و صنعت می توانند مدل های باز را با نیازهای محلی سازگار کنند و به مردم کمک کنند تا تصمیمات بهتری بگیرند. نگاهی به GTC واشنگتن، D.C.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T00:19:59Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c57e7530f0df667a",
-      "url": "https://www.youtube.com/shorts/660frlJUsBM",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Why a messy table is harder for a robot than a backflip",
+      "id": "91f25bb73689731a",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
       "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-11T12:24:09Z",
+      "publishedAt": "2026-12-14T21:49:44Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
-      "category": "research",
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "open-source",
       "tags": [],
       "entities": [
-       "google"
+       "huggingface"
       ],
       "brand": null,
       "image": {
-       "url": "https://i3.ytimg.com/vi/660frlJUsBM/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/607a8623921db717010c7cae/e-Fg8AtOzE899JCL8V6EK.gif",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "660frlJUsBM",
-       "url": "https://www.youtube.com/watch?v=660frlJUsBM"
-      },
-      "eventId": "c57e7530f0df667a",
+      "eventId": "91f25bb73689731a",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.0,
-        "topic": 80.0,
-        "novelty": 88.9
+        "recency": 99.2,
+        "topic": 75.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-14T09:00:00Z"
+       "asOf": "2026-12-15T00:46:47Z"
       },
       "tr": {
        "fa": {
-        "title": "چرا یک میز کثیف برای یک ربات سخت تر از یک گل پشتی است؟",
+        "title": "Inference: تکمیل درخواست ها در برنامه های خود روشنگری",
         "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "f769d315430a29ce",
-      "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
-      "sourceId": "anthropic-youtube",
-      "sourceName": "Anthropic (YouTube)",
-      "title": "What could AI help us discover?",
-      "excerpt": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/what-could-ai-help-us-discover",
-      "lang": "en",
-      "publishedAt": "2026-12-11T14:44:44Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T16:30:58Z",
-      "day": "2026-12-11",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/eog15BLdmh4/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "eog15BLdmh4",
-       "url": "https://www.youtube.com/watch?v=eog15BLdmh4"
-      },
-      "eventId": "f769d315430a29ce",
-      "related": [],
-      "score": {
-       "total": 66.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 82.6,
-        "topic": 80.0,
-        "novelty": 81.8
-       },
-       "asOf": "2026-12-14T09:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "AI چه چیزی می تواند به ما کمک کند تا کشف کنیم؟",
-        "excerpt": "آیا AI می تواند یک قرن پیشرفت علمی را به یک دهه فشرده کند؟ با دانشمندانی که سعی دارند این اتفاق را بزنند آشنا شوید و داستان پشت یکی از اولین یافته های آنها را بشنوید. در مورد AI چه می دانید؟ سوالات خود را به پادکست@humanic.com ارسال کنید. https://humanic.com/podcast / What-is-help-us-cover",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T16:30:58Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "309d0c9ecfc1484b",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-      "sourceId": "google-deepmind",
-      "sourceName": "Google DeepMind Blog",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "lang": "en",
-      "publishedAt": "2026-12-10T13:59:25Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-11T00:19:59Z",
-      "day": "2026-12-10",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
-       "kind": "feed",
-       "sourceUrl": "https://deepmind.google/blog/rss.xml"
-      },
-      "eventId": "309d0c9ecfc1484b",
-      "related": [],
-      "score": {
-       "total": 66.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 76.9,
-        "topic": 80.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-12-14T09:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "AlphaFold Kinome: استفاده از سیم کشی داخلی سلول",
-        "excerpt": "AlphaFold Kinome از ساختار پروتئین 3D برای نقشه برداری چگونگی ارسال سیگنال ها در شش گونه استفاده می کند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-11T00:19:59Z"
+        "at": "2026-12-15T02:06:23Z"
        }
       }
      },
