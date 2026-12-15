@@ -18,3 +18,14 @@ A phase is complete only when its gate commands ran and passed. Record the actua
 | Security | no `dangerouslySetInnerHTML`; URL scheme allowlist; secret grep; workflow permissions review | Phase 9 |
 
 Critical gates (types, unit, pipeline, build, deploy) block the next phase. Non-critical issues are listed in `docs/release/KNOWN-LIMITATIONS.md` with severity.
+
+## Built-site gates (phase 7, `npm run quality`)
+
+Runs in CI on the mock build (`dist-mock`, prerendered heads, no third-party images) after `npm run build:mock`; a failure fails the job.
+
+- Built files: CSP meta on every page, no inline script except JSON-LD, `rel=noopener` on new-tab links, every internal link/asset resolves, every sitemap URL has a page.
+- Screenshots at 360 / 390 / 768 px (artifact `quality-report`), failing on horizontal overflow.
+- Lighthouse mobile, median of 3: Performance ≥ 80, Accessibility / Best Practices / SEO = 100, CLS ≤ 0.05 (`quality-budgets.json`). Scores were 89–95 / 100 / 100 / 100 when added.
+- axe WCAG 2.1 A/AA in both languages and themes stays in `e2e/a11y.spec.ts`.
+
+To block merging on a failure, require the CI check in the branch protection of `main`.
