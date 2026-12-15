@@ -53,6 +53,22 @@ def cmd_collect(args: argparse.Namespace) -> int:
     return 1 if report.sources and all(s["status"] != "ok" for s in report.sources if s["enabled"]) else 0
 
 
+def cmd_feeds(args: argparse.Namespace) -> int:
+    """Rewrites feed.xml / feed.fa.xml from the stored day files (no network)."""
+    import json
+
+    from .feeds import build_feed
+    from .store import sort_newest_first, write_if_changed
+
+    out = Path(args.out)
+    days = sorted((out / "days").glob("*.json"), reverse=True)[:3]
+    articles = sort_newest_first([a for d in days for a in json.loads(d.read_text(encoding="utf-8"))["articles"]])
+    for fa in (False, True):
+        write_if_changed(out / f"feed{'.fa' if fa else ''}.xml", build_feed(articles, fa=fa))
+    print(f"feeds written from {len(articles)} stories in {len(days)} day files")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="signal_pipeline")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -64,5 +80,8 @@ def main(argv: list[str] | None = None) -> int:
     c.add_argument("--no-og", action="store_true", help="never fetch article pages for og:image")
     c.add_argument("--no-translate", action="store_true", help="skip offline translation")
     c.set_defaults(func=cmd_collect)
+    f = sub.add_parser("feeds", help="rewrite the RSS feeds from stored data")
+    f.add_argument("--out", default="../public/data")
+    f.set_defaults(func=cmd_feeds)
     args = parser.parse_args(argv)
     return int(args.func(args))
