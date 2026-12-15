@@ -48,6 +48,24 @@ jobs:
         with:
           path: ~/.cache/signal-ai/models
           key: argos-translate-en_fa-1.5-v1
+      # NLLB-200 distilled 600M (Meta, CC-BY-NC-4.0), converted once to CTranslate2 int8 on the
+      # runner from the official Hugging Face release and cached; runs offline afterwards.
+      - name: Restore NLLB model cache
+        id: nllb
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.cache/signal-ai/models/nllb-200-distilled-600M-int8
+          key: nllb-200-distilled-600M-ct2-int8-v1
+      - name: Convert NLLB model (cache miss only)
+        if: steps.nllb.outputs.cache-hit != 'true'
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/convert
+          /tmp/convert/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /tmp/convert/bin/pip install -q transformers sentencepiece ctranslate2==4.8.3
+          /tmp/convert/bin/ct2-transformers-converter --model facebook/nllb-200-distilled-600M \
+            --quantization int8 --copy_files sentencepiece.bpe.model \
+            --output_dir ~/.cache/signal-ai/models/nllb-200-distilled-600M-int8
       - name: Collect
         working-directory: pipeline
         env:

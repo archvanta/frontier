@@ -29,6 +29,12 @@ from typing import Any, Callable, Protocol
 from .fa_text import normalize_fa
 
 ENGINE = "argos-en_fa-1.5"
+# Preferred engine (owner's choice, 2026-12-15): Meta's NLLB-200 distilled 600M, converted once to
+# CTranslate2 int8 by the workflow (licence CC-BY-NC-4.0: fine for this non-commercial site).
+NLLB_ENGINE = "nllb-200-distilled-600M"
+NLLB_DIR = "nllb-200-distilled-600M-int8"
+# Higher rank replaces a lower one's cached translation for recent stories (never the reverse).
+ENGINE_RANK = {ENGINE: 1, NLLB_ENGINE: 2}
 MODEL_URL = "https://argos-net.com/v1/translate-en_fa-1_5.argosmodel"
 # Pin the package checksum once verified on a runner; empty means "record but do not enforce".
 MODEL_SHA256 = ""
@@ -205,6 +211,35 @@ class ArgosEngine:
         return [" ".join(joined.get(i, [])) for i in range(len(texts))]
 
 
+class NllbEngine:
+    """NLLB-200 through CTranslate2: `eng_Latn` source tag, `pes_Arab` (Western Persian) target prefix."""
+
+    def __init__(self, model_dir: Path, threads: int = 0) -> None:
+        try:
+            import ctranslate2
+            import sentencepiece
+        except ImportError as exc:
+            raise TranslationUnavailable("translation dependencies not installed") from exc
+        if not (model_dir / "model.bin").exists() or not (model_dir / "sentencepiece.bpe.model").exists():
+            raise TranslationUnavailable(f"NLLB model not found in {model_dir}")
+        self.sp = sentencepiece.SentencePieceProcessor(model_file=str(model_dir / "sentencepiece.bpe.model"))
+        self.translator = ctranslate2.Translator(str(model_dir), device="cpu", compute_type="int8", intra_threads=threads)
+
+    def _translate_sentences(self, sentences: list[str]) -> list[str]:
+        tokenized = [["eng_Latn", *self.sp.encode(s, out_type=str), "</s>"] for s in sentences]
+        results = self.translator.translate_batch(
+            tokenized,
+            target_prefix=[["pes_Arab"]] * len(tokenized),
+            max_batch_size=32,
+            beam_size=4,
+            num_hypotheses=1,
+            max_decoding_length=256,
+        )
+        return [self.sp.decode(r.hypotheses[0][1:]).strip() for r in results]
+
+    translate = ArgosEngine.translate
+
+
 # --- pipeline step --------------------------------------------------------------------
 
 
@@ -223,12 +258,19 @@ class TranslateStep:
         self.engine_factory = engine_factory or self._default_engine
         self.max_per_run = max_per_run
         self.engine: Engine | None = None
+        self.engine_name = ENGINE
         self.failed: str | None = None
         self.translated = 0
         self.rejected = 0
         self.notes: list[str] = []
 
     def _default_engine(self) -> Engine:
+        nllb = DEFAULT_CACHE / NLLB_DIR
+        if (nllb / "model.bin").exists():
+            self.engine_name = NLLB_ENGINE
+            self.notes.append(f"Translation model {NLLB_ENGINE} (CTranslate2 int8, from cache)")
+            return NllbEngine(nllb)
+        self.notes.append(f"NLLB model not in {nllb}; using {ENGINE}")
         info = ensure_model()
         self.notes.append(
             f"Translation model {ENGINE}: sha256 {info.sha256}"
@@ -249,8 +291,12 @@ class TranslateStep:
         return self.engine
 
     @staticmethod
-    def wanted(a: dict[str, Any]) -> bool:
-        return a.get("lang") == "en" and not ((a.get("tr") or {}).get("fa") or {}).get("title")
+    def wanted(a: dict[str, Any], engine: str = ENGINE) -> bool:
+        """English story with no Persian title, or one from a lower-ranked engine than `engine`."""
+        if a.get("lang") != "en":
+            return False
+        fa = (a.get("tr") or {}).get("fa") or {}
+        return not fa.get("title") or ENGINE_RANK.get(fa.get("engine", ""), 0) < ENGINE_RANK.get(engine, 0)
 
     @staticmethod
     def tidy(pool: list[dict[str, Any]]) -> None:
@@ -271,8 +317,10 @@ class TranslateStep:
         cutoff = _iso(now - timedelta(days=BACKFILL_DAYS))
         backlog = [a for a in pool if a["id"] not in new_ids and a["publishedAt"] >= cutoff]
         order = sorted(new, key=lambda a: a["publishedAt"], reverse=True) + sorted(backlog, key=lambda a: a["publishedAt"], reverse=True)
-        todo = [a for a in order if self.wanted(a)][: self.max_per_run]
-        if not todo or self._load() is None:
+        if not any(self.wanted(a, NLLB_ENGINE) for a in order) or self._load() is None:
+            return
+        todo = [a for a in order if self.wanted(a, self.engine_name)][: self.max_per_run]
+        if not todo:
             return
         assert self.engine is not None
         for start in range(0, len(todo), 16):
@@ -291,7 +339,7 @@ class TranslateStep:
                 fa: dict[str, str] = {"title": normalize_fa(t)}
                 if a.get("excerpt") and acceptable(a["excerpt"], x):
                     fa["excerpt"] = normalize_fa(x)
-                fa["engine"] = ENGINE
+                fa["engine"] = self.engine_name
                 fa["at"] = _iso(now)
                 a["tr"] = {**(a.get("tr") or {}), "fa": fa}
                 self.translated += 1
@@ -308,6 +356,6 @@ class TranslateStep:
         on = self.enabled and self.failed is None
         return {
             "enabled": on,
-            "engine": ENGINE if on else None,
+            "engine": self.engine_name if on else None,
             "translated": sum(1 for a in pool if ((a.get("tr") or {}).get("fa") or {}).get("title")),
         }
