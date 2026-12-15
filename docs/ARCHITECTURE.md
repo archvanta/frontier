@@ -18,7 +18,7 @@
 
 ## Frontend (`src/`)
 - Vite + React 19 + TypeScript strict. No UI framework; plain CSS with tokens.
-- **Routing:** hash routes (`#/`, `#/picks/weekly`, `#/explore?q=`, `#/archive`, `#/day/<d>`, `#/story/<d>/<id>`, `#/saved`, `#/sources`, `#/about`, and the account routes `#/signin`, `#/welcome`, `#/for-you`, `#/account`, `#/privacy`) so deep links survive reloads on Pages (no server rewrites).
+- **Routing:** real path URLs under the Pages base (`/frontier/`, `/frontier/picks/weekly/`, `/frontier/explore/?q=`, `/frontier/archive/`, `/frontier/day/<d>/`, `/frontier/story/<d>/<id>/`, `/frontier/saved/`, account routes `/frontier/signin/` etc.); Persian lives under `/frontier/fa/`. `scripts/prerender.mjs` (Chromium, after `npm run build`) writes each index page's `index.html` with its own title, description, canonical, hreflang, Open Graph and JSON-LD, plus `404.html` (the app shell, which serves story pages and unknown paths) and `sitemap.xml`. Body content is still rendered in the browser from the day JSON. `public/theme-init.js` maps every old `#/...` link to its path and sends stored/browser-Persian visitors to `/fa/`.
 - **Data layer** (`lib/data.ts`): fetches `data/*.json` relative to `import.meta.env.BASE_URL`, caches per path, 404 → `null` (empty day). `--mode mock` swaps in a generated, labelled dataset that is never in the live bundle.
 - **State:** URL query for filters; `localStorage` for language and bookmarks (and the Supabase session when signed in).
 - **Accounts (optional):** Supabase Auth + Postgres with RLS, loaded on demand; see [ACCOUNTS.md](ACCOUNTS.md).

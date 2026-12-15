@@ -21,11 +21,16 @@ async function recordTransitions(page: Page) {
 }
 
 const transitions = (page: Page) => page.evaluate(() => (window as unknown as { __vt: string[] }).__vt);
-const setHash = (page: Page, hash: string) => page.evaluate((h) => (window.location.hash = h), hash);
+// In-app navigation to a route (the address bar holds real paths since 2026-12).
+const setHash = (page: Page, hash: string) =>
+  page.evaluate((h) => {
+    history.pushState(null, '', '/frontier' + h.replace(/^#/, '').replace(/\/?(\?|$)/, '/$1'));
+    dispatchEvent(new Event('av:navigate'));
+  }, hash);
 
 test('page changes run in a view transition and Back, Forward and deep links land on the right page', async ({ page }) => {
   await recordTransitions(page);
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.getByTestId('story-card').first()).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('data-motion', 'full');
   await expect(page.locator('html')).toHaveAttribute('data-vt-support', 'yes');
@@ -54,14 +59,14 @@ test('page changes run in a view transition and Back, Forward and deep links lan
 
 test('a deep link renders its page directly, with no transition', async ({ page }) => {
   await recordTransitions(page);
-  await page.goto('./#/archive');
+  await page.goto('./archive/');
   await expect(page.getByRole('heading', { level: 1, name: 'Archive' })).toBeVisible();
   expect(await transitions(page)).toEqual([]);
 });
 
 test('cards reveal once as they scroll into view', async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 768 });
-  await page.goto('./#/');
+  await page.goto('./');
   const cards = page.locator('#latest [data-testid=story-card]');
   await expect(cards.first()).toBeAttached();
   const last = cards.last();
@@ -73,7 +78,7 @@ test('cards reveal once as they scroll into view', async ({ page }) => {
 
 test('language and theme changes cross-fade; the language indicator follows the choice', async ({ page }) => {
   await recordTransitions(page);
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.getByTestId('story-card').first()).toBeVisible();
   // The header's switch (the menu holds a second one that only shows on small screens).
   const track = page.getByRole('group', { name: 'Language / زبان' });
@@ -98,7 +103,7 @@ test('language and theme changes cross-fade; the language indicator follows the 
 });
 
 test('picks tabs: one highlight slides to the chosen window', async ({ page }) => {
-  await page.goto('./#/');
+  await page.goto('./');
   const tabs = page.locator('.picks .tabs');
   await expect(tabs).toHaveAttribute('data-ind-ready', '');
   const x = () => tabs.evaluate((el) => el.style.getPropertyValue('--ind-x'));
@@ -112,7 +117,7 @@ test('picks tabs: one highlight slides to the chosen window', async ({ page }) =
 
 test('a closing drop-down animates out, inert, then leaves the page', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   await page.getByRole('button', { name: 'Categories' }).click();
   const panel = page.locator('#nav-panel-categories');
   await expect(panel).toHaveAttribute('data-state', 'open');
@@ -126,7 +131,7 @@ test('reduced motion: no view transitions, no reveal wait, menus close at once',
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await recordTransitions(page);
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.locator('html')).toHaveAttribute('data-motion', 'reduced');
   const last = page.locator('#latest [data-testid=story-card]').last();
   await expect(last).toHaveAttribute('data-reveal', 'in');
@@ -144,6 +149,6 @@ test('reduced motion: no view transitions, no reveal wait, menus close at once',
 
 test('Save-Data switches to the lighter motion mode', async ({ page }) => {
   await page.addInitScript(() => Object.defineProperty(navigator, 'connection', { value: { saveData: true }, configurable: true }));
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.locator('html')).toHaveAttribute('data-motion', 'lite');
 });

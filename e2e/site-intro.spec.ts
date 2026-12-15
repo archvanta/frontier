@@ -8,7 +8,7 @@ test.describe('opening animation (INTRO_ENABLED)', () => {
   test.skip(!INTRO_ENABLED, 'the opening animation is switched off in src/lib/tunnel.ts');
 
 test('plays by itself, then opens the home page without any scrolling', async ({ page }) => {
-  await page.goto('./#/');
+  await page.goto('./');
   const intro = page.locator('.site-intro');
   await expect(intro).toBeVisible();
   await expect(intro.locator('.tn-card').first()).toBeAttached();
@@ -18,7 +18,7 @@ test('plays by itself, then opens the home page without any scrolling', async ({
 });
 
 test('a click, the skip button or Escape ends it at once, and it shows once per session', async ({ page }) => {
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.locator('.site-intro .tn-card').first()).toBeAttached();
   await page.getByRole('button', { name: 'Skip intro' }).click();
   await expect(page.locator('.site-intro')).toHaveCount(0, { timeout: 2000 });
@@ -27,7 +27,7 @@ test('a click, the skip button or Escape ends it at once, and it shows once per 
   await expect(page.locator('.site-intro')).toHaveCount(0);
 
   const fresh = await page.context().newPage();
-  await fresh.goto('./#/');
+  await fresh.goto('./');
   await expect(fresh.locator('.site-intro')).toBeVisible();
   await fresh.keyboard.press('Escape');
   await expect(fresh.locator('.site-intro')).toHaveCount(0, { timeout: 2000 });
@@ -37,20 +37,20 @@ test('a click, the skip button or Escape ends it at once, and it shows once per 
 
 test('with the intro off the home page opens at once, with no overlay and nothing stored', async ({ page }) => {
   test.skip(INTRO_ENABLED, 'only meaningful while the intro is switched off');
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('FRONTIER');
   await expect(page.locator('.site-intro')).toHaveCount(0);
   expect(await page.evaluate(() => sessionStorage.getItem('signal-ai:intro-seen:v1'))).toBeNull();
 });
 
 test('does not hold up deep links or reduced motion', async ({ page, browser }) => {
-  await page.goto('./#/about');
+  await page.goto('./about/');
   await page.waitForTimeout(500);
   await expect(page.locator('.site-intro')).toHaveCount(0);
 
   const ctx = await browser.newContext({ reducedMotion: 'reduce', storageState: { cookies: [], origins: [] } });
   const calm = await ctx.newPage();
-  await calm.goto('./#/');
+  await calm.goto('./');
   await expect(calm.getByRole('heading', { level: 1 })).toHaveText('FRONTIER');
   await expect(calm.locator('.site-intro')).toHaveCount(0);
   await ctx.close();

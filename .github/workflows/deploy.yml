@@ -53,8 +53,10 @@ jobs:
       - id: pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - run: npm ci
+      # Chromium renders each page's head (title, canonical, hreflang) and the sitemap.
+      - run: npx playwright install --with-deps chromium
       - name: Build
-        run: npm run build
+        run: npm run build && npm run prerender
         env:
           # Exact project path from Pages (e.g. /frontier/), so assets resolve on the published URL.
           SIGNAL_BASE: ${{ steps.pages.outputs.base_path }}/
@@ -66,6 +68,9 @@ jobs:
       - name: Check the artifact
         run: |
           test -f dist/index.html
+          test -f dist/404.html
+          test -f dist/sitemap.xml
+          test -f dist/fa/index.html
           test -f dist/videos/signal-ai-intro.mp4
           grep -q "${{ steps.pages.outputs.base_path }}/assets/" dist/index.html
           if [ -d public/data ]; then test -f dist/data/meta.json; fi

@@ -13,7 +13,8 @@ import { focusSection } from './lib/focus';
 import { useAsync } from './lib/hooks';
 import { useI18n } from './lib/i18n';
 import { routeTitle, useDocumentTitle } from './lib/pageTitle';
-import { href, parseHash, routePath, useHash, type Route } from './lib/router';
+import { href, interceptLinks, parseHash, routePath, useHash, type Route } from './lib/router';
+import { applyHead, pageMeta } from './lib/seo';
 import { HomePage } from './pages/HomePage';
 
 // Every page but Home is its own chunk, so the first visit downloads only what Home needs.
@@ -96,6 +97,9 @@ export function App({ source, account }: { source?: DataSource; account?: { conf
   const hash = useHash();
   const route = useMemo(() => parseHash(hash), [hash]);
   useDocumentTitle(routeTitle(route, locale, t));
+  // Same-site page links navigate in place; the head (canonical, hreflang, robots, JSON-LD) follows the page.
+  useEffect(() => interceptLinks(), []);
+  useEffect(() => applyHead(pageMeta(route, routePath(hash), locale, t), locale, route.name === 'story'), [route, hash, locale, t]);
   const now = useNow();
   const [heroSlot, setHeroSlot] = useState<HTMLElement | null>(null);
   const meta = useAsync(() => data.meta(), [data]);

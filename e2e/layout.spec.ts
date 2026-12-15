@@ -9,7 +9,7 @@ for (const locale of ['en', 'fa'] as const) {
     test(`home has no horizontal overflow — ${locale} @${width}px`, async ({ page }) => {
       await page.addInitScript((l) => localStorage.setItem('signal-ai:locale', l), locale);
       await page.setViewportSize({ width, height: 900 });
-      await page.goto('./#/');
+      await page.goto('./');
       await expect(page.getByTestId('story-card').first()).toBeVisible();
       await expect(page.locator('html')).toHaveAttribute('dir', locale === 'fa' ? 'rtl' : 'ltr');
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
@@ -21,7 +21,7 @@ for (const locale of ['en', 'fa'] as const) {
 
 test('hero is a framed card in the page column under the masthead, and fits the screen once scrolled to', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   await revealHero(page);
   const m = await page.evaluate(() => {
     const box = (s: string) => document.querySelector(s)!.getBoundingClientRect();
@@ -50,7 +50,7 @@ const activeSlide = (page: Page) => page.locator('.nh-slide.is-active');
 
 test('hero advances every 5 seconds, loops, and shows exactly one active slide', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   await revealHero(page);
   await expect(counter(page)).toContainText('01');
   const t0 = Date.now();
@@ -71,7 +71,7 @@ for (const [w, h] of [
 ] as const) {
   test(`hero: one fixed template on every story; fast clicks settle on one fully visible slide that matches the counter @${w}`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: h });
-    await page.goto('./#/');
+    await page.goto('./');
     await expect(activeSlide(page)).toHaveCount(1);
     // Scrolled a little, as on the reported screens.
     await page.mouse.wheel(0, 160);
@@ -130,7 +130,7 @@ for (const locale of ['en', 'fa'] as const) {
     await page.addInitScript((l) => localStorage.setItem('signal-ai:locale', l), locale);
     await page.setViewportSize({ width: 1440, height: 820 });
     await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.goto('./#/');
+    await page.goto('./');
     await expect(activeSlide(page)).toHaveCount(1);
     const slides = page.getByTestId('hero-slide');
     await expect.poll(() => slides.nth(1).getAttribute('data-photo')).toBe('yes'); // the next slide's photo is preloaded
@@ -182,7 +182,7 @@ test('hero: the background reuses the frame photo (one request) and the next pho
   const photoRequests: string[] = [];
   page.on('request', (r) => /mock-(wide|boxy)-.*\.svg/.test(r.url()) && photoRequests.push(r.url()));
   await page.setViewportSize({ width: 1440, height: 820 });
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(activeSlide(page)).toHaveCount(1);
   await expect(page.locator('.nh-slide').first().locator('.nh-bg-img')).toHaveClass(/is-loaded/);
   // The upcoming slide's photo is already decoded while it is still hidden.
@@ -199,7 +199,7 @@ test('hero: the background reuses the frame photo (one request) and the next pho
 
 test('hero: every slide stays exactly 5 seconds', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 820 });
-  await page.goto('./#/');
+  await page.goto('./');
   await revealHero(page);
   await expect(counter(page)).toContainText('01');
   const marks = await page.evaluate(
@@ -230,7 +230,7 @@ test('hero: every slide stays exactly 5 seconds', async ({ page }) => {
 
 test('hero: indicators, arrows and keyboard navigate, and a manual change restarts the timer', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   await page.getByRole('button', { name: 'Story 3 of 3' }).click();
   await expect(counter(page)).toContainText('03');
   await expect(page.getByRole('button', { name: 'Story 3 of 3' })).toHaveAttribute('aria-current', 'true');
@@ -246,7 +246,7 @@ test('hero: indicators, arrows and keyboard navigate, and a manual change restar
 
 test('hero never stops for the mouse or focus; only the pause button stops it', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 });
-  await page.goto('./#/');
+  await page.goto('./');
   await revealHero(page);
   await expect(counter(page)).toContainText('01');
   // Mouse parked on the slide, and keyboard focus inside the hero: every story still leaves after 5 seconds.
@@ -275,7 +275,7 @@ test('hero swipes on touch and follows the reading direction in RTL', async ({ p
       fire('pointerup', 200 + d);
     }, dx);
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(counter(page)).toHaveCount(1);
   await page.getByRole('button', { name: 'Pause slideshow' }).click();
   await swipe(-120); // LTR: swipe left = next
@@ -295,7 +295,7 @@ test('hero swipes on touch and follows the reading direction in RTL', async ({ p
 test('reduced motion: no autoplay until asked', async ({ browser }) => {
   const ctx = await browser.newContext({ reducedMotion: 'reduce', viewport: { width: 1440, height: 900 } });
   const page = await ctx.newPage();
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.getByRole('button', { name: 'Start slideshow' })).toBeVisible();
   await page.waitForTimeout(6000);
   await expect(counter(page)).toContainText('01');
@@ -305,7 +305,7 @@ test('reduced motion: no autoplay until asked', async ({ browser }) => {
 });
 
 test('keyboard: skip link and picks tabs are operable', async ({ page }) => {
-  await page.goto('./#/');
+  await page.goto('./');
   // Wait for the app to mount; a Tab pressed before that lands on the bare document (flaky on busy runners).
   await expect(page.getByRole('button', { name: 'Skip to news' })).toBeAttached();
   await page.keyboard.press('Tab');
@@ -322,7 +322,7 @@ for (const locale of ['en', 'fa'] as const) {
   }) => {
     await page.addInitScript((l) => localStorage.setItem('signal-ai:locale', l), locale);
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.goto('./#/');
+    await page.goto('./');
     await revealHero(page);
     const slide = activeSlide(page);
     await expect(slide).toHaveAttribute('data-bg', 'yes');
@@ -354,7 +354,7 @@ for (const locale of ['en', 'fa'] as const) {
 
 test('changing story never shows two headlines on top of each other', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto('./#/');
+  await page.goto('./');
   await revealHero(page);
   const worst = await page.evaluate(
     () =>

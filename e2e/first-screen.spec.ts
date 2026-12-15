@@ -16,7 +16,7 @@ const LONG_FA =
 async function open(page: Page, locale: 'en' | 'fa', width: number, height: number) {
   await page.addInitScript((l) => localStorage.setItem('signal-ai:locale', l), locale);
   await page.setViewportSize({ width, height });
-  await page.goto('./#/');
+  await page.goto('./');
   await expect(page.getByTestId('hero-slide').first()).toBeAttached();
   await expect(page.getByTestId('story-card').first()).toBeVisible();
 }

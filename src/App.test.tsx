@@ -1,3 +1,4 @@
+import { setRoute } from './test/route';
 import { render, screen, within } from '@testing-library/react';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { App } from './App';
@@ -6,7 +7,7 @@ import { I18nProvider } from './lib/i18n';
 import type { Locale } from './lib/types';
 
 function renderApp(locale: Locale = 'en', hash = '#/') {
-  window.location.hash = hash;
+  setRoute(hash);
   return render(
     <I18nProvider initial={locale}>
       <App source={createDataSource('mock', new Date())} />
@@ -54,7 +55,7 @@ describe('App with mock data', () => {
     expect(screen.getByRole('button', { name: 'Next story' })).toBeInTheDocument();
     expect(screen.getByRole('button', { name: 'Pause slideshow' })).toBeInTheDocument();
     const active = slides.find((s) => s.getAttribute('aria-hidden') === 'false')!;
-    expect(within(active).getByRole('link', { name: /Story details/ })).toHaveAttribute('href', expect.stringContaining('#/story/'));
+    expect(within(active).getByRole('link', { name: /Story details/ })).toHaveAttribute('href', expect.stringContaining('/story/'));
   });
 
   it('keeps featured stories out of the secondary picks panel', async () => {
