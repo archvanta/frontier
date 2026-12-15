@@ -14,6 +14,10 @@ describe('translationOk', () => {
     expect(translationOk('Same text', 'Same text')).toBe(false);
     expect(translationOk('A long headline about a new model release today', 'مدل')).toBe(false);
   });
+  it('rejects letters from other scripts (real OPUS-MT en-iir output)', () => {
+    expect(translationOk('Steve Way + Danny Kurtzman React to Skydive in ChatGPT', 'در سعی، + ডنی کرتصان را دراطراف GPT طابی باوی دست ريضش کرد.')).toBe(false);
+    expect(translationOk('OpenAI launches Skydive to let ChatGPT control computers', 'و حقن کوفته شده، ас асکی کوفته می‌سازد')).toBe(false);
+  });
   it('rejects runaway repetition', () => {
     expect(translationOk('The new data center opens', 'مرکز مرکز مرکز مرکز داده')).toBe(false);
   });

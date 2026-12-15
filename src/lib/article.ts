@@ -42,6 +42,8 @@ const EN_STOPWORDS = new Set('the of and to for with in on at by from how why wh
 export function translationOk(source: string, output: string): boolean {
   const out = output.trim();
   if (!out || out === source.trim()) return false;
+  // Letters from another script (Cyrillic, Devanagari, Bengali, Urdu-only) mean a broken model output.
+  if (/[\p{Script=Cyrillic}\p{Script=Devanagari}\p{Script=Bengali}\u0679\u0688\u0691\u06BA\u06BE\u06C1\u06D2]/u.test(out)) return false;
   const ratio = out.length / Math.max(1, source.length);
   if (ratio < 0.45 || ratio > 2.2) return false;
   const latin = (out.match(/[A-Za-z]/g) ?? []).length;

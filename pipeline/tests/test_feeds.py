@@ -18,6 +18,7 @@ def test_guard_matches_frontend_cases():
     assert not translation_ok("Post-quantum SSH on the Hub", "Post-qutum SSH در Hub")
     assert not translation_ok("AI vultures devour remains of bankrupt companies", "AI vultures بلع باقی مانده از شرکت های ورشکسته")
     assert not translation_ok("Same text", "Same text")
+    assert not translation_ok("Steve Way + Danny Kurtzman React to Skydive", "در سعی، + ডنی کرتصان را دراطراف GPT طابی")
 
 
 def test_feeds_keep_attribution_and_fall_back_to_english():

@@ -25,6 +25,8 @@ def translation_ok(source: str, output: str) -> bool:
     out = output.strip()
     if not out or out == source.strip():
         return False
+    if re.search(r"[\u0400-\u04FF\u0900-\u09FF\u0679\u0688\u0691\u06BA\u06BE\u06C1\u06D2]", out):
+        return False
     ratio = len(out) / max(1, len(source))
     if ratio < 0.45 or ratio > 2.2:
         return False
