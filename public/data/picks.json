@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-16T14:03:42Z",
+ "asOf": "2026-12-16T19:53:32Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,236 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-15T14:03:42Z",
-   "to": "2026-12-16T14:03:42Z",
+   "from": "2026-12-15T19:53:32Z",
+   "to": "2026-12-16T19:53:32Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "6d1aade10c4ed9f3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "excerpt": "Gemini Titanium logo on a metallic blue background",
+      "lang": "en",
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T19:57:26Z",
+      "day": "2026-12-16",
+      "category": "models",
+      "tags": [
+       "gemini models",
+       "ai"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
+      },
+      "eventId": "6d1aade10c4ed9f3",
+      "related": [
+       "23695ecd0b830734"
+      ],
+      "score": {
+       "total": 68.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 79.9,
+        "topic": 100.0,
+        "novelty": 75.0
+       },
+       "asOf": "2026-12-16T19:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "دفاع سایبری پیشرفته با جیمنی تیتانیوم",
+        "excerpt": "لوگو تویتانیوم دوقلوها روی یک پس زمینه آبی فلزی",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T19:57:26Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "c871c7e258dc7245",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "lang": "en",
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
+      "category": "business",
+      "tags": [
+       "ai",
+       "adobe",
+       "photoshop",
+       "generative ai"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/business.svg",
+       "kind": "fallback"
+      },
+      "eventId": "c871c7e258dc7245",
+      "related": [
+       "abd11cb3bd40f8e3"
+      ],
+      "score": {
+       "total": 67.9,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 71.2,
+        "topic": 55.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-16T19:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آدوبی اجازه می‌دهد کاربران فوتوشاپ و لایت روم هوش مصنوعی تولید کننده را خاموش کنند",
+        "excerpt": "تنظیمات جدید Adobe ویژگی‌هایی مانند Generative Fill را خاموش می‌کند. این اقدام به دنبال شکایات عکاسان از ابزارهای ویرایش هوش مصنوعی و نگرانی‌ها در مورد مصداقیت تصاویر آنها است.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T14:56:02Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "8a4d74d4409d9a45",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "excerpt": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving creatives granular control over individual song layers while keeping the rest of the production…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T18:15:50Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T19:57:26Z",
+      "day": "2026-12-16",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "a22ukUDFHgY",
+       "url": "https://www.youtube.com/watch?v=a22ukUDFHgY"
+      },
+      "eventId": "8a4d74d4409d9a45",
+      "related": [],
+      "score": {
+       "total": 67.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 91.0,
+        "topic": 80.0,
+        "novelty": 70.0
+       },
+       "asOf": "2026-12-16T19:53:32Z"
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "691e64a24bee194f",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "excerpt": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+      "lang": "en",
+      "publishedAt": "2026-12-16T19:53:32Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T19:57:26Z",
+      "day": "2026-12-16",
+      "category": "products",
+      "tags": [
+       "amazon bedrock",
+       "customer solutions",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/products.svg",
+       "kind": "fallback"
+      },
+      "eventId": "691e64a24bee194f",
+      "related": [],
+      "score": {
+       "total": 67.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 65.0,
+        "novelty": 72.7
+       },
+       "asOf": "2026-12-16T19:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه Sevii با آمازون Bedrock عوامل دفاعی سایبری مستقل را ایجاد می‌کند",
+        "excerpt": "Sevii یک پلت فرم خود مختار دفاع و درمان (ADR) را در AWS ساخته است، با استفاده از Amazon Bedrock برای قدرت خود مختار عوامل Cyber Warrior که شکار، تحقیق و درمان تهدیدات در سرعت ماشین است. این پست معماری AWS Sevii، انتشار مشتری و کنترل‌های امنیتی را که هنگام ارزیابی تعمیرات مستقل باید در نظر بگیرید، بررسی می‌کند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T19:57:26Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "2f325878adb455ce",
@@ -46,261 +272,20 @@
       "eventId": "2f325878adb455ce",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 65.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.3,
+        "recency": 58.0,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
         "title": "اثبات حافظه کوانتومی 3D با Gemini 4 و Lean",
         "excerpt": "کامپیوترهای کوانتومی بسیار حساس هستند و ۹۹.۹ درصد از زمانشان را صرف اصلاح اشتباهات می‌کنند. حافظه کوانتومی \"سلبی\"، قادر به ذخیره بایت‌های کوانتومی شکننده (qubits) به همان اندازه که یک هارد دیسک معمولی بایت‌های کلاسیک را ذخیره می‌کند، از روزهای اولیه رویایی در این زمینه بوده است. در عرض شش هفته، فیزیکدان استنفورد و پژوهشگر گوگل DeepMind پروفسور پاتریک هیدن استفاده کرد...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T14:56:02Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "b21bd853d867a040",
-      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
-      "excerpt": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story…",
-      "lang": "en",
-      "publishedAt": "2026-12-16T09:30:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T09:52:57Z",
-      "day": "2026-12-16",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i3.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "JGBJpRMZ7iQ",
-       "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ"
-      },
-      "eventId": "b21bd853d867a040",
-      "related": [],
-      "score": {
-       "total": 69.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 76.8,
-        "topic": 100.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "از ایده‌ها تا نمونه‌های کاری در چند ساعت",
-        "excerpt": "کدکس به Deutsche Telekom کمک می‌کند تا توسعه محصول را تسریع کند و ایده‌های جدید را زودتر به دست مشتریان برساند. Khaoula Ben Chabaane، مدیر محصول در Deutsche Telekom، توضیح می‌دهد که چگونه از Codex برای ساخت نمونه‌های اولیه کار در ساعت‌ها به جای روزها استفاده می‌کند، محدودیت‌های مدل‌های هوش مصنوعی را آزمایش می‌کند و قبل از ارائه تجربیات جدید به مشتریان، مشکلات بالقوه را شناسایی می‌کند. کل داستان رو بخونی...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T09:52:57Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e63aecfa5625cb12",
-      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
-      "excerpt": "Deutsche Telekom is using OpenAI models to bring real-time translation directly into its telecommunications network. Kartik Sheth, Chief AI Officer at Deutsche Telekom in Europe, explains how an OpenAI voice demonstration opened up new possibilities for customers and how the two companies are working together to reimagine the future of telecommunications. Read the full story…",
-      "lang": "en",
-      "publishedAt": "2026-12-16T09:30:11Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T09:52:57Z",
-      "day": "2026-12-16",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/M3dDhUOHmF4/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "M3dDhUOHmF4",
-       "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4"
-      },
-      "eventId": "e63aecfa5625cb12",
-      "related": [],
-      "score": {
-       "total": 68.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 76.8,
-        "topic": 100.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "اطلاعات رو وارد شبکه میکنیم",
-        "excerpt": "Deutsche Telekom از مدل‌های OpenAI برای انتقال ترجمه در زمان واقعی مستقیماً به شبکه مخابراتی خود استفاده می‌کند. کارتیک شیت، مدیر ارشد هوش مصنوعی Deutsche Telekom در اروپا، توضیح می‌دهد که چگونه یک نمایش صوتی OpenAI فرصت‌های جدیدی را برای مشتریان باز کرد و چگونه این دو شرکت برای بازسازی آینده مخابرات با هم کار می‌کنند. کل داستان رو بخونی...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T09:52:57Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "8a68ebd654cbb061",
-      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
-      "excerpt": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust…",
-      "lang": "en",
-      "publishedAt": "2026-12-16T12:05:24Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T14:56:02Z",
-      "day": "2026-12-16",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "kqsnjxIbCTg",
-       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg"
-      },
-      "eventId": "8a68ebd654cbb061",
-      "related": [],
-      "score": {
-       "total": 67.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 89.2,
-        "topic": 80.0,
-        "novelty": 77.8
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "یک آهنگ را با صدا بسازید و متن را ویرایش کنید. 1)",
-        "excerpt": "یاد بگیرید که چگونه یک آهنگ را از صوتی بسازید، متن را ویرایش کنید و خطوط صوتی را در Lyria 4 ترجمه کنید. در قسمت اول از ⁇ How to with Lyria 4, ⁇ تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا نشان می‌دهند که چگونه فرآیند تولید خود را با استفاده از مرجع‌های صوتی و کنترل‌های محلی شروع کنید. با شروع از یک مرجع صوتی و یک طرح بایل فنک با پیانو و آواز، آنها نشان می‌دهند که چگونه تنظیم...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T14:56:02Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c08d0e268cda34e0",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "excerpt": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies",
-      "lang": "en",
-      "publishedAt": "2026-12-16T13:13:06Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T14:56:02Z",
-      "day": "2026-12-16",
-      "category": "policy",
-      "tags": [
-       "ai",
-       "anthropic",
-       "law",
-       "news",
-       "openai",
-       "policy"
-      ],
-      "entities": [
-       "anthropic",
-       "google",
-       "meta",
-       "openai"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "c08d0e268cda34e0",
-      "related": [],
-      "score": {
-       "total": 64.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 95.2,
-        "topic": 85.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "دولت‌ها از غول‌های هوش مصنوعی شکایت می‌کنند تا توسعه هوش مصنوعی خطرناک را متوقف کنند",
-        "excerpt": "چهار ایالت برخی از بزرگترین شرکت‌های هوش مصنوعی جهان، از جمله OpenAI، Anthropic، Google، Meta و SpaceX را متقاضیان می‌کنند، در تلاش برای متوقف کردن توسعه مدل‌های هوش مصنوعی با قدرت فزاینده ای که می‌گویند تهدیدی برای امنیت عمومی است. این دعوی که برای اولین بار توسط نیویورک تایمز گزارش شد، در میان نگرانی‌های فزاینده ای است که شرکت‌های هوش مصنوعی",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T14:56:02Z"
        }
@@ -309,73 +294,11 @@
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
-    {
-     "article": {
-      "id": "754c9637480026cc",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
-      "sourceId": "mit-tech-review-ai",
-      "sourceName": "MIT Technology Review — AI",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "excerpt": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-      "lang": "en",
-      "publishedAt": "2026-12-16T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T14:56:02Z",
-      "day": "2026-12-16",
-      "category": "research",
-      "tags": [
-       "artificial intelligence",
-       "app",
-       "summary"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
-      },
-      "eventId": "754c9637480026cc",
-      "related": [],
-      "score": {
-       "total": 64.2,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 99.6,
-        "topic": 80.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ربات‌ها اینترنت رو گرفته اند. داده‌ها آن را تایید می‌کنند",
-        "excerpt": "اینترنت تا به حال شلوغ‌تر نبوده است، اما در عین حال احساس تنهایی وحشتناکی دارد. این ممکن است به این دلیل باشد که ربات‌ها برای اولین بار تعدادشان از انسان‌ها بیشتر است. این نتیجه اصلی آخرین بررسی سالانه توسط شرکت جهانی اینترنت Cloudflare، یک نوع از Spotify Wrapped برای تمام جهان...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T14:56:02Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    }
-   ]
-  },
-  "weekly": {
-   "from": "2026-12-09T14:03:42Z",
-   "to": "2026-12-16T14:03:42Z",
-   "halfLifeHours": 72,
-   "picks": [
     {
      "article": {
       "id": "b21bd853d867a040",
@@ -408,15 +331,15 @@
       "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 73.4,
+       "total": 65.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.7,
+        "recency": 54.9,
         "topic": 100.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
@@ -427,7 +350,132 @@
        }
       }
      },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    }
+   ]
+  },
+  "weekly": {
+   "from": "2026-12-09T19:53:32Z",
+   "to": "2026-12-16T19:53:32Z",
+   "halfLifeHours": 72,
+   "picks": [
+    {
+     "article": {
+      "id": "c871c7e258dc7245",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "lang": "en",
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
+      "category": "business",
+      "tags": [
+       "ai",
+       "adobe",
+       "photoshop",
+       "generative ai"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/business.svg",
+       "kind": "fallback"
+      },
+      "eventId": "c871c7e258dc7245",
+      "related": [
+       "abd11cb3bd40f8e3"
+      ],
+      "score": {
+       "total": 72.5,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 94.5,
+        "topic": 55.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-16T19:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آدوبی اجازه می‌دهد کاربران فوتوشاپ و لایت روم هوش مصنوعی تولید کننده را خاموش کنند",
+        "excerpt": "تنظیمات جدید Adobe ویژگی‌هایی مانند Generative Fill را خاموش می‌کند. این اقدام به دنبال شکایات عکاسان از ابزارهای ویرایش هوش مصنوعی و نگرانی‌ها در مورد مصداقیت تصاویر آنها است.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T14:56:02Z"
+       }
+      }
+     },
      "rank": 1,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "b21bd853d867a040",
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "excerpt": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T09:30:10Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T09:52:57Z",
+      "day": "2026-12-16",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "JGBJpRMZ7iQ",
+       "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ"
+      },
+      "eventId": "b21bd853d867a040",
+      "related": [],
+      "score": {
+       "total": 72.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 90.5,
+        "topic": 100.0,
+        "novelty": 92.3
+       },
+       "asOf": "2026-12-16T19:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "از ایده‌ها تا نمونه‌های کاری در چند ساعت",
+        "excerpt": "کدکس به Deutsche Telekom کمک می‌کند تا توسعه محصول را تسریع کند و ایده‌های جدید را زودتر به دست مشتریان برساند. Khaoula Ben Chabaane، مدیر محصول در Deutsche Telekom، توضیح می‌دهد که چگونه از Codex برای ساخت نمونه‌های اولیه کار در ساعت‌ها به جای روزها استفاده می‌کند، محدودیت‌های مدل‌های هوش مصنوعی را آزمایش می‌کند و قبل از ارائه تجربیات جدید به مشتریان، مشکلات بالقوه را شناسایی می‌کند. کل داستان رو بخونی...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T09:52:57Z"
+       }
+      }
+     },
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -467,15 +515,15 @@
       "eventId": "2f325878adb455ce",
       "related": [],
       "score": {
-       "total": 73.2,
+       "total": 72.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.6,
+        "recency": 91.3,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
@@ -483,65 +531,6 @@
         "excerpt": "کامپیوترهای کوانتومی بسیار حساس هستند و ۹۹.۹ درصد از زمانشان را صرف اصلاح اشتباهات می‌کنند. حافظه کوانتومی \"سلبی\"، قادر به ذخیره بایت‌های کوانتومی شکننده (qubits) به همان اندازه که یک هارد دیسک معمولی بایت‌های کلاسیک را ذخیره می‌کند، از روزهای اولیه رویایی در این زمینه بوده است. در عرض شش هفته، فیزیکدان استنفورد و پژوهشگر گوگل DeepMind پروفسور پاتریک هیدن استفاده کرد...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T14:56:02Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e63aecfa5625cb12",
-      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
-      "excerpt": "Deutsche Telekom is using OpenAI models to bring real-time translation directly into its telecommunications network. Kartik Sheth, Chief AI Officer at Deutsche Telekom in Europe, explains how an OpenAI voice demonstration opened up new possibilities for customers and how the two companies are working together to reimagine the future of telecommunications. Read the full story…",
-      "lang": "en",
-      "publishedAt": "2026-12-16T09:30:11Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T09:52:57Z",
-      "day": "2026-12-16",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/M3dDhUOHmF4/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "M3dDhUOHmF4",
-       "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4"
-      },
-      "eventId": "e63aecfa5625cb12",
-      "related": [],
-      "score": {
-       "total": 72.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 95.7,
-        "topic": 100.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "اطلاعات رو وارد شبکه میکنیم",
-        "excerpt": "Deutsche Telekom از مدل‌های OpenAI برای انتقال ترجمه در زمان واقعی مستقیماً به شبکه مخابراتی خود استفاده می‌کند. کارتیک شیت، مدیر ارشد هوش مصنوعی Deutsche Telekom در اروپا، توضیح می‌دهد که چگونه یک نمایش صوتی OpenAI فرصت‌های جدیدی را برای مشتریان باز کرد و چگونه این دو شرکت برای بازسازی آینده مخابرات با هم کار می‌کنند. کل داستان رو بخونی...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T09:52:57Z"
        }
       }
      },
@@ -555,16 +544,80 @@
     },
     {
      "article": {
-      "id": "8a68ebd654cbb061",
-      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "id": "a88f38f77d6d1d53",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps,",
+      "lang": "en",
+      "publishedAt": "2026-12-14T19:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "models",
+      "tags": [
+       "ai",
+       "apps",
+       "news",
+       "openai",
+       "tech"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "The OpenAI and Skydive logos",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "a88f38f77d6d1d53",
+      "related": [
+       "2bba2d861368d83b"
+      ],
+      "score": {
+       "total": 72.0,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 62.5,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-16T19:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
+        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "8a4d74d4409d9a45",
+      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
       "sourceId": "deepmind-youtube",
       "sourceName": "Google DeepMind (YouTube)",
-      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
-      "excerpt": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust…",
+      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+      "excerpt": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving creatives granular control over individual song layers while keeping the rest of the production…",
       "lang": "en",
-      "publishedAt": "2026-12-16T12:05:24Z",
+      "publishedAt": "2026-12-16T18:15:50Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T14:56:02Z",
+      "fetchedAt": "2026-12-16T19:57:26Z",
       "day": "2026-12-16",
       "category": "research",
       "tags": [],
@@ -573,38 +626,140 @@
       ],
       "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
       "video": {
        "provider": "youtube",
-       "id": "kqsnjxIbCTg",
-       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg"
+       "id": "a22ukUDFHgY",
+       "url": "https://www.youtube.com/watch?v=a22ukUDFHgY"
       },
-      "eventId": "8a68ebd654cbb061",
+      "eventId": "8a4d74d4409d9a45",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 68.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.1,
+        "recency": 98.4,
         "topic": 80.0,
-        "novelty": 77.8
+        "novelty": 70.0
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "19e31c1d63ba9b9d",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Hugging Face Memo Series",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-16T12:20:44Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T19:57:26Z",
+      "day": "2026-12-16",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+      },
+      "eventId": "19e31c1d63ba9b9d",
+      "related": [],
+      "score": {
+       "total": 67.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 93.0,
+        "topic": 75.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
-        "title": "یک آهنگ را با صدا بسازید و متن را ویرایش کنید. 1)",
-        "excerpt": "یاد بگیرید که چگونه یک آهنگ را از صوتی بسازید، متن را ویرایش کنید و خطوط صوتی را در Lyria 4 ترجمه کنید. در قسمت اول از ⁇ How to with Lyria 4, ⁇ تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا نشان می‌دهند که چگونه فرآیند تولید خود را با استفاده از مرجع‌های صوتی و کنترل‌های محلی شروع کنید. با شروع از یک مرجع صوتی و یک طرح بایل فنک با پیانو و آواز، آنها نشان می‌دهند که چگونه تنظیم...",
+        "title": "سری یادداشت‌های آغوش دادن صورت",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T14:56:02Z"
+        "at": "2026-12-16T19:57:26Z"
        }
       }
      },
-     "rank": 4,
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "691e64a24bee194f",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "excerpt": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to consider when evaluating autonomous remediation.",
+      "lang": "en",
+      "publishedAt": "2026-12-16T19:53:32Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T19:57:26Z",
+      "day": "2026-12-16",
+      "category": "products",
+      "tags": [
+       "amazon bedrock",
+       "customer solutions",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/products.svg",
+       "kind": "fallback"
+      },
+      "eventId": "691e64a24bee194f",
+      "related": [],
+      "score": {
+       "total": 67.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 65.0,
+        "novelty": 72.7
+       },
+       "asOf": "2026-12-16T19:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه Sevii با آمازون Bedrock عوامل دفاعی سایبری مستقل را ایجاد می‌کند",
+        "excerpt": "Sevii یک پلت فرم خود مختار دفاع و درمان (ADR) را در AWS ساخته است، با استفاده از Amazon Bedrock برای قدرت خود مختار عوامل Cyber Warrior که شکار، تحقیق و درمان تهدیدات در سرعت ماشین است. این پست معماری AWS Sevii، انتشار مشتری و کنترل‌های امنیتی را که هنگام ارزیابی تعمیرات مستقل باید در نظر بگیرید، بررسی می‌کند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T19:57:26Z"
+       }
+      }
+     },
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -643,203 +798,20 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 66.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.7,
+        "recency": 79.2,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
         "title": "معرفی پشتیبانی برای اثرات جدید با Amazon Bedrock Guardrails در آمازون Bedrock AgentCore",
         "excerpt": "آمازون Bedrock Guardrails اکنون چهار اثر جدید را در سیاست AgentCore پشتیبانی می‌کند: redactInput، redactOutput، suppressOutput و interruptOutput. یاد بگیرید که چگونه این کنترل‌ها را به زبان طبیعی بیان کنید و آنها را به سیاست‌های Dogwood ترجمه کنید که بر روی خروجی ابزار و ورودی و خروجی مدل عمل می‌کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "5bdd54ba688651ec",
-      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-      "excerpt": "Algorithms & Theory",
-      "lang": "en",
-      "publishedAt": "2026-12-15T20:59:02Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "research",
-      "tags": [
-       "algorithms & theory",
-       "generative ai",
-       "machine intelligence",
-       "year in review"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "5bdd54ba688651ec",
-      "related": [],
-      "score": {
-       "total": 67.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 84.8,
-        "topic": 80.0,
-        "novelty": 86.7
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تحقیق گوگل 2026: پرسیدن سوالات جسورانه، سرعت بخشیدن به پیشرفت‌ها",
-        "excerpt": "الگوریتم‌ها و نظریه",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "568ba423a4c2f3bd",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson",
-      "lang": "en",
-      "publishedAt": "2026-12-14T18:16:12Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
-      "category": "products",
-      "tags": [
-       "ai",
-       "apple",
-       "gadgets",
-       "news",
-       "privacy",
-       "tech"
-      ],
-      "entities": [
-       "apple"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "568ba423a4c2f3bd",
-      "related": [
-       "359b4009f9ec8ec6"
-      ],
-      "score": {
-       "total": 67.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 65.6,
-        "topic": 65.0,
-        "novelty": 81.8
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "اپل سری ریکاپ و Live Rewind را تأخیر می‌کند",
-        "excerpt": "اپل Siri Recap و Live Rewind را تأخیر می‌کند، دو ویژگی که به کاربران اجازه می‌دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه‌های همیشه گوش دادن تبدیل کنند. \"ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می‌اندازیم در حالی که ما ادامه می‌دهیم تا آنها را بهبود بخشیم و به بازخورد مشتریان و جامعه گسترده‌تر پاسخ دهیم\". سخنگوی اپل",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 2,
-     "reason": [
-      "tier-2",
-      "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4a027f04eea33748",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:30:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "research",
-      "tags": [
-       "google deepmind",
-       "ai",
-       "gemini"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
-      },
-      "eventId": "4a027f04eea33748",
-      "related": [
-       "175c6ba53705d9e3"
-      ],
-      "score": {
-       "total": 67.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 82.0,
-        "topic": 80.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه جمی 4 به دانشمندان کمک می‌کند تا تحقیقات خود را تسریع کنند",
-        "excerpt": "هنر دیجیتالی 3D انتزاعی که ترکیبی پیچیده از لوله‌های شیشه ای سرد شفاف، ساختار شبکه‌های ژئومیتر مولکولی آبی، چوب‌های طلا نازک و توپ‌های صاف که بر روی پدیدای سنگ بر روی یک پس زمینه آبی گرادیانتی مرتب شده است، را نشان می‌دهد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T03:15:40Z"
        }
@@ -856,8 +828,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-16T14:03:42Z",
-   "to": "2026-12-16T14:03:42Z",
+   "from": "2026-11-16T19:53:32Z",
+   "to": "2026-12-16T19:53:32Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -896,15 +868,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 77.2,
+       "total": 76.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 88.3,
+        "recency": 86.8,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
@@ -957,15 +929,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 76.8,
+       "total": 76.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 87.8,
+        "recency": 86.3,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
@@ -982,6 +954,67 @@
       "tier-2",
       "voices-2",
       "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "2ec07fa7e26ffbe6",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "excerpt": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+      "lang": "en",
+      "publishedAt": "2026-12-11T21:07:55Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-11T22:28:19Z",
+      "day": "2026-12-11",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i1.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "DGDYHz6j2-8",
+       "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
+      },
+      "eventId": "b981da76d36a5bc0",
+      "related": [
+       "b981da76d36a5bc0"
+      ],
+      "score": {
+       "total": 73.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 50.0,
+        "recency": 71.0,
+        "topic": 100.0,
+        "novelty": 20.0
+       },
+       "asOf": "2026-12-16T19:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "درک صدا و ویدئو در GPT-6.3 Astra",
+        "excerpt": "حالا چه خواهید ساخت که پروژه‌های شما می‌توانند ببینند و بشنوند؟ GPT-6.3 Astra درک صوتی و ویدئویی را به Codex، API پاسخ، و Agents API ارائه می‌دهد. Astra می‌تواند درک کند که چگونه گفتار، صدا و حرکت در طول زمان مناسب است. HTTPS://openai.com/index/iend 6-3-astra /",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-11T22:28:19Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 2,
+     "reason": [
+      "tier-1",
+      "voices-2",
       "top-factor-reliability"
      ]
     },
@@ -1017,15 +1050,15 @@
       "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 74.0,
+       "total": 73.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.7,
+        "recency": 97.0,
         "topic": 100.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1036,7 +1069,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1046,55 +1079,59 @@
     },
     {
      "article": {
-      "id": "3234257a61f6ade9",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "The judgement bubble",
-      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "id": "c871c7e258dc7245",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
       "lang": "en",
-      "publishedAt": "2026-12-15T18:00:00Z",
+      "publishedAt": "2026-12-16T14:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "models",
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
+      "category": "business",
       "tags": [
-       "intelligence age"
+       "ai",
+       "adobe",
+       "photoshop",
+       "generative ai"
       ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/models.svg",
+       "url": "images/fallbacks/business.svg",
        "kind": "fallback"
       },
-      "eventId": "3234257a61f6ade9",
-      "related": [],
+      "eventId": "c871c7e258dc7245",
+      "related": [
+       "abd11cb3bd40f8e3"
+      ],
       "score": {
-       "total": 73.9,
+       "total": 73.3,
        "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 94.4,
-        "topic": 100.0,
-        "novelty": 100.0
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 98.3,
+        "topic": 55.0,
+        "novelty": 88.9
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
-        "title": "بلبل قضاوت",
-        "excerpt": "همانت اسیرفتام و الیوت موکسکی بررسی می‌کنند که چرا هزینه گرفتن مشاوره، حتی با هوش مصنوعی فوق العاده، برای قضاوت انسانی جا می‌گذارد.",
+        "title": "آدوبی اجازه می‌دهد کاربران فوتوشاپ و لایت روم هوش مصنوعی تولید کننده را خاموش کنند",
+        "excerpt": "تنظیمات جدید Adobe ویژگی‌هایی مانند Generative Fill را خاموش می‌کند. این اقدام به دنبال شکایات عکاسان از ابزارهای ویرایش هوش مصنوعی و نگرانی‌ها در مورد مصداقیت تصاویر آنها است.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-16T14:56:02Z"
        }
       }
      },
-     "rank": 4,
-     "sources": 1,
+     "rank": 5,
+     "sources": 2,
      "reason": [
-      "tier-1",
+      "tier-2",
+      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1135,15 +1172,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 72.0,
+       "total": 71.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 88.1,
+        "recency": 86.6,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1154,69 +1191,11 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 2,
      "reason": [
       "tier-2",
       "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "73c23ddeead23614",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "excerpt": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-      "lang": "en",
-      "publishedAt": "2026-12-15T19:38:01Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "safety",
-      "tags": [
-       "amazon bedrock agentcore",
-       "amazon bedrock guardrails",
-       "announcements",
-       "foundational (100)"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "73c23ddeead23614",
-      "related": [],
-      "score": {
-       "total": 70.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 94.8,
-        "topic": 90.0,
-        "novelty": 75.0
-       },
-       "asOf": "2026-12-16T14:03:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی پشتیبانی برای اثرات جدید با Amazon Bedrock Guardrails در آمازون Bedrock AgentCore",
-        "excerpt": "آمازون Bedrock Guardrails اکنون چهار اثر جدید را در سیاست AgentCore پشتیبانی می‌کند: redactInput، redactOutput، suppressOutput و interruptOutput. یاد بگیرید که چگونه این کنترل‌ها را به زبان طبیعی بیان کنید و آنها را به سیاست‌های Dogwood ترجمه کنید که بر روی خروجی ابزار و ورودی و خروجی مدل عمل می‌کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1253,15 +1232,15 @@
       "eventId": "4c69712ca765d6d1",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 92.8,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1282,52 +1261,51 @@
     },
     {
      "article": {
-      "id": "8a68ebd654cbb061",
-      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
-      "excerpt": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust…",
+      "id": "73c23ddeead23614",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "excerpt": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
       "lang": "en",
-      "publishedAt": "2026-12-16T12:05:24Z",
+      "publishedAt": "2026-12-15T19:38:01Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T14:56:02Z",
-      "day": "2026-12-16",
-      "category": "research",
-      "tags": [],
+      "fetchedAt": "2026-12-15T21:49:23Z",
+      "day": "2026-12-15",
+      "category": "safety",
+      "tags": [
+       "amazon bedrock agentcore",
+       "amazon bedrock guardrails",
+       "announcements",
+       "foundational (100)"
+      ],
       "entities": [
-       "google"
+       "amazon"
       ],
       "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "url": "images/fallbacks/safety.svg",
+       "kind": "fallback"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "kqsnjxIbCTg",
-       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg"
-      },
-      "eventId": "8a68ebd654cbb061",
+      "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.4,
-        "topic": 80.0,
-        "novelty": 77.8
+        "recency": 93.2,
+        "topic": 90.0,
+        "novelty": 75.0
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
-        "title": "یک آهنگ را با صدا بسازید و متن را ویرایش کنید. 1)",
-        "excerpt": "یاد بگیرید که چگونه یک آهنگ را از صوتی بسازید، متن را ویرایش کنید و خطوط صوتی را در Lyria 4 ترجمه کنید. در قسمت اول از ⁇ How to with Lyria 4, ⁇ تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا نشان می‌دهند که چگونه فرآیند تولید خود را با استفاده از مرجع‌های صوتی و کنترل‌های محلی شروع کنید. با شروع از یک مرجع صوتی و یک طرح بایل فنک با پیانو و آواز، آنها نشان می‌دهند که چگونه تنظیم...",
+        "title": "معرفی پشتیبانی برای اثرات جدید با Amazon Bedrock Guardrails در آمازون Bedrock AgentCore",
+        "excerpt": "آمازون Bedrock Guardrails اکنون چهار اثر جدید را در سیاست AgentCore پشتیبانی می‌کند: redactInput، redactOutput، suppressOutput و interruptOutput. یاد بگیرید که چگونه این کنترل‌ها را به زبان طبیعی بیان کنید و آنها را به سیاست‌های Dogwood ترجمه کنید که بر روی خروجی ابزار و ورودی و خروجی مدل عمل می‌کنند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T14:56:02Z"
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -1371,15 +1349,15 @@
       "eventId": "5bdd54ba688651ec",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.2,
+        "recency": 93.6,
         "topic": 80.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1400,53 +1378,52 @@
     },
     {
      "article": {
-      "id": "4a027f04eea33748",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "id": "8a68ebd654cbb061",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "excerpt": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust…",
       "lang": "en",
-      "publishedAt": "2026-12-15T17:30:00Z",
+      "publishedAt": "2026-12-16T12:05:24Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
       "category": "research",
-      "tags": [
-       "google deepmind",
-       "ai",
-       "gemini"
-      ],
+      "tags": [],
       "entities": [
        "google"
       ],
-      "brand": "gemini",
+      "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+       "url": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "4a027f04eea33748",
-      "related": [
-       "175c6ba53705d9e3"
-      ],
+      "video": {
+       "provider": "youtube",
+       "id": "kqsnjxIbCTg",
+       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg"
+      },
+      "eventId": "8a68ebd654cbb061",
+      "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.2,
+        "recency": 97.8,
         "topic": 80.0,
-        "novelty": 85.7
+        "novelty": 77.8
        },
-       "asOf": "2026-12-16T14:03:42Z"
+       "asOf": "2026-12-16T19:53:32Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه جمی 4 به دانشمندان کمک می‌کند تا تحقیقات خود را تسریع کنند",
-        "excerpt": "هنر دیجیتالی 3D انتزاعی که ترکیبی پیچیده از لوله‌های شیشه ای سرد شفاف، ساختار شبکه‌های ژئومیتر مولکولی آبی، چوب‌های طلا نازک و توپ‌های صاف که بر روی پدیدای سنگ بر روی یک پس زمینه آبی گرادیانتی مرتب شده است، را نشان می‌دهد.",
+        "title": "یک آهنگ را با صدا بسازید و متن را ویرایش کنید. 1)",
+        "excerpt": "یاد بگیرید که چگونه یک آهنگ را از صوتی بسازید، متن را ویرایش کنید و خطوط صوتی را در Lyria 4 ترجمه کنید. در قسمت اول از ⁇ How to with Lyria 4, ⁇ تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا نشان می‌دهند که چگونه فرآیند تولید خود را با استفاده از مرجع‌های صوتی و کنترل‌های محلی شروع کنید. با شروع از یک مرجع صوتی و یک طرح بایل فنک با پیانو و آواز، آنها نشان می‌دهند که چگونه تنظیم...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-16T14:56:02Z"
        }
       }
      },
