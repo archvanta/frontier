@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-15T21:42:25Z",
+ "asOf": "2026-12-16T03:00:26Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-14T21:42:25Z",
-   "to": "2026-12-15T21:42:25Z",
+   "from": "2026-12-15T03:00:26Z",
+   "to": "2026-12-16T03:00:26Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -42,22 +42,22 @@
       "eventId": "3234257a61f6ade9",
       "related": [],
       "score": {
-       "total": 71.1,
+       "total": 66.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.7,
+        "recency": 59.4,
         "topic": 100.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "حباب داوری",
-        "excerpt": "Hemanth Asirvatham و Elliott Mokski بررسی می کنند که چرا هزینه گرفتن مشاوره اتاق را برای قضاوت انسان ترک می کند، حتی با هوش مصنوعی فوق العاده باهوش.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "بلبل قضاوت",
+        "excerpt": "همانت اسیرفتام و الیوت موکسکی بررسی می‌کنند که چرا هزینه گرفتن مشاوره، حتی با هوش مصنوعی فوق العاده، برای قضاوت انسانی جا می‌گذارد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -97,18 +97,85 @@
       "eventId": "4474ad40f1555cd4",
       "related": [],
       "score": {
-       "total": 71.1,
+       "total": 66.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.7,
+        "recency": 59.4,
         "topic": 100.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "برنامه نویسی ماشین‌های پویا",
+        "excerpt": "OpenAI از GPT-6 سایبر و برنامه نویسی ماشین عجیب پویا برای ارزیابی آسیب پذیری HTTP/2 NGINX استفاده کرد. بعضی از نقص‌ها ممکن است قابل اطمینان‌تر از آنچه قبلاً تصور می‌شد استحصال شوند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
+       }
       }
      },
      "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "6ffef97dad548e5a",
+      "url": "https://www.youtube.com/shorts/UEAH--23bSs",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "⚡Multimodal snap decisions with Gemini Decision 2",
+      "excerpt": "Watch to learn more about how the Gemini Decisions API evaluates inputs across text, images, audio, video, or PDFs, and scores up to 1000 decisions in a single request that you can act on immediately. Try out its newest model, Gemini Decision 2, launched today! 🔗Resources: Gemini Decision 2 in Google AI Studio → https://goo.gle/4BuL1mO Gemini Decision 2 migration guide → https://goo.gle/49Z0RKJ…",
+      "lang": "en",
+      "publishedAt": "2026-12-15T22:00:24Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T03:15:40Z",
+      "day": "2026-12-15",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/UEAH--23bSs/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "UEAH--23bSs",
+       "url": "https://www.youtube.com/watch?v=UEAH--23bSs"
+      },
+      "eventId": "6ffef97dad548e5a",
+      "related": [],
+      "score": {
+       "total": 65.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 74.9,
+        "topic": 100.0,
+        "novelty": 57.1
+       },
+       "asOf": "2026-12-16T03:00:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "⁇ تصمیمات فوری چند مدل با تصمیم دوقلوها 2",
+        "excerpt": "برای کسب اطلاعات بیشتر در مورد اینکه چگونه API تصمیمات جمینی ورودی‌ها را در متن، تصاویر، صوتی، ویدیو یا PDF ارزیابی می‌کند و تا 1000 تصمیم را در یک درخواست که می‌توانید بلافاصله بر روی آن عمل کنید، نشان می‌دهد، تماشا کنید. جدیدترین مدل آن را امتحان کنید، Gemini Decision 2 که امروز راه اندازی شد! ⁇ منابع: Gemini Decision 2 در Google AI Studio → https://goo.gle/4BuL1mO Gemini Decision 2 راهنمای مهاجرت → https://goo.gle/49Z0RKJ...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
+       }
+      }
+     },
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -148,26 +215,26 @@
       "eventId": "5bdd54ba688651ec",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 64.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.9,
+        "recency": 70.6,
         "topic": 80.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "Google Research 2026: درخواست سوالات جسورانه، تسریع پیشرفت",
-        "excerpt": "الگوریتم ها و نظریه",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "تحقیق گوگل 2026: پرسیدن سوالات جسورانه، سرعت بخشیدن به پیشرفت‌ها",
+        "excerpt": "الگوریتم‌ها و نظریه",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -206,26 +273,26 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 68.7,
+       "total": 64.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.7,
+        "recency": 65.3,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی حمایت از اثرات جدید با Amazon Bedrock Guardrails در Amazon Bedrock Agent",
-        "excerpt": "Amazon Bedrock Guardrails در حال حاضر از چهار اثر جدید در سیاست AgentCore پشتیبانی می کند: RedactInput، RedactOutput، سرکوب و قطع عضو. یاد بگیرید که چگونه این کنترل ها را به زبان طبیعی بیان کنید و آنها را به سیاست های سگوود ترجمه کنید که بر روی خروجی ابزار و ورودی های مدل و خروجی ها عمل می کنند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "معرفی پشتیبانی برای اثرات جدید با Amazon Bedrock Guardrails در آمازون Bedrock AgentCore",
+        "excerpt": "آمازون Bedrock Guardrails اکنون چهار اثر جدید را در سیاست AgentCore پشتیبانی می‌کند: redactInput، redactOutput، suppressOutput و interruptOutput. یاد بگیرید که چگونه این کنترل‌ها را به زبان طبیعی بیان کنید و آنها را به سیاست‌های Dogwood ترجمه کنید که بر روی خروجی ابزار و ورودی و خروجی مدل عمل می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -265,81 +332,22 @@
       "eventId": "4c69712ca765d6d1",
       "related": [],
       "score": {
-       "total": 67.2,
+       "total": 63.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.5,
+        "recency": 59.3,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "ساخت یک مسیر با Mathame و Lyria 4",
-        "excerpt": "ما از دو گروه الکترونیکی Mathame (متئو و Amedeo)، نوازندگان جلسه محلی، یک تکنسین خلاق، و یک مهندس تحقیق به میلان برای یک جلسه خلاق با استفاده از Lyria 4. بدون هیچ هدف سفت و سخت به غیر از دیدن آنچه که آنها می توانند با هم بسازند، آنها از قطعات خشن شروع کردند - یک ملودی تلفن همراه و یک یا دو - حرکت به عقب و جلو بین ابزار زنده، آواز و مدل. در کنار ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "37677f219d8a8b3d",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
-      "excerpt": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
-      "lang": "en",
-      "publishedAt": "2026-12-15T20:43:18Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "products",
-      "tags": [
-       "advanced (300)",
-       "amazon bedrock",
-       "customer solutions"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ml-22525-fig1.png",
-       "alt": "Original Paddock PRO architecture: a player on TwinSpires.com reaches the TSAI API on Amazon ECS, which calls agent orchestration on Amazon Bedrock that invokes about 10 tool groups on AWS Lambda and ",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "37677f219d8a8b3d",
-      "related": [],
-      "score": {
-       "total": 67.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 94.5,
-        "topic": 65.0,
-        "novelty": 84.6
-       },
-       "asOf": "2026-12-15T21:42:25Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه چرچیل برنامه Paddock را برای مقیاس دربی در آمازون Bedrock آماده کرد",
-        "excerpt": "چرچیل آماده Paddock PRO، دستیار شرط بندی هوش مصنوعی آن در آمازون Bedrock، برای مقیاس کنتاکی دربی. با مرکز نوآوری هوش مصنوعی Generative AWS، تیم بهینه سازی شده، ماشه، Caching و فراخوان ابزار، سپس نسخه بعدی را در Amazon Bedrock AgentCore با ارزیابی در برابر حقیقت زمین و بازیگران شبیه سازی شده طراحی کرد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "درست کردن آهنگ با ماتام و لیریا 4",
+        "excerpt": "ما دوتا الکترونیک Mathame (Matteo و Amedeo)، نوازندگان محلی، یک تکنسین خلاق و یک مهندس تحقیقاتی را برای یک جلسه خلاق با استفاده از Lyria 4 به میلان دعوت کردیم. با هیچ هدف سختی جز دیدن آنچه می‌توانستند با هم بسازند، آنها از قطعات خشن - یک ملودی تلفن و یک یا دو آهنگ - شروع کردند که بین ابزارهای زنده، صدا و مدل حرکت می‌کردند. در طول...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -354,8 +362,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-08T21:42:25Z",
-   "to": "2026-12-15T21:42:25Z",
+   "from": "2026-12-09T03:00:26Z",
+   "to": "2026-12-16T03:00:26Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -394,22 +402,22 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 75.0,
+       "total": 74.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 77.3,
+        "recency": 73.5,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "OpenAI ادعا می کند که ChatGPT سریع تر از آنچه می توانید با Skydive استفاده کنید.",
-        "excerpt": "OpenAI در حال ارتقاء بزرگ به برنامه دسکتاپ ChatGPT است و می گوید که اکنون می تواند کامپیوتر شما را کنترل کند تا کارها را انجام دهد \"در کسری از زمانی که آن را یک انسان را می گیرد.\"",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T02:06:23Z"
+        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
+        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -455,22 +463,22 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 74.5,
+       "total": 73.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 75.9,
+        "recency": 72.1,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "عامل جدید Google Gemini در Muse و Instinct",
-        "excerpt": "گوگل عامل جدید Gemini را در دسترس کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی قرار می دهد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T02:06:23Z"
+        "title": "مامور جدید گوگلی Gemini با Muse و Instinct مبارزه میکنه",
+        "excerpt": "گوگل عامل جدید جمینی را برای کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی در دسترس قرار می‌دهد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -511,22 +519,22 @@
       "eventId": "3234257a61f6ade9",
       "related": [],
       "score": {
-       "total": 74.3,
+       "total": 73.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.5,
+        "recency": 91.7,
         "topic": 100.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "حباب داوری",
-        "excerpt": "Hemanth Asirvatham و Elliott Mokski بررسی می کنند که چرا هزینه گرفتن مشاوره اتاق را برای قضاوت انسان ترک می کند، حتی با هوش مصنوعی فوق العاده باهوش.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "بلبل قضاوت",
+        "excerpt": "همانت اسیرفتام و الیوت موکسکی بررسی می‌کنند که چرا هزینه گرفتن مشاوره، حتی با هوش مصنوعی فوق العاده، برای قضاوت انسانی جا می‌گذارد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -569,22 +577,22 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 70.6,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.0,
+        "recency": 93.1,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی حمایت از اثرات جدید با Amazon Bedrock Guardrails در Amazon Bedrock Agent",
-        "excerpt": "Amazon Bedrock Guardrails در حال حاضر از چهار اثر جدید در سیاست AgentCore پشتیبانی می کند: RedactInput، RedactOutput، سرکوب و قطع عضو. یاد بگیرید که چگونه این کنترل ها را به زبان طبیعی بیان کنید و آنها را به سیاست های سگوود ترجمه کنید که بر روی خروجی ابزار و ورودی های مدل و خروجی ها عمل می کنند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "معرفی پشتیبانی برای اثرات جدید با Amazon Bedrock Guardrails در آمازون Bedrock AgentCore",
+        "excerpt": "آمازون Bedrock Guardrails اکنون چهار اثر جدید را در سیاست AgentCore پشتیبانی می‌کند: redactInput، redactOutput، suppressOutput و interruptOutput. یاد بگیرید که چگونه این کنترل‌ها را به زبان طبیعی بیان کنید و آنها را به سیاست‌های Dogwood ترجمه کنید که بر روی خروجی ابزار و ورودی و خروجی مدل عمل می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -628,22 +636,22 @@
       "eventId": "5bdd54ba688651ec",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.3,
+        "recency": 94.4,
         "topic": 80.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "Google Research 2026: درخواست سوالات جسورانه، تسریع پیشرفت",
-        "excerpt": "الگوریتم ها و نظریه",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "تحقیق گوگل 2026: پرسیدن سوالات جسورانه، سرعت بخشیدن به پیشرفت‌ها",
+        "excerpt": "الگوریتم‌ها و نظریه",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -687,86 +695,26 @@
       "eventId": "4c69712ca765d6d1",
       "related": [],
       "score": {
-       "total": 70.4,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.4,
+        "recency": 91.7,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "ساخت یک مسیر با Mathame و Lyria 4",
-        "excerpt": "ما از دو گروه الکترونیکی Mathame (متئو و Amedeo)، نوازندگان جلسه محلی، یک تکنسین خلاق، و یک مهندس تحقیق به میلان برای یک جلسه خلاق با استفاده از Lyria 4. بدون هیچ هدف سفت و سخت به غیر از دیدن آنچه که آنها می توانند با هم بسازند، آنها از قطعات خشن شروع کردند - یک ملودی تلفن همراه و یک یا دو - حرکت به عقب و جلو بین ابزار زنده، آواز و مدل. در کنار ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "درست کردن آهنگ با ماتام و لیریا 4",
+        "excerpt": "ما دوتا الکترونیک Mathame (Matteo و Amedeo)، نوازندگان محلی، یک تکنسین خلاق و یک مهندس تحقیقاتی را برای یک جلسه خلاق با استفاده از Lyria 4 به میلان دعوت کردیم. با هیچ هدف سختی جز دیدن آنچه می‌توانستند با هم بسازند، آنها از قطعات خشن - یک ملودی تلفن و یک یا دو آهنگ - شروع کردند که بین ابزارهای زنده، صدا و مدل حرکت می‌کردند. در طول...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
      "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4a027f04eea33748",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:30:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "research",
-      "tags": [
-       "google deepmind",
-       "ai",
-       "gemini"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
-      },
-      "eventId": "4a027f04eea33748",
-      "related": [
-       "175c6ba53705d9e3"
-      ],
-      "score": {
-       "total": 69.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 96.0,
-        "topic": 80.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-15T21:42:25Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه Gemini 4 به دانشمندان کمک می کند تا تحقیقات خود را تسریع کنند",
-        "excerpt": "هنر دیجیتال انتزاعی 3D شامل ترکیب پیچیده ای از روبان های شیشه ای یخ زده ترانسلوسنت، ساختارهای شبکه هندسی مولکولی آبی، میله های نازک طلا، و کره های صاف که بر روی یک سنگ در برابر یک پس زمینه آبی شیب دار تنظیم شده است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
-       }
-      }
-     },
-     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -810,26 +758,26 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 69.8,
+       "total": 69.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 76.8,
+        "recency": 73.0,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "اپل به تاخیر انداختن Siri Recap و Live Rewind",
-        "excerpt": "اپل به تاخیر انداختن Siri Recap و Live Rewind، دو ویژگی که به کاربران اجازه می دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه های همیشه لیست تبدیل کنند. ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می اندازیم در حالی که ما همچنان به اصلاح آنها و پاسخ دادن به بازخورد از مشتریان و جامعه گسترده تر ادامه می دهیم.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T02:06:23Z"
+        "title": "اپل سری ریکاپ و Live Rewind را تأخیر می‌کند",
+        "excerpt": "اپل Siri Recap و Live Rewind را تأخیر می‌کند، دو ویژگی که به کاربران اجازه می‌دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه‌های همیشه گوش دادن تبدیل کنند. \"ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می‌اندازیم در حالی که ما ادامه می‌دهیم تا آنها را بهبود بخشیم و به بازخورد مشتریان و جامعه گسترده‌تر پاسخ دهیم\". سخنگوی اپل",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
-     "rank": 8,
+     "rank": 7,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -837,12 +785,72 @@
       "first-report",
       "top-factor-reliability"
      ]
+    },
+    {
+     "article": {
+      "id": "4a027f04eea33748",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "lang": "en",
+      "publishedAt": "2026-12-15T17:30:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T21:49:23Z",
+      "day": "2026-12-15",
+      "category": "research",
+      "tags": [
+       "google deepmind",
+       "ai",
+       "gemini"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
+      },
+      "eventId": "4a027f04eea33748",
+      "related": [
+       "175c6ba53705d9e3"
+      ],
+      "score": {
+       "total": 68.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 91.3,
+        "topic": 80.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-16T03:00:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه جمی 4 به دانشمندان کمک می‌کند تا تحقیقات خود را تسریع کنند",
+        "excerpt": "هنر دیجیتالی 3D انتزاعی که ترکیبی پیچیده از لوله‌های شیشه ای سرد شفاف، ساختار شبکه‌های ژئومیتر مولکولی آبی، چوب‌های طلا نازک و توپ‌های صاف که بر روی پدیدای سنگ بر روی یک پس زمینه آبی گرادیانتی مرتب شده است، را نشان می‌دهد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
+       }
+      }
+     },
+     "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
     }
    ]
   },
   "monthly": {
-   "from": "2026-11-15T21:42:25Z",
-   "to": "2026-12-15T21:42:25Z",
+   "from": "2026-11-16T03:00:26Z",
+   "to": "2026-12-16T03:00:26Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -881,22 +889,22 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 78.0,
+       "total": 77.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 92.6,
+        "recency": 91.2,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "OpenAI ادعا می کند که ChatGPT سریع تر از آنچه می توانید با Skydive استفاده کنید.",
-        "excerpt": "OpenAI در حال ارتقاء بزرگ به برنامه دسکتاپ ChatGPT است و می گوید که اکنون می تواند کامپیوتر شما را کنترل کند تا کارها را انجام دهد \"در کسری از زمانی که آن را یک انسان را می گیرد.\"",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T02:06:23Z"
+        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
+        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -942,22 +950,22 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 77.7,
+       "total": 77.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 92.0,
+        "recency": 90.6,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "عامل جدید Google Gemini در Muse و Instinct",
-        "excerpt": "گوگل عامل جدید Gemini را در دسترس کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی قرار می دهد.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T02:06:23Z"
+        "title": "مامور جدید گوگلی Gemini با Muse و Instinct مبارزه میکنه",
+        "excerpt": "گوگل عامل جدید جمینی را برای کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی در دسترس قرار می‌دهد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -998,22 +1006,22 @@
       "eventId": "3234257a61f6ade9",
       "related": [],
       "score": {
-       "total": 74.8,
+       "total": 74.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.9,
+        "recency": 97.4,
         "topic": 100.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "حباب داوری",
-        "excerpt": "Hemanth Asirvatham و Elliott Mokski بررسی می کنند که چرا هزینه گرفتن مشاوره اتاق را برای قضاوت انسان ترک می کند، حتی با هوش مصنوعی فوق العاده باهوش.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "بلبل قضاوت",
+        "excerpt": "همانت اسیرفتام و الیوت موکسکی بررسی می‌کنند که چرا هزینه گرفتن مشاوره، حتی با هوش مصنوعی فوق العاده، برای قضاوت انسانی جا می‌گذارد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -1053,15 +1061,23 @@
       "eventId": "4474ad40f1555cd4",
       "related": [],
       "score": {
-       "total": 74.8,
+       "total": 74.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.9,
+        "recency": 97.4,
         "topic": 100.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "برنامه نویسی ماشین‌های پویا",
+        "excerpt": "OpenAI از GPT-6 سایبر و برنامه نویسی ماشین عجیب پویا برای ارزیابی آسیب پذیری HTTP/2 NGINX استفاده کرد. بعضی از نقص‌ها ممکن است قابل اطمینان‌تر از آنچه قبلاً تصور می‌شد استحصال شوند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
+       }
       }
      },
      "rank": 4,
@@ -1108,22 +1124,22 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 72.9,
+       "total": 72.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 92.4,
+        "recency": 91.0,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "اپل به تاخیر انداختن Siri Recap و Live Rewind",
-        "excerpt": "اپل به تاخیر انداختن Siri Recap و Live Rewind، دو ویژگی که به کاربران اجازه می دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه های همیشه لیست تبدیل کنند. ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می اندازیم در حالی که ما همچنان به اصلاح آنها و پاسخ دادن به بازخورد از مشتریان و جامعه گسترده تر ادامه می دهیم.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T02:06:23Z"
+        "title": "اپل سری ریکاپ و Live Rewind را تأخیر می‌کند",
+        "excerpt": "اپل Siri Recap و Live Rewind را تأخیر می‌کند، دو ویژگی که به کاربران اجازه می‌دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه‌های همیشه گوش دادن تبدیل کنند. \"ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می‌اندازیم در حالی که ما ادامه می‌دهیم تا آنها را بهبود بخشیم و به بازخورد مشتریان و جامعه گسترده‌تر پاسخ دهیم\". سخنگوی اپل",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -1167,22 +1183,22 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 70.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.4,
+        "recency": 97.9,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی حمایت از اثرات جدید با Amazon Bedrock Guardrails در Amazon Bedrock Agent",
-        "excerpt": "Amazon Bedrock Guardrails در حال حاضر از چهار اثر جدید در سیاست AgentCore پشتیبانی می کند: RedactInput، RedactOutput، سرکوب و قطع عضو. یاد بگیرید که چگونه این کنترل ها را به زبان طبیعی بیان کنید و آنها را به سیاست های سگوود ترجمه کنید که بر روی خروجی ابزار و ورودی های مدل و خروجی ها عمل می کنند.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "معرفی پشتیبانی برای اثرات جدید با Amazon Bedrock Guardrails در آمازون Bedrock AgentCore",
+        "excerpt": "آمازون Bedrock Guardrails اکنون چهار اثر جدید را در سیاست AgentCore پشتیبانی می‌کند: redactInput، redactOutput، suppressOutput و interruptOutput. یاد بگیرید که چگونه این کنترل‌ها را به زبان طبیعی بیان کنید و آنها را به سیاست‌های Dogwood ترجمه کنید که بر روی خروجی ابزار و ورودی و خروجی مدل عمل می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -1226,22 +1242,22 @@
       "eventId": "4c69712ca765d6d1",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 70.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.9,
+        "recency": 97.4,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "ساخت یک مسیر با Mathame و Lyria 4",
-        "excerpt": "ما از دو گروه الکترونیکی Mathame (متئو و Amedeo)، نوازندگان جلسه محلی، یک تکنسین خلاق، و یک مهندس تحقیق به میلان برای یک جلسه خلاق با استفاده از Lyria 4. بدون هیچ هدف سفت و سخت به غیر از دیدن آنچه که آنها می توانند با هم بسازند، آنها از قطعات خشن شروع کردند - یک ملودی تلفن همراه و یک یا دو - حرکت به عقب و جلو بین ابزار زنده، آواز و مدل. در کنار ...",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "درست کردن آهنگ با ماتام و لیریا 4",
+        "excerpt": "ما دوتا الکترونیک Mathame (Matteo و Amedeo)، نوازندگان محلی، یک تکنسین خلاق و یک مهندس تحقیقاتی را برای یک جلسه خلاق با استفاده از Lyria 4 به میلان دعوت کردیم. با هیچ هدف سختی جز دیدن آنچه می‌توانستند با هم بسازند، آنها از قطعات خشن - یک ملودی تلفن و یک یا دو آهنگ - شروع کردند که بین ابزارهای زنده، صدا و مدل حرکت می‌کردند. در طول...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -1285,22 +1301,22 @@
       "eventId": "5bdd54ba688651ec",
       "related": [],
       "score": {
-       "total": 70.6,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.8,
+        "recency": 98.3,
         "topic": 80.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "Google Research 2026: درخواست سوالات جسورانه، تسریع پیشرفت",
-        "excerpt": "الگوریتم ها و نظریه",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "تحقیق گوگل 2026: پرسیدن سوالات جسورانه، سرعت بخشیدن به پیشرفت‌ها",
+        "excerpt": "الگوریتم‌ها و نظریه",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -1344,22 +1360,22 @@
       "eventId": "d2e5e381a1adf89c",
       "related": [],
       "score": {
-       "total": 70.4,
+       "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.1,
+        "recency": 96.6,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه دانشمندان واقعا از AI استفاده می کنند، با توجه به داده های جدید",
-        "excerpt": "گرافیک آبی تیره با یک محتوای درخشان از نقاط متصل و متن \"Google AI و اقتصاد\" هوش مصنوعی در علم: بینش های اولیه",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "چگونه دانشمندان واقعاً از هوش مصنوعی استفاده می‌کنند، بر اساس داده‌های جدید",
+        "excerpt": "گرافیک آبی تیره با یک شبکه درخشان از نقاط متصل و متن ⁇ Google AI & Economy. هوش مصنوعی در علم: بینش‌های اولیه",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -1404,22 +1420,22 @@
        "175c6ba53705d9e3"
       ],
       "score": {
-       "total": 70.3,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.8,
+        "recency": 97.3,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-15T21:42:25Z"
+       "asOf": "2026-12-16T03:00:26Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه Gemini 4 به دانشمندان کمک می کند تا تحقیقات خود را تسریع کنند",
-        "excerpt": "هنر دیجیتال انتزاعی 3D شامل ترکیب پیچیده ای از روبان های شیشه ای یخ زده ترانسلوسنت، ساختارهای شبکه هندسی مولکولی آبی، میله های نازک طلا، و کره های صاف که بر روی یک سنگ در برابر یک پس زمینه آبی شیب دار تنظیم شده است.",
-        "engine": "argos-en_fa-1.5",
-        "at": "2026-12-15T21:49:23Z"
+        "title": "چگونه جمی 4 به دانشمندان کمک می‌کند تا تحقیقات خود را تسریع کنند",
+        "excerpt": "هنر دیجیتالی 3D انتزاعی که ترکیبی پیچیده از لوله‌های شیشه ای سرد شفاف، ساختار شبکه‌های ژئومیتر مولکولی آبی، چوب‌های طلا نازک و توپ‌های صاف که بر روی پدیدای سنگ بر روی یک پس زمینه آبی گرادیانتی مرتب شده است، را نشان می‌دهد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
