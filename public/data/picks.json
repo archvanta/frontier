@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-16T09:30:28Z",
+ "asOf": "2026-12-16T14:03:42Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,69 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-15T09:30:28Z",
-   "to": "2026-12-16T09:30:28Z",
+   "from": "2026-12-15T14:03:42Z",
+   "to": "2026-12-16T14:03:42Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "2f325878adb455ce",
+      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "excerpt": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has been a dream in the field since the early days. In just six weeks, Stanford physicist and visiting Google DeepMind researcher Professor Patrick Hayden used…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T10:28:33Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "gDcIGyv1BKI",
+       "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI"
+      },
+      "eventId": "2f325878adb455ce",
+      "related": [],
+      "score": {
+       "total": 70.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 81.3,
+        "topic": 100.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-16T14:03:42Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اثبات حافظه کوانتومی 3D با Gemini 4 و Lean",
+        "excerpt": "کامپیوترهای کوانتومی بسیار حساس هستند و ۹۹.۹ درصد از زمانشان را صرف اصلاح اشتباهات می‌کنند. حافظه کوانتومی \"سلبی\"، قادر به ذخیره بایت‌های کوانتومی شکننده (qubits) به همان اندازه که یک هارد دیسک معمولی بایت‌های کلاسیک را ذخیره می‌کند، از روزهای اولیه رویایی در این زمینه بوده است. در عرض شش هفته، فیزیکدان استنفورد و پژوهشگر گوگل DeepMind پروفسور پاتریک هیدن استفاده کرد...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T14:56:02Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "b21bd853d867a040",
@@ -46,15 +105,15 @@
       "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 74.3,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 76.8,
         "topic": 100.0,
-        "novelty": 92.9
+        "novelty": 92.3
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -65,7 +124,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -105,15 +164,15 @@
       "eventId": "e63aecfa5625cb12",
       "related": [],
       "score": {
-       "total": 73.6,
+       "total": 68.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 76.8,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -124,7 +183,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -134,119 +193,122 @@
     },
     {
      "article": {
-      "id": "a95665c6cec7d1da",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-      "excerpt": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard…",
+      "id": "8a68ebd654cbb061",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "excerpt": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust…",
       "lang": "en",
-      "publishedAt": "2026-12-16T06:02:47Z",
+      "publishedAt": "2026-12-16T12:05:24Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T09:52:57Z",
+      "fetchedAt": "2026-12-16T14:56:02Z",
       "day": "2026-12-16",
-      "category": "policy",
-      "tags": [
-       "cybercrime",
-       "uk news",
-       "politics",
-       "andy burnham",
-       "ai (artificial intelligence)",
-       "technology"
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
       ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=2f086585a1ef070506c3378572ffa066",
-       "credit": "Photograph: Oli Scarff/Reuters",
+       "url": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "a95665c6cec7d1da",
+      "video": {
+       "provider": "youtube",
+       "id": "kqsnjxIbCTg",
+       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg"
+      },
+      "eventId": "8a68ebd654cbb061",
       "related": [],
       "score": {
-       "total": 62.3,
+       "total": 67.6,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.9,
-        "topic": 85.0,
-        "novelty": 91.7
+        "recency": 89.2,
+        "topic": 80.0,
+        "novelty": 77.8
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
-        "title": "نخست وزیر بریتانیا اندی برنهام هشدار می‌دهد حملات سایبری می‌تواند دسترسی به حساب‌های بانکی را قطع کند",
-        "excerpt": "نخست وزیر بریتانیا پس از نشست G20 در میامی با خبرنگاران صحبت کرد و هشدار داد که احتمال وقوع یک رویداد فاجعه بار در عرض چند هفته وجود دارد که حملات سایبری می‌تواند دسترسی به حساب‌های بانکی در بریتانیا را قطع کند، اندی برنم هشدار داده است و گفت که ممکن است هکرها مردم را قادر به برداشت پول نقدی نکنند. در گفتگو با خبرنگاران بعد از نشست G20 در میامی، برنهام گفت که شنیده است...",
+        "title": "یک آهنگ را با صدا بسازید و متن را ویرایش کنید. 1)",
+        "excerpt": "یاد بگیرید که چگونه یک آهنگ را از صوتی بسازید، متن را ویرایش کنید و خطوط صوتی را در Lyria 4 ترجمه کنید. در قسمت اول از ⁇ How to with Lyria 4, ⁇ تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا نشان می‌دهند که چگونه فرآیند تولید خود را با استفاده از مرجع‌های صوتی و کنترل‌های محلی شروع کنید. با شروع از یک مرجع صوتی و یک طرح بایل فنک با پیانو و آواز، آنها نشان می‌دهند که چگونه تنظیم...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T09:52:57Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "7124128f85808a98",
-      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
-      "excerpt": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told…",
-      "lang": "en",
-      "publishedAt": "2026-12-16T05:06:20Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T09:52:57Z",
-      "day": "2026-12-16",
-      "category": "safety",
-      "tags": [
-       "g20",
-       "donald trump",
-       "xi jinping",
-       "china",
-       "ai (artificial intelligence)",
-       "us news"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=700&quality=85&auto=format&fit=max&s=190c6f024a1f104320b9e35728f360e4",
-       "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "7124128f85808a98",
-      "related": [],
-      "score": {
-       "total": 61.2,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 77.5,
-        "topic": 90.0,
-        "novelty": 82.4
-       },
-       "asOf": "2026-12-16T09:30:28Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ترامپ می‌گوید که رفتار آمریکا نسبت به محافظ‌های هوش مصنوعی به چین بستگی دارد زیرا او در پایان G20 با شی ملاقات می‌کند",
-        "excerpt": "دونالد ترامپ گفت که آینده امنیت هوش مصنوعی به اقدامات پکن بستگی خواهد داشت، در حالی که در پایان اجلاس G20 در میامی با رئیس جمهور چین شی جین پینگ برای شام نشست. اگه اونا میخوان نگهبانی کنن، ما میخوایم نگهبانی کنیم، رئیس جمهور آمریکا گفت...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T09:52:57Z"
+        "at": "2026-12-16T14:56:02Z"
        }
       }
      },
      "rank": 4,
      "sources": 1,
      "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "c08d0e268cda34e0",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "excerpt": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies",
+      "lang": "en",
+      "publishedAt": "2026-12-16T13:13:06Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
+      "category": "policy",
+      "tags": [
+       "ai",
+       "anthropic",
+       "law",
+       "news",
+       "openai",
+       "policy"
+      ],
+      "entities": [
+       "anthropic",
+       "google",
+       "meta",
+       "openai"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "c08d0e268cda34e0",
+      "related": [],
+      "score": {
+       "total": 64.9,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 95.2,
+        "topic": 85.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-16T14:03:42Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "دولت‌ها از غول‌های هوش مصنوعی شکایت می‌کنند تا توسعه هوش مصنوعی خطرناک را متوقف کنند",
+        "excerpt": "چهار ایالت برخی از بزرگترین شرکت‌های هوش مصنوعی جهان، از جمله OpenAI، Anthropic، Google، Meta و SpaceX را متقاضیان می‌کنند، در تلاش برای متوقف کردن توسعه مدل‌های هوش مصنوعی با قدرت فزاینده ای که می‌گویند تهدیدی برای امنیت عمومی است. این دعوی که برای اولین بار توسط نیویورک تایمز گزارش شد، در میان نگرانی‌های فزاینده ای است که شرکت‌های هوش مصنوعی",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T14:56:02Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
       "tier-2",
       "first-report",
       "top-factor-reliability"
@@ -254,118 +316,55 @@
     },
     {
      "article": {
-      "id": "6ffef97dad548e5a",
-      "url": "https://www.youtube.com/shorts/UEAH--23bSs",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "⚡Multimodal snap decisions with Gemini Decision 2",
-      "excerpt": "Watch to learn more about how the Gemini Decisions API evaluates inputs across text, images, audio, video, or PDFs, and scores up to 1000 decisions in a single request that you can act on immediately. Try out its newest model, Gemini Decision 2, launched today! 🔗Resources: Gemini Decision 2 in Google AI Studio → https://goo.gle/4BuL1mO Gemini Decision 2 migration guide → https://goo.gle/49Z0RKJ…",
+      "id": "754c9637480026cc",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it",
+      "sourceId": "mit-tech-review-ai",
+      "sourceName": "MIT Technology Review — AI",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "excerpt": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
       "lang": "en",
-      "publishedAt": "2026-12-15T22:00:24Z",
+      "publishedAt": "2026-12-16T14:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T03:15:40Z",
-      "day": "2026-12-15",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/UEAH--23bSs/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "UEAH--23bSs",
-       "url": "https://www.youtube.com/watch?v=UEAH--23bSs"
-      },
-      "eventId": "6ffef97dad548e5a",
-      "related": [],
-      "score": {
-       "total": 61.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 51.5,
-        "topic": 100.0,
-        "novelty": 57.1
-       },
-       "asOf": "2026-12-16T09:30:28Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "⁇ تصمیمات فوری چند مدل با تصمیم دوقلوها 2",
-        "excerpt": "برای کسب اطلاعات بیشتر در مورد اینکه چگونه API تصمیمات جمینی ورودی‌ها را در متن، تصاویر، صوتی، ویدیو یا PDF ارزیابی می‌کند و تا 1000 تصمیم را در یک درخواست که می‌توانید بلافاصله بر روی آن عمل کنید، نشان می‌دهد، تماشا کنید. جدیدترین مدل آن را امتحان کنید، Gemini Decision 2 که امروز راه اندازی شد! ⁇ منابع: Gemini Decision 2 در Google AI Studio → https://goo.gle/4BuL1mO Gemini Decision 2 راهنمای مهاجرت → https://goo.gle/49Z0RKJ...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "5bdd54ba688651ec",
-      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
-      "excerpt": "Algorithms & Theory",
-      "lang": "en",
-      "publishedAt": "2026-12-15T20:59:02Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
       "category": "research",
       "tags": [
-       "algorithms & theory",
-       "generative ai",
-       "machine intelligence",
-       "year in review"
+       "artificial intelligence",
+       "app",
+       "summary"
       ],
-      "entities": [
-       "google"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
+       "url": "images/fallbacks/research.svg",
+       "kind": "fallback"
       },
-      "eventId": "5bdd54ba688651ec",
+      "eventId": "754c9637480026cc",
       "related": [],
       "score": {
-       "total": 60.4,
+       "total": 64.2,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 48.5,
+        "recency": 99.6,
         "topic": 80.0,
-        "novelty": 86.7
+        "novelty": 83.3
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
-        "title": "تحقیق گوگل 2026: پرسیدن سوالات جسورانه، سرعت بخشیدن به پیشرفت‌ها",
-        "excerpt": "الگوریتم‌ها و نظریه",
+        "title": "ربات‌ها اینترنت رو گرفته اند. داده‌ها آن را تایید می‌کنند",
+        "excerpt": "اینترنت تا به حال شلوغ‌تر نبوده است، اما در عین حال احساس تنهایی وحشتناکی دارد. این ممکن است به این دلیل باشد که ربات‌ها برای اولین بار تعدادشان از انسان‌ها بیشتر است. این نتیجه اصلی آخرین بررسی سالانه توسط شرکت جهانی اینترنت Cloudflare، یک نوع از Spotify Wrapped برای تمام جهان...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-16T14:56:02Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -373,8 +372,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-09T09:30:28Z",
-   "to": "2026-12-16T09:30:28Z",
+   "from": "2026-12-09T14:03:42Z",
+   "to": "2026-12-16T14:03:42Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -409,15 +408,15 @@
       "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 74.3,
+       "total": 73.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 95.7,
         "topic": 100.0,
-        "novelty": 92.9
+        "novelty": 92.3
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -429,6 +428,65 @@
       }
      },
      "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "2f325878adb455ce",
+      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+      "excerpt": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has been a dream in the field since the early days. In just six weeks, Stanford physicist and visiting Google DeepMind researcher Professor Patrick Hayden used…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T10:28:33Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "gDcIGyv1BKI",
+       "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI"
+      },
+      "eventId": "2f325878adb455ce",
+      "related": [],
+      "score": {
+       "total": 73.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.6,
+        "topic": 100.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-16T14:03:42Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اثبات حافظه کوانتومی 3D با Gemini 4 و Lean",
+        "excerpt": "کامپیوترهای کوانتومی بسیار حساس هستند و ۹۹.۹ درصد از زمانشان را صرف اصلاح اشتباهات می‌کنند. حافظه کوانتومی \"سلبی\"، قادر به ذخیره بایت‌های کوانتومی شکننده (qubits) به همان اندازه که یک هارد دیسک معمولی بایت‌های کلاسیک را ذخیره می‌کند، از روزهای اولیه رویایی در این زمینه بوده است. در عرض شش هفته، فیزیکدان استنفورد و پژوهشگر گوگل DeepMind پروفسور پاتریک هیدن استفاده کرد...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T14:56:02Z"
+       }
+      }
+     },
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -468,15 +526,15 @@
       "eventId": "e63aecfa5625cb12",
       "related": [],
       "score": {
-       "total": 73.6,
+       "total": 72.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 95.7,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -487,7 +545,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -497,64 +555,59 @@
     },
     {
      "article": {
-      "id": "a88f38f77d6d1d53",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps,",
+      "id": "8a68ebd654cbb061",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "excerpt": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust…",
       "lang": "en",
-      "publishedAt": "2026-12-14T19:00:00Z",
+      "publishedAt": "2026-12-16T12:05:24Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
-      "category": "models",
-      "tags": [
-       "ai",
-       "apps",
-       "news",
-       "openai",
-       "tech"
-      ],
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
+      "category": "research",
+      "tags": [],
       "entities": [
-       "openai"
+       "google"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "The OpenAI and Skydive logos",
+       "url": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "a88f38f77d6d1d53",
-      "related": [
-       "2bba2d861368d83b"
-      ],
+      "video": {
+       "provider": "youtube",
+       "id": "kqsnjxIbCTg",
+       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg"
+      },
+      "eventId": "8a68ebd654cbb061",
+      "related": [],
       "score": {
-       "total": 73.3,
+       "total": 69.4,
        "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 69.0,
-        "topic": 100.0,
-        "novelty": 80.0
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.1,
+        "topic": 80.0,
+        "novelty": 77.8
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
-        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
-        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
+        "title": "یک آهنگ را با صدا بسازید و متن را ویرایش کنید. 1)",
+        "excerpt": "یاد بگیرید که چگونه یک آهنگ را از صوتی بسازید، متن را ویرایش کنید و خطوط صوتی را در Lyria 4 ترجمه کنید. در قسمت اول از ⁇ How to with Lyria 4, ⁇ تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا نشان می‌دهند که چگونه فرآیند تولید خود را با استفاده از مرجع‌های صوتی و کنترل‌های محلی شروع کنید. با شروع از یک مرجع صوتی و یک طرح بایل فنک با پیانو و آواز، آنها نشان می‌دهند که چگونه تنظیم...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-16T14:56:02Z"
        }
       }
      },
-     "rank": 3,
-     "sources": 2,
+     "rank": 4,
+     "sources": 1,
      "reason": [
-      "tier-2",
-      "voices-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -590,15 +643,15 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 68.5,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.5,
+        "recency": 83.7,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -609,7 +662,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -649,79 +702,20 @@
       "eventId": "5bdd54ba688651ec",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.6,
+        "recency": 84.8,
         "topic": 80.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
         "title": "تحقیق گوگل 2026: پرسیدن سوالات جسورانه، سرعت بخشیدن به پیشرفت‌ها",
         "excerpt": "الگوریتم‌ها و نظریه",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4c69712ca765d6d1",
-      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Making a track with Mathame and Lyria 4",
-      "excerpt": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started from rough fragments—a hummed phone melody and a lyric or two—moving back and forth between live instruments, vocals, and the model. Along…",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:57:04Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "7xRooahzm-8",
-       "url": "https://www.youtube.com/watch?v=7xRooahzm-8"
-      },
-      "eventId": "4c69712ca765d6d1",
-      "related": [],
-      "score": {
-       "total": 68.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 86.1,
-        "topic": 80.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-16T09:30:28Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "درست کردن آهنگ با ماتام و لیریا 4",
-        "excerpt": "ما دوتا الکترونیک Mathame (Matteo و Amedeo)، نوازندگان محلی، یک تکنسین خلاق و یک مهندس تحقیقاتی را برای یک جلسه خلاق با استفاده از Lyria 4 به میلان دعوت کردیم. با هیچ هدف سختی جز دیدن آنچه می‌توانستند با هم بسازند، آنها از قطعات خشن - یک ملودی تلفن و یک یا دو آهنگ - شروع کردند که بین ابزارهای زنده، صدا و مدل حرکت می‌کردند. در طول...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T03:15:40Z"
        }
@@ -771,15 +765,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 68.1,
+       "total": 67.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 68.5,
+        "recency": 65.6,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -832,15 +826,15 @@
        "175c6ba53705d9e3"
       ],
       "score": {
-       "total": 67.7,
+       "total": 67.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.7,
+        "recency": 82.0,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -862,8 +856,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-16T09:30:28Z",
-   "to": "2026-12-16T09:30:28Z",
+   "from": "2026-11-16T14:03:42Z",
+   "to": "2026-12-16T14:03:42Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -902,15 +896,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 77.4,
+       "total": 77.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 89.5,
+        "recency": 88.3,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -963,15 +957,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 77.1,
+       "total": 76.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 89.0,
+        "recency": 87.8,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -1023,15 +1017,15 @@
       "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 74.3,
+       "total": 74.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 98.7,
         "topic": 100.0,
-        "novelty": 92.9
+        "novelty": 92.3
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -1078,15 +1072,15 @@
       "eventId": "3234257a61f6ade9",
       "related": [],
       "score": {
-       "total": 74.1,
+       "total": 73.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.6,
+        "recency": 94.4,
         "topic": 100.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -1141,15 +1135,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 72.3,
+       "total": 72.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 89.3,
+        "recency": 88.1,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -1200,15 +1194,15 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.1,
+        "recency": 94.8,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -1259,15 +1253,15 @@
       "eventId": "4c69712ca765d6d1",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.6,
+        "recency": 94.4,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -1279,6 +1273,65 @@
       }
      },
      "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "8a68ebd654cbb061",
+      "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+      "excerpt": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and a Baile Funk sketch with piano and vocals, they demonstrate how to adjust…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T12:05:24Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T14:56:02Z",
+      "day": "2026-12-16",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i4.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "kqsnjxIbCTg",
+       "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg"
+      },
+      "eventId": "8a68ebd654cbb061",
+      "related": [],
+      "score": {
+       "total": 69.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.4,
+        "topic": 80.0,
+        "novelty": 77.8
+       },
+       "asOf": "2026-12-16T14:03:42Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "یک آهنگ را با صدا بسازید و متن را ویرایش کنید. 1)",
+        "excerpt": "یاد بگیرید که چگونه یک آهنگ را از صوتی بسازید، متن را ویرایش کنید و خطوط صوتی را در Lyria 4 ترجمه کنید. در قسمت اول از ⁇ How to with Lyria 4, ⁇ تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا نشان می‌دهند که چگونه فرآیند تولید خود را با استفاده از مرجع‌های صوتی و کنترل‌های محلی شروع کنید. با شروع از یک مرجع صوتی و یک طرح بایل فنک با پیانو و آواز، آنها نشان می‌دهند که چگونه تنظیم...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T14:56:02Z"
+       }
+      }
+     },
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1318,15 +1371,15 @@
       "eventId": "5bdd54ba688651ec",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.4,
+        "recency": 95.2,
         "topic": 80.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
@@ -1337,7 +1390,7 @@
        }
       }
      },
-     "rank": 8,
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1378,79 +1431,20 @@
        "175c6ba53705d9e3"
       ],
       "score": {
-       "total": 69.7,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.5,
+        "recency": 94.2,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-16T09:30:28Z"
+       "asOf": "2026-12-16T14:03:42Z"
       },
       "tr": {
        "fa": {
         "title": "چگونه جمی 4 به دانشمندان کمک می‌کند تا تحقیقات خود را تسریع کنند",
         "excerpt": "هنر دیجیتالی 3D انتزاعی که ترکیبی پیچیده از لوله‌های شیشه ای سرد شفاف، ساختار شبکه‌های ژئومیتر مولکولی آبی، چوب‌های طلا نازک و توپ‌های صاف که بر روی پدیدای سنگ بر روی یک پس زمینه آبی گرادیانتی مرتب شده است، را نشان می‌دهد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "d2e5e381a1adf89c",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "How scientists really use AI, according to new data",
-      "excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-      "lang": "en",
-      "publishedAt": "2026-12-15T15:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "research",
-      "tags": [
-       "ai",
-       "google research",
-       "google deepmind",
-       "gemini"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
-      },
-      "eventId": "d2e5e381a1adf89c",
-      "related": [],
-      "score": {
-       "total": 69.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 94.8,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-16T09:30:28Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه دانشمندان واقعاً از هوش مصنوعی استفاده می‌کنند، بر اساس داده‌های جدید",
-        "excerpt": "گرافیک آبی تیره با یک شبکه درخشان از نقاط متصل و متن ⁇ Google AI & Economy. هوش مصنوعی در علم: بینش‌های اولیه",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T03:15:40Z"
        }
