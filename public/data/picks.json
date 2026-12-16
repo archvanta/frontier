@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-16T03:00:26Z",
+ "asOf": "2026-12-16T09:30:28Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,54 +10,58 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-15T03:00:26Z",
-   "to": "2026-12-16T03:00:26Z",
+   "from": "2026-12-15T09:30:28Z",
+   "to": "2026-12-16T09:30:28Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "3234257a61f6ade9",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "The judgement bubble",
-      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "id": "b21bd853d867a040",
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "excerpt": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story…",
       "lang": "en",
-      "publishedAt": "2026-12-15T18:00:00Z",
+      "publishedAt": "2026-12-16T09:30:10Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
+      "fetchedAt": "2026-12-16T09:52:57Z",
+      "day": "2026-12-16",
       "category": "models",
-      "tags": [
-       "intelligence age"
-      ],
+      "tags": [],
       "entities": [
        "openai"
       ],
       "brand": "openai",
       "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
+       "url": "https://i3.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "3234257a61f6ade9",
+      "video": {
+       "provider": "youtube",
+       "id": "JGBJpRMZ7iQ",
+       "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ"
+      },
+      "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 74.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 59.4,
+        "recency": 100.0,
         "topic": 100.0,
-        "novelty": 100.0
+        "novelty": 92.9
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
-        "title": "بلبل قضاوت",
-        "excerpt": "همانت اسیرفتام و الیوت موکسکی بررسی می‌کنند که چرا هزینه گرفتن مشاوره، حتی با هوش مصنوعی فوق العاده، برای قضاوت انسانی جا می‌گذارد.",
+        "title": "از ایده‌ها تا نمونه‌های کاری در چند ساعت",
+        "excerpt": "کدکس به Deutsche Telekom کمک می‌کند تا توسعه محصول را تسریع کند و ایده‌های جدید را زودتر به دست مشتریان برساند. Khaoula Ben Chabaane، مدیر محصول در Deutsche Telekom، توضیح می‌دهد که چگونه از Codex برای ساخت نمونه‌های اولیه کار در ساعت‌ها به جای روزها استفاده می‌کند، محدودیت‌های مدل‌های هوش مصنوعی را آزمایش می‌کند و قبل از ارائه تجربیات جدید به مشتریان، مشکلات بالقوه را شناسایی می‌کند. کل داستان رو بخونی...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-16T09:52:57Z"
        }
       }
      },
@@ -71,48 +75,52 @@
     },
     {
      "article": {
-      "id": "4474ad40f1555cd4",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "Dynamic Weird Machine Programming",
-      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "id": "e63aecfa5625cb12",
+      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+      "excerpt": "Deutsche Telekom is using OpenAI models to bring real-time translation directly into its telecommunications network. Kartik Sheth, Chief AI Officer at Deutsche Telekom in Europe, explains how an OpenAI voice demonstration opened up new possibilities for customers and how the two companies are working together to reimagine the future of telecommunications. Read the full story…",
       "lang": "en",
-      "publishedAt": "2026-12-15T18:00:00Z",
+      "publishedAt": "2026-12-16T09:30:11Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
+      "fetchedAt": "2026-12-16T09:52:57Z",
+      "day": "2026-12-16",
       "category": "models",
-      "tags": [
-       "research"
-      ],
+      "tags": [],
       "entities": [
        "openai"
       ],
       "brand": "openai",
       "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
+       "url": "https://i2.ytimg.com/vi/M3dDhUOHmF4/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "4474ad40f1555cd4",
+      "video": {
+       "provider": "youtube",
+       "id": "M3dDhUOHmF4",
+       "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4"
+      },
+      "eventId": "e63aecfa5625cb12",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 73.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 59.4,
+        "recency": 100.0,
         "topic": 100.0,
-        "novelty": 100.0
+        "novelty": 85.7
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
-        "title": "برنامه نویسی ماشین‌های پویا",
-        "excerpt": "OpenAI از GPT-6 سایبر و برنامه نویسی ماشین عجیب پویا برای ارزیابی آسیب پذیری HTTP/2 NGINX استفاده کرد. بعضی از نقص‌ها ممکن است قابل اطمینان‌تر از آنچه قبلاً تصور می‌شد استحصال شوند.",
+        "title": "اطلاعات رو وارد شبکه میکنیم",
+        "excerpt": "Deutsche Telekom از مدل‌های OpenAI برای انتقال ترجمه در زمان واقعی مستقیماً به شبکه مخابراتی خود استفاده می‌کند. کارتیک شیت، مدیر ارشد هوش مصنوعی Deutsche Telekom در اروپا، توضیح می‌دهد که چگونه یک نمایش صوتی OpenAI فرصت‌های جدیدی را برای مشتریان باز کرد و چگونه این دو شرکت برای بازسازی آینده مخابرات با هم کار می‌کنند. کل داستان رو بخونی...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-16T09:52:57Z"
        }
       }
      },
@@ -120,6 +128,126 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "a95665c6cec7d1da",
+      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
+      "excerpt": "Speaking to reporters after the G20 summit in Miami, the UK prime minister warned there was potential for a catastrophic event to happen within weeks Cyber-attacks could cut off access to bank accounts in Britain, Andy Burnham has warned, saying it was possible that hackers could leave people unable to withdraw cash. Speaking to reporters after the G20 summit in Miami, Burnham said he had heard…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T06:02:47Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T09:52:57Z",
+      "day": "2026-12-16",
+      "category": "policy",
+      "tags": [
+       "cybercrime",
+       "uk news",
+       "politics",
+       "andy burnham",
+       "ai (artificial intelligence)",
+       "technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/e168084c746402a0c0b7a38329c75d51ef00927d/688_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=2f086585a1ef070506c3378572ffa066",
+       "credit": "Photograph: Oli Scarff/Reuters",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "a95665c6cec7d1da",
+      "related": [],
+      "score": {
+       "total": 62.3,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 81.9,
+        "topic": 85.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-12-16T09:30:28Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "نخست وزیر بریتانیا اندی برنهام هشدار می‌دهد حملات سایبری می‌تواند دسترسی به حساب‌های بانکی را قطع کند",
+        "excerpt": "نخست وزیر بریتانیا پس از نشست G20 در میامی با خبرنگاران صحبت کرد و هشدار داد که احتمال وقوع یک رویداد فاجعه بار در عرض چند هفته وجود دارد که حملات سایبری می‌تواند دسترسی به حساب‌های بانکی در بریتانیا را قطع کند، اندی برنم هشدار داده است و گفت که ممکن است هکرها مردم را قادر به برداشت پول نقدی نکنند. در گفتگو با خبرنگاران بعد از نشست G20 در میامی، برنهام گفت که شنیده است...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T09:52:57Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "7124128f85808a98",
+      "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20",
+      "excerpt": "The US president has chafed against global AI regulation but shown openness to a light-touch approach led by Washington and Beijing The future of AI safety will depend on Beijing’s actions, Donald Trump said, as he sat down to dinner with China’s leader Xi Jinping at the close of the G20 summit in Miami. “If they’re going to do guardrails, we’re going to do guardrails,” the US president told…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T05:06:20Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T09:52:57Z",
+      "day": "2026-12-16",
+      "category": "safety",
+      "tags": [
+       "g20",
+       "donald trump",
+       "xi jinping",
+       "china",
+       "ai (artificial intelligence)",
+       "us news"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/b66fe537ddf2dc842bded63d8b2bb4d56bd89c04/397_0_3729_2984/master/3729.jpg?width=700&quality=85&auto=format&fit=max&s=190c6f024a1f104320b9e35728f360e4",
+       "credit": "Photograph: Mandel Ngan/AFP/Getty Images",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "7124128f85808a98",
+      "related": [],
+      "score": {
+       "total": 61.2,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 77.5,
+        "topic": 90.0,
+        "novelty": 82.4
+       },
+       "asOf": "2026-12-16T09:30:28Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ترامپ می‌گوید که رفتار آمریکا نسبت به محافظ‌های هوش مصنوعی به چین بستگی دارد زیرا او در پایان G20 با شی ملاقات می‌کند",
+        "excerpt": "دونالد ترامپ گفت که آینده امنیت هوش مصنوعی به اقدامات پکن بستگی خواهد داشت، در حالی که در پایان اجلاس G20 در میامی با رئیس جمهور چین شی جین پینگ برای شام نشست. اگه اونا میخوان نگهبانی کنن، ما میخوایم نگهبانی کنیم، رئیس جمهور آمریکا گفت...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T09:52:57Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -156,15 +284,15 @@
       "eventId": "6ffef97dad548e5a",
       "related": [],
       "score": {
-       "total": 65.7,
+       "total": 61.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 74.9,
+        "recency": 51.5,
         "topic": 100.0,
         "novelty": 57.1
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -175,7 +303,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -215,137 +343,20 @@
       "eventId": "5bdd54ba688651ec",
       "related": [],
       "score": {
-       "total": 64.8,
+       "total": 60.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 70.6,
+        "recency": 48.5,
         "topic": 80.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
         "title": "تحقیق گوگل 2026: پرسیدن سوالات جسورانه، سرعت بخشیدن به پیشرفت‌ها",
         "excerpt": "الگوریتم‌ها و نظریه",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "73c23ddeead23614",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "excerpt": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-      "lang": "en",
-      "publishedAt": "2026-12-15T19:38:01Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "safety",
-      "tags": [
-       "amazon bedrock agentcore",
-       "amazon bedrock guardrails",
-       "announcements",
-       "foundational (100)"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "73c23ddeead23614",
-      "related": [],
-      "score": {
-       "total": 64.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 65.3,
-        "topic": 90.0,
-        "novelty": 75.0
-       },
-       "asOf": "2026-12-16T03:00:26Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی پشتیبانی برای اثرات جدید با Amazon Bedrock Guardrails در آمازون Bedrock AgentCore",
-        "excerpt": "آمازون Bedrock Guardrails اکنون چهار اثر جدید را در سیاست AgentCore پشتیبانی می‌کند: redactInput، redactOutput، suppressOutput و interruptOutput. یاد بگیرید که چگونه این کنترل‌ها را به زبان طبیعی بیان کنید و آنها را به سیاست‌های Dogwood ترجمه کنید که بر روی خروجی ابزار و ورودی و خروجی مدل عمل می‌کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4c69712ca765d6d1",
-      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Making a track with Mathame and Lyria 4",
-      "excerpt": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started from rough fragments—a hummed phone melody and a lyric or two—moving back and forth between live instruments, vocals, and the model. Along…",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:57:04Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "7xRooahzm-8",
-       "url": "https://www.youtube.com/watch?v=7xRooahzm-8"
-      },
-      "eventId": "4c69712ca765d6d1",
-      "related": [],
-      "score": {
-       "total": 63.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 59.3,
-        "topic": 80.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-16T03:00:26Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "درست کردن آهنگ با ماتام و لیریا 4",
-        "excerpt": "ما دوتا الکترونیک Mathame (Matteo و Amedeo)، نوازندگان محلی، یک تکنسین خلاق و یک مهندس تحقیقاتی را برای یک جلسه خلاق با استفاده از Lyria 4 به میلان دعوت کردیم. با هیچ هدف سختی جز دیدن آنچه می‌توانستند با هم بسازند، آنها از قطعات خشن - یک ملودی تلفن و یک یا دو آهنگ - شروع کردند که بین ابزارهای زنده، صدا و مدل حرکت می‌کردند. در طول...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T03:15:40Z"
        }
@@ -362,10 +373,128 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-09T03:00:26Z",
-   "to": "2026-12-16T03:00:26Z",
+   "from": "2026-12-09T09:30:28Z",
+   "to": "2026-12-16T09:30:28Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "b21bd853d867a040",
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "excerpt": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T09:30:10Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T09:52:57Z",
+      "day": "2026-12-16",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "JGBJpRMZ7iQ",
+       "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ"
+      },
+      "eventId": "b21bd853d867a040",
+      "related": [],
+      "score": {
+       "total": 74.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 100.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-16T09:30:28Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "از ایده‌ها تا نمونه‌های کاری در چند ساعت",
+        "excerpt": "کدکس به Deutsche Telekom کمک می‌کند تا توسعه محصول را تسریع کند و ایده‌های جدید را زودتر به دست مشتریان برساند. Khaoula Ben Chabaane، مدیر محصول در Deutsche Telekom، توضیح می‌دهد که چگونه از Codex برای ساخت نمونه‌های اولیه کار در ساعت‌ها به جای روزها استفاده می‌کند، محدودیت‌های مدل‌های هوش مصنوعی را آزمایش می‌کند و قبل از ارائه تجربیات جدید به مشتریان، مشکلات بالقوه را شناسایی می‌کند. کل داستان رو بخونی...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T09:52:57Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "e63aecfa5625cb12",
+      "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+      "excerpt": "Deutsche Telekom is using OpenAI models to bring real-time translation directly into its telecommunications network. Kartik Sheth, Chief AI Officer at Deutsche Telekom in Europe, explains how an OpenAI voice demonstration opened up new possibilities for customers and how the two companies are working together to reimagine the future of telecommunications. Read the full story…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T09:30:11Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T09:52:57Z",
+      "day": "2026-12-16",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/M3dDhUOHmF4/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "M3dDhUOHmF4",
+       "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4"
+      },
+      "eventId": "e63aecfa5625cb12",
+      "related": [],
+      "score": {
+       "total": 73.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-16T09:30:28Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اطلاعات رو وارد شبکه میکنیم",
+        "excerpt": "Deutsche Telekom از مدل‌های OpenAI برای انتقال ترجمه در زمان واقعی مستقیماً به شبکه مخابراتی خود استفاده می‌کند. کارتیک شیت، مدیر ارشد هوش مصنوعی Deutsche Telekom در اروپا، توضیح می‌دهد که چگونه یک نمایش صوتی OpenAI فرصت‌های جدیدی را برای مشتریان باز کرد و چگونه این دو شرکت برای بازسازی آینده مخابرات با هم کار می‌کنند. کل داستان رو بخونی...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T09:52:57Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "a88f38f77d6d1d53",
@@ -402,15 +531,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 74.2,
+       "total": 73.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 73.5,
+        "recency": 69.0,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -421,127 +550,11 @@
        }
       }
      },
-     "rank": 1,
-     "sources": 2,
-     "reason": [
-      "tier-2",
-      "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "b9eb9198d5406156",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "lang": "en",
-      "publishedAt": "2026-12-14T17:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
-      "category": "models",
-      "tags": [
-       "ai",
-       "apps",
-       "google",
-       "instinct"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "b9eb9198d5406156",
-      "related": [
-       "77921cb5c7b3b91b"
-      ],
-      "score": {
-       "total": 73.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 72.1,
-        "topic": 100.0,
-        "novelty": 77.8
-       },
-       "asOf": "2026-12-16T03:00:26Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مامور جدید گوگلی Gemini با Muse و Instinct مبارزه میکنه",
-        "excerpt": "گوگل عامل جدید جمینی را برای کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی در دسترس قرار می‌دهد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 2,
-     "reason": [
-      "tier-2",
-      "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "3234257a61f6ade9",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "The judgement bubble",
-      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "lang": "en",
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "models",
-      "tags": [
-       "intelligence age"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "3234257a61f6ade9",
-      "related": [],
-      "score": {
-       "total": 73.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 91.7,
-        "topic": 100.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-16T03:00:26Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "بلبل قضاوت",
-        "excerpt": "همانت اسیرفتام و الیوت موکسکی بررسی می‌کنند که چرا هزینه گرفتن مشاوره، حتی با هوش مصنوعی فوق العاده، برای قضاوت انسانی جا می‌گذارد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
      "rank": 3,
-     "sources": 1,
+     "sources": 2,
      "reason": [
-      "tier-1",
+      "tier-2",
+      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -577,15 +590,15 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 69.6,
+       "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.1,
+        "recency": 87.5,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -636,15 +649,15 @@
       "eventId": "5bdd54ba688651ec",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 68.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 88.6,
         "topic": 80.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -695,15 +708,15 @@
       "eventId": "4c69712ca765d6d1",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 86.1,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -758,15 +771,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 69.0,
+       "total": 68.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 73.0,
+        "recency": 68.5,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -819,15 +832,15 @@
        "175c6ba53705d9e3"
       ],
       "score": {
-       "total": 68.8,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.3,
+        "recency": 85.7,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -849,8 +862,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-16T03:00:26Z",
-   "to": "2026-12-16T03:00:26Z",
+   "from": "2026-11-16T09:30:28Z",
+   "to": "2026-12-16T09:30:28Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -889,15 +902,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 77.7,
+       "total": 77.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 91.2,
+        "recency": 89.5,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -950,15 +963,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 77.4,
+       "total": 77.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 90.6,
+        "recency": 89.0,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -974,6 +987,65 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "b21bd853d867a040",
+      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+      "excerpt": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story…",
+      "lang": "en",
+      "publishedAt": "2026-12-16T09:30:10Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T09:52:57Z",
+      "day": "2026-12-16",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "JGBJpRMZ7iQ",
+       "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ"
+      },
+      "eventId": "b21bd853d867a040",
+      "related": [],
+      "score": {
+       "total": 74.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 100.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-16T09:30:28Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "از ایده‌ها تا نمونه‌های کاری در چند ساعت",
+        "excerpt": "کدکس به Deutsche Telekom کمک می‌کند تا توسعه محصول را تسریع کند و ایده‌های جدید را زودتر به دست مشتریان برساند. Khaoula Ben Chabaane، مدیر محصول در Deutsche Telekom، توضیح می‌دهد که چگونه از Codex برای ساخت نمونه‌های اولیه کار در ساعت‌ها به جای روزها استفاده می‌کند، محدودیت‌های مدل‌های هوش مصنوعی را آزمایش می‌کند و قبل از ارائه تجربیات جدید به مشتریان، مشکلات بالقوه را شناسایی می‌کند. کل داستان رو بخونی...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T09:52:57Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1006,75 +1078,20 @@
       "eventId": "3234257a61f6ade9",
       "related": [],
       "score": {
-       "total": 74.5,
+       "total": 74.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 95.6,
         "topic": 100.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
         "title": "بلبل قضاوت",
         "excerpt": "همانت اسیرفتام و الیوت موکسکی بررسی می‌کنند که چرا هزینه گرفتن مشاوره، حتی با هوش مصنوعی فوق العاده، برای قضاوت انسانی جا می‌گذارد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4474ad40f1555cd4",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "Dynamic Weird Machine Programming",
-      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "lang": "en",
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "models",
-      "tags": [
-       "research"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "4474ad40f1555cd4",
-      "related": [],
-      "score": {
-       "total": 74.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 97.4,
-        "topic": 100.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-16T03:00:26Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "برنامه نویسی ماشین‌های پویا",
-        "excerpt": "OpenAI از GPT-6 سایبر و برنامه نویسی ماشین عجیب پویا برای ارزیابی آسیب پذیری HTTP/2 NGINX استفاده کرد. بعضی از نقص‌ها ممکن است قابل اطمینان‌تر از آنچه قبلاً تصور می‌شد استحصال شوند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T03:15:40Z"
        }
@@ -1124,15 +1141,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 72.6,
+       "total": 72.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 91.0,
+        "recency": 89.3,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -1183,15 +1200,15 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 70.6,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.9,
+        "recency": 96.1,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -1242,15 +1259,15 @@
       "eventId": "4c69712ca765d6d1",
       "related": [],
       "score": {
-       "total": 70.6,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 95.6,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -1301,15 +1318,15 @@
       "eventId": "5bdd54ba688651ec",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.3,
+        "recency": 96.4,
         "topic": 80.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
@@ -1321,6 +1338,66 @@
       }
      },
      "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "4a027f04eea33748",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "lang": "en",
+      "publishedAt": "2026-12-15T17:30:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T21:49:23Z",
+      "day": "2026-12-15",
+      "category": "research",
+      "tags": [
+       "google deepmind",
+       "ai",
+       "gemini"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
+      },
+      "eventId": "4a027f04eea33748",
+      "related": [
+       "175c6ba53705d9e3"
+      ],
+      "score": {
+       "total": 69.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 95.5,
+        "topic": 80.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-16T09:30:28Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه جمی 4 به دانشمندان کمک می‌کند تا تحقیقات خود را تسریع کنند",
+        "excerpt": "هنر دیجیتالی 3D انتزاعی که ترکیبی پیچیده از لوله‌های شیشه ای سرد شفاف، ساختار شبکه‌های ژئومیتر مولکولی آبی، چوب‌های طلا نازک و توپ‌های صاف که بر روی پدیدای سنگ بر روی یک پس زمینه آبی گرادیانتی مرتب شده است، را نشان می‌دهد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
+       }
+      }
+     },
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1360,80 +1437,20 @@
       "eventId": "d2e5e381a1adf89c",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.6,
+        "recency": 94.8,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-16T03:00:26Z"
+       "asOf": "2026-12-16T09:30:28Z"
       },
       "tr": {
        "fa": {
         "title": "چگونه دانشمندان واقعاً از هوش مصنوعی استفاده می‌کنند، بر اساس داده‌های جدید",
         "excerpt": "گرافیک آبی تیره با یک شبکه درخشان از نقاط متصل و متن ⁇ Google AI & Economy. هوش مصنوعی در علم: بینش‌های اولیه",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4a027f04eea33748",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:30:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "research",
-      "tags": [
-       "google deepmind",
-       "ai",
-       "gemini"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
-      },
-      "eventId": "4a027f04eea33748",
-      "related": [
-       "175c6ba53705d9e3"
-      ],
-      "score": {
-       "total": 70.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 97.3,
-        "topic": 80.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-16T03:00:26Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه جمی 4 به دانشمندان کمک می‌کند تا تحقیقات خود را تسریع کنند",
-        "excerpt": "هنر دیجیتالی 3D انتزاعی که ترکیبی پیچیده از لوله‌های شیشه ای سرد شفاف، ساختار شبکه‌های ژئومیتر مولکولی آبی، چوب‌های طلا نازک و توپ‌های صاف که بر روی پدیدای سنگ بر روی یک پس زمینه آبی گرادیانتی مرتب شده است، را نشان می‌دهد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T03:15:40Z"
        }
