@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-17T16:53:32Z",
+ "asOf": "2026-12-17T20:13:07Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,57 +10,58 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-16T16:53:32Z",
-   "to": "2026-12-17T16:53:32Z",
+   "from": "2026-12-16T20:13:07Z",
+   "to": "2026-12-17T20:13:07Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "e875584a2c413c3b",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Where to split large models across GPU nodes, Part 2: Inference",
-      "excerpt": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
+      "id": "e3eedc50e8c78180",
+      "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "How to make better 3D apps with Gemini and Nano Banana",
+      "excerpt": "Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google Antigravity. What the video covers: *Drafting a scene as an image with Nano Banana before writing any 3D code *Handing that image to Gemini to recreate the scene as an interactive 3D world *Using Nano…",
       "lang": "en",
-      "publishedAt": "2026-12-17T16:07:06Z",
+      "publishedAt": "2026-12-17T20:00:13Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T16:58:02Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "hardware",
-      "tags": [
-       "best practices",
-       "expert (400)"
-      ],
+      "category": "models",
+      "tags": [],
       "entities": [
-       "amazon"
+       "google"
       ],
-      "brand": null,
+      "brand": "gemini",
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part2-1.png",
-       "alt": "Diagram of serving layouts on two p5en.48xlarge nodes showing how often tensor, pipeline, expert, and data parallelism each send traffic over EFA per generated token",
+       "url": "https://i2.ytimg.com/vi/Qk0JZ5ca6oU/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
       },
-      "eventId": "e875584a2c413c3b",
+      "video": {
+       "provider": "youtube",
+       "id": "Qk0JZ5ca6oU",
+       "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU"
+      },
+      "eventId": "e3eedc50e8c78180",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 71.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.6,
-        "topic": 70.0,
-        "novelty": 87.5
+        "recency": 98.8,
+        "topic": 100.0,
+        "novelty": 71.4
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "جایی که مدل‌های بزرگ را بین گره‌های GPU تقسیم کنیم، بخش 2: تعبیر",
-        "excerpt": "سرویس دادن یک مدل بزرگ بین گره‌های GPU شبکه را در هر توکن نشان می‌دهد. این دومین پست از دو پست، جریان کار بخش اول را به نتیجه گیری در Amazon EKS و SageMaker HyperPod تبدیل می‌کند: یک مدل را که مناسب است، تکرار کنید، موازیات لوله را در میان گره‌ها قرار دهید، با DeepEP در مورد EFA به کارشناسان بپردازید، پیش پر کردن و رمزگذاری را تجزیه کنید، و هر نسخه را نزدیک نگه دارید.",
+        "title": "چگونه برنامه‌های 3D بهتری با Gemini و Nano Banana بسازیم",
+        "excerpt": "ژنویف هکسنز از گوگل دیپ مایند سه راه برای استفاده از نانو بانان برای ارتقاء برنامه‌های 3D ساخته شده با دوقلوها را به اشتراک می‌گذارد. این ویدیو را ببینید تا بیشتر بدانید و جریان کار را در Google AI Studio و Google Antigravity امتحان کنید. چیزی که این ویدیو پوشش می‌دهد: * طراحی یک صحنه به عنوان یک تصویر با نانو موز قبل از نوشتن هر کد 3D * ارسال این تصویر به دوقلوها برای بازسازی صحنه به عنوان یک دنیای 3D تعاملی * استفاده از نانو...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T16:58:02Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -74,52 +75,52 @@
     },
     {
      "article": {
-      "id": "8cf416be3e8ff06a",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-      "excerpt": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
+      "id": "744102fd44d5a504",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "sourceId": "anthropic-youtube",
+      "sourceName": "Anthropic (YouTube)",
+      "title": "The latest from our biology team",
+      "excerpt": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
       "lang": "en",
-      "publishedAt": "2026-12-17T16:02:12Z",
+      "publishedAt": "2026-12-17T17:24:23Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T16:58:02Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "products",
-      "tags": [
-       "advanced (300)",
-       "amazon sagemaker ai",
-       "announcements"
-      ],
+      "category": "models",
+      "tags": [],
       "entities": [
-       "amazon"
+       "anthropic"
       ],
-      "brand": null,
+      "brand": "claude",
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22437-1.png",
-       "alt": "Diagram of the seven-step SageMaker AI optimizer workflow, from describing the use case to deploying the best model",
+       "url": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
       },
-      "eventId": "8cf416be3e8ff06a",
+      "video": {
+       "provider": "youtube",
+       "id": "mY9lemOtqmU",
+       "url": "https://www.youtube.com/watch?v=mY9lemOtqmU"
+      },
+      "eventId": "744102fd44d5a504",
       "related": [],
       "score": {
-       "total": 65.9,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.2,
-        "topic": 65.0,
-        "novelty": 71.4
+        "recency": 85.0,
+        "topic": 100.0,
+        "novelty": 80.0
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "از خط پایه تا بهترین مدل: سفارشی سازی و میزبانی مدل‌ها با بهینه سازی هوش مصنوعی SageMaker",
-        "excerpt": "بهینه سازی هوش مصنوعی Amazon SageMaker یک تجربه جدید در هوش مصنوعی Amazon SageMaker است. شما وظیفه و کیفیت خود را توصیف می‌کنید، و یک عامل هوش مصنوعی یک برنامه را پیشنهاد می‌کند، مدل‌های موجود را آزمایش می‌کند، و آزمایشات را از بهینه سازی سریع تا تنظیم دقیق انجام می‌دهد. این پست از طریق ویژگی‌های تنظیم دقیق، جدول رتبه بندی و مدل میزبانی در مورد یک مورد استفاده از طبقه بندی هدف انجام می‌شود.",
+        "title": "آخرین اطلاعات از تیم بیولوژی ما",
+        "excerpt": "از وقتی که آخرین قسمتمون رو ضبط کردیم، کار تیم بیولوژی ما با کلاود سرعت رو بالا برد. پروژکتور ما قبل از یه خبر بزرگ با تیم تماس گرفت. میخوای از هوش مصنوعی چی بدونی؟ سوالات خود را به podcast@anthropic.com بفرستید. https://anthropic.com/podcast/the-last-from-our-biology-team",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T16:58:02Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -133,52 +134,52 @@
     },
     {
      "article": {
-      "id": "7ed977bd09a8b5a8",
-      "url": "https://www.youtube.com/shorts/OQqZc8jLkHg",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "Build it before you build it. ✈️",
-      "excerpt": "Aircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to see how a facility will run before construction begins. Nebius and Dassault Systèmes explore what AI factories can learn from aircraft design on the NVIDIA AI Podcast.",
+      "id": "80626ec2ed07e34d",
+      "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+      "excerpt": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates. CodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and…",
       "lang": "en",
-      "publishedAt": "2026-12-17T14:00:04Z",
+      "publishedAt": "2026-12-17T18:00:11Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "hardware",
+      "category": "models",
       "tags": [],
       "entities": [
-       "nvidia"
+       "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://i4.ytimg.com/vi/OQqZc8jLkHg/hqdefault.jpg",
+       "url": "https://i4.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "OQqZc8jLkHg",
-       "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg"
+       "id": "OdtnEOckO10",
+       "url": "https://www.youtube.com/watch?v=OdtnEOckO10"
       },
-      "eventId": "7ed977bd09a8b5a8",
+      "eventId": "80626ec2ed07e34d",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.6,
-        "topic": 70.0,
-        "novelty": 83.3
+        "recency": 88.0,
+        "topic": 100.0,
+        "novelty": 71.4
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "قبل از اینکه درست کنی درست کن",
-        "excerpt": "مهندسان هواپیمای قبل از اینکه هواپیما پرواز کند، طراحی‌ها را آزمایش می‌کنند. مهندسانی که کارخانه‌های هوش مصنوعی را طراحی می‌کنند می‌توانند از همان رویکرد برای دیدن چگونگی اجرای یک تاسیسات قبل از شروع ساخت استفاده کنند. نیبیوس و داسو سیستم‌ها بررسی می‌کنند که کارخانه‌های هوش مصنوعی چه چیزی را می‌توانند از طراحی هواپیما در پادکست هوش مصنوعی NVIDIA یاد بگیرند.",
+        "title": "چگونه CodeRabbit GPT-6.3 Astra را در هزاران درخواست کشیدن آزمایش کرد",
+        "excerpt": "کد رابیت هزاران درخواست کشیدن از پروژه‌های منبع باز را تکرار کرد تا ببیند که GPT-6.3 Astra چگونه می‌تواند اشکال را که چندین فایل را پوشش می‌دهد، شناسایی کند. در آزمایش‌های اولیه، آسترا تقریباً 20٪ بیشتر از نسل قبلی آسترا و سول با تکرار کمتر، نظرات بررسی کد را تولید کرد. هم بنیانگذار و مدیرعامل CodeRabbit Harjot Gill به اشتراک گذاشته جایی که او بزرگترین پیشرفت‌ها را در بررسی کد هوش مصنوعی مشاهده کرد و...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -192,52 +193,46 @@
     },
     {
      "article": {
-      "id": "c4b0537d737b2e35",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "What artists taught us about creative tools in 2026",
-      "excerpt": "Scrolling collage of various artistic works",
+      "id": "826ff95d406e8277",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-17T14:00:00Z",
+      "publishedAt": "2026-12-17T19:24:18Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "products",
-      "tags": [
-       "ai",
-       "arts & culture",
-       "gemini models",
-       "google deepmind"
-      ],
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "google"
+       "huggingface"
       ],
       "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm"
       },
-      "eventId": "c4b0537d737b2e35",
+      "eventId": "826ff95d406e8277",
       "related": [],
       "score": {
-       "total": 65.4,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.6,
-        "topic": 65.0,
-        "novelty": 87.5
+        "recency": 95.4,
+        "topic": 75.0,
+        "novelty": 92.9
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "آنچه هنرمندان در سال 2026 درباره ابزارهای خلاقانه به ما آموخته اند",
-        "excerpt": "کولاژ پرتابی از آثار هنری مختلف",
+        "title": "اضافه کردن بخش بندی و اشاره بدون متن به vLLM برای Molmo 3",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -251,52 +246,53 @@
     },
     {
      "article": {
-      "id": "f37ed56f5dc8bc1c",
-      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
-      "excerpt": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original…",
+      "id": "21ad56452f5f5726",
+      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Calling your dot from Apple CarPlay",
+      "excerpt": "On his drive home, Romain calls his dot, Croissant, through Apple CarPlay to get ready for a talk. Who’s in the audience, and what would they want to hear? Before they hang up, Croissant spots a demo and two developer docs that still use an older model. Romain asks it to update them for GPT Live 1.1, test the demo, and open a draft pull request for review.",
       "lang": "en",
-      "publishedAt": "2026-12-17T12:10:42Z",
+      "publishedAt": "2026-12-17T20:13:07Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "research",
+      "category": "products",
       "tags": [],
       "entities": [
-       "google"
+       "apple",
+       "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/ATvEGA9jpeM/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "aCTQE97erXo",
-       "url": "https://www.youtube.com/watch?v=aCTQE97erXo"
+       "id": "ATvEGA9jpeM",
+       "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM"
       },
-      "eventId": "f37ed56f5dc8bc1c",
+      "eventId": "21ad56452f5f5726",
       "related": [],
       "score": {
-       "total": 65.2,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 76.2,
-        "topic": 80.0,
-        "novelty": 80.0
+        "recency": 100.0,
+        "topic": 65.0,
+        "novelty": 88.9
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "ژانر‌ها را عوض کنید و آهنگ‌ها را تغییر دهید",
-        "excerpt": "یاد بگیرید که چگونه ژانرها را عوض کنید، تنظیمات را تغییر دهید و آهنگ‌ها را در Lyria 4 تغییر دهید در حالی که ایده‌های اصلی موسیقی را حفظ می‌کنید. در قسمت سوم از How to with Lyria 4، تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا با تبدیل یک مسیر به جنگل اوایل دهه 2000 و یک طرح کلاسیک نشان می‌دهند که چگونه به استخراج ساقه‌های جدید یا تصور مجدد پروژه‌های قدیمی حتی بدون اصلی...",
+        "title": "تماس با نقطه از Apple CarPlay",
+        "excerpt": "در حال سفر به خانه، رومین از طریق اپل کارپلی به نقطه خود، کروسان، زنگ می‌زند تا برای سخنرانی آماده شود. چه کسانی در بین مخاطبان هستند و چه چیزی می‌خواهند بشنوند؟ قبل از بسته شدن، کروسان یک نمایش و دو مستند توسعه دهنده را که هنوز از یک مدل قدیمی استفاده می‌کنند، می‌بیند. رومین از آن می‌خواهد که آنها را برای GPT Live 1.1 به روز کند، دمو را آزمایش کند و یک پیش نویس را برای بررسی باز کند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -310,60 +306,59 @@
     },
     {
      "article": {
-      "id": "eb75ac07df8727e0",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "House overrides Trump’s veto of Epstein bill – live",
-      "excerpt": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Sign up for the Breaking News US email The House debate on overriding Donald Trump’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET. That…",
+      "id": "8485ed6425a7fb12",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "excerpt": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science…",
       "lang": "en",
-      "publishedAt": "2026-12-17T15:51:34Z",
+      "publishedAt": "2026-12-17T18:00:28Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "policy",
-      "tags": [
-       "jeffrey epstein",
-       "donald trump",
-       "us news",
-       "world news",
-       "ai (artificial intelligence)",
-       "us congress"
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
       ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
-       "credit": "Photograph: Aaron Schwartz/Reuters",
+       "url": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "eb75ac07df8727e0",
+      "video": {
+       "provider": "youtube",
+       "id": "l3FJZzTTXl0",
+       "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0"
+      },
+      "eventId": "8485ed6425a7fb12",
       "related": [],
       "score": {
-       "total": 64.5,
+       "total": 68.2,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.2,
-        "topic": 85.0,
-        "novelty": 88.9
+        "recency": 88.0,
+        "topic": 80.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "هیوز حق ویتو ترامپ در مورد لایحه اپشتین را رد کرد",
-        "excerpt": "این اقدام که رئیس جمهور را تنبیه می‌کند، اقدام را به مجلس سنا ارسال می‌کند؛ اگر این لایحه در هر دو مجلس تصویب شود، با وجود ویتو ترامپ خواهد شد ثبت نام برای Breaking News ایمیل ایالات متحده بحث مجلس در مورد رد کردن ویتو ساعت یازدهم دونالد ترامپ از لایحه ای که انتشار پرونده‌های اضافی در اختیار دولت او در رابطه با جفری اپستین را تسریع می‌کند، در ساعت ۹ صبح ET آغاز خواهد شد. این...",
+        "title": "نگاهی به هوش مصنوعی در سال 2026 با هانا فرا",
+        "excerpt": "تموم شد! سال ۲۰۲۶ یک سال تاریخی برای تحقیقات هوش مصنوعی بوده است از درک مغز انسان و پیش بینی آب و هوا شدید تا کشف اینکه چگونه مدل‌ها استدلال می‌کنند و جهان پس از هوش مصنوعی چگونه می‌تواند باشد. در این قسمت ویژه سال بررسی گوگل DeepMind: The Podcast، پروفسور هانا فری لحظات برجسته و مکالمات در سراسر گوگل DeepMind را بررسی می‌کند تا به چگونگی هوش مصنوعی و علم...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -371,58 +366,58 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-10T16:53:32Z",
-   "to": "2026-12-17T16:53:32Z",
+   "from": "2026-12-10T20:13:07Z",
+   "to": "2026-12-17T20:13:07Z",
    "halfLifeHours": 72,
    "picks": [
     {
      "article": {
-      "id": "1821af631c9c96c7",
-      "url": "https://www.youtube.com/shorts/7XmtxeF4mck",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Messi asks ChatGPT to plan a family vacation",
-      "excerpt": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned. Try it yourself: “Help us plan a trip with something fun for everyone.”",
+      "id": "744102fd44d5a504",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "sourceId": "anthropic-youtube",
+      "sourceName": "Anthropic (YouTube)",
+      "title": "The latest from our biology team",
+      "excerpt": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
       "lang": "en",
-      "publishedAt": "2026-12-16T23:39:22Z",
+      "publishedAt": "2026-12-17T17:24:23Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T01:27:24Z",
-      "day": "2026-12-16",
+      "fetchedAt": "2026-12-17T20:38:08Z",
+      "day": "2026-12-17",
       "category": "models",
       "tags": [],
       "entities": [
-       "openai"
+       "anthropic"
       ],
-      "brand": "openai",
+      "brand": "claude",
       "image": {
-       "url": "https://i4.ytimg.com/vi/7XmtxeF4mck/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
       },
       "video": {
        "provider": "youtube",
-       "id": "7XmtxeF4mck",
-       "url": "https://www.youtube.com/watch?v=7XmtxeF4mck"
+       "id": "mY9lemOtqmU",
+       "url": "https://www.youtube.com/watch?v=mY9lemOtqmU"
       },
-      "eventId": "1821af631c9c96c7",
+      "eventId": "744102fd44d5a504",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 72.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.7,
+        "recency": 97.3,
         "topic": 100.0,
-        "novelty": 81.8
+        "novelty": 80.0
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "میسی از ChatGPT می‌خواهد برای برنامه ریزی تعطیلات خانوادگی",
-        "excerpt": "میسی یه تعطیلات خانوادگی رو برنامه ریزی میکنه و ChatGPT کمک کرد یه برنامه ی سفر پر از جام رو جمع کنه او یک تغییر کرد: یک روز بدون هیچ برنامه ریزی. خودت امتحان کن: ⁇ به ما کمک کن با برنامه ریزی یک سفر با چیزی که برای همه سرگرم کننده باشد. ⁇",
+        "title": "آخرین اطلاعات از تیم بیولوژی ما",
+        "excerpt": "از وقتی که آخرین قسمتمون رو ضبط کردیم، کار تیم بیولوژی ما با کلاود سرعت رو بالا برد. پروژکتور ما قبل از یه خبر بزرگ با تیم تماس گرفت. میخوای از هوش مصنوعی چی بدونی؟ سوالات خود را به podcast@anthropic.com بفرستید. https://anthropic.com/podcast/the-last-from-our-biology-team",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T01:27:24Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -436,176 +431,166 @@
     },
     {
      "article": {
-      "id": "a88f38f77d6d1d53",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps,",
+      "id": "e3eedc50e8c78180",
+      "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "How to make better 3D apps with Gemini and Nano Banana",
+      "excerpt": "Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google Antigravity. What the video covers: *Drafting a scene as an image with Nano Banana before writing any 3D code *Handing that image to Gemini to recreate the scene as an interactive 3D world *Using Nano…",
       "lang": "en",
-      "publishedAt": "2026-12-14T19:00:00Z",
+      "publishedAt": "2026-12-17T20:00:13Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
+      "fetchedAt": "2026-12-17T20:38:08Z",
+      "day": "2026-12-17",
       "category": "models",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/Qk0JZ5ca6oU/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Qk0JZ5ca6oU",
+       "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU"
+      },
+      "eventId": "e3eedc50e8c78180",
+      "related": [],
+      "score": {
+       "total": 72.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.8,
+        "topic": 100.0,
+        "novelty": 71.4
+       },
+       "asOf": "2026-12-17T20:13:07Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه برنامه‌های 3D بهتری با Gemini و Nano Banana بسازیم",
+        "excerpt": "ژنویف هکسنز از گوگل دیپ مایند سه راه برای استفاده از نانو بانان برای ارتقاء برنامه‌های 3D ساخته شده با دوقلوها را به اشتراک می‌گذارد. این ویدیو را ببینید تا بیشتر بدانید و جریان کار را در Google AI Studio و Google Antigravity امتحان کنید. چیزی که این ویدیو پوشش می‌دهد: * طراحی یک صحنه به عنوان یک تصویر با نانو موز قبل از نوشتن هر کد 3D * ارسال این تصویر به دوقلوها برای بازسازی صحنه به عنوان یک دنیای 3D تعاملی * استفاده از نانو...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T20:38:08Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "80626ec2ed07e34d",
+      "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+      "excerpt": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates. CodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and…",
+      "lang": "en",
+      "publishedAt": "2026-12-17T18:00:11Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T20:38:08Z",
+      "day": "2026-12-17",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "OdtnEOckO10",
+       "url": "https://www.youtube.com/watch?v=OdtnEOckO10"
+      },
+      "eventId": "80626ec2ed07e34d",
+      "related": [],
+      "score": {
+       "total": 71.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.9,
+        "topic": 100.0,
+        "novelty": 71.4
+       },
+       "asOf": "2026-12-17T20:13:07Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه CodeRabbit GPT-6.3 Astra را در هزاران درخواست کشیدن آزمایش کرد",
+        "excerpt": "کد رابیت هزاران درخواست کشیدن از پروژه‌های منبع باز را تکرار کرد تا ببیند که GPT-6.3 Astra چگونه می‌تواند اشکال را که چندین فایل را پوشش می‌دهد، شناسایی کند. در آزمایش‌های اولیه، آسترا تقریباً 20٪ بیشتر از نسل قبلی آسترا و سول با تکرار کمتر، نظرات بررسی کد را تولید کرد. هم بنیانگذار و مدیرعامل CodeRabbit Harjot Gill به اشتراک گذاشته جایی که او بزرگترین پیشرفت‌ها را در بررسی کد هوش مصنوعی مشاهده کرد و...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T20:38:08Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "7379159793efdd5e",
+      "url": "https://openai.com/index/global-post-election-report",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "Global post-election report",
+      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "lang": "en",
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T20:38:08Z",
+      "day": "2026-12-17",
+      "category": "policy",
       "tags": [
-       "ai",
-       "apps",
-       "news",
-       "openai",
-       "tech"
+       "global affairs"
       ],
       "entities": [
        "openai"
       ],
       "brand": "openai",
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "The OpenAI and Skydive logos",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "a88f38f77d6d1d53",
-      "related": [
-       "2bba2d861368d83b"
-      ],
-      "score": {
-       "total": 69.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 51.0,
-        "topic": 100.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-17T16:53:32Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
-        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 2,
-     "reason": [
-      "tier-2",
-      "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "b9eb9198d5406156",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "lang": "en",
-      "publishedAt": "2026-12-14T17:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
-      "category": "models",
-      "tags": [
-       "ai",
-       "apps",
-       "google",
-       "instinct"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "images/fallbacks/models.svg",
+       "url": "images/fallbacks/policy.svg",
        "kind": "fallback"
       },
-      "eventId": "b9eb9198d5406156",
-      "related": [
-       "77921cb5c7b3b91b"
-      ],
-      "score": {
-       "total": 69.3,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 50.1,
-        "topic": 100.0,
-        "novelty": 77.8
-       },
-       "asOf": "2026-12-17T16:53:32Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مامور جدید گوگلی Gemini با Muse و Instinct مبارزه میکنه",
-        "excerpt": "گوگل عامل جدید جمینی را برای کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی در دسترس قرار می‌دهد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 2,
-     "reason": [
-      "tier-2",
-      "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e875584a2c413c3b",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Where to split large models across GPU nodes, Part 2: Inference",
-      "excerpt": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
-      "lang": "en",
-      "publishedAt": "2026-12-17T16:07:06Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T16:58:02Z",
-      "day": "2026-12-17",
-      "category": "hardware",
-      "tags": [
-       "best practices",
-       "expert (400)"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part2-1.png",
-       "alt": "Diagram of serving layouts on two p5en.48xlarge nodes showing how often tensor, pipeline, expert, and data parallelism each send traffic over EFA per generated token",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "e875584a2c413c3b",
+      "eventId": "7379159793efdd5e",
       "related": [],
       "score": {
-       "total": 69.1,
+       "total": 71.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.3,
-        "topic": 70.0,
-        "novelty": 87.5
+        "recency": 96.9,
+        "topic": 85.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "جایی که مدل‌های بزرگ را بین گره‌های GPU تقسیم کنیم، بخش 2: تعبیر",
-        "excerpt": "سرویس دادن یک مدل بزرگ بین گره‌های GPU شبکه را در هر توکن نشان می‌دهد. این دومین پست از دو پست، جریان کار بخش اول را به نتیجه گیری در Amazon EKS و SageMaker HyperPod تبدیل می‌کند: یک مدل را که مناسب است، تکرار کنید، موازیات لوله را در میان گره‌ها قرار دهید، با DeepEP در مورد EFA به کارشناسان بپردازید، پیش پر کردن و رمزگذاری را تجزیه کنید، و هر نسخه را نزدیک نگه دارید.",
+        "title": "گزارش جهانی پس از انتخابات",
+        "excerpt": "OpenAI بررسی می‌کند که چگونه ChatGPT به رای دهندگان کمک کرد تا اطلاعات قابل اعتماد را در سال 2026 پیدا کنند. این گزارش تلاش‌ها برای جلوگیری از سوء استفاده از هوش مصنوعی و حفاظت از سیستم‌های انتخاباتی را پوشش می‌دهد.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T16:58:02Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -619,52 +604,46 @@
     },
     {
      "article": {
-      "id": "f37ed56f5dc8bc1c",
-      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
-      "excerpt": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original…",
+      "id": "826ff95d406e8277",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-17T12:10:42Z",
+      "publishedAt": "2026-12-17T19:24:18Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "research",
+      "category": "open-source",
       "tags": [],
       "entities": [
-       "google"
+       "huggingface"
       ],
       "brand": null,
       "image": {
-       "url": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "aCTQE97erXo",
-       "url": "https://www.youtube.com/watch?v=aCTQE97erXo"
-      },
-      "eventId": "f37ed56f5dc8bc1c",
+      "eventId": "826ff95d406e8277",
       "related": [],
       "score": {
-       "total": 69.1,
+       "total": 70.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.6,
-        "topic": 80.0,
-        "novelty": 80.0
+        "recency": 99.2,
+        "topic": 75.0,
+        "novelty": 92.9
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "ژانر‌ها را عوض کنید و آهنگ‌ها را تغییر دهید",
-        "excerpt": "یاد بگیرید که چگونه ژانرها را عوض کنید، تنظیمات را تغییر دهید و آهنگ‌ها را در Lyria 4 تغییر دهید در حالی که ایده‌های اصلی موسیقی را حفظ می‌کنید. در قسمت سوم از How to with Lyria 4، تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا با تبدیل یک مسیر به جنگل اوایل دهه 2000 و یک طرح کلاسیک نشان می‌دهند که چگونه به استخراج ساقه‌های جدید یا تصور مجدد پروژه‌های قدیمی حتی بدون اصلی...",
+        "title": "اضافه کردن بخش بندی و اشاره بدون متن به vLLM برای Molmo 3",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -678,111 +657,111 @@
     },
     {
      "article": {
-      "id": "c871c7e258dc7245",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "id": "8485ed6425a7fb12",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "excerpt": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science…",
       "lang": "en",
-      "publishedAt": "2026-12-16T14:00:00Z",
+      "publishedAt": "2026-12-17T18:00:28Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T14:56:02Z",
-      "day": "2026-12-16",
-      "category": "business",
-      "tags": [
-       "ai",
-       "adobe",
-       "photoshop",
-       "generative ai"
+      "fetchedAt": "2026-12-17T20:38:08Z",
+      "day": "2026-12-17",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
       ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
+       "url": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "c871c7e258dc7245",
-      "related": [
-       "abd11cb3bd40f8e3"
-      ],
+      "video": {
+       "provider": "youtube",
+       "id": "l3FJZzTTXl0",
+       "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0"
+      },
+      "eventId": "8485ed6425a7fb12",
+      "related": [],
       "score": {
-       "total": 69.1,
+       "total": 70.2,
        "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 77.2,
-        "topic": 55.0,
-        "novelty": 88.9
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.9,
+        "topic": 80.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "آدوبی اجازه می‌دهد کاربران فوتوشاپ و لایت روم هوش مصنوعی تولید کننده را خاموش کنند",
-        "excerpt": "تنظیمات جدید Adobe ویژگی‌هایی مانند Generative Fill را خاموش می‌کند. این اقدام به دنبال شکایات عکاسان از ابزارهای ویرایش هوش مصنوعی و نگرانی‌ها در مورد مصداقیت تصاویر آنها است.",
+        "title": "نگاهی به هوش مصنوعی در سال 2026 با هانا فرا",
+        "excerpt": "تموم شد! سال ۲۰۲۶ یک سال تاریخی برای تحقیقات هوش مصنوعی بوده است از درک مغز انسان و پیش بینی آب و هوا شدید تا کشف اینکه چگونه مدل‌ها استدلال می‌کنند و جهان پس از هوش مصنوعی چگونه می‌تواند باشد. در این قسمت ویژه سال بررسی گوگل DeepMind: The Podcast، پروفسور هانا فری لحظات برجسته و مکالمات در سراسر گوگل DeepMind را بررسی می‌کند تا به چگونگی هوش مصنوعی و علم...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T14:56:02Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
      "rank": 6,
-     "sources": 2,
+     "sources": 1,
      "reason": [
-      "tier-2",
-      "voices-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "7ed977bd09a8b5a8",
-      "url": "https://www.youtube.com/shorts/OQqZc8jLkHg",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "Build it before you build it. ✈️",
-      "excerpt": "Aircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to see how a facility will run before construction begins. Nebius and Dassault Systèmes explore what AI factories can learn from aircraft design on the NVIDIA AI Podcast.",
+      "id": "224080d5625f3e12",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "excerpt": "EmbeddingGemma for Biomedicine",
       "lang": "en",
-      "publishedAt": "2026-12-17T14:00:04Z",
+      "publishedAt": "2026-12-17T17:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "hardware",
-      "tags": [],
+      "category": "products",
+      "tags": [
+       "google deepmind",
+       "ai",
+       "developer tools",
+       "health"
+      ],
       "entities": [
-       "nvidia"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/OQqZc8jLkHg/hqdefault.jpg",
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "OQqZc8jLkHg",
-       "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg"
-      },
-      "eventId": "7ed977bd09a8b5a8",
+      "eventId": "224080d5625f3e12",
       "related": [],
       "score": {
-       "total": 68.3,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.3,
-        "topic": 70.0,
-        "novelty": 83.3
+        "recency": 96.9,
+        "topic": 65.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "قبل از اینکه درست کنی درست کن",
-        "excerpt": "مهندسان هواپیمای قبل از اینکه هواپیما پرواز کند، طراحی‌ها را آزمایش می‌کنند. مهندسانی که کارخانه‌های هوش مصنوعی را طراحی می‌کنند می‌توانند از همان رویکرد برای دیدن چگونگی اجرای یک تاسیسات قبل از شروع ساخت استفاده کنند. نیبیوس و داسو سیستم‌ها بررسی می‌کنند که کارخانه‌های هوش مصنوعی چه چیزی را می‌توانند از طراحی هواپیما در پادکست هوش مصنوعی NVIDIA یاد بگیرند.",
+        "title": "معرفی ادغام Gemma برای بیومیدسین",
+        "excerpt": "ادغامGemma برای بیومدیکنی",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -796,52 +775,46 @@
     },
     {
      "article": {
-      "id": "c4b0537d737b2e35",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "What artists taught us about creative tools in 2026",
-      "excerpt": "Scrolling collage of various artistic works",
+      "id": "f4110be563fa6a85",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-17T14:00:00Z",
+      "publishedAt": "2026-12-17T17:52:43Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "products",
-      "tags": [
-       "ai",
-       "arts & culture",
-       "gemini models",
-       "google deepmind"
-      ],
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "google"
+       "huggingface"
       ],
       "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
       },
-      "eventId": "c4b0537d737b2e35",
+      "eventId": "f4110be563fa6a85",
       "related": [],
       "score": {
-       "total": 68.0,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.3,
-        "topic": 65.0,
-        "novelty": 87.5
+        "recency": 97.8,
+        "topic": 75.0,
+        "novelty": 81.8
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "آنچه هنرمندان در سال 2026 درباره ابزارهای خلاقانه به ما آموخته اند",
-        "excerpt": "کولاژ پرتابی از آثار هنری مختلف",
+        "title": "کنتاکتور گرانایت 4.1.2: افزایش مدل‌های مرزی با کنتاکتور گرانایت",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -856,8 +829,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-17T16:53:32Z",
-   "to": "2026-12-17T16:53:32Z",
+   "from": "2026-11-17T20:13:07Z",
+   "to": "2026-12-17T20:13:07Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -896,15 +869,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 75.8,
+       "total": 75.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 81.7,
+        "recency": 80.9,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
@@ -957,15 +930,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 75.5,
+       "total": 75.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 81.3,
+        "recency": 80.5,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
@@ -981,6 +954,65 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "744102fd44d5a504",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "sourceId": "anthropic-youtube",
+      "sourceName": "Anthropic (YouTube)",
+      "title": "The latest from our biology team",
+      "excerpt": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
+      "lang": "en",
+      "publishedAt": "2026-12-17T17:24:23Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T20:38:08Z",
+      "day": "2026-12-17",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "mY9lemOtqmU",
+       "url": "https://www.youtube.com/watch?v=mY9lemOtqmU"
+      },
+      "eventId": "744102fd44d5a504",
+      "related": [],
+      "score": {
+       "total": 72.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.2,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-17T20:13:07Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آخرین اطلاعات از تیم بیولوژی ما",
+        "excerpt": "از وقتی که آخرین قسمتمون رو ضبط کردیم، کار تیم بیولوژی ما با کلاود سرعت رو بالا برد. پروژکتور ما قبل از یه خبر بزرگ با تیم تماس گرفت. میخوای از هوش مصنوعی چی بدونی؟ سوالات خود را به podcast@anthropic.com بفرستید. https://anthropic.com/podcast/the-last-from-our-biology-team",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T20:38:08Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1019,15 +1051,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 72.9,
+       "total": 72.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 66.8,
+        "recency": 66.1,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
@@ -1038,70 +1070,11 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 2,
      "reason": [
       "tier-1",
       "voices-2",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "b21bd853d867a040",
-      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
-      "excerpt": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story…",
-      "lang": "en",
-      "publishedAt": "2026-12-16T09:30:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T09:52:57Z",
-      "day": "2026-12-16",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i3.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "JGBJpRMZ7iQ",
-       "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ"
-      },
-      "eventId": "b21bd853d867a040",
-      "related": [],
-      "score": {
-       "total": 72.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 91.3,
-        "topic": 100.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-17T16:53:32Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "از ایده‌ها تا نمونه‌های کاری در چند ساعت",
-        "excerpt": "کدکس به Deutsche Telekom کمک می‌کند تا توسعه محصول را تسریع کند و ایده‌های جدید را زودتر به دست مشتریان برساند. Khaoula Ben Chabaane، مدیر محصول در Deutsche Telekom، توضیح می‌دهد که چگونه از Codex برای ساخت نمونه‌های اولیه کار در ساعت‌ها به جای روزها استفاده می‌کند، محدودیت‌های مدل‌های هوش مصنوعی را آزمایش می‌کند و قبل از ارائه تجربیات جدید به مشتریان، مشکلات بالقوه را شناسایی می‌کند. کل داستان رو بخونی...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T09:52:57Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -1136,15 +1109,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 72.1,
+       "total": 72.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 92.5,
+        "recency": 91.6,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
@@ -1160,6 +1133,61 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "7379159793efdd5e",
+      "url": "https://openai.com/index/global-post-election-report",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "Global post-election report",
+      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "lang": "en",
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T20:38:08Z",
+      "day": "2026-12-17",
+      "category": "policy",
+      "tags": [
+       "global affairs"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
+      },
+      "eventId": "7379159793efdd5e",
+      "related": [],
+      "score": {
+       "total": 71.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.1,
+        "topic": 85.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-17T20:13:07Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "گزارش جهانی پس از انتخابات",
+        "excerpt": "OpenAI بررسی می‌کند که چگونه ChatGPT به رای دهندگان کمک کرد تا اطلاعات قابل اعتماد را در سال 2026 پیدا کنند. این گزارش تلاش‌ها برای جلوگیری از سوء استفاده از هوش مصنوعی و حفاظت از سیستم‌های انتخاباتی را پوشش می‌دهد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T20:38:08Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1200,15 +1228,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 70.7,
+       "total": 70.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 81.5,
+        "recency": 80.8,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
@@ -1219,7 +1247,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -1230,110 +1258,46 @@
     },
     {
      "article": {
-      "id": "f37ed56f5dc8bc1c",
-      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
-      "excerpt": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original…",
+      "id": "826ff95d406e8277",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-17T12:10:42Z",
+      "publishedAt": "2026-12-17T19:24:18Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "research",
+      "category": "open-source",
       "tags": [],
       "entities": [
-       "google"
+       "huggingface"
       ],
       "brand": null,
       "image": {
-       "url": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "aCTQE97erXo",
-       "url": "https://www.youtube.com/watch?v=aCTQE97erXo"
-      },
-      "eventId": "f37ed56f5dc8bc1c",
+      "eventId": "826ff95d406e8277",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.6,
-        "topic": 80.0,
-        "novelty": 80.0
+        "recency": 99.8,
+        "topic": 75.0,
+        "novelty": 92.9
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "ژانر‌ها را عوض کنید و آهنگ‌ها را تغییر دهید",
-        "excerpt": "یاد بگیرید که چگونه ژانرها را عوض کنید، تنظیمات را تغییر دهید و آهنگ‌ها را در Lyria 4 تغییر دهید در حالی که ایده‌های اصلی موسیقی را حفظ می‌کنید. در قسمت سوم از How to with Lyria 4، تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا با تبدیل یک مسیر به جنگل اوایل دهه 2000 و یک طرح کلاسیک نشان می‌دهند که چگونه به استخراج ساقه‌های جدید یا تصور مجدد پروژه‌های قدیمی حتی بدون اصلی...",
+        "title": "اضافه کردن بخش بندی و اشاره بدون متن به vLLM برای Molmo 3",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fa3cb8f4cc193f30",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Building planetary resilience against disease outbreaks",
-      "excerpt": "Earth AI",
-      "lang": "en",
-      "publishedAt": "2026-12-16T21:50:44Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T22:47:56Z",
-      "day": "2026-12-16",
-      "category": "research",
-      "tags": [
-       "earth ai",
-       "general science",
-       "machine intelligence"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "fa3cb8f4cc193f30",
-      "related": [],
-      "score": {
-       "total": 69.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 94.6,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-17T16:53:32Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ایجاد مقاومت سیاره ای در برابر شیوع بیماری‌ها",
-        "excerpt": "هوش مصنوعی زمین",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T22:47:56Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -1347,46 +1311,52 @@
     },
     {
      "article": {
-      "id": "2521eacaea280db2",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "excerpt": "",
+      "id": "8485ed6425a7fb12",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "excerpt": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science…",
       "lang": "en",
-      "publishedAt": "2026-12-17T00:00:00Z",
+      "publishedAt": "2026-12-17T18:00:28Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T16:58:02Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "open-source",
+      "category": "research",
       "tags": [],
       "entities": [
-       "huggingface"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+       "url": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "2521eacaea280db2",
+      "video": {
+       "provider": "youtube",
+       "id": "l3FJZzTTXl0",
+       "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0"
+      },
+      "eventId": "8485ed6425a7fb12",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.2,
-        "topic": 75.0,
-        "novelty": 90.9
+        "recency": 99.4,
+        "topic": 80.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "نقشه برداری از اکوسیستم ارزیابی هوش مصنوعی: تخصص، دسترسی و باز بودن",
+        "title": "نگاهی به هوش مصنوعی در سال 2026 با هانا فرا",
+        "excerpt": "تموم شد! سال ۲۰۲۶ یک سال تاریخی برای تحقیقات هوش مصنوعی بوده است از درک مغز انسان و پیش بینی آب و هوا شدید تا کشف اینکه چگونه مدل‌ها استدلال می‌کنند و جهان پس از هوش مصنوعی چگونه می‌تواند باشد. در این قسمت ویژه سال بررسی گوگل DeepMind: The Podcast، پروفسور هانا فری لحظات برجسته و مکالمات در سراسر گوگل DeepMind را بررسی می‌کند تا به چگونگی هوش مصنوعی و علم...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T16:58:02Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -1400,51 +1370,52 @@
     },
     {
      "article": {
-      "id": "e875584a2c413c3b",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Where to split large models across GPU nodes, Part 2: Inference",
-      "excerpt": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
+      "id": "224080d5625f3e12",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "excerpt": "EmbeddingGemma for Biomedicine",
       "lang": "en",
-      "publishedAt": "2026-12-17T16:07:06Z",
+      "publishedAt": "2026-12-17T17:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T16:58:02Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
-      "category": "hardware",
+      "category": "products",
       "tags": [
-       "best practices",
-       "expert (400)"
+       "google deepmind",
+       "ai",
+       "developer tools",
+       "health"
       ],
       "entities": [
-       "amazon"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part2-1.png",
-       "alt": "Diagram of serving layouts on two p5en.48xlarge nodes showing how often tensor, pipeline, expert, and data parallelism each send traffic over EFA per generated token",
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "eventId": "e875584a2c413c3b",
+      "eventId": "224080d5625f3e12",
       "related": [],
       "score": {
-       "total": 69.2,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.8,
-        "topic": 70.0,
-        "novelty": 87.5
+        "recency": 99.1,
+        "topic": 65.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-17T16:53:32Z"
+       "asOf": "2026-12-17T20:13:07Z"
       },
       "tr": {
        "fa": {
-        "title": "جایی که مدل‌های بزرگ را بین گره‌های GPU تقسیم کنیم، بخش 2: تعبیر",
-        "excerpt": "سرویس دادن یک مدل بزرگ بین گره‌های GPU شبکه را در هر توکن نشان می‌دهد. این دومین پست از دو پست، جریان کار بخش اول را به نتیجه گیری در Amazon EKS و SageMaker HyperPod تبدیل می‌کند: یک مدل را که مناسب است، تکرار کنید، موازیات لوله را در میان گره‌ها قرار دهید، با DeepEP در مورد EFA به کارشناسان بپردازید، پیش پر کردن و رمزگذاری را تجزیه کنید، و هر نسخه را نزدیک نگه دارید.",
+        "title": "معرفی ادغام Gemma برای بیومیدسین",
+        "excerpt": "ادغامGemma برای بیومدیکنی",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T16:58:02Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
