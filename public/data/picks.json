@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-17T01:09:22Z",
+ "asOf": "2026-12-17T08:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,69 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-16T01:09:22Z",
-   "to": "2026-12-17T01:09:22Z",
+   "from": "2026-12-16T08:00:00Z",
+   "to": "2026-12-17T08:00:00Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "99192f69f89598e9",
+      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "How MIXI uses Codex to test games and help employees build software",
+      "excerpt": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story: https://openai.com/business/customer-stories/mixi-codex/",
+      "lang": "en",
+      "publishedAt": "2026-12-17T04:55:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T08:34:47Z",
+      "day": "2026-12-17",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/UOM938uBhm0/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "UOM938uBhm0",
+       "url": "https://www.youtube.com/watch?v=UOM938uBhm0"
+      },
+      "eventId": "99192f69f89598e9",
+      "related": [],
+      "score": {
+       "total": 67.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 83.7,
+        "topic": 100.0,
+        "novelty": 60.0
+       },
+       "asOf": "2026-12-17T08:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه MIXI از کدکس برای آزمایش بازی‌ها استفاده می‌کند و به کارکنان کمک می‌کند تا نرم افزار بسازند",
+        "excerpt": "MIXI از کدکس برای آزمایش بازی‌های موبایل مانند Monster Strike استفاده می‌کند و به کارکنان در سراسر شرکت کمک می‌کند تا نرم افزار بسازند. ببینید چگونه یک عضو تیم کسب و کار بدون تجربه برنامه نویسی در یک روز یک نرم افزار اولیه را برای روبات مکالماتی MIXI، Romi، طراحی کرد. داستان کامل را بخوانید: https://openai.com/business/customer-stories/mixi-codex/",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T08:34:47Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "1821af631c9c96c7",
@@ -46,15 +105,15 @@
       "eventId": "1821af631c9c96c7",
       "related": [],
       "score": {
-       "total": 71.5,
+       "total": 65.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 61.8,
         "topic": 100.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -65,10 +124,72 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "559fc16076293982",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+      "excerpt": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen Huang, said that in his evidence to Congress he would be making two points very clear: “One, I am the…",
+      "lang": "en",
+      "publishedAt": "2026-12-17T06:00:05Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T08:34:47Z",
+      "day": "2026-12-17",
+      "category": "policy",
+      "tags": [
+       "jensen huang",
+       "nvidia",
+       "ai (artificial intelligence)",
+       "technology",
+       "us politics",
+       "computing"
+      ],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=700&quality=85&auto=format&fit=max&s=5ca7b274872b4f4584f98f393edb7700",
+       "credit": "Photograph: Mark Schiefelbein/AP",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "559fc16076293982",
+      "related": [],
+      "score": {
+       "total": 63.3,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 89.1,
+        "topic": 85.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-17T08:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "تو یه حلقه مرگ مرکز تماس گیر؟ با چاتبات هوش مصنوعی؟ من سندرم جینسن هوانگ رو سرزنش می‌کنم",
+        "excerpt": "مدیرعامل Nvidia که در محاصره قرار گرفته نماد این دنیای اربابانی شبیه به خدا است بدون مدیران متوسط که شما واقعاً با آنها صحبت کنید. او و افرادش باعث درد شما می‌شوند همانطور که اغلب اتفاق می‌افتد، طرح افتتاحی شب شنبه زنده به قلب موضوع رسید. بازیگر بوین یانگ در نقش رئیس Nvidia Jensen Huang گفت که در شهادت خود به کنگره دو نکته را به وضوح بیان می‌کند:",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T08:34:47Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -105,15 +226,15 @@
       "eventId": "9f26cce0aeb80c7a",
       "related": [],
       "score": {
-       "total": 67.4,
+       "total": 62.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 74.4,
+        "recency": 50.1,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -124,7 +245,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -163,15 +284,15 @@
       "eventId": "fa3cb8f4cc193f30",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 61.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.6,
+        "recency": 55.6,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -182,7 +303,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -222,15 +343,15 @@
       "eventId": "57752613ef62bb56",
       "related": [],
       "score": {
-       "total": 65.7,
+       "total": 60.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 76.9,
+        "recency": 51.8,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -241,121 +362,10 @@
        }
       }
      },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "057414f2b5dcbfa7",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "sourceId": "google-deepmind",
-      "sourceName": "Google DeepMind Blog",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-16T20:03:38Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T22:47:56Z",
-      "day": "2026-12-16",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "057414f2b5dcbfa7",
-      "related": [],
-      "score": {
-       "total": 65.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 74.5,
-        "topic": 100.0,
-        "novelty": 57.1
-       },
-       "asOf": "2026-12-17T01:09:22Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "در حال فشار دادن به مرز گفتگوهای طبیعی با جمینی Live 1 و جمینی Live Duplex 1",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T22:47:56Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c871c7e258dc7245",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "lang": "en",
-      "publishedAt": "2026-12-16T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T14:56:02Z",
-      "day": "2026-12-16",
-      "category": "business",
-      "tags": [
-       "ai",
-       "adobe",
-       "photoshop",
-       "generative ai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "c871c7e258dc7245",
-      "related": [
-       "abd11cb3bd40f8e3"
-      ],
-      "score": {
-       "total": 64.1,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 52.5,
-        "topic": 55.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-17T01:09:22Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آدوبی اجازه می‌دهد کاربران فوتوشاپ و لایت روم هوش مصنوعی تولید کننده را خاموش کنند",
-        "excerpt": "تنظیمات جدید Adobe ویژگی‌هایی مانند Generative Fill را خاموش می‌کند. این اقدام به دنبال شکایات عکاسان از ابزارهای ویرایش هوش مصنوعی و نگرانی‌ها در مورد مصداقیت تصاویر آنها است.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T14:56:02Z"
-       }
-      }
-     },
      "rank": 6,
-     "sources": 2,
+     "sources": 1,
      "reason": [
-      "tier-2",
-      "voices-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -363,8 +373,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-10T01:09:22Z",
-   "to": "2026-12-17T01:09:22Z",
+   "from": "2026-12-10T08:00:00Z",
+   "to": "2026-12-17T08:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -399,15 +409,15 @@
       "eventId": "1821af631c9c96c7",
       "related": [],
       "score": {
-       "total": 72.9,
+       "total": 71.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.6,
+        "recency": 92.3,
         "topic": 100.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -422,6 +432,70 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "a88f38f77d6d1d53",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps,",
+      "lang": "en",
+      "publishedAt": "2026-12-14T19:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "models",
+      "tags": [
+       "ai",
+       "apps",
+       "news",
+       "openai",
+       "tech"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "The OpenAI and Skydive logos",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "a88f38f77d6d1d53",
+      "related": [
+       "2bba2d861368d83b"
+      ],
+      "score": {
+       "total": 70.6,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 55.6,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-17T08:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
+        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -457,15 +531,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 71.6,
+       "total": 70.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 89.8,
+        "recency": 84.1,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -476,7 +550,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -487,76 +561,17 @@
     },
     {
      "article": {
-      "id": "9f26cce0aeb80c7a",
-      "url": "https://www.youtube.com/watch?v=fUG4HaMqnek",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "Introducing Gemini Live Duplex 1",
-      "excerpt": "Gemini Live Duplex 1 sees, hears, and speaks all in one go. Watch it jump in when someone gets too jargony, keep up with a fast-paced hot dog debate, help guess a whiteboard doodle, and give its two cents on outfits while everyone talks over each other. Chapters: 0:15 — Proactive interjections, jumping in when it matters 0:34 — Rapid back-and-forth responses in real time 0:51 — Real-time vision…",
-      "lang": "en",
-      "publishedAt": "2026-12-16T20:02:35Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T22:47:56Z",
-      "day": "2026-12-16",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://i3.ytimg.com/vi/fUG4HaMqnek/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "fUG4HaMqnek",
-       "url": "https://www.youtube.com/watch?v=fUG4HaMqnek"
-      },
-      "eventId": "9f26cce0aeb80c7a",
-      "related": [],
-      "score": {
-       "total": 71.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 95.2,
-        "topic": 100.0,
-        "novelty": 75.0
-       },
-       "asOf": "2026-12-17T01:09:22Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی دوپلیکس زنده دوپلیکس 1",
-        "excerpt": "دوپلکس زنده جمینی 1 همه را در یک بار می‌بیند، می‌شنود و صحبت می‌کند. نگاه کن که وقتی یه نفر بیش از حد سخنگوی می‌کنه، با یک بحث هوت دوغ سریع کنار بیاد، کمک کن حدس بزنی، و دو سنتش را برای لباس‌ها بده در حالی که همه با هم حرف می‌زنند. فصل‌ها: 0:15 ⁇ مداخلات فعال، وقتی که مهمه 0:34 ⁇ پاسخ‌های سریع در زمان واقعی 0:51 ⁇ بینایی در زمان واقعی...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T22:47:56Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "b21bd853d867a040",
-      "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+      "id": "99192f69f89598e9",
+      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
-      "excerpt": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story…",
+      "title": "How MIXI uses Codex to test games and help employees build software",
+      "excerpt": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story: https://openai.com/business/customer-stories/mixi-codex/",
       "lang": "en",
-      "publishedAt": "2026-12-16T09:30:10Z",
+      "publishedAt": "2026-12-17T04:55:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T09:52:57Z",
-      "day": "2026-12-16",
+      "fetchedAt": "2026-12-17T08:34:47Z",
+      "day": "2026-12-17",
       "category": "models",
       "tags": [],
       "entities": [
@@ -564,34 +579,34 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i3.ytimg.com/vi/JGBJpRMZ7iQ/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/UOM938uBhm0/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "JGBJpRMZ7iQ",
-       "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ"
+       "id": "UOM938uBhm0",
+       "url": "https://www.youtube.com/watch?v=UOM938uBhm0"
       },
-      "eventId": "b21bd853d867a040",
+      "eventId": "99192f69f89598e9",
       "related": [],
       "score": {
-       "total": 71.4,
+       "total": 70.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.0,
+        "recency": 97.1,
         "topic": 100.0,
-        "novelty": 92.3
+        "novelty": 60.0
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "از ایده‌ها تا نمونه‌های کاری در چند ساعت",
-        "excerpt": "کدکس به Deutsche Telekom کمک می‌کند تا توسعه محصول را تسریع کند و ایده‌های جدید را زودتر به دست مشتریان برساند. Khaoula Ben Chabaane، مدیر محصول در Deutsche Telekom، توضیح می‌دهد که چگونه از Codex برای ساخت نمونه‌های اولیه کار در ساعت‌ها به جای روزها استفاده می‌کند، محدودیت‌های مدل‌های هوش مصنوعی را آزمایش می‌کند و قبل از ارائه تجربیات جدید به مشتریان، مشکلات بالقوه را شناسایی می‌کند. کل داستان رو بخونی...",
+        "title": "چگونه MIXI از کدکس برای آزمایش بازی‌ها استفاده می‌کند و به کارکنان کمک می‌کند تا نرم افزار بسازند",
+        "excerpt": "MIXI از کدکس برای آزمایش بازی‌های موبایل مانند Monster Strike استفاده می‌کند و به کارکنان در سراسر شرکت کمک می‌کند تا نرم افزار بسازند. ببینید چگونه یک عضو تیم کسب و کار بدون تجربه برنامه نویسی در یک روز یک نرم افزار اولیه را برای روبات مکالماتی MIXI، Romi، طراحی کرد. داستان کامل را بخوانید: https://openai.com/business/customer-stories/mixi-codex/",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T09:52:57Z"
+        "at": "2026-12-17T08:34:47Z"
        }
       }
      },
@@ -634,15 +649,15 @@
       "eventId": "fa3cb8f4cc193f30",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 68.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.9,
+        "recency": 90.7,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -693,15 +708,15 @@
       "eventId": "57752613ef62bb56",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.7,
+        "recency": 89.6,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -752,15 +767,15 @@
       "eventId": "8a4d74d4409d9a45",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 66.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.6,
+        "recency": 87.6,
         "topic": 80.0,
         "novelty": 70.0
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       }
      },
      "rank": 7,
@@ -798,15 +813,15 @@
       "eventId": "19e31c1d63ba9b9d",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 65.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.4,
+        "recency": 82.8,
         "topic": 75.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -827,8 +842,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-17T01:09:22Z",
-   "to": "2026-12-17T01:09:22Z",
+   "from": "2026-11-17T08:00:00Z",
+   "to": "2026-12-17T08:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -867,15 +882,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 76.6,
+       "total": 76.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 85.5,
+        "recency": 83.8,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -928,15 +943,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 76.3,
+       "total": 76.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 85.0,
+        "recency": 83.4,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -990,15 +1005,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 73.5,
+       "total": 73.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 69.9,
+        "recency": 68.5,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1049,15 +1064,15 @@
       "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 73.3,
+       "total": 73.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.6,
+        "recency": 93.7,
         "topic": 100.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1107,15 +1122,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 73.0,
+       "total": 72.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 96.8,
+        "recency": 94.9,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1171,15 +1186,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 71.5,
+       "total": 71.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 85.3,
+        "recency": 83.7,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1230,15 +1245,15 @@
       "eventId": "fa3cb8f4cc193f30",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 97.1,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1289,15 +1304,15 @@
       "eventId": "57752613ef62bb56",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.7,
+        "recency": 96.8,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1347,15 +1362,15 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.8,
+        "recency": 90.0,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1406,15 +1421,15 @@
       "eventId": "4c69712ca765d6d1",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.4,
+        "recency": 89.6,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-17T01:09:22Z"
+       "asOf": "2026-12-17T08:00:00Z"
       },
       "tr": {
        "fa": {
