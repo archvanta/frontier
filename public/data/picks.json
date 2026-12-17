@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-16T22:01:11Z",
+ "asOf": "2026-12-17T01:09:22Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,57 +10,58 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-15T22:01:11Z",
-   "to": "2026-12-16T22:01:11Z",
+   "from": "2026-12-16T01:09:22Z",
+   "to": "2026-12-17T01:09:22Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "fa3cb8f4cc193f30",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Building planetary resilience against disease outbreaks",
-      "excerpt": "Earth AI",
+      "id": "1821af631c9c96c7",
+      "url": "https://www.youtube.com/shorts/7XmtxeF4mck",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Messi asks ChatGPT to plan a family vacation",
+      "excerpt": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned. Try it yourself: “Help us plan a trip with something fun for everyone.”",
       "lang": "en",
-      "publishedAt": "2026-12-16T21:50:44Z",
+      "publishedAt": "2026-12-16T23:39:22Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T22:47:56Z",
+      "fetchedAt": "2026-12-17T01:27:24Z",
       "day": "2026-12-16",
-      "category": "research",
-      "tags": [
-       "earth ai",
-       "general science",
-       "machine intelligence"
-      ],
+      "category": "models",
+      "tags": [],
       "entities": [
-       "google"
+       "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif",
+       "url": "https://i4.ytimg.com/vi/7XmtxeF4mck/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "fa3cb8f4cc193f30",
+      "video": {
+       "provider": "youtube",
+       "id": "7XmtxeF4mck",
+       "url": "https://www.youtube.com/watch?v=7XmtxeF4mck"
+      },
+      "eventId": "1821af631c9c96c7",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 71.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.0,
-        "topic": 80.0,
-        "novelty": 87.5
+        "recency": 91.7,
+        "topic": 100.0,
+        "novelty": 81.8
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
-        "title": "ایجاد مقاومت سیاره ای در برابر شیوع بیماری‌ها",
-        "excerpt": "هوش مصنوعی زمین",
+        "title": "میسی از ChatGPT می‌خواهد برای برنامه ریزی تعطیلات خانوادگی",
+        "excerpt": "میسی یه تعطیلات خانوادگی رو برنامه ریزی میکنه و ChatGPT کمک کرد یه برنامه ی سفر پر از جام رو جمع کنه او یک تغییر کرد: یک روز بدون هیچ برنامه ریزی. خودت امتحان کن: ⁇ به ما کمک کن با برنامه ریزی یک سفر با چیزی که برای همه سرگرم کننده باشد. ⁇",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T22:47:56Z"
+        "at": "2026-12-17T01:27:24Z"
        }
       }
      },
@@ -104,15 +105,15 @@
       "eventId": "9f26cce0aeb80c7a",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 67.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.2,
+        "recency": 74.4,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -124,6 +125,64 @@
       }
      },
      "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "fa3cb8f4cc193f30",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Building planetary resilience against disease outbreaks",
+      "excerpt": "Earth AI",
+      "lang": "en",
+      "publishedAt": "2026-12-16T21:50:44Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-16T22:47:56Z",
+      "day": "2026-12-16",
+      "category": "research",
+      "tags": [
+       "earth ai",
+       "general science",
+       "machine intelligence"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
+      },
+      "eventId": "fa3cb8f4cc193f30",
+      "related": [],
+      "score": {
+       "total": 67.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 82.6,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-17T01:09:22Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ایجاد مقاومت سیاره ای در برابر شیوع بیماری‌ها",
+        "excerpt": "هوش مصنوعی زمین",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T22:47:56Z"
+       }
+      }
+     },
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -163,15 +222,15 @@
       "eventId": "57752613ef62bb56",
       "related": [],
       "score": {
-       "total": 68.8,
+       "total": 65.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.2,
+        "recency": 76.9,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -182,7 +241,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -216,15 +275,15 @@
       "eventId": "057414f2b5dcbfa7",
       "related": [],
       "score": {
-       "total": 68.6,
+       "total": 65.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.3,
+        "recency": 74.5,
         "topic": 100.0,
         "novelty": 57.1
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -234,7 +293,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -273,15 +332,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 66.2,
+       "total": 64.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 62.9,
+        "recency": 52.5,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -292,7 +351,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -300,65 +359,73 @@
       "first-report",
       "top-factor-reliability"
      ]
-    },
+    }
+   ]
+  },
+  "weekly": {
+   "from": "2026-12-10T01:09:22Z",
+   "to": "2026-12-17T01:09:22Z",
+   "halfLifeHours": 72,
+   "picks": [
     {
      "article": {
-      "id": "8a4d74d4409d9a45",
-      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
-      "excerpt": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving creatives granular control over individual song layers while keeping the rest of the production…",
+      "id": "1821af631c9c96c7",
+      "url": "https://www.youtube.com/shorts/7XmtxeF4mck",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Messi asks ChatGPT to plan a family vacation",
+      "excerpt": "Messi is planning a family vacation and ChatGPT helped pull together a jam packed itinerary. He made one change: a day with absolutely nothing planned. Try it yourself: “Help us plan a trip with something fun for everyone.”",
       "lang": "en",
-      "publishedAt": "2026-12-16T18:15:50Z",
+      "publishedAt": "2026-12-16T23:39:22Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T19:57:26Z",
+      "fetchedAt": "2026-12-17T01:27:24Z",
       "day": "2026-12-16",
-      "category": "research",
+      "category": "models",
       "tags": [],
       "entities": [
-       "google"
+       "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+       "url": "https://i4.ytimg.com/vi/7XmtxeF4mck/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "a22ukUDFHgY",
-       "url": "https://www.youtube.com/watch?v=a22ukUDFHgY"
+       "id": "7XmtxeF4mck",
+       "url": "https://www.youtube.com/watch?v=7XmtxeF4mck"
       },
-      "eventId": "8a4d74d4409d9a45",
+      "eventId": "1821af631c9c96c7",
       "related": [],
       "score": {
-       "total": 65.1,
+       "total": 72.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.5,
-        "topic": 80.0,
-        "novelty": 70.0
+        "recency": 98.6,
+        "topic": 100.0,
+        "novelty": 81.8
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "میسی از ChatGPT می‌خواهد برای برنامه ریزی تعطیلات خانوادگی",
+        "excerpt": "میسی یه تعطیلات خانوادگی رو برنامه ریزی میکنه و ChatGPT کمک کرد یه برنامه ی سفر پر از جام رو جمع کنه او یک تغییر کرد: یک روز بدون هیچ برنامه ریزی. خودت امتحان کن: ⁇ به ما کمک کن با برنامه ریزی یک سفر با چیزی که برای همه سرگرم کننده باشد. ⁇",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T01:27:24Z"
+       }
       }
      },
-     "rank": 6,
+     "rank": 1,
      "sources": 1,
      "reason": [
       "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
-    }
-   ]
-  },
-  "weekly": {
-   "from": "2026-12-09T22:01:11Z",
-   "to": "2026-12-16T22:01:11Z",
-   "halfLifeHours": 72,
-   "picks": [
+    },
     {
      "article": {
       "id": "c871c7e258dc7245",
@@ -390,15 +457,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 72.2,
+       "total": 71.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 92.6,
+        "recency": 89.8,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -409,7 +476,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -450,15 +517,15 @@
       "eventId": "9f26cce0aeb80c7a",
       "related": [],
       "score": {
-       "total": 72.1,
+       "total": 71.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.1,
+        "recency": 95.2,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -469,7 +536,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -509,15 +576,15 @@
       "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 72.0,
+       "total": 71.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.6,
+        "recency": 86.0,
         "topic": 100.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -525,65 +592,6 @@
         "excerpt": "کدکس به Deutsche Telekom کمک می‌کند تا توسعه محصول را تسریع کند و ایده‌های جدید را زودتر به دست مشتریان برساند. Khaoula Ben Chabaane، مدیر محصول در Deutsche Telekom، توضیح می‌دهد که چگونه از Codex برای ساخت نمونه‌های اولیه کار در ساعت‌ها به جای روزها استفاده می‌کند، محدودیت‌های مدل‌های هوش مصنوعی را آزمایش می‌کند و قبل از ارائه تجربیات جدید به مشتریان، مشکلات بالقوه را شناسایی می‌کند. کل داستان رو بخونی...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T09:52:57Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "2f325878adb455ce",
-      "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
-      "excerpt": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has been a dream in the field since the early days. In just six weeks, Stanford physicist and visiting Google DeepMind researcher Professor Patrick Hayden used…",
-      "lang": "en",
-      "publishedAt": "2026-12-16T10:28:33Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T14:56:02Z",
-      "day": "2026-12-16",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://i4.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "gDcIGyv1BKI",
-       "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI"
-      },
-      "eventId": "2f325878adb455ce",
-      "related": [],
-      "score": {
-       "total": 71.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 89.5,
-        "topic": 100.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-16T22:01:11Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "اثبات حافظه کوانتومی 3D با Gemini 4 و Lean",
-        "excerpt": "کامپیوترهای کوانتومی بسیار حساس هستند و ۹۹.۹ درصد از زمانشان را صرف اصلاح اشتباهات می‌کنند. حافظه کوانتومی \"سلبی\"، قادر به ذخیره بایت‌های کوانتومی شکننده (qubits) به همان اندازه که یک هارد دیسک معمولی بایت‌های کلاسیک را ذخیره می‌کند، از روزهای اولیه رویایی در این زمینه بوده است. در عرض شش هفته، فیزیکدان استنفورد و پژوهشگر گوگل DeepMind پروفسور پاتریک هیدن استفاده کرد...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T14:56:02Z"
        }
       }
      },
@@ -626,15 +634,15 @@
       "eventId": "fa3cb8f4cc193f30",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.8,
+        "recency": 96.9,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -685,15 +693,15 @@
       "eventId": "57752613ef62bb56",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.7,
+        "recency": 95.7,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -744,15 +752,15 @@
       "eventId": "8a4d74d4409d9a45",
       "related": [],
       "score": {
-       "total": 68.3,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.4,
+        "recency": 93.6,
         "topic": 80.0,
         "novelty": 70.0
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       }
      },
      "rank": 7,
@@ -790,15 +798,15 @@
       "eventId": "19e31c1d63ba9b9d",
       "related": [],
       "score": {
-       "total": 67.5,
+       "total": 66.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.1,
+        "recency": 88.4,
         "topic": 75.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -819,8 +827,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-16T22:01:11Z",
-   "to": "2026-12-16T22:01:11Z",
+   "from": "2026-11-17T01:09:22Z",
+   "to": "2026-12-17T01:09:22Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -859,15 +867,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 76.8,
+       "total": 76.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 86.3,
+        "recency": 85.5,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -920,15 +928,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 76.4,
+       "total": 76.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 85.8,
+        "recency": 85.0,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -982,15 +990,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 73.6,
+       "total": 73.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 70.5,
+        "recency": 69.9,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -1041,15 +1049,15 @@
       "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 73.5,
+       "total": 73.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.4,
+        "recency": 95.6,
         "topic": 100.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -1099,15 +1107,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 73.2,
+       "total": 73.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 97.7,
+        "recency": 96.8,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -1163,15 +1171,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 71.7,
+       "total": 71.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 86.1,
+        "recency": 85.3,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -1222,15 +1230,15 @@
       "eventId": "fa3cb8f4cc193f30",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.9,
+        "recency": 99.0,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -1281,15 +1289,15 @@
       "eventId": "57752613ef62bb56",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.6,
+        "recency": 98.7,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -1339,15 +1347,15 @@
       "eventId": "73c23ddeead23614",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.7,
+        "recency": 91.8,
         "topic": 90.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
@@ -1398,15 +1406,15 @@
       "eventId": "4c69712ca765d6d1",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.2,
+        "recency": 91.4,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-16T22:01:11Z"
+       "asOf": "2026-12-17T01:09:22Z"
       },
       "tr": {
        "fa": {
