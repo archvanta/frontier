@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-17T15:51:34Z",
+ "asOf": "2026-12-17T16:53:32Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,127 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-16T15:51:34Z",
-   "to": "2026-12-17T15:51:34Z",
+   "from": "2026-12-16T16:53:32Z",
+   "to": "2026-12-17T16:53:32Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "e875584a2c413c3b",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "excerpt": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
+      "lang": "en",
+      "publishedAt": "2026-12-17T16:07:06Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T16:58:02Z",
+      "day": "2026-12-17",
+      "category": "hardware",
+      "tags": [
+       "best practices",
+       "expert (400)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part2-1.png",
+       "alt": "Diagram of serving layouts on two p5en.48xlarge nodes showing how often tensor, pipeline, expert, and data parallelism each send traffic over EFA per generated token",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "e875584a2c413c3b",
+      "related": [],
+      "score": {
+       "total": 68.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 95.6,
+        "topic": 70.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-17T16:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "جایی که مدل‌های بزرگ را بین گره‌های GPU تقسیم کنیم، بخش 2: تعبیر",
+        "excerpt": "سرویس دادن یک مدل بزرگ بین گره‌های GPU شبکه را در هر توکن نشان می‌دهد. این دومین پست از دو پست، جریان کار بخش اول را به نتیجه گیری در Amazon EKS و SageMaker HyperPod تبدیل می‌کند: یک مدل را که مناسب است، تکرار کنید، موازیات لوله را در میان گره‌ها قرار دهید، با DeepEP در مورد EFA به کارشناسان بپردازید، پیش پر کردن و رمزگذاری را تجزیه کنید، و هر نسخه را نزدیک نگه دارید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T16:58:02Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "8cf416be3e8ff06a",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "excerpt": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
+      "lang": "en",
+      "publishedAt": "2026-12-17T16:02:12Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T16:58:02Z",
+      "day": "2026-12-17",
+      "category": "products",
+      "tags": [
+       "advanced (300)",
+       "amazon sagemaker ai",
+       "announcements"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22437-1.png",
+       "alt": "Diagram of the seven-step SageMaker AI optimizer workflow, from describing the use case to deploying the best model",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "8cf416be3e8ff06a",
+      "related": [],
+      "score": {
+       "total": 65.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 95.2,
+        "topic": 65.0,
+        "novelty": 71.4
+       },
+       "asOf": "2026-12-17T16:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "از خط پایه تا بهترین مدل: سفارشی سازی و میزبانی مدل‌ها با بهینه سازی هوش مصنوعی SageMaker",
+        "excerpt": "بهینه سازی هوش مصنوعی Amazon SageMaker یک تجربه جدید در هوش مصنوعی Amazon SageMaker است. شما وظیفه و کیفیت خود را توصیف می‌کنید، و یک عامل هوش مصنوعی یک برنامه را پیشنهاد می‌کند، مدل‌های موجود را آزمایش می‌کند، و آزمایشات را از بهینه سازی سریع تا تنظیم دقیق انجام می‌دهد. این پست از طریق ویژگی‌های تنظیم دقیق، جدول رتبه بندی و مدل میزبانی در مورد یک مورد استفاده از طبقه بندی هدف انجام می‌شود.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T16:58:02Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "7ed977bd09a8b5a8",
@@ -46,15 +163,15 @@
       "eventId": "7ed977bd09a8b5a8",
       "related": [],
       "score": {
-       "total": 66.8,
+       "total": 65.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.8,
+        "recency": 84.6,
         "topic": 70.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -65,7 +182,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -105,15 +222,15 @@
       "eventId": "c4b0537d737b2e35",
       "related": [],
       "score": {
-       "total": 66.5,
+       "total": 65.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.8,
+        "recency": 84.6,
         "topic": 65.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -124,7 +241,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -164,15 +281,15 @@
       "eventId": "f37ed56f5dc8bc1c",
       "related": [],
       "score": {
-       "total": 66.2,
+       "total": 65.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.8,
+        "recency": 76.2,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -183,7 +300,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -224,133 +341,20 @@
       "eventId": "eb75ac07df8727e0",
       "related": [],
       "score": {
-       "total": 65.6,
+       "total": 64.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 94.2,
         "topic": 85.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
         "title": "هیوز حق ویتو ترامپ در مورد لایحه اپشتین را رد کرد",
         "excerpt": "این اقدام که رئیس جمهور را تنبیه می‌کند، اقدام را به مجلس سنا ارسال می‌کند؛ اگر این لایحه در هر دو مجلس تصویب شود، با وجود ویتو ترامپ خواهد شد ثبت نام برای Breaking News ایمیل ایالات متحده بحث مجلس در مورد رد کردن ویتو ساعت یازدهم دونالد ترامپ از لایحه ای که انتشار پرونده‌های اضافی در اختیار دولت او در رابطه با جفری اپستین را تسریع می‌کند، در ساعت ۹ صبح ET آغاز خواهد شد. این...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "dd7959584f006e0f",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "lang": "en",
-      "publishedAt": "2026-12-17T15:21:16Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
-      "day": "2026-12-17",
-      "category": "safety",
-      "tags": [
-       "ai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "dd7959584f006e0f",
-      "related": [],
-      "score": {
-       "total": 65.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 97.1,
-        "topic": 90.0,
-        "novelty": 84.6
-       },
-       "asOf": "2026-12-17T15:51:34Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "لابراتوار‌های مرزی بات‌های هوش مصنوعی را برای آزمایش ایمنی کاربران باز نمی‌کنند",
-        "excerpt": "محققان ایمنی هوش مصنوعی می‌گویند که نمی‌توانند تعیین کنند که آیا بات‌ها برای سلامت روانی کاربران ایمن هستند بدون دسترسی بیشتر از آزمایشگاه‌های مرزی.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "37aec233da59b458",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "lang": "en",
-      "publishedAt": "2026-12-17T14:30:22Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
-      "day": "2026-12-17",
-      "category": "policy",
-      "tags": [
-       "ai",
-       "government & policy",
-       "ai chips",
-       "china",
-       "commerce department",
-       "howard lutnick"
-      ],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/policy.svg",
-       "kind": "fallback"
-      },
-      "eventId": "37aec233da59b458",
-      "related": [],
-      "score": {
-       "total": 64.8,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 92.5,
-        "topic": 85.0,
-        "novelty": 95.0
-       },
-       "asOf": "2026-12-17T15:51:34Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "لوتنیک در تأخیر میگاسپید شهادت میده و سینیاتورها ازش میپرسن کی میدونست چی و چه موقع؟",
-        "excerpt": "هاوارد لوتنیک، وزیر تجارت، در مقابل کمیته بانکداری سنا در مورد اسکینال Nvidia شهادت می‌دهد در حالی که سناتورها به او فشار می‌آورند که چرا تجارت در لیست سیاه میگاسپید به رغم چهار آژانس که از اقدام خواستند، تأخیر کرد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-17T15:53:11Z"
        }
@@ -367,8 +371,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-10T15:51:34Z",
-   "to": "2026-12-17T15:51:34Z",
+   "from": "2026-12-10T16:53:32Z",
+   "to": "2026-12-17T16:53:32Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -403,15 +407,15 @@
       "eventId": "1821af631c9c96c7",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.6,
+        "recency": 84.7,
         "topic": 100.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -466,15 +470,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 69.8,
+       "total": 69.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 51.5,
+        "recency": 51.0,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -527,15 +531,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 69.4,
+       "total": 69.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 50.6,
+        "recency": 50.1,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -551,6 +555,64 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "e875584a2c413c3b",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "excerpt": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
+      "lang": "en",
+      "publishedAt": "2026-12-17T16:07:06Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T16:58:02Z",
+      "day": "2026-12-17",
+      "category": "hardware",
+      "tags": [
+       "best practices",
+       "expert (400)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part2-1.png",
+       "alt": "Diagram of serving layouts on two p5en.48xlarge nodes showing how often tensor, pipeline, expert, and data parallelism each send traffic over EFA per generated token",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "e875584a2c413c3b",
+      "related": [],
+      "score": {
+       "total": 69.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.3,
+        "topic": 70.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-17T16:53:32Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "جایی که مدل‌های بزرگ را بین گره‌های GPU تقسیم کنیم، بخش 2: تعبیر",
+        "excerpt": "سرویس دادن یک مدل بزرگ بین گره‌های GPU شبکه را در هر توکن نشان می‌دهد. این دومین پست از دو پست، جریان کار بخش اول را به نتیجه گیری در Amazon EKS و SageMaker HyperPod تبدیل می‌کند: یک مدل را که مناسب است، تکرار کنید، موازیات لوله را در میان گره‌ها قرار دهید، با DeepEP در مورد EFA به کارشناسان بپردازید، پیش پر کردن و رمزگذاری را تجزیه کنید، و هر نسخه را نزدیک نگه دارید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T16:58:02Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -587,15 +649,15 @@
       "eventId": "f37ed56f5dc8bc1c",
       "related": [],
       "score": {
-       "total": 69.3,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.5,
+        "recency": 95.6,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -606,7 +668,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -645,15 +707,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 69.2,
+       "total": 69.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 78.0,
+        "recency": 77.2,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -664,7 +726,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -705,79 +767,20 @@
       "eventId": "7ed977bd09a8b5a8",
       "related": [],
       "score": {
-       "total": 68.5,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.2,
+        "recency": 97.3,
         "topic": 70.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
         "title": "قبل از اینکه درست کنی درست کن",
         "excerpt": "مهندسان هواپیمای قبل از اینکه هواپیما پرواز کند، طراحی‌ها را آزمایش می‌کنند. مهندسانی که کارخانه‌های هوش مصنوعی را طراحی می‌کنند می‌توانند از همان رویکرد برای دیدن چگونگی اجرای یک تاسیسات قبل از شروع ساخت استفاده کنند. نیبیوس و داسو سیستم‌ها بررسی می‌کنند که کارخانه‌های هوش مصنوعی چه چیزی را می‌توانند از طراحی هواپیما در پادکست هوش مصنوعی NVIDIA یاد بگیرند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "52ca546f345de1b0",
-      "url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "Building More Efficient AI Factories from Design to Production",
-      "excerpt": "How do you design, build, and operate an AI factory that delivers more value? NVIDIA’s Carter Abdallah joins leaders from Nebius and Dassault Systèmes at GTC Berlin to explore AI factory economics, from virtual twins and simulation to reliable infrastructure and accelerated engineering. Discover what AI factories can learn from aircraft design, how Nebius approaches performance and capacity…",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:00:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
-      "day": "2026-12-17",
-      "category": "hardware",
-      "tags": [],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i4.ytimg.com/vi/KopRwfR2RJg/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "KopRwfR2RJg",
-       "url": "https://www.youtube.com/watch?v=KopRwfR2RJg"
-      },
-      "eventId": "52ca546f345de1b0",
-      "related": [],
-      "score": {
-       "total": 68.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 95.4,
-        "topic": 70.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-17T15:51:34Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ساخت کارخانه‌های هوش مصنوعی موثرتر از طراحی تا تولید",
-        "excerpt": "چگونه یک کارخانه هوش مصنوعی را طراحی، ساخت و کار می‌کنید که ارزش بیشتری را فراهم کند؟ کارتر عبدالله NVIDIA با رهبران Nebius و Dassault Systèmes در GTC برلین برای کشف اقتصاد کارخانه‌های هوش مصنوعی، از دوقلوهای مجازی و شبیه سازی تا زیرساخت‌های قابل اعتماد و مهندسی تسریع، همکاری می‌کند. کشف کنید که کارخانه‌های هوش مصنوعی چه چیزی را می‌توانند از طراحی هواپیما یاد بگیرند، چگونه نیبیوس به عملکرد و ظرفیت نزدیک می‌شود...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-17T15:53:11Z"
        }
@@ -823,15 +826,15 @@
       "eventId": "c4b0537d737b2e35",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 68.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.2,
+        "recency": 97.3,
         "topic": 65.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -853,8 +856,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-17T15:51:34Z",
-   "to": "2026-12-17T15:51:34Z",
+   "from": "2026-11-17T16:53:32Z",
+   "to": "2026-12-17T16:53:32Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -893,15 +896,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 75.9,
+       "total": 75.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 82.0,
+        "recency": 81.7,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -954,15 +957,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 75.6,
+       "total": 75.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 81.5,
+        "recency": 81.3,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1020,11 +1023,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 67.0,
+        "recency": 66.8,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1079,11 +1082,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.6,
+        "recency": 91.3,
         "topic": 100.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1133,15 +1136,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 72.2,
+       "total": 72.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 92.8,
+        "recency": 92.5,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1197,15 +1200,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 70.8,
+       "total": 70.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 81.8,
+        "recency": 81.5,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1257,15 +1260,15 @@
       "eventId": "f37ed56f5dc8bc1c",
       "related": [],
       "score": {
-       "total": 69.8,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.9,
+        "recency": 98.6,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1319,11 +1322,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.9,
+        "recency": 94.6,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
@@ -1344,52 +1347,46 @@
     },
     {
      "article": {
-      "id": "57752613ef62bb56",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "excerpt": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
+      "id": "2521eacaea280db2",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-16T20:36:31Z",
+      "publishedAt": "2026-12-17T00:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T22:47:56Z",
-      "day": "2026-12-16",
-      "category": "research",
-      "tags": [
-       "advanced (300)",
-       "aws quick",
-       "technical how-to"
-      ],
+      "fetchedAt": "2026-12-17T16:58:02Z",
+      "day": "2026-12-17",
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "amazon"
+       "huggingface"
       ],
       "brand": null,
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22300-1.png",
-       "alt": "Architecture diagram showing AWS Quick, with Skills and dashboards, connecting to the Listen Labs MCP server with an API key and to company apps such as documents, email, and messages",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "url": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
       },
-      "eventId": "57752613ef62bb56",
+      "eventId": "2521eacaea280db2",
       "related": [],
       "score": {
-       "total": 69.2,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.6,
-        "topic": 80.0,
-        "novelty": 83.3
+        "recency": 95.2,
+        "topic": 75.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
-        "title": "با AWS Quick و Listen Labs جریان‌های کاری تحقیقاتی مشتری را ایجاد کنید",
-        "excerpt": "سرور Listen Labs MCP را به AWS Quick متصل کنید تا در یک مکالمه تحقیقات مشتری را از هدف تا یافته‌ها اجرا کنید. این پست از طریق طراحی و راه اندازی یک آزمایش مفهومی معتدل AI با یک مرحله تأیید انسانی، تبدیل مصاحبه‌های نهایی به خلاصه ای از یافته‌ها، و ذخیره فرآیند به عنوان یک مهارت قابل استفاده مجدد است.",
+        "title": "نقشه برداری از اکوسیستم ارزیابی هوش مصنوعی: تخصص، دسترسی و باز بودن",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T22:47:56Z"
+        "at": "2026-12-17T16:58:02Z"
        }
       }
      },
@@ -1403,46 +1400,51 @@
     },
     {
      "article": {
-      "id": "824bc9422260b81c",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "excerpt": "",
+      "id": "e875584a2c413c3b",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "excerpt": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
       "lang": "en",
-      "publishedAt": "2026-12-17T00:00:00Z",
+      "publishedAt": "2026-12-17T16:07:06Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T15:53:11Z",
+      "fetchedAt": "2026-12-17T16:58:02Z",
       "day": "2026-12-17",
-      "category": "open-source",
-      "tags": [],
+      "category": "hardware",
+      "tags": [
+       "best practices",
+       "expert (400)"
+      ],
       "entities": [
-       "huggingface"
+       "amazon"
       ],
       "brand": null,
       "image": {
-       "url": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/smolswarm"
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/07/ML-21378-part2-1.png",
+       "alt": "Diagram of serving layouts on two p5en.48xlarge nodes showing how often tensor, pipeline, expert, and data parallelism each send traffic over EFA per generated token",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "824bc9422260b81c",
+      "eventId": "e875584a2c413c3b",
       "related": [],
       "score": {
-       "total": 68.9,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.5,
-        "topic": 75.0,
-        "novelty": 85.7
+        "recency": 99.8,
+        "topic": 70.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-17T15:51:34Z"
+       "asOf": "2026-12-17T16:53:32Z"
       },
       "tr": {
        "fa": {
-        "title": "SmolSwarm: یادگیری همکاری از طریق خود تزریق",
+        "title": "جایی که مدل‌های بزرگ را بین گره‌های GPU تقسیم کنیم، بخش 2: تعبیر",
+        "excerpt": "سرویس دادن یک مدل بزرگ بین گره‌های GPU شبکه را در هر توکن نشان می‌دهد. این دومین پست از دو پست، جریان کار بخش اول را به نتیجه گیری در Amazon EKS و SageMaker HyperPod تبدیل می‌کند: یک مدل را که مناسب است، تکرار کنید، موازیات لوله را در میان گره‌ها قرار دهید، با DeepEP در مورد EFA به کارشناسان بپردازید، پیش پر کردن و رمزگذاری را تجزیه کنید، و هر نسخه را نزدیک نگه دارید.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T15:53:11Z"
+        "at": "2026-12-17T16:58:02Z"
        }
       }
      },
