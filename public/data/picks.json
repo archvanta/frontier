@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-17T10:27:01Z",
+ "asOf": "2026-12-17T15:51:34Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,60 +10,58 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-16T10:27:01Z",
-   "to": "2026-12-17T10:27:01Z",
+   "from": "2026-12-16T15:51:34Z",
+   "to": "2026-12-17T15:51:34Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "78062b7fa413efa1",
-      "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
-      "excerpt": "Meet co-founder Marisa Poster and the team at PerfectTed, who are using ChatGPT to bring bigger ideas to life—from custom 3D-printed designs to nationwide campaigns. Discover how the growing matcha brand is helping people across the business build new skills, solve problems and take their ideas further. Read the full story: https://openai.com/business/customer-stories/perfectted/",
+      "id": "7ed977bd09a8b5a8",
+      "url": "https://www.youtube.com/shorts/OQqZc8jLkHg",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Build it before you build it. ✈️",
+      "excerpt": "Aircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to see how a facility will run before construction begins. Nebius and Dassault Systèmes explore what AI factories can learn from aircraft design on the NVIDIA AI Podcast.",
       "lang": "en",
-      "publishedAt": "2026-12-17T09:09:39Z",
+      "publishedAt": "2026-12-17T14:00:04Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T10:37:25Z",
+      "fetchedAt": "2026-12-17T15:53:11Z",
       "day": "2026-12-17",
-      "category": "models",
+      "category": "hardware",
       "tags": [],
       "entities": [
-       "openai"
+       "nvidia"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/orzfno7-BBo/hqdefault.jpg",
+       "url": "https://i4.ytimg.com/vi/OQqZc8jLkHg/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
       },
       "video": {
        "provider": "youtube",
-       "id": "orzfno7-BBo",
-       "url": "https://www.youtube.com/watch?v=orzfno7-BBo"
+       "id": "OQqZc8jLkHg",
+       "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg"
       },
-      "eventId": "3bf7f4bcfffbb288",
-      "related": [
-       "3bf7f4bcfffbb288"
-      ],
+      "eventId": "7ed977bd09a8b5a8",
+      "related": [],
       "score": {
-       "total": 67.5,
+       "total": 66.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.8,
-        "topic": 100.0,
-        "novelty": 38.9
+        "recency": 89.8,
+        "topic": 70.0,
+        "novelty": 83.3
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه PerfectTed هوش مصنوعی را به نفع همه با ChatGPT و Codex تبدیل می‌کند",
-        "excerpt": "با شریک بنیانگذار Marisa Poster و تیم PerfectTed آشنا شوید، که از ChatGPT برای تحقق ایده‌های بزرگتر از طرح‌های چاپ شده 3D سفارشی تا کمپین‌های ملی استفاده می‌کنند. کشف کنید که چگونه برند Matcha در حال رشد به مردم در سراسر کسب و کار کمک می‌کند تا مهارت‌های جدید را توسعه دهند، مشکلات را حل کنند و ایده‌های خود را فراتر ببرند. داستان کامل را بخوانید: https://openai.com/business/customer-stories/perfectted/",
+        "title": "قبل از اینکه درست کنی درست کن",
+        "excerpt": "مهندسان هواپیمای قبل از اینکه هواپیما پرواز کند، طراحی‌ها را آزمایش می‌کنند. مهندسانی که کارخانه‌های هوش مصنوعی را طراحی می‌کنند می‌توانند از همان رویکرد برای دیدن چگونگی اجرای یک تاسیسات قبل از شروع ساخت استفاده کنند. نیبیوس و داسو سیستم‌ها بررسی می‌کنند که کارخانه‌های هوش مصنوعی چه چیزی را می‌توانند از طراحی هواپیما در پادکست هوش مصنوعی NVIDIA یاد بگیرند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T10:37:25Z"
+        "at": "2026-12-17T15:53:11Z"
        }
       }
      },
@@ -71,57 +69,58 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "99192f69f89598e9",
-      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How MIXI uses Codex to test games and help employees build software",
-      "excerpt": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story: https://openai.com/business/customer-stories/mixi-codex/",
+      "id": "c4b0537d737b2e35",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "What artists taught us about creative tools in 2026",
+      "excerpt": "Scrolling collage of various artistic works",
       "lang": "en",
-      "publishedAt": "2026-12-17T04:55:00Z",
+      "publishedAt": "2026-12-17T14:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T08:34:47Z",
+      "fetchedAt": "2026-12-17T15:53:11Z",
       "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "category": "products",
+      "tags": [
+       "ai",
+       "arts & culture",
+       "gemini models",
+       "google deepmind"
       ],
-      "brand": "openai",
+      "entities": [
+       "google"
+      ],
+      "brand": null,
       "image": {
-       "url": "https://i2.ytimg.com/vi/UOM938uBhm0/hqdefault.jpg",
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "UOM938uBhm0",
-       "url": "https://www.youtube.com/watch?v=UOM938uBhm0"
-      },
-      "eventId": "99192f69f89598e9",
+      "eventId": "c4b0537d737b2e35",
       "related": [],
       "score": {
-       "total": 65.5,
+       "total": 66.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 72.6,
-        "topic": 100.0,
-        "novelty": 60.0
+        "recency": 89.8,
+        "topic": 65.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه MIXI از کدکس برای آزمایش بازی‌ها استفاده می‌کند و به کارکنان کمک می‌کند تا نرم افزار بسازند",
-        "excerpt": "MIXI از کدکس برای آزمایش بازی‌های موبایل مانند Monster Strike استفاده می‌کند و به کارکنان در سراسر شرکت کمک می‌کند تا نرم افزار بسازند. ببینید چگونه یک عضو تیم کسب و کار بدون تجربه برنامه نویسی در یک روز یک نرم افزار اولیه را برای روبات مکالماتی MIXI، Romi، طراحی کرد. داستان کامل را بخوانید: https://openai.com/business/customer-stories/mixi-codex/",
+        "title": "آنچه هنرمندان در سال 2026 درباره ابزارهای خلاقانه به ما آموخته اند",
+        "excerpt": "کولاژ پرتابی از آثار هنری مختلف",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T08:34:47Z"
+        "at": "2026-12-17T15:53:11Z"
        }
       }
      },
@@ -135,106 +134,112 @@
     },
     {
      "article": {
-      "id": "e36e1dc619212c57",
-      "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
-      "excerpt": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything started looking the same. At some point in the past six months, every high street and every shop in the country became indistinguishable from one another. Look at your own town or city – how many restaurants…",
+      "id": "f37ed56f5dc8bc1c",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "excerpt": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original…",
       "lang": "en",
-      "publishedAt": "2026-12-17T08:36:01Z",
+      "publishedAt": "2026-12-17T12:10:42Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T10:37:25Z",
+      "fetchedAt": "2026-12-17T15:53:11Z",
       "day": "2026-12-17",
-      "category": "policy",
-      "tags": [
-       "art",
-       "ai (artificial intelligence)",
-       "art and design",
-       "culture"
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
       ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=700&quality=85&auto=format&fit=max&s=3709b4e48a6e39f5c8e8b19bb0717232",
-       "credit": "Illustration: Adam Hayes/The Guardian",
+       "url": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
       },
-      "eventId": "e36e1dc619212c57",
+      "video": {
+       "provider": "youtube",
+       "id": "aCTQE97erXo",
+       "url": "https://www.youtube.com/watch?v=aCTQE97erXo"
+      },
+      "eventId": "f37ed56f5dc8bc1c",
       "related": [],
       "score": {
-       "total": 63.3,
+       "total": 66.2,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.9,
-        "topic": 85.0,
-        "novelty": 85.7
+        "recency": 80.8,
+        "topic": 80.0,
+        "novelty": 80.0
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
-        "title": "نشانه‌های زمان: چگونه ابزار هوش مصنوعی آگهی‌های حمل و نقل را به دره عجیب",
-        "excerpt": "فونت‌های جرأت آمیز و تصاویر هیپر واقعی برگر یک زیبایی شناسی هوش مصنوعی که وعده‌های غیرممکن را می‌دهد، خیابان را به دست آورده است. چطور به اینجا رسیدیم؟ یه جورایی، ناگهان، همه چیز یه جورایی به نظر می‌رسید در یک نقطه در شش ماه گذشته، هر خیابانی بزرگ و هر مغازه ای در کشور از هم جدا نمی‌شد. به شهر و شهر خودت نگاه کن چقدر رستوران...",
+        "title": "ژانر‌ها را عوض کنید و آهنگ‌ها را تغییر دهید",
+        "excerpt": "یاد بگیرید که چگونه ژانرها را عوض کنید، تنظیمات را تغییر دهید و آهنگ‌ها را در Lyria 4 تغییر دهید در حالی که ایده‌های اصلی موسیقی را حفظ می‌کنید. در قسمت سوم از How to with Lyria 4، تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا با تبدیل یک مسیر به جنگل اوایل دهه 2000 و یک طرح کلاسیک نشان می‌دهند که چگونه به استخراج ساقه‌های جدید یا تصور مجدد پروژه‌های قدیمی حتی بدون اصلی...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T10:37:25Z"
+        "at": "2026-12-17T15:53:11Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "7cd4eaa9f5b97930",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026",
-      "sourceId": "mit-tech-review-ai",
-      "sourceName": "MIT Technology Review — AI",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "excerpt": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "id": "eb75ac07df8727e0",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "House overrides Trump’s veto of Epstein bill – live",
+      "excerpt": "The move, rebuking the president, sends the measure to the Senate; if the bill passes in both chambers it will become law despite Trump’s veto Sign up for the Breaking News US email The House debate on overriding Donald Trump’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET. That…",
       "lang": "en",
-      "publishedAt": "2026-12-17T09:40:09Z",
+      "publishedAt": "2026-12-17T15:51:34Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T10:37:25Z",
+      "fetchedAt": "2026-12-17T15:53:11Z",
       "day": "2026-12-17",
-      "category": "products",
+      "category": "policy",
       "tags": [
-       "artificial intelligence",
-       "app",
-       "summary"
+       "jeffrey epstein",
+       "donald trump",
+       "us news",
+       "world news",
+       "ai (artificial intelligence)",
+       "us congress"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/products.svg",
-       "kind": "fallback"
+       "url": "https://i.guim.co.uk/img/media/16ca5c72db4173fb7b83ae0931ed9ff8c3e9773c/830_0_7200_5760/master/7200.jpg?width=700&quality=85&auto=format&fit=max&s=3bc7cec4fc4ddbfc839ae20e43a994b1",
+       "credit": "Photograph: Aaron Schwartz/Reuters",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "7cd4eaa9f5b97930",
+      "eventId": "eb75ac07df8727e0",
       "related": [],
       "score": {
-       "total": 61.4,
+       "total": 65.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 95.6,
-        "topic": 65.0,
-        "novelty": 85.7
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 88.9
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
-        "title": "این 10 نمودار نشان می‌دهد چه چیزی در هوش مصنوعی در سال 2026 تغییر کرده است",
-        "excerpt": "سال دیوانه ای برای هوش مصنوعی بوده. از این تکنولوژی برای راه اندازی حملات سایبری گسترده در سراسر جهان استفاده می‌شود، برخی از سخت‌ترین مشکلات ریاضی را حل می‌کند و حتی خود را بهبود می‌بخشد. در عین حال، رونق هوش مصنوعی همچنان قدرت خود را در میان چند کشور و شرکت متمرکز می‌کند، و چین به سرعت به...",
+        "title": "هیوز حق ویتو ترامپ در مورد لایحه اپشتین را رد کرد",
+        "excerpt": "این اقدام که رئیس جمهور را تنبیه می‌کند، اقدام را به مجلس سنا ارسال می‌کند؛ اگر این لایحه در هر دو مجلس تصویب شود، با وجود ویتو ترامپ خواهد شد ثبت نام برای Breaking News ایمیل ایالات متحده بحث مجلس در مورد رد کردن ویتو ساعت یازدهم دونالد ترامپ از لایحه ای که انتشار پرونده‌های اضافی در اختیار دولت او در رابطه با جفری اپستین را تسریع می‌کند، در ساعت ۹ صبح ET آغاز خواهد شد. این...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T10:37:25Z"
+        "at": "2026-12-17T15:53:11Z"
        }
       }
      },
@@ -248,114 +253,106 @@
     },
     {
      "article": {
-      "id": "9f26cce0aeb80c7a",
-      "url": "https://www.youtube.com/watch?v=fUG4HaMqnek",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "Introducing Gemini Live Duplex 1",
-      "excerpt": "Gemini Live Duplex 1 sees, hears, and speaks all in one go. Watch it jump in when someone gets too jargony, keep up with a fast-paced hot dog debate, help guess a whiteboard doodle, and give its two cents on outfits while everyone talks over each other. Chapters: 0:15 — Proactive interjections, jumping in when it matters 0:34 — Rapid back-and-forth responses in real time 0:51 — Real-time vision…",
+      "id": "dd7959584f006e0f",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "excerpt": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
       "lang": "en",
-      "publishedAt": "2026-12-16T20:02:35Z",
+      "publishedAt": "2026-12-17T15:21:16Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T22:47:56Z",
-      "day": "2026-12-16",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
+      "fetchedAt": "2026-12-17T15:53:11Z",
+      "day": "2026-12-17",
+      "category": "safety",
+      "tags": [
+       "ai"
       ],
-      "brand": "gemini",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://i3.ytimg.com/vi/fUG4HaMqnek/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+       "url": "images/fallbacks/safety.svg",
+       "kind": "fallback"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "fUG4HaMqnek",
-       "url": "https://www.youtube.com/watch?v=fUG4HaMqnek"
-      },
-      "eventId": "9f26cce0aeb80c7a",
+      "eventId": "dd7959584f006e0f",
       "related": [],
       "score": {
-       "total": 61.2,
+       "total": 65.4,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 43.5,
-        "topic": 100.0,
-        "novelty": 75.0
+        "recency": 97.1,
+        "topic": 90.0,
+        "novelty": 84.6
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی دوپلیکس زنده دوپلیکس 1",
-        "excerpt": "دوپلکس زنده جمینی 1 همه را در یک بار می‌بیند، می‌شنود و صحبت می‌کند. نگاه کن که وقتی یه نفر بیش از حد سخنگوی می‌کنه، با یک بحث هوت دوغ سریع کنار بیاد، کمک کن حدس بزنی، و دو سنتش را برای لباس‌ها بده در حالی که همه با هم حرف می‌زنند. فصل‌ها: 0:15 ⁇ مداخلات فعال، وقتی که مهمه 0:34 ⁇ پاسخ‌های سریع در زمان واقعی 0:51 ⁇ بینایی در زمان واقعی...",
+        "title": "لابراتوار‌های مرزی بات‌های هوش مصنوعی را برای آزمایش ایمنی کاربران باز نمی‌کنند",
+        "excerpt": "محققان ایمنی هوش مصنوعی می‌گویند که نمی‌توانند تعیین کنند که آیا بات‌ها برای سلامت روانی کاربران ایمن هستند بدون دسترسی بیشتر از آزمایشگاه‌های مرزی.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T22:47:56Z"
+        "at": "2026-12-17T15:53:11Z"
        }
       }
      },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "559fc16076293982",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
-      "excerpt": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening sketch of Saturday Night Live got to the heart of the matter. The actor Bowen Yang, in the role of Nvidia boss Jensen Huang, said that in his evidence to Congress he would be making two points very clear: “One, I am the…",
+      "id": "37aec233da59b458",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "excerpt": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
       "lang": "en",
-      "publishedAt": "2026-12-17T06:00:05Z",
+      "publishedAt": "2026-12-17T14:30:22Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T08:34:47Z",
+      "fetchedAt": "2026-12-17T15:53:11Z",
       "day": "2026-12-17",
       "category": "policy",
       "tags": [
-       "jensen huang",
-       "nvidia",
-       "ai (artificial intelligence)",
-       "technology",
-       "us politics",
-       "computing"
+       "ai",
+       "government & policy",
+       "ai chips",
+       "china",
+       "commerce department",
+       "howard lutnick"
       ],
       "entities": [
        "nvidia"
       ],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=700&quality=85&auto=format&fit=max&s=5ca7b274872b4f4584f98f393edb7700",
-       "credit": "Photograph: Mark Schiefelbein/AP",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
       },
-      "eventId": "559fc16076293982",
+      "eventId": "37aec233da59b458",
       "related": [],
       "score": {
-       "total": 61.0,
+       "total": 64.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 77.3,
+        "recency": 92.5,
         "topic": 85.0,
-        "novelty": 87.5
+        "novelty": 95.0
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
-        "title": "تو یه حلقه مرگ مرکز تماس گیر؟ با چاتبات هوش مصنوعی؟ من سندرم جینسن هوانگ رو سرزنش می‌کنم",
-        "excerpt": "مدیرعامل Nvidia که در محاصره قرار گرفته نماد این دنیای اربابانی شبیه به خدا است بدون مدیران متوسط که شما واقعاً با آنها صحبت کنید. او و افرادش باعث درد شما می‌شوند همانطور که اغلب اتفاق می‌افتد، طرح افتتاحی شب شنبه زنده به قلب موضوع رسید. بازیگر بوین یانگ در نقش رئیس Nvidia Jensen Huang گفت که در شهادت خود به کنگره دو نکته را به وضوح بیان می‌کند:",
+        "title": "لوتنیک در تأخیر میگاسپید شهادت میده و سینیاتورها ازش میپرسن کی میدونست چی و چه موقع؟",
+        "excerpt": "هاوارد لوتنیک، وزیر تجارت، در مقابل کمیته بانکداری سنا در مورد اسکینال Nvidia شهادت می‌دهد در حالی که سناتورها به او فشار می‌آورند که چرا تجارت در لیست سیاه میگاسپید به رغم چهار آژانس که از اقدام خواستند، تأخیر کرد.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T08:34:47Z"
+        "at": "2026-12-17T15:53:11Z"
        }
       }
      },
@@ -370,8 +367,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-10T10:27:01Z",
-   "to": "2026-12-17T10:27:01Z",
+   "from": "2026-12-10T15:51:34Z",
+   "to": "2026-12-17T15:51:34Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -406,15 +403,15 @@
       "eventId": "1821af631c9c96c7",
       "related": [],
       "score": {
-       "total": 71.2,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.1,
+        "recency": 85.6,
         "topic": 100.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -469,15 +466,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 70.4,
+       "total": 69.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 54.3,
+        "recency": 51.5,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -493,6 +490,126 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "b9eb9198d5406156",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "lang": "en",
+      "publishedAt": "2026-12-14T17:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "models",
+      "tags": [
+       "ai",
+       "apps",
+       "google",
+       "instinct"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "b9eb9198d5406156",
+      "related": [
+       "77921cb5c7b3b91b"
+      ],
+      "score": {
+       "total": 69.4,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 50.6,
+        "topic": 100.0,
+        "novelty": 77.8
+       },
+       "asOf": "2026-12-17T15:51:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مامور جدید گوگلی Gemini با Muse و Instinct مبارزه میکنه",
+        "excerpt": "گوگل عامل جدید جمینی را برای کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی در دسترس قرار می‌دهد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-16T03:15:40Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 2,
+     "reason": [
+      "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f37ed56f5dc8bc1c",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "excerpt": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original…",
+      "lang": "en",
+      "publishedAt": "2026-12-17T12:10:42Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T15:53:11Z",
+      "day": "2026-12-17",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "aCTQE97erXo",
+       "url": "https://www.youtube.com/watch?v=aCTQE97erXo"
+      },
+      "eventId": "f37ed56f5dc8bc1c",
+      "related": [],
+      "score": {
+       "total": 69.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.5,
+        "topic": 80.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-17T15:51:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ژانر‌ها را عوض کنید و آهنگ‌ها را تغییر دهید",
+        "excerpt": "یاد بگیرید که چگونه ژانرها را عوض کنید، تنظیمات را تغییر دهید و آهنگ‌ها را در Lyria 4 تغییر دهید در حالی که ایده‌های اصلی موسیقی را حفظ می‌کنید. در قسمت سوم از How to with Lyria 4، تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا با تبدیل یک مسیر به جنگل اوایل دهه 2000 و یک طرح کلاسیک نشان می‌دهند که چگونه به استخراج ساقه‌های جدید یا تصور مجدد پروژه‌های قدیمی حتی بدون اصلی...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T15:53:11Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -528,15 +645,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 70.1,
+       "total": 69.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 82.1,
+        "recency": 78.0,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -547,7 +664,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 5,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -558,169 +675,52 @@
     },
     {
      "article": {
-      "id": "99192f69f89598e9",
-      "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How MIXI uses Codex to test games and help employees build software",
-      "excerpt": "MIXI uses Codex to playtest mobile games like Monster Strike and help employees across the company build software. See how a business team member with no programming experience prototyped software for MIXI’s conversational robot, Romi, in a day. Read the full story: https://openai.com/business/customer-stories/mixi-codex/",
+      "id": "7ed977bd09a8b5a8",
+      "url": "https://www.youtube.com/shorts/OQqZc8jLkHg",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Build it before you build it. ✈️",
+      "excerpt": "Aircraft engineers test designs virtually long before a plane takes flight. Engineers designing AI factories can use the same approach to see how a facility will run before construction begins. Nebius and Dassault Systèmes explore what AI factories can learn from aircraft design on the NVIDIA AI Podcast.",
       "lang": "en",
-      "publishedAt": "2026-12-17T04:55:00Z",
+      "publishedAt": "2026-12-17T14:00:04Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T08:34:47Z",
+      "fetchedAt": "2026-12-17T15:53:11Z",
       "day": "2026-12-17",
-      "category": "models",
+      "category": "hardware",
       "tags": [],
       "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/UOM938uBhm0/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "UOM938uBhm0",
-       "url": "https://www.youtube.com/watch?v=UOM938uBhm0"
-      },
-      "eventId": "99192f69f89598e9",
-      "related": [],
-      "score": {
-       "total": 70.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 94.8,
-        "topic": 100.0,
-        "novelty": 60.0
-       },
-       "asOf": "2026-12-17T10:27:01Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه MIXI از کدکس برای آزمایش بازی‌ها استفاده می‌کند و به کارکنان کمک می‌کند تا نرم افزار بسازند",
-        "excerpt": "MIXI از کدکس برای آزمایش بازی‌های موبایل مانند Monster Strike استفاده می‌کند و به کارکنان در سراسر شرکت کمک می‌کند تا نرم افزار بسازند. ببینید چگونه یک عضو تیم کسب و کار بدون تجربه برنامه نویسی در یک روز یک نرم افزار اولیه را برای روبات مکالماتی MIXI، Romi، طراحی کرد. داستان کامل را بخوانید: https://openai.com/business/customer-stories/mixi-codex/",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T08:34:47Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fa3cb8f4cc193f30",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Building planetary resilience against disease outbreaks",
-      "excerpt": "Earth AI",
-      "lang": "en",
-      "publishedAt": "2026-12-16T21:50:44Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T22:47:56Z",
-      "day": "2026-12-16",
-      "category": "research",
-      "tags": [
-       "earth ai",
-       "general science",
-       "machine intelligence"
-      ],
-      "entities": [
-       "google"
+       "nvidia"
       ],
       "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif",
+       "url": "https://i4.ytimg.com/vi/OQqZc8jLkHg/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
       },
-      "eventId": "fa3cb8f4cc193f30",
+      "video": {
+       "provider": "youtube",
+       "id": "OQqZc8jLkHg",
+       "url": "https://www.youtube.com/watch?v=OQqZc8jLkHg"
+      },
+      "eventId": "7ed977bd09a8b5a8",
       "related": [],
       "score": {
        "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.6,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-17T10:27:01Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ایجاد مقاومت سیاره ای در برابر شیوع بیماری‌ها",
-        "excerpt": "هوش مصنوعی زمین",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T22:47:56Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "57752613ef62bb56",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "excerpt": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a reusable Skill.",
-      "lang": "en",
-      "publishedAt": "2026-12-16T20:36:31Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T22:47:56Z",
-      "day": "2026-12-16",
-      "category": "research",
-      "tags": [
-       "advanced (300)",
-       "aws quick",
-       "technical how-to"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22300-1.png",
-       "alt": "Architecture diagram showing AWS Quick, with Skills and dashboards, connecting to the Listen Labs MCP server with an API key and to company apps such as documents, email, and messages",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "57752613ef62bb56",
-      "related": [],
-      "score": {
-       "total": 67.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 87.5,
-        "topic": 80.0,
+        "recency": 98.2,
+        "topic": 70.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
-        "title": "با AWS Quick و Listen Labs جریان‌های کاری تحقیقاتی مشتری را ایجاد کنید",
-        "excerpt": "سرور Listen Labs MCP را به AWS Quick متصل کنید تا در یک مکالمه تحقیقات مشتری را از هدف تا یافته‌ها اجرا کنید. این پست از طریق طراحی و راه اندازی یک آزمایش مفهومی معتدل AI با یک مرحله تأیید انسانی، تبدیل مصاحبه‌های نهایی به خلاصه ای از یافته‌ها، و ذخیره فرآیند به عنوان یک مهارت قابل استفاده مجدد است.",
+        "title": "قبل از اینکه درست کنی درست کن",
+        "excerpt": "مهندسان هواپیمای قبل از اینکه هواپیما پرواز کند، طراحی‌ها را آزمایش می‌کنند. مهندسانی که کارخانه‌های هوش مصنوعی را طراحی می‌کنند می‌توانند از همان رویکرد برای دیدن چگونگی اجرای یک تاسیسات قبل از شروع ساخت استفاده کنند. نیبیوس و داسو سیستم‌ها بررسی می‌کنند که کارخانه‌های هوش مصنوعی چه چیزی را می‌توانند از طراحی هواپیما در پادکست هوش مصنوعی NVIDIA یاد بگیرند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T22:47:56Z"
+        "at": "2026-12-17T15:53:11Z"
        }
       }
      },
@@ -734,45 +734,53 @@
     },
     {
      "article": {
-      "id": "8a4d74d4409d9a45",
-      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
-      "excerpt": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving creatives granular control over individual song layers while keeping the rest of the production…",
+      "id": "52ca546f345de1b0",
+      "url": "https://www.youtube.com/watch?v=KopRwfR2RJg",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Building More Efficient AI Factories from Design to Production",
+      "excerpt": "How do you design, build, and operate an AI factory that delivers more value? NVIDIA’s Carter Abdallah joins leaders from Nebius and Dassault Systèmes at GTC Berlin to explore AI factory economics, from virtual twins and simulation to reliable infrastructure and accelerated engineering. Discover what AI factories can learn from aircraft design, how Nebius approaches performance and capacity…",
       "lang": "en",
-      "publishedAt": "2026-12-16T18:15:50Z",
+      "publishedAt": "2026-12-17T11:00:10Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T19:57:26Z",
-      "day": "2026-12-16",
-      "category": "research",
+      "fetchedAt": "2026-12-17T15:53:11Z",
+      "day": "2026-12-17",
+      "category": "hardware",
       "tags": [],
       "entities": [
-       "google"
+       "nvidia"
       ],
       "brand": null,
       "image": {
-       "url": "https://i2.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+       "url": "https://i4.ytimg.com/vi/KopRwfR2RJg/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
       },
       "video": {
        "provider": "youtube",
-       "id": "a22ukUDFHgY",
-       "url": "https://www.youtube.com/watch?v=a22ukUDFHgY"
+       "id": "KopRwfR2RJg",
+       "url": "https://www.youtube.com/watch?v=KopRwfR2RJg"
       },
-      "eventId": "8a4d74d4409d9a45",
+      "eventId": "52ca546f345de1b0",
       "related": [],
       "score": {
-       "total": 66.1,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.6,
-        "topic": 80.0,
-        "novelty": 70.0
+        "recency": 95.4,
+        "topic": 70.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ساخت کارخانه‌های هوش مصنوعی موثرتر از طراحی تا تولید",
+        "excerpt": "چگونه یک کارخانه هوش مصنوعی را طراحی، ساخت و کار می‌کنید که ارزش بیشتری را فراهم کند؟ کارتر عبدالله NVIDIA با رهبران Nebius و Dassault Systèmes در GTC برلین برای کشف اقتصاد کارخانه‌های هوش مصنوعی، از دوقلوهای مجازی و شبیه سازی تا زیرساخت‌های قابل اعتماد و مهندسی تسریع، همکاری می‌کند. کشف کنید که کارخانه‌های هوش مصنوعی چه چیزی را می‌توانند از طراحی هواپیما یاد بگیرند، چگونه نیبیوس به عملکرد و ظرفیت نزدیک می‌شود...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T15:53:11Z"
+       }
       }
      },
      "rank": 7,
@@ -785,46 +793,52 @@
     },
     {
      "article": {
-      "id": "19e31c1d63ba9b9d",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Hugging Face Memo Series",
-      "excerpt": "",
+      "id": "c4b0537d737b2e35",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "What artists taught us about creative tools in 2026",
+      "excerpt": "Scrolling collage of various artistic works",
       "lang": "en",
-      "publishedAt": "2026-12-16T12:20:44Z",
+      "publishedAt": "2026-12-17T14:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-16T19:57:26Z",
-      "day": "2026-12-16",
-      "category": "open-source",
-      "tags": [],
+      "fetchedAt": "2026-12-17T15:53:11Z",
+      "day": "2026-12-17",
+      "category": "products",
+      "tags": [
+       "ai",
+       "arts & culture",
+       "gemini models",
+       "google deepmind"
+      ],
       "entities": [
-       "huggingface"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "eventId": "19e31c1d63ba9b9d",
+      "eventId": "c4b0537d737b2e35",
       "related": [],
       "score": {
-       "total": 65.4,
+       "total": 68.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.8,
-        "topic": 75.0,
-        "novelty": 80.0
+        "recency": 98.2,
+        "topic": 65.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
-        "title": "سری یادداشت‌های آغوش دادن صورت",
+        "title": "آنچه هنرمندان در سال 2026 درباره ابزارهای خلاقانه به ما آموخته اند",
+        "excerpt": "کولاژ پرتابی از آثار هنری مختلف",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T19:57:26Z"
+        "at": "2026-12-17T15:53:11Z"
        }
       }
      },
@@ -839,8 +853,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-17T10:27:01Z",
-   "to": "2026-12-17T10:27:01Z",
+   "from": "2026-11-17T15:51:34Z",
+   "to": "2026-12-17T15:51:34Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -879,15 +893,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 76.2,
+       "total": 75.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 83.3,
+        "recency": 82.0,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -940,15 +954,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 75.8,
+       "total": 75.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 82.8,
+        "recency": 81.5,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -1002,15 +1016,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 73.1,
+       "total": 72.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 68.0,
+        "recency": 67.0,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -1061,15 +1075,15 @@
       "eventId": "b21bd853d867a040",
       "related": [],
       "score": {
-       "total": 72.8,
+       "total": 72.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.0,
+        "recency": 91.6,
         "topic": 100.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -1119,15 +1133,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 72.5,
+       "total": 72.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 94.3,
+        "recency": 92.8,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -1183,15 +1197,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 71.0,
+       "total": 70.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 83.1,
+        "recency": 81.8,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -1207,6 +1221,65 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f37ed56f5dc8bc1c",
+      "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+      "sourceId": "deepmind-youtube",
+      "sourceName": "Google DeepMind (YouTube)",
+      "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+      "excerpt": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing how to extract new stems or reimagine older projects even without original…",
+      "lang": "en",
+      "publishedAt": "2026-12-17T12:10:42Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T15:53:11Z",
+      "day": "2026-12-17",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i2.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "aCTQE97erXo",
+       "url": "https://www.youtube.com/watch?v=aCTQE97erXo"
+      },
+      "eventId": "f37ed56f5dc8bc1c",
+      "related": [],
+      "score": {
+       "total": 69.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.9,
+        "topic": 80.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-17T15:51:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ژانر‌ها را عوض کنید و آهنگ‌ها را تغییر دهید",
+        "excerpt": "یاد بگیرید که چگونه ژانرها را عوض کنید، تنظیمات را تغییر دهید و آهنگ‌ها را در Lyria 4 تغییر دهید در حالی که ایده‌های اصلی موسیقی را حفظ می‌کنید. در قسمت سوم از How to with Lyria 4، تکنسین خلاق آرلندر و مهندس تحقیقاتی آندریا با تبدیل یک مسیر به جنگل اوایل دهه 2000 و یک طرح کلاسیک نشان می‌دهند که چگونه به استخراج ساقه‌های جدید یا تصور مجدد پروژه‌های قدیمی حتی بدون اصلی...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T15:53:11Z"
+       }
+      }
+     },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1242,15 +1315,15 @@
       "eventId": "fa3cb8f4cc193f30",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.4,
+        "recency": 94.9,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -1261,7 +1334,7 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1301,15 +1374,15 @@
       "eventId": "57752613ef62bb56",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.1,
+        "recency": 94.6,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
@@ -1317,64 +1390,6 @@
         "excerpt": "سرور Listen Labs MCP را به AWS Quick متصل کنید تا در یک مکالمه تحقیقات مشتری را از هدف تا یافته‌ها اجرا کنید. این پست از طریق طراحی و راه اندازی یک آزمایش مفهومی معتدل AI با یک مرحله تأیید انسانی، تبدیل مصاحبه‌های نهایی به خلاصه ای از یافته‌ها، و ذخیره فرآیند به عنوان یک مهارت قابل استفاده مجدد است.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-16T22:47:56Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "73c23ddeead23614",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
-      "excerpt": "Amazon Bedrock Guardrails now supports four new effects in AgentCore Policy: redactInput, redactOutput, suppressOutput, and interruptOutput. Learn how to express these controls in natural language and translate them into Dogwood policies that act on tool outputs and model inputs and outputs.",
-      "lang": "en",
-      "publishedAt": "2026-12-15T19:38:01Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "safety",
-      "tags": [
-       "amazon bedrock agentcore",
-       "amazon bedrock guardrails",
-       "announcements",
-       "foundational (100)"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "73c23ddeead23614",
-      "related": [],
-      "score": {
-       "total": 68.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 89.4,
-        "topic": 90.0,
-        "novelty": 75.0
-       },
-       "asOf": "2026-12-17T10:27:01Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی پشتیبانی برای اثرات جدید با Amazon Bedrock Guardrails در آمازون Bedrock AgentCore",
-        "excerpt": "آمازون Bedrock Guardrails اکنون چهار اثر جدید را در سیاست AgentCore پشتیبانی می‌کند: redactInput، redactOutput، suppressOutput و interruptOutput. یاد بگیرید که چگونه این کنترل‌ها را به زبان طبیعی بیان کنید و آنها را به سیاست‌های Dogwood ترجمه کنید که بر روی خروجی ابزار و ورودی و خروجی مدل عمل می‌کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
@@ -1388,52 +1403,46 @@
     },
     {
      "article": {
-      "id": "4c69712ca765d6d1",
-      "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "Making a track with Mathame and Lyria 4",
-      "excerpt": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started from rough fragments—a hummed phone melody and a lyric or two—moving back and forth between live instruments, vocals, and the model. Along…",
+      "id": "824bc9422260b81c",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-15T17:57:04Z",
+      "publishedAt": "2026-12-17T00:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T21:49:23Z",
-      "day": "2026-12-15",
-      "category": "research",
+      "fetchedAt": "2026-12-17T15:53:11Z",
+      "day": "2026-12-17",
+      "category": "open-source",
       "tags": [],
       "entities": [
-       "google"
+       "huggingface"
       ],
       "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
+       "url": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/smolswarm"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "7xRooahzm-8",
-       "url": "https://www.youtube.com/watch?v=7xRooahzm-8"
-      },
-      "eventId": "4c69712ca765d6d1",
+      "eventId": "824bc9422260b81c",
       "related": [],
       "score": {
        "total": 68.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.0,
-        "topic": 80.0,
-        "novelty": 90.9
+        "recency": 95.5,
+        "topic": 75.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-17T10:27:01Z"
+       "asOf": "2026-12-17T15:51:34Z"
       },
       "tr": {
        "fa": {
-        "title": "درست کردن آهنگ با ماتام و لیریا 4",
-        "excerpt": "ما دوتا الکترونیک Mathame (Matteo و Amedeo)، نوازندگان محلی، یک تکنسین خلاق و یک مهندس تحقیقاتی را برای یک جلسه خلاق با استفاده از Lyria 4 به میلان دعوت کردیم. با هیچ هدف سختی جز دیدن آنچه می‌توانستند با هم بسازند، آنها از قطعات خشن - یک ملودی تلفن و یک یا دو آهنگ - شروع کردند که بین ابزارهای زنده، صدا و مدل حرکت می‌کردند. در طول...",
+        "title": "SmolSwarm: یادگیری همکاری از طریق خود تزریق",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-17T15:53:11Z"
        }
       }
      },
