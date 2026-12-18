@@ -1,0 +1,332 @@
+{
+ "schemaVersion": 3,
+ "day": "2026-12-18",
+ "articles": [
+  {
+   "id": "e86c773126ef292a",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "sourceId": "huggingface-blog",
+   "sourceName": "Hugging Face Blog",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "excerpt": "",
+   "lang": "en",
+   "publishedAt": "2026-12-18T05:00:13Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T06:44:06Z",
+   "day": "2026-12-18",
+   "category": "open-source",
+   "tags": [],
+   "entities": [
+    "huggingface",
+    "nvidia"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+    "kind": "og",
+    "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+   },
+   "eventId": "e86c773126ef292a",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "ASR عربی با NVIDIA Nemotron 3.5 نقل: چرا زبان فوری مهم است",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T06:44:06Z"
+    }
+   }
+  },
+  {
+   "id": "fdc62dd1fd1f00ed",
+   "url": "https://arxiv.org/abs/2612.29155",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI (new submissions)",
+   "title": "Building Agentic Inference Platforms: The Case for Storage",
+   "excerpt": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and that working set can exceed the aggregate HBM and DRAM of the GPU fleet serving it. Scaling that capacity by adding GPU…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T05:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T06:44:06Z",
+   "day": "2026-12-18",
+   "category": "hardware",
+   "tags": [
+    "cs.dc",
+    "cs.ai"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "images/fallbacks/hardware.svg",
+    "kind": "fallback"
+   },
+   "eventId": "fdc62dd1fd1f00ed",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "ساخت پلتفرم‌های اداری: پرونده ذخیره سازی",
+     "excerpt": "بار کاری اجنتیک پروفایل حافظه نتیجه گیری LLM را تغییر داده است: جلسات در بسیاری از نوبت‌ها ادامه می‌یابد و بیشتر زمان ساعت دیواری خود را در انتظار تماس‌های ابزار و ورودی انسانی صرف می‌کند. وضعیت ارزش کلیدی یک جلسه که به طور فعال تولید نمی‌کند هنوز هم باید حفظ شود و این مجموعه کار می‌تواند مجموع HBM و DRAM ناوگان GPU که به آن خدمت می‌کند را فراتر ببرد. با اضافه کردن گپیو...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T06:44:06Z"
+    }
+   }
+  },
+  {
+   "id": "ff7ab5c0062001e1",
+   "url": "https://arxiv.org/abs/2612.28144",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI (new submissions)",
+   "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+   "excerpt": "Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction). In this paper, we measure both…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T05:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T06:44:06Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [
+    "cs.ai"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "images/fallbacks/products.svg",
+    "kind": "fallback"
+   },
+   "eventId": "ff7ab5c0062001e1",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "از دست دادن ردیابی منابع: اندازه گیری و جلوگیری از اشتباهات حذف در سیستم‌های حافظه عامل",
+     "excerpt": "سیستم‌های حافظه ایجنتی اطلاعات از بسیاری از منابع را در یک ذخیره پایدار جمع آوری می‌کنند که بعداً وقتی یک عامل پاسخ می‌دهد با آنها مشورت می‌کند. با این حال، یکپارچه سازی همچنین لغو را دشوار می‌کند. اکثر سیستم‌های حافظه فقط یک تابع حذف را ارائه می‌دهند که می‌تواند محتوای منسوخ شده را در محل خود باقی بگذارد (احتفاظ بیش از حد) یا محتوایی را حذف کند که منابع دیگر هنوز پشتیبانی می‌کنند (تحالی بیش از حد). در این مقاله، هر دو را اندازه گیری می‌کنیم...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T06:44:06Z"
+    }
+   }
+  },
+  {
+   "id": "ff818067233ba77f",
+   "url": "https://arxiv.org/abs/2612.28010",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI (new submissions)",
+   "title": "ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents",
+   "excerpt": "A multi-step tool-use LLM agent must end a step before any operation with an observation dependency: it cannot determine how it uses an intermediate result until it observes that result. Existing agents such as vanilla CodeAct satisfy this dependency only implicitly: they stop after every short block of code and pay for a new round of model reasoning at every stop. Fusing regardless removes…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T05:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T06:44:06Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [
+    "cs.cl",
+    "cs.ai",
+    "cs.se"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "images/fallbacks/products.svg",
+    "kind": "fallback"
+   },
+   "eventId": "ff818067233ba77f",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "ODFuse: ترکیب مرحله ای با توجه به مشاهده و وابستگی برای عوامل موثر در استفاده از ابزار",
+     "excerpt": "یک عامل LLM چند مرحله ای با استفاده از ابزار باید یک مرحله قبل از هر عملیاتی با وابستگی به مشاهده پایان دهد: نمی‌تواند تعیین کند که چگونه از یک نتیجه متوسط استفاده می‌کند تا زمانی که آن نتیجه را مشاهده کند. عوامل موجود مانند وانیل CodeAct تنها به طور ضمنی این وابستگی را برآورده می‌کنند: آنها پس از هر بلوک کوتاه کد متوقف می‌شوند و در هر توقف برای یک دور جدید استدلال مدل پرداخت می‌کنند....مربوط کردن بدون توجه به برداشتن",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T06:44:06Z"
+    }
+   }
+  },
+  {
+   "id": "9e50b3e29ff1dd3e",
+   "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+   "sourceId": "openai-youtube",
+   "sourceName": "OpenAI (YouTube)",
+   "title": "Access your dot on Apple Watch",
+   "excerpt": "Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist. To get started, update the ChatGPT app on your iPhone and add a shortcut to your dot on your favorite watch face. Learn more at https://chatgpt.com/dots Chapters 00:00 Notifications from your dot 00:41 Three ways to reach your dot…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T02:54:31Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T06:44:06Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [],
+   "entities": [
+    "apple",
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "https://i4.ytimg.com/vi/c0lNaI0BaUM/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "c0lNaI0BaUM",
+    "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM"
+   },
+   "eventId": "9e50b3e29ff1dd3e",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "دسترسی به نقطه در Apple Watch",
+     "excerpt": "قطعه تو الان روی اپل واچ هست در حال رفتن به دیمو، رومین هوت از نقطه اش می‌خواهد کد درب را در Slack پیدا کند. وقتی به در رسید، کدش روی دستش بوده. برای شروع، اپلیکیشن ChatGPT را در آیفون تان به روز کنید و یک میانگین مسیر را به نقطه در صفحه ساعت مورد علاقه تان اضافه کنید. اطلاعات بیشتر در https://chatgpt.com/dots فصل 00:00 اطلاعیه‌ها از نقطه شما 00:41 سه راه برای رسیدن به نقطه شما...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T06:44:06Z"
+    }
+   }
+  },
+  {
+   "id": "51ece29d8d93b458",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "sourceId": "verge-ai",
+   "sourceName": "The Verge — AI",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's",
+   "lang": "en",
+   "publishedAt": "2026-12-18T02:01:55Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T06:44:06Z",
+   "day": "2026-12-18",
+   "category": "policy",
+   "tags": [
+    "ai",
+    "energy",
+    "environment",
+    "meta",
+    "science",
+    "tech"
+   ],
+   "entities": [
+    "meta"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "alt": "Photo collage of a server room with data visualizations.",
+    "kind": "feed",
+    "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+   },
+   "eventId": "51ece29d8d93b458",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "مرکز داده‌های بزرگ هوش مصنوعی میتا در حال آزمایش قانون مجوز جدید کنگره است",
+     "excerpt": "برای برق دادن به مرکز داده‌های متایی که در روستای لوئیزیانا برنامه ریزی شده است، شرکت خدمات محلی \"انترجی\" می‌خواهد هفت نیروگاه جدید با گاز بسازد. این یک مثال وحشتناکی از اینکه چگونه هوش مصنوعی گرسنه انرژی می‌تواند به ساکنان نزدیک با صورتحساب برق بالاتر غلبه کند وقتی شرکت‌های عمومی سعی می‌کنند هزینه‌های ساخت زیرساخت‌های جدید را بازیافت کنند. کمیسیون خدمات عمومی لوئیزیانا (LPSC) شرکت Entergy را تایید کرد",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T06:44:06Z"
+    }
+   }
+  },
+  {
+   "id": "34127d6aefbdcf02",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
+   "sourceId": "techcrunch-ai",
+   "sourceName": "TechCrunch AI",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "excerpt": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T01:32:25Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T06:44:06Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [
+    "ai",
+    "tc"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "images/fallbacks/products.svg",
+    "kind": "fallback"
+   },
+   "eventId": "34127d6aefbdcf02",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "ماشین‌های تفکر مدل هوش مصنوعی واقعی خود را در پیش نمایش محدود، حدود هفت ماه پس از اولین نمایش آن راه اندازی می‌کند",
+     "excerpt": "پس از یک سال مضطرب، ماشین‌های تفکر موراتی یک پیروزی کوچک اما واقعی را به ارمغان آوردند -- مدل هوش مصنوعی در زمان واقعی که می‌گفت می‌آید.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T06:44:06Z"
+    }
+   }
+  },
+  {
+   "id": "e386b4ec283e2dd9",
+   "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+   "sourceId": "openai-youtube",
+   "sourceName": "OpenAI (YouTube)",
+   "title": "What’s new for ChatGPT plugin developers",
+   "excerpt": "Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T01:18:17Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T06:44:06Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "https://i3.ytimg.com/vi/bu_S9DR5cjs/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "bu_S9DR5cjs",
+    "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs"
+   },
+   "eventId": "e386b4ec283e2dd9",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "چه چیزی برای توسعه دهندگان افزونه ChatGPT جدید است",
+     "excerpt": "توسعه دهندگان بیش از ۲۵۰۰۰ افزونه برای ChatGPT و Codex ساخته اند. در این ویدیو، کوری چنگ از OpenAI از آخرین به روزرسانی‌ها برای ساخت، انتشار و رشد افزونه‌های شما استفاده می‌کند. ببینید که چگونه افزونه‌های افزونه می‌توانند به قابلیت‌های دستگاه مانند دوربین و میکروفون دسترسی داشته باشند، چگونه قبل از ارسال افزونه برای بررسی، مسائل را شناسایی و حل کنید و چگونه از داشبورد تجزیه و تحلیل جدید برای...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T06:44:06Z"
+    }
+   }
+  },
+  {
+   "id": "c58dc2e61b8f4a01",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+   "sourceId": "techcrunch-ai",
+   "sourceName": "TechCrunch AI",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "excerpt": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T01:02:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T06:44:06Z",
+   "day": "2026-12-18",
+   "category": "business",
+   "tags": [
+    "ai",
+    "startups",
+    "deep tech"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "images/fallbacks/business.svg",
+    "kind": "fallback"
+   },
+   "eventId": "c58dc2e61b8f4a01",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "جاه طلبی‌های عمیق هند در زمینه فناوری با تمایل سرمایه گذاران به ریسک برخورد می‌کند",
+     "excerpt": "تلاش‌های Copperhead برای جمع آوری کمک‌های مالی در حالی رخ می‌دهد که تعداد استارت آپ‌های فناوری عمیق هندی که اولین سرمایه گذاری خود را در سال 2026 به دست آورده اند، 53 درصد کاهش یافته است.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T06:44:06Z"
+    }
+   }
+  }
+ ]
+}

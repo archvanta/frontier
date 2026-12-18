@@ -5,8 +5,89 @@
     <link>https://archvanta.github.io/frontier/</link>
     <description>The newest technology stories from their original sources, with each story's original title and link.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:51:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:00:13 +0000</lastBuildDate>
     <atom:link href="https://archvanta.github.io/frontier/data/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/e86c773126ef292a/</link>
+      <guid isPermaLink="false">frontier-e86c773126ef292a</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+      <source url="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">Hugging Face Blog</source>
+      <category>open-source</category>
+      <description></description>
+    </item>
+    <item>
+      <title>Building Agentic Inference Platforms: The Case for Storage</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/fdc62dd1fd1f00ed/</link>
+      <guid isPermaLink="false">frontier-fdc62dd1fd1f00ed</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <source url="https://arxiv.org/abs/2612.29155">arXiv cs.AI (new submissions)</source>
+      <category>hardware</category>
+      <description>Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and that working set can exceed the aggregate HBM and DRAM of the GPU fleet serving it. Scaling that capacity by adding GPU…</description>
+    </item>
+    <item>
+      <title>Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/ff7ab5c0062001e1/</link>
+      <guid isPermaLink="false">frontier-ff7ab5c0062001e1</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <source url="https://arxiv.org/abs/2612.28144">arXiv cs.AI (new submissions)</source>
+      <category>products</category>
+      <description>Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction). In this paper, we measure both…</description>
+    </item>
+    <item>
+      <title>ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/ff818067233ba77f/</link>
+      <guid isPermaLink="false">frontier-ff818067233ba77f</guid>
+      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+      <source url="https://arxiv.org/abs/2612.28010">arXiv cs.AI (new submissions)</source>
+      <category>products</category>
+      <description>A multi-step tool-use LLM agent must end a step before any operation with an observation dependency: it cannot determine how it uses an intermediate result until it observes that result. Existing agents such as vanilla CodeAct satisfy this dependency only implicitly: they stop after every short block of code and pay for a new round of model reasoning at every stop. Fusing regardless removes…</description>
+    </item>
+    <item>
+      <title>Access your dot on Apple Watch</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/9e50b3e29ff1dd3e/</link>
+      <guid isPermaLink="false">frontier-9e50b3e29ff1dd3e</guid>
+      <pubDate>Fri, 18 Dec 2026 02:54:31 +0000</pubDate>
+      <source url="https://www.youtube.com/watch?v=c0lNaI0BaUM">OpenAI (YouTube)</source>
+      <category>products</category>
+      <description>Your dot is now on Apple Watch. On his way to a demo, Romain Huet asks his dot to find a door code in Slack. By the time he reaches the door, the code is on his wrist. To get started, update the ChatGPT app on your iPhone and add a shortcut to your dot on your favorite watch face. Learn more at https://chatgpt.com/dots Chapters 00:00 Notifications from your dot 00:41 Three ways to reach your dot…</description>
+    </item>
+    <item>
+      <title>Meta’s massive AI data center is putting Congress’ new permitting law to the test</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/51ece29d8d93b458/</link>
+      <guid isPermaLink="false">frontier-51ece29d8d93b458</guid>
+      <pubDate>Fri, 18 Dec 2026 02:01:55 +0000</pubDate>
+      <source url="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law">The Verge — AI</source>
+      <category>policy</category>
+      <description>To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's</description>
+    </item>
+    <item>
+      <title>Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/34127d6aefbdcf02/</link>
+      <guid isPermaLink="false">frontier-34127d6aefbdcf02</guid>
+      <pubDate>Fri, 18 Dec 2026 01:32:25 +0000</pubDate>
+      <source url="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it">TechCrunch AI</source>
+      <category>products</category>
+      <description>After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.</description>
+    </item>
+    <item>
+      <title>What’s new for ChatGPT plugin developers</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/e386b4ec283e2dd9/</link>
+      <guid isPermaLink="false">frontier-e386b4ec283e2dd9</guid>
+      <pubDate>Fri, 18 Dec 2026 01:18:17 +0000</pubDate>
+      <source url="https://www.youtube.com/watch?v=bu_S9DR5cjs">OpenAI (YouTube)</source>
+      <category>products</category>
+      <description>Developers have built over 25,000 plugins for ChatGPT and Codex. In this video, Corey Ching from OpenAI walks through the latest updates to building, publishing, and growing your plugins. See how plugin extensions can access device capabilities like the camera and microphone, how to catch and resolve issues before submitting your plugin for review, and how to use the new analytics dashboard to…</description>
+    </item>
+    <item>
+      <title>India’s deep tech ambitions collide with its VCs’ risk appetite</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/c58dc2e61b8f4a01/</link>
+      <guid isPermaLink="false">frontier-c58dc2e61b8f4a01</guid>
+      <pubDate>Fri, 18 Dec 2026 01:02:00 +0000</pubDate>
+      <source url="https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite">TechCrunch AI</source>
+      <category>business</category>
+      <description>Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.</description>
+    </item>
     <item>
       <title>Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents</title>
       <link>https://archvanta.github.io/frontier/story/2026-12-17/59f1bf3e6f68d026/</link>
@@ -375,87 +456,6 @@
       <source url="https://www.datacenterdynamics.com/en/news/us-pentagon-seeks-50bn-additional-budget-for-compute-report">DatacenterDynamics</source>
       <category>hardware</category>
       <description>Will go towards deploying and utilizing AI</description>
-    </item>
-    <item>
-      <title>The latest from our biology team</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-17/744102fd44d5a504/</link>
-      <guid isPermaLink="false">frontier-744102fd44d5a504</guid>
-      <pubDate>Thu, 17 Dec 2026 17:24:23 +0000</pubDate>
-      <source url="https://www.youtube.com/watch?v=mY9lemOtqmU">Anthropic (YouTube)</source>
-      <category>models</category>
-      <description>Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team</description>
-    </item>
-    <item>
-      <title>Mistral AI secures €229m in state-backed debt funding</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-17/3c8dcf98f1579235/</link>
-      <guid isPermaLink="false">frontier-3c8dcf98f1579235</guid>
-      <pubDate>Thu, 17 Dec 2026 17:20:39 +0000</pubDate>
-      <source url="https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding">DatacenterDynamics</source>
-      <category>business</category>
-      <description>Will be used to expand AI compute capacity</description>
-    </item>
-    <item>
-      <title>Introducing Claude Conjectures</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-17/5c896f4badc74d15/</link>
-      <guid isPermaLink="false">frontier-5c896f4badc74d15</guid>
-      <pubDate>Thu, 17 Dec 2026 17:12:59 +0000</pubDate>
-      <source url="https://www.youtube.com/watch?v=1tyywaRhWck">Anthropic (YouTube)</source>
-      <category>models</category>
-      <description>Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries. Today, we’re sharing the first several hundred in an open catalog, Claude Conjectures, and providing up to $100 million in grants for scientists to test them. The conjectures are supported by strong evidence, but they haven’t been confirmed by experiment. Some won’t hold up and others may…</description>
-    </item>
-    <item>
-      <title>Google Finance lands on iPhone with AI answers about your portfolio</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-17/913f8a7777f6b702/</link>
-      <guid isPermaLink="false">frontier-913f8a7777f6b702</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:48 +0000</pubDate>
-      <source url="https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio">The Decoder</source>
-      <category>products</category>
-      <description>iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder.</description>
-    </item>
-    <item>
-      <title>Elon Musk denies claims that SpaceX is co-designing in-house AI chip with Broadcom</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-17/ac2ea2e6fb07cb54/</link>
-      <guid isPermaLink="false">frontier-ac2ea2e6fb07cb54</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:38 +0000</pubDate>
-      <source url="https://www.datacenterdynamics.com/en/news/elon-musk-denies-claims-that-spacex-is-co-designing-in-house-ai-chip-with-broadcom">DatacenterDynamics</source>
-      <category>hardware</category>
-      <description>The CEO said the report was “not true”</description>
-    </item>
-    <item>
-      <title>Introducing EmbeddingGemma for Biomedicine</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-17/224080d5625f3e12/</link>
-      <guid isPermaLink="false">frontier-224080d5625f3e12</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <source url="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed">Google — The Keyword (AI)</source>
-      <category>products</category>
-      <description>EmbeddingGemma for Biomedicine</description>
-    </item>
-    <item>
-      <title>Anthropic Wants to Solve Biology. It Needs Scientists’ Help</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-17/2fd7c44a922f7b9d/</link>
-      <guid isPermaLink="false">frontier-2fd7c44a922f7b9d</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <source url="https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help">WIRED — AI</source>
-      <category>research</category>
-      <description>A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.</description>
-    </item>
-    <item>
-      <title>Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-17/5004236b2894c2ae/</link>
-      <guid isPermaLink="false">frontier-5004236b2894c2ae</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <source url="https://blog.google/products-and-platforms/products/search/google-finance-ios-app">Google — The Keyword (AI)</source>
-      <category>products</category>
-      <description>The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.</description>
-    </item>
-    <item>
-      <title>Global post-election report</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-17/7379159793efdd5e/</link>
-      <guid isPermaLink="false">frontier-7379159793efdd5e</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <source url="https://openai.com/index/global-post-election-report">OpenAI News</source>
-      <category>policy</category>
-      <description>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</description>
     </item>
   </channel>
 </rss>

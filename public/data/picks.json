@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-18T00:00:00Z",
+ "asOf": "2026-12-18T06:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,64 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-17T00:00:00Z",
-   "to": "2026-12-18T00:00:00Z",
+   "from": "2026-12-17T06:00:00Z",
+   "to": "2026-12-18T06:00:00Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "e86c773126ef292a",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-18T05:00:13Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T06:44:06Z",
+      "day": "2026-12-18",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface",
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      },
+      "eventId": "e86c773126ef292a",
+      "related": [],
+      "score": {
+       "total": 68.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 94.4,
+        "topic": 75.0,
+        "novelty": 78.6
+       },
+       "asOf": "2026-12-18T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ASR عربی با NVIDIA Nemotron 3.5 نقل: چرا زبان فوری مهم است",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T06:44:06Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "fbab2927a803807c",
@@ -46,15 +100,15 @@
       "eventId": "fbab2927a803807c",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 65.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.9,
+        "recency": 65.0,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -65,7 +119,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -105,15 +159,15 @@
       "eventId": "dfe7d8050536db18",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 64.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.9,
+        "recency": 65.0,
         "topic": 100.0,
         "novelty": 66.7
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -124,7 +178,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -164,15 +218,15 @@
       "eventId": "e3eedc50e8c78180",
       "related": [],
       "score": {
-       "total": 68.0,
+       "total": 63.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 79.4,
+        "recency": 56.1,
         "topic": 100.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -183,7 +237,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -224,15 +278,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 67.9,
+       "total": 63.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.1,
+        "recency": 59.5,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -243,7 +297,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -279,74 +333,21 @@
       "eventId": "59f1bf3e6f68d026",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 62.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.6,
+        "recency": 66.2,
         "topic": 75.0,
         "novelty": 76.9
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "تنظیم دقیق NVIDIA Nemotron 3.5 تصمیم برای انتقال مدل در عوامل",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-18T00:45:34Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "826ff95d406e8277",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:24:18Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm"
-      },
-      "eventId": "826ff95d406e8277",
-      "related": [],
-      "score": {
-       "total": 65.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 76.7,
-        "topic": 75.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-12-18T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "اضافه کردن بخش بندی و اشاره بدون متن به vLLM برای Molmo 3",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -361,8 +362,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-11T00:00:00Z",
-   "to": "2026-12-18T00:00:00Z",
+   "from": "2026-12-11T06:00:00Z",
+   "to": "2026-12-18T06:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -397,15 +398,15 @@
       "eventId": "fbab2927a803807c",
       "related": [],
       "score": {
-       "total": 72.2,
+       "total": 71.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.6,
+        "recency": 93.1,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -456,15 +457,15 @@
       "eventId": "744102fd44d5a504",
       "related": [],
       "score": {
-       "total": 71.8,
+       "total": 70.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.8,
+        "recency": 88.6,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -515,15 +516,15 @@
       "eventId": "dfe7d8050536db18",
       "related": [],
       "score": {
-       "total": 71.4,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.6,
+        "recency": 93.1,
         "topic": 100.0,
         "novelty": 66.7
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -535,6 +536,61 @@
       }
      },
      "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "7379159793efdd5e",
+      "url": "https://openai.com/index/global-post-election-report",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "Global post-election report",
+      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "lang": "en",
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T20:38:08Z",
+      "day": "2026-12-17",
+      "category": "policy",
+      "tags": [
+       "global affairs"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
+      },
+      "eventId": "7379159793efdd5e",
+      "related": [],
+      "score": {
+       "total": 69.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 88.2,
+        "topic": 85.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-18T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "گزارش جهانی پس از انتخابات",
+        "excerpt": "OpenAI بررسی می‌کند که چگونه ChatGPT به رای دهندگان کمک کرد تا اطلاعات قابل اعتماد را در سال 2026 پیدا کنند. این گزارش تلاش‌ها برای جلوگیری از سوء استفاده از هوش مصنوعی و حفاظت از سیستم‌های انتخاباتی را پوشش می‌دهد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T20:38:08Z"
+       }
+      }
+     },
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -575,15 +631,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.2,
+        "recency": 91.7,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -594,7 +650,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -604,52 +660,51 @@
     },
     {
      "article": {
-      "id": "7379159793efdd5e",
-      "url": "https://openai.com/index/global-post-election-report",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "Global post-election report",
-      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "id": "e86c773126ef292a",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-17T17:00:00Z",
+      "publishedAt": "2026-12-18T05:00:13Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "policy",
-      "tags": [
-       "global affairs"
-      ],
+      "fetchedAt": "2026-12-18T06:44:06Z",
+      "day": "2026-12-18",
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "openai"
+       "huggingface",
+       "nvidia"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/policy.svg",
-       "kind": "fallback"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
       },
-      "eventId": "7379159793efdd5e",
+      "eventId": "e86c773126ef292a",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 68.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.5,
-        "topic": 85.0,
-        "novelty": 90.9
+        "recency": 99.0,
+        "topic": 75.0,
+        "novelty": 78.6
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "گزارش جهانی پس از انتخابات",
-        "excerpt": "OpenAI بررسی می‌کند که چگونه ChatGPT به رای دهندگان کمک کرد تا اطلاعات قابل اعتماد را در سال 2026 پیدا کنند. این گزارش تلاش‌ها برای جلوگیری از سوء استفاده از هوش مصنوعی و حفاظت از سیستم‌های انتخاباتی را پوشش می‌دهد.",
+        "title": "ASR عربی با NVIDIA Nemotron 3.5 نقل: چرا زبان فوری مهم است",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
+        "at": "2026-12-18T06:44:06Z"
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -684,15 +739,15 @@
       "eventId": "826ff95d406e8277",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.7,
+        "recency": 90.3,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -702,7 +757,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -742,15 +797,15 @@
       "eventId": "8485ed6425a7fb12",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 68.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 89.1,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -758,60 +813,6 @@
         "excerpt": "تموم شد! سال ۲۰۲۶ یک سال تاریخی برای تحقیقات هوش مصنوعی بوده است از درک مغز انسان و پیش بینی آب و هوا شدید تا کشف اینکه چگونه مدل‌ها استدلال می‌کنند و جهان پس از هوش مصنوعی چگونه می‌تواند باشد. در این قسمت ویژه سال بررسی گوگل DeepMind: The Podcast، پروفسور هانا فری لحظات برجسته و مکالمات در سراسر گوگل DeepMind را بررسی می‌کند تا به چگونگی هوش مصنوعی و علم...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-17T20:38:08Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "59f1bf3e6f68d026",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-17T22:51:03Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T00:45:34Z",
-      "day": "2026-12-17",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface",
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
-      },
-      "eventId": "59f1bf3e6f68d026",
-      "related": [],
-      "score": {
-       "total": 68.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 98.9,
-        "topic": 75.0,
-        "novelty": 76.9
-       },
-       "asOf": "2026-12-18T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تنظیم دقیق NVIDIA Nemotron 3.5 تصمیم برای انتقال مدل در عوامل",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T00:45:34Z"
        }
       }
      },
@@ -826,8 +827,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-18T00:00:00Z",
-   "to": "2026-12-18T00:00:00Z",
+   "from": "2026-11-18T06:00:00Z",
+   "to": "2026-12-18T06:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -866,15 +867,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 75.5,
+       "total": 75.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 80.1,
+        "recency": 78.7,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -927,15 +928,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 75.2,
+       "total": 74.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 79.6,
+        "recency": 78.2,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -951,65 +952,6 @@
      "reason": [
       "tier-2",
       "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "744102fd44d5a504",
-      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
-      "sourceId": "anthropic-youtube",
-      "sourceName": "Anthropic (YouTube)",
-      "title": "The latest from our biology team",
-      "excerpt": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:24:23Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "mY9lemOtqmU",
-       "url": "https://www.youtube.com/watch?v=mY9lemOtqmU"
-      },
-      "eventId": "744102fd44d5a504",
-      "related": [],
-      "score": {
-       "total": 72.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 98.1,
-        "topic": 100.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-18T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آخرین اطلاعات از تیم بیولوژی ما",
-        "excerpt": "از وقتی که آخرین قسمتمون رو ضبط کردیم، کار تیم بیولوژی ما با کلاود سرعت رو بالا برد. پروژکتور ما قبل از یه خبر بزرگ با تیم تماس گرفت. میخوای از هوش مصنوعی چی بدونی؟ سوالات خود را به podcast@anthropic.com بفرستید. https://anthropic.com/podcast/the-last-from-our-biology-team",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1048,15 +990,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 72.6,
+       "total": 72.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 65.4,
+        "recency": 64.3,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1067,11 +1009,70 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 3,
      "sources": 2,
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "744102fd44d5a504",
+      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+      "sourceId": "anthropic-youtube",
+      "sourceName": "Anthropic (YouTube)",
+      "title": "The latest from our biology team",
+      "excerpt": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
+      "lang": "en",
+      "publishedAt": "2026-12-17T17:24:23Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T20:38:08Z",
+      "day": "2026-12-17",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "mY9lemOtqmU",
+       "url": "https://www.youtube.com/watch?v=mY9lemOtqmU"
+      },
+      "eventId": "744102fd44d5a504",
+      "related": [],
+      "score": {
+       "total": 72.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.4,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-18T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آخرین اطلاعات از تیم بیولوژی ما",
+        "excerpt": "از وقتی که آخرین قسمتمون رو ضبط کردیم، کار تیم بیولوژی ما با کلاود سرعت رو بالا برد. پروژکتور ما قبل از یه خبر بزرگ با تیم تماس گرفت. میخوای از هوش مصنوعی چی بدونی؟ سوالات خود را به podcast@anthropic.com بفرستید. https://anthropic.com/podcast/the-last-from-our-biology-team",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T20:38:08Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -1106,15 +1107,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 71.8,
+       "total": 71.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 90.6,
+        "recency": 89.1,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1162,15 +1163,15 @@
       "eventId": "7379159793efdd5e",
       "related": [],
       "score": {
-       "total": 71.4,
+       "total": 71.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.0,
+        "recency": 96.3,
         "topic": 85.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1222,15 +1223,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 70.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.1,
+        "recency": 97.4,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1285,15 +1286,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 70.4,
+       "total": 70.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 79.9,
+        "recency": 78.5,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1340,15 +1341,15 @@
       "eventId": "826ff95d406e8277",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.7,
+        "recency": 97.0,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1398,15 +1399,15 @@
       "eventId": "8485ed6425a7fb12",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.3,
+        "recency": 96.6,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-18T00:00:00Z"
+       "asOf": "2026-12-18T06:00:00Z"
       },
       "tr": {
        "fa": {
