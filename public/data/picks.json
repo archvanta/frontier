@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-18T18:44:55Z",
+ "asOf": "2026-12-18T19:14:55Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-17T18:44:55Z",
-   "to": "2026-12-18T18:44:55Z",
+   "from": "2026-12-17T19:14:55Z",
+   "to": "2026-12-18T19:14:55Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -46,15 +46,15 @@
       "eventId": "c6611ab657630129",
       "related": [],
       "score": {
-       "total": 70.8,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.8,
+        "recency": 93.1,
         "topic": 100.0,
         "novelty": 66.7
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -104,15 +104,15 @@
       "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 68.7,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.9,
+        "recency": 87.3,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -124,6 +124,70 @@
       }
      },
      "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "e8a3a402c6ac52f2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "excerpt": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:10:24Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T19:19:12Z",
+      "day": "2026-12-18",
+      "category": "products",
+      "tags": [
+       "amazon bedrock",
+       "announcements",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22504-1.png",
+       "alt": "The workbench section of the Amazon Bedrock console, showing a chat interface in which the user has sent a message to GLM 5.4 and received a reply. On the left, a selector set to GLM 5.4 allows switch",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "video": {
+       "provider": "file",
+       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-22504/2026-12-08_Goldfish_Legend_Mizuchi.mp4",
+       "type": "video/mp4"
+      },
+      "eventId": "e8a3a402c6ac52f2",
+      "related": [],
+      "score": {
+       "total": 67.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.6,
+        "topic": 65.0,
+        "novelty": 77.8
+       },
+       "asOf": "2026-12-18T19:14:55Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی GLM 5.4 در آمازون Bedrock",
+        "excerpt": "GLM 5.4، آخرین مدل پرچمدار از Z.ai، در حال حاضر در آمازون Bedrock در دسترس است. در این پست، ما به شما نشان می‌دهیم که چگونه آن را در کنسول Amazon Bedrock امتحان کنید، از طریق APIs از پایتون تماس بگیرید، و آن را به OpenCode برای کدگذاری با کمک هوش مصنوعی متصل کنید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T19:19:12Z"
+       }
+      }
+     },
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -163,15 +227,15 @@
       "eventId": "f297deb1ca68aec8",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 97.2,
         "topic": 65.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -182,7 +246,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -223,79 +287,20 @@
       "eventId": "632eb9575a93c468",
       "related": [],
       "score": {
-       "total": 66.7,
+       "total": 66.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.3,
+        "recency": 82.9,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
         "title": "کنسرتو علوم زیستی از قدرت جوامع میکروبی استفاده می‌کند",
         "excerpt": "این شرکت ابتدایی که توسط فارغ التحصیلان تاسیس شده است، تراشه ی اندازه تلفن را تجزیه و تحلیل کرده است و 75 میلیون ترکیب مختلف میکروب را برای کمک به توسعه درمان‌ها و سایر محصولات بررسی کرده است.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T18:59:56Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "892b550766625b01",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "excerpt": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
-      "lang": "en",
-      "publishedAt": "2026-12-18T18:17:12Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T18:59:56Z",
-      "day": "2026-12-18",
-      "category": "products",
-      "tags": [
-       "advanced (300)",
-       "amazon bedrock agentcore",
-       "announcements"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-22669/ML-22669-1.gif",
-       "alt": "Animated overview of agent cost visibility in Amazon Bedrock AgentCore Observability",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "892b550766625b01",
-      "related": [],
-      "score": {
-       "total": 66.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 97.4,
-        "topic": 65.0,
-        "novelty": 70.6
-       },
-       "asOf": "2026-12-18T18:44:55Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "درک هزینه‌های عامل هوش مصنوعی: دید هزینه‌های سطح عامل با Amazon Bedrock AgentCore",
-        "excerpt": "عوامل هوش مصنوعی مسیر اجرای خود را در زمان اجرا انتخاب می‌کنند، که باعث می‌شود پیش بینی هزینه‌های آنها دشوار باشد. این اولین پست در یک سری در مورد دید هزینه‌های عامل در Amazon Bedrock AgentCore Observability بررسی می‌شود: چگونه هزینه‌های تخمین زده شده را به عوامل، جلسات، ردیابی‌ها و دوره‌ها نسبت دهیم، هشدار هزینه‌های Amazon CloudWatch را تنظیم کنیم و بهره وری هزینه را با موفقیت کار سنجیم.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-18T18:59:56Z"
        }
@@ -341,15 +346,15 @@
       "eventId": "0db37e2109359ad9",
       "related": [],
       "score": {
-       "total": 66.2,
+       "total": 65.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.3,
+        "recency": 84.8,
         "topic": 65.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -371,8 +376,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-11T18:44:55Z",
-   "to": "2026-12-18T18:44:55Z",
+   "from": "2026-12-11T19:14:55Z",
+   "to": "2026-12-18T19:14:55Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -407,15 +412,15 @@
       "eventId": "c6611ab657630129",
       "related": [],
       "score": {
-       "total": 71.5,
+       "total": 71.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.3,
+        "recency": 98.8,
         "topic": 100.0,
         "novelty": 66.7
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -462,15 +467,15 @@
       "eventId": "d7e1ba763c15f50e",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.2,
+        "recency": 89.7,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -520,15 +525,15 @@
       "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 70.4,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.2,
+        "recency": 97.8,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -580,15 +585,15 @@
       "eventId": "632eb9575a93c468",
       "related": [],
       "score": {
-       "total": 69.1,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 96.9,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -639,15 +644,15 @@
       "eventId": "fbab2927a803807c",
       "related": [],
       "score": {
-       "total": 69.0,
+       "total": 68.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.3,
+        "recency": 81.9,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -698,15 +703,15 @@
       "eventId": "f297deb1ca68aec8",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 68.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 99.5,
         "topic": 65.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -718,6 +723,70 @@
       }
      },
      "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "e8a3a402c6ac52f2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "excerpt": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:10:24Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T19:19:12Z",
+      "day": "2026-12-18",
+      "category": "products",
+      "tags": [
+       "amazon bedrock",
+       "announcements",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/16/ML-22504-1.png",
+       "alt": "The workbench section of the Amazon Bedrock console, showing a chat interface in which the user has sent a message to GLM 5.4 and received a reply. On the left, a selector set to GLM 5.4 allows switch",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "video": {
+       "provider": "file",
+       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-22504/2026-12-08_Goldfish_Legend_Mizuchi.mp4",
+       "type": "video/mp4"
+      },
+      "eventId": "e8a3a402c6ac52f2",
+      "related": [],
+      "score": {
+       "total": 67.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.9,
+        "topic": 65.0,
+        "novelty": 77.8
+       },
+       "asOf": "2026-12-18T19:14:55Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی GLM 5.4 در آمازون Bedrock",
+        "excerpt": "GLM 5.4، آخرین مدل پرچمدار از Z.ai، در حال حاضر در آمازون Bedrock در دسترس است. در این پست، ما به شما نشان می‌دهیم که چگونه آن را در کنسول Amazon Bedrock امتحان کنید، از طریق APIs از پایتون تماس بگیرید، و آن را به OpenCode برای کدگذاری با کمک هوش مصنوعی متصل کنید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T19:19:12Z"
+       }
+      }
+     },
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -752,81 +821,21 @@
       "eventId": "2bce7c1a02278a90",
       "related": [],
       "score": {
-       "total": 67.4,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.5,
+        "recency": 83.1,
         "topic": 75.0,
         "novelty": 94.1
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
         "title": "بهترین آداپتورهای Qwen4: یک آداپتور LoRA برای کدگذاری موثر در هر سطح استدلال",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-18T13:59:55Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4f53b7c642df2c03",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "excerpt": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T21:31:37Z",
-      "day": "2026-12-17",
-      "category": "research",
-      "tags": [
-       "research",
-       "artificial intelligence",
-       "mobile devices",
-       "energy",
-       "computing",
-       "machine learning"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
-       "credit": "Image: Alex Shipps/MIT CSAIL, using assets from AdobeStock.",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "4f53b7c642df2c03",
-      "related": [],
-      "score": {
-       "total": 67.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 81.1,
-        "topic": 80.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-18T18:44:55Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "برای تطبیق یک مدل هوش مصنوعی به یک دستگاه کوچک، یادداشت‌های آموزشی را خلاصه نگه دارید",
-        "excerpt": "مدل‌های هوش مصنوعی تمایل دارند تمام محاسبات خود را در طول آموزش بنویسند، اما یک روش جدید به آنها کمک می‌کند که این محاسبات را خلاصه کنند و حافظه را در سخت افزار با قدرت محاسباتی محدود ذخیره کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T21:31:37Z"
        }
       }
      },
@@ -841,8 +850,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-18T18:44:55Z",
-   "to": "2026-12-18T18:44:55Z",
+   "from": "2026-11-18T19:14:55Z",
+   "to": "2026-12-18T19:14:55Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -881,15 +890,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 74.7,
+       "total": 74.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 75.8,
+        "recency": 75.7,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -942,15 +951,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 74.4,
+       "total": 74.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 75.4,
+        "recency": 75.3,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -1002,11 +1011,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.9,
+        "recency": 96.8,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -1063,11 +1072,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 62.0,
+        "recency": 61.9,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -1121,11 +1130,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 85.9,
+        "recency": 85.7,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -1176,15 +1185,15 @@
       "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 70.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.5,
+        "recency": 99.3,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -1240,11 +1249,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.9,
+        "recency": 93.8,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -1294,11 +1303,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.7,
+        "recency": 94.6,
         "topic": 75.0,
         "novelty": 94.1
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -1352,15 +1361,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 69.6,
+       "total": 69.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 75.7,
+        "recency": 75.6,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {
@@ -1417,11 +1426,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.2,
+        "recency": 99.1,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T18:44:55Z"
+       "asOf": "2026-12-18T19:14:55Z"
       },
       "tr": {
        "fa": {

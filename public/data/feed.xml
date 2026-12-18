@@ -5,8 +5,26 @@
     <link>https://archvanta.github.io/frontier/</link>
     <description>The newest technology stories from their original sources, with each story's original title and link.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 18:44:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:14:55 +0000</lastBuildDate>
     <atom:link href="https://archvanta.github.io/frontier/data/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/f2c945da045bae76/</link>
+      <guid isPermaLink="false">frontier-f2c945da045bae76</guid>
+      <pubDate>Fri, 18 Dec 2026 19:14:55 +0000</pubDate>
+      <source url="https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks">The Decoder</source>
+      <category>research</category>
+      <description>Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks appeared…</description>
+    </item>
+    <item>
+      <title>Introducing GLM 5.4 on Amazon Bedrock</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-18/e8a3a402c6ac52f2/</link>
+      <guid isPermaLink="false">frontier-e8a3a402c6ac52f2</guid>
+      <pubDate>Fri, 18 Dec 2026 19:10:24 +0000</pubDate>
+      <source url="https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock">AWS Machine Learning Blog</source>
+      <category>products</category>
+      <description>GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.</description>
+    </item>
     <item>
       <title>Set numeric targets in Amazon SageMaker AI inference recommendations</title>
       <link>https://archvanta.github.io/frontier/story/2026-12-18/f297deb1ca68aec8/</link>
@@ -438,24 +456,6 @@
       <source url="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">Hugging Face Blog</source>
       <category>open-source</category>
       <description></description>
-    </item>
-    <item>
-      <title>Building Agentic Inference Platforms: The Case for Storage</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-18/fdc62dd1fd1f00ed/</link>
-      <guid isPermaLink="false">frontier-fdc62dd1fd1f00ed</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
-      <source url="https://arxiv.org/abs/2612.29155">arXiv cs.AI (new submissions)</source>
-      <category>hardware</category>
-      <description>Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and that working set can exceed the aggregate HBM and DRAM of the GPU fleet serving it. Scaling that capacity by adding GPU…</description>
-    </item>
-    <item>
-      <title>Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-18/ff7ab5c0062001e1/</link>
-      <guid isPermaLink="false">frontier-ff7ab5c0062001e1</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
-      <source url="https://arxiv.org/abs/2612.28144">arXiv cs.AI (new submissions)</source>
-      <category>products</category>
-      <description>Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes revocation hard. Most memory systems only offer a delete function, which can leave revoked content in place (over-retention) or remove content that other sources still support (over-redaction). In this paper, we measure both…</description>
     </item>
   </channel>
 </rss>
