@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-18T14:00:11Z",
+ "asOf": "2026-12-18T18:44:55Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,357 +10,360 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-17T14:00:11Z",
-   "to": "2026-12-18T14:00:11Z",
+   "from": "2026-12-17T18:44:55Z",
+   "to": "2026-12-18T18:44:55Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "c6dacd8825f07aea",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Anthropic paid UK staff £1.2m on average last year",
-      "excerpt": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year prior, when the average package stood at £560,000. Continue reading...",
+      "id": "c6611ab657630129",
+      "url": "https://www.youtube.com/shorts/-R7LTOhCTrg",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "How GPT-6.3 Astra catches bugs across files",
+      "excerpt": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
       "lang": "en",
-      "publishedAt": "2026-12-18T13:45:00Z",
+      "publishedAt": "2026-12-18T18:00:34Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T13:59:55Z",
+      "fetchedAt": "2026-12-18T18:59:56Z",
       "day": "2026-12-18",
       "category": "models",
-      "tags": [
-       "anthropic",
-       "dario amodei",
-       "technology",
-       "business",
-       "ai (artificial intelligence)",
-       "computing"
-      ],
+      "tags": [],
       "entities": [
-       "anthropic"
+       "openai"
       ],
-      "brand": "claude",
+      "brand": "openai",
       "image": {
-       "url": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=700&quality=85&auto=format&fit=max&s=92d775175d6f69cebb79048717731096",
-       "credit": "Photograph: Dado Ruvić/Reuters",
+       "url": "https://i2.ytimg.com/vi/-R7LTOhCTrg/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "c6dacd8825f07aea",
+      "video": {
+       "provider": "youtube",
+       "id": "-R7LTOhCTrg",
+       "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg"
+      },
+      "eventId": "c6611ab657630129",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 70.8,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.5,
+        "recency": 95.8,
         "topic": 100.0,
-        "novelty": 85.7
+        "novelty": 66.7
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
-        "title": "انتروپیک در سال گذشته به طور متوسط 1.2 میلیون پوند به کارکنان انگلستان پرداخت کرد",
-        "excerpt": "کلاود، توسعه دهنده هوش مصنوعی شناخته شده به خاطر چت روت، در سال ۲۰۲۵ ۱۲۰.۸ میلیون پوند را برای ۱۰۳ کارمندش که در بریتانیا کار می‌کنند صرف کرد. کارکنان Anthropic در سال گذشته به طور متوسط ۱.۲ میلیون پوند پرداخت شدند، زیرا رشد سریع هوش مصنوعی دستمزد در بخش فناوری را به اوج‌های جدید می‌رساند. این تقریبا دو برابر هزینه ای است که توسعه دهنده هوش مصنوعی در سال قبل در انگلستان برای حقوق کارکنان خرج کرد، زمانی که بسته متوسط ۵۶۰ هزار پوند بود. ادامه مطلب...",
+        "title": "چگونه GPT-6.3 Astra بگ‌ها را در فایل‌ها می‌گیرد",
+        "excerpt": "یک تغییر ظاهرا بی ضرر در یک فایل می‌تواند چیزی را در یک فایل دیگر خراب کند. هم بنیانگذار و مدیرعامل CodeRabbit Harjot Gill به اشتراک می‌گذارد که چگونه GPT-6.3 Astra یکی از سخت‌ترین بخش‌های بررسی کد هوش مصنوعی را اداره کرد و ارتباطات بین فایل‌هایی را که مدل‌های دیگر اغلب از دست می‌دهند، پیدا کرد.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T13:59:55Z"
+        "at": "2026-12-18T18:59:56Z"
        }
       }
      },
      "rank": 1,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "8b0f41d012e29188",
-      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
-      "excerpt": "Are we sleepwalking into a catastrophe? See more of Jess Harwood’s cartoons here Continue reading...",
+      "id": "8f6c1dc47e7fdc26",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "excerpt": "Health & Bioscience",
       "lang": "en",
-      "publishedAt": "2026-12-18T14:00:11Z",
+      "publishedAt": "2026-12-18T16:53:57Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T14:27:14Z",
+      "fetchedAt": "2026-12-18T18:59:56Z",
       "day": "2026-12-18",
-      "category": "policy",
+      "category": "research",
       "tags": [
-       "ai (artificial intelligence)"
+       "health & bioscience",
+       "machine intelligence",
+       "natural language processing"
       ],
-      "entities": [],
+      "entities": [
+       "google"
+      ],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/policy.svg",
-       "kind": "fallback"
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
       },
-      "eventId": "8b0f41d012e29188",
+      "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 68.7,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 85.0,
-        "novelty": 90.9
+        "recency": 89.9,
+        "topic": 80.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
-        "title": "گفتگوی زیرکشی هوش مصنوعی: اطلاعات شب بخیر، زنجیره‌های عرضه شب بخیر جیس هاروود",
-        "excerpt": "ما در حال خواب رفتن به یک فاجعه هستیم؟ بیشتر کارتون‌های جیس هاروود رو اینجا ببینید ادامه مطلب...",
+        "title": "فراتر از گوشه بطری: نمونه سازی سریع هوش مصنوعی با مدل Specializer",
+        "excerpt": "بهداشت و علوم زیستی",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T14:27:14Z"
+        "at": "2026-12-18T18:59:56Z"
        }
       }
      },
      "rank": 2,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "02561d1ceccc250f",
-      "url": "https://www.youtube.com/watch?v=q3hoZCmV73s",
-      "sourceId": "verge-youtube",
-      "sourceName": "The Verge (YouTube)",
-      "title": "Nvidia’s China problem keeps getting worse | The Vergecast",
-      "excerpt": "It’s the last Friday episode of 2026! David and Nilay celebrate by watching and discussing a Senate hearing featuring Commerce Secretary Howard Lutnick trying to explain what's going on with Nvidia and China. Then the hosts dig into ChatGPT Skydive, and whether an elaborate hack can ever be the future of AI. Finally, it's time for Brendan Carr is a Dummy, and a moment to revisit our 2026…",
+      "id": "f297deb1ca68aec8",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "excerpt": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
       "lang": "en",
-      "publishedAt": "2026-12-18T13:00:20Z",
+      "publishedAt": "2026-12-18T18:44:55Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T13:59:55Z",
+      "fetchedAt": "2026-12-18T18:59:56Z",
       "day": "2026-12-18",
-      "category": "policy",
-      "tags": [],
+      "category": "products",
+      "tags": [
+       "advanced (300)",
+       "amazon sagemaker ai",
+       "announcements"
+      ],
       "entities": [
-       "nvidia",
-       "openai"
+       "amazon"
       ],
       "brand": null,
       "image": {
-       "url": "https://i2.ytimg.com/vi/q3hoZCmV73s/hqdefault.jpg",
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-1-1.png",
+       "alt": "Scatter plot of 25 deployment options for one model, price per hour on the x axis and p90 latency at 48 concurrent requests on the y axis, with a dashed SLO line at 8.5 seconds. Green circles are unde",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCddiUEpeqJcYeBxX1IVBKvQ"
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "q3hoZCmV73s",
-       "url": "https://www.youtube.com/watch?v=q3hoZCmV73s"
-      },
-      "eventId": "02561d1ceccc250f",
+      "eventId": "f297deb1ca68aec8",
       "related": [],
       "score": {
-       "total": 64.3,
+       "total": 68.1,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
-        "topic": 85.0,
-        "novelty": 86.7
+        "recency": 100.0,
+        "topic": 65.0,
+        "novelty": 83.3
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
-        "title": "مشکل ایندیا در چین بدتر میشه",
-        "excerpt": "آخرین قسمت جمعه سال 2026ه! دیوید و نایلی با تماشا کردن و بحث درباره جلسات مجلس سنا با حضور وزیر تجارت هاوارد لوتنیک در تلاش برای توضیح آنچه در حال رخ دادن با Nvidia و چین است جشن می‌گیرند. پس میزبان‌ها به چت جی پی تی اسکای دیو وارد می‌شوند و می‌دانند که آیا یک هک پیچیده می‌تواند آینده ی هوش مصنوعی باشد. بالاخره وقتش رسیده که \"برندن کار\" یه احمق باشه و لحظه ای برای بازنگری از سال ۲۰۲۶...",
+        "title": "تعیین اهداف عددی در توصیه‌های نتیجه گیری هوش مصنوعی Amazon SageMaker",
+        "excerpt": "توصیه‌های نتیجه گیری هوش مصنوعی Amazon SageMaker اکنون از اهداف عملکرد عددی پشتیبانی می‌کند. به جای بهینه سازی به سمت یک جهت مانند کمترین هزینه یا کمترین تاخیر، شما دقیق تاخیر، تولید، یا شماره هزینه مورد نیاز برنامه خود را تنظیم می‌کنید و رتبه بندی می‌کنید، توصیه‌های آماده پیاده سازی با علامت MET یا NOT_MET در مقابل آن.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T13:59:55Z"
+        "at": "2026-12-18T18:59:56Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "8de3cb6e49ccbd4a",
-      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say",
-      "sourceId": "wired-ai",
-      "sourceName": "WIRED — AI",
-      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "excerpt": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "id": "632eb9575a93c468",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "excerpt": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
       "lang": "en",
-      "publishedAt": "2026-12-18T10:30:00Z",
+      "publishedAt": "2026-12-18T16:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T13:59:55Z",
+      "fetchedAt": "2026-12-18T18:59:56Z",
       "day": "2026-12-18",
-      "category": "research",
+      "category": "hardware",
       "tags": [
-       "politics",
-       "politics / politics news",
-       "privacy",
-       "ethics",
-       "security research",
-       "artificial intelligence"
+       "microbes",
+       "bacteria",
+       "biological engineering",
+       "startups",
+       "innovation and entrepreneurship (i&e)",
+       "alumni/ae"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
+       "credit": "Credit: Courtesy of Concerto Biosciences",
        "kind": "feed",
-       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "8de3cb6e49ccbd4a",
+      "eventId": "632eb9575a93c468",
       "related": [],
       "score": {
-       "total": 61.7,
+       "total": 66.7,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.7,
-        "topic": 80.0,
-        "novelty": 93.8
+        "recency": 85.3,
+        "topic": 70.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
-        "title": "شما می‌توانید یک محقق هوش مصنوعی چندجانبه با مجوز کاملاً مخفی باشید، کارشناسان می‌گویند",
-        "excerpt": "تا وقتی که در مورد پولیکول صادق باشی و اهمیتی نداری اگه مامانت بفهمه",
+        "title": "کنسرتو علوم زیستی از قدرت جوامع میکروبی استفاده می‌کند",
+        "excerpt": "این شرکت ابتدایی که توسط فارغ التحصیلان تاسیس شده است، تراشه ی اندازه تلفن را تجزیه و تحلیل کرده است و 75 میلیون ترکیب مختلف میکروب را برای کمک به توسعه درمان‌ها و سایر محصولات بررسی کرده است.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T13:59:55Z"
+        "at": "2026-12-18T18:59:56Z"
        }
       }
      },
      "rank": 4,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "d073ae5fe29f631d",
-      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "excerpt": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new…",
+      "id": "892b550766625b01",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "excerpt": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
       "lang": "en",
-      "publishedAt": "2026-12-18T13:22:46Z",
+      "publishedAt": "2026-12-18T18:17:12Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T13:59:55Z",
+      "fetchedAt": "2026-12-18T18:59:56Z",
       "day": "2026-12-18",
-      "category": "models",
+      "category": "products",
       "tags": [
-       "ai in practice",
-       "artificial intelligence",
-       "short news",
-       "agents",
-       "benchmarks"
+       "advanced (300)",
+       "amazon bedrock agentcore",
+       "announcements"
       ],
-      "entities": [],
+      "entities": [
+       "amazon"
+      ],
       "brand": null,
       "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
+       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-22669/ML-22669-1.gif",
+       "alt": "Animated overview of agent cost visibility in Amazon Bedrock AgentCore Observability",
        "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "d073ae5fe29f631d",
+      "eventId": "892b550766625b01",
       "related": [],
       "score": {
-       "total": 61.6,
+       "total": 66.3,
        "parts": {
-        "reliability": 60.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.5,
-        "topic": 100.0,
-        "novelty": 92.9
+        "recency": 97.4,
+        "topic": 65.0,
+        "novelty": 70.6
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
-        "title": "ماموران هوش مصنوعی شخصی در تست‌های جدید PSI Bench Scale Labs با نشانه‌های اجتماعی و صداقت برخورد می‌کنند",
-        "excerpt": "آزمایشگاه‌های مقیاس با استفاده از PSI Bench آزمایش می‌کنند که چگونه عوامل هوش مصنوعی وظایف روزمره واقعی را در طول روزها و هفته‌ها از تقویم‌ها تا چت‌های گروهی انجام می‌دهند. نتیجه: حتی بهترین مدل GPT 6.3 Astra، تنها حدود 52 درصد از 85 کار را حل می‌کند. ماموران به خصوص از آگاهی اجتماعی و نظم و انضباطی که قبل از عمل از آنها خواسته می‌شود، محروم هستند. مقاله ای که عوامل هوش مصنوعی شخصی روی نشانه‌های اجتماعی و صداقت در آزمایشگاه‌های مقیاس جدید...",
+        "title": "درک هزینه‌های عامل هوش مصنوعی: دید هزینه‌های سطح عامل با Amazon Bedrock AgentCore",
+        "excerpt": "عوامل هوش مصنوعی مسیر اجرای خود را در زمان اجرا انتخاب می‌کنند، که باعث می‌شود پیش بینی هزینه‌های آنها دشوار باشد. این اولین پست در یک سری در مورد دید هزینه‌های عامل در Amazon Bedrock AgentCore Observability بررسی می‌شود: چگونه هزینه‌های تخمین زده شده را به عوامل، جلسات، ردیابی‌ها و دوره‌ها نسبت دهیم، هشدار هزینه‌های Amazon CloudWatch را تنظیم کنیم و بهره وری هزینه را با موفقیت کار سنجیم.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T13:59:55Z"
+        "at": "2026-12-18T18:59:56Z"
        }
       }
      },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-3",
+      "tier-1",
       "first-report",
-      "top-factor-recency"
+      "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "2d01740fb775e6fe",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI",
+      "id": "0db37e2109359ad9",
+      "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "GPT-Live 1.2 is here",
+      "excerpt": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
       "lang": "en",
-      "publishedAt": "2026-12-18T13:00:03Z",
+      "publishedAt": "2026-12-18T16:24:05Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T13:59:55Z",
+      "fetchedAt": "2026-12-18T18:59:56Z",
       "day": "2026-12-18",
-      "category": "research",
-      "tags": [
-       "ai",
-       "anthropic",
-       "news",
-       "science"
-      ],
+      "category": "products",
+      "tags": [],
       "entities": [
-       "anthropic"
+       "openai"
       ],
-      "brand": "claude",
+      "brand": "openai",
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "url": "https://i4.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "2d01740fb775e6fe",
+      "video": {
+       "provider": "youtube",
+       "id": "gTyzGrtjL8Y",
+       "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
+      },
+      "eventId": "0db37e2109359ad9",
       "related": [],
       "score": {
-       "total": 61.2,
+       "total": 66.2,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
-        "topic": 80.0,
-        "novelty": 63.6
+        "recency": 87.3,
+        "topic": 65.0,
+        "novelty": 90.0
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
-        "title": "انسان شناسی میخواد دانشمندان هزاران کشف زیست شناسی کلود را آزمایش کنند",
-        "excerpt": "انتروپک می‌گوید عوامل هوش مصنوعی کلاود آن \"ده‌ها هزار\" کشف بالقوه در زیست شناسی ایجاد کرده اند. حالا، این شرکت به دانشمندان انسانی نیاز دارد تا به آزمایش \"تخمینات\" کلاود در دنیای واقعی کمک کنند، و تا ۱۰۰ میلیون دلار کمک مالی برای تشویق آنها به انجام این کار ارائه می‌دهد. در یک پست وبلاگ منتشر شده روز پنجشنبه، هوش مصنوعی",
+        "title": "GPT-Live 1.2 اومده",
+        "excerpt": "API حالا از ورودی‌های ویدئویی زنده پشتیبانی می‌کند، بنابراین شما می‌توانید عامل‌های صوتی بسازید که همزمان می‌بینند، گوش می‌دهند و صحبت می‌کنند. هم اکنون به صدا در ChatGPT و کدکس کمک می‌کند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T13:59:55Z"
+        "at": "2026-12-18T18:59:56Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -368,10 +371,242 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-11T14:00:11Z",
-   "to": "2026-12-18T14:00:11Z",
+   "from": "2026-12-11T18:44:55Z",
+   "to": "2026-12-18T18:44:55Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "c6611ab657630129",
+      "url": "https://www.youtube.com/shorts/-R7LTOhCTrg",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "How GPT-6.3 Astra catches bugs across files",
+      "excerpt": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
+      "lang": "en",
+      "publishedAt": "2026-12-18T18:00:34Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T18:59:56Z",
+      "day": "2026-12-18",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/-R7LTOhCTrg/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "-R7LTOhCTrg",
+       "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg"
+      },
+      "eventId": "c6611ab657630129",
+      "related": [],
+      "score": {
+       "total": 71.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.3,
+        "topic": 100.0,
+        "novelty": 66.7
+       },
+       "asOf": "2026-12-18T18:44:55Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه GPT-6.3 Astra بگ‌ها را در فایل‌ها می‌گیرد",
+        "excerpt": "یک تغییر ظاهرا بی ضرر در یک فایل می‌تواند چیزی را در یک فایل دیگر خراب کند. هم بنیانگذار و مدیرعامل CodeRabbit Harjot Gill به اشتراک می‌گذارد که چگونه GPT-6.3 Astra یکی از سخت‌ترین بخش‌های بررسی کد هوش مصنوعی را اداره کرد و ارتباطات بین فایل‌هایی را که مدل‌های دیگر اغلب از دست می‌دهند، پیدا کرد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T18:59:56Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "d7e1ba763c15f50e",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "lang": "en",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T18:59:56Z",
+      "day": "2026-12-18",
+      "category": "models",
+      "tags": [
+       "engineering"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "d7e1ba763c15f50e",
+      "related": [],
+      "score": {
+       "total": 71.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 90.2,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-18T18:44:55Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه ما UI هوشمند را در ChatGPT ساخته ایم",
+        "excerpt": "یاد بگیرید که چگونه OpenAI UI هوشمند را در ChatGPT با استفاده از فرمت پاسخ جدید، کامپایلر طرف سرور، زمان اجرا مشتری و رندرهای بومی سیستم عامل ساخته است.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T18:59:56Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "8f6c1dc47e7fdc26",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "excerpt": "Health & Bioscience",
+      "lang": "en",
+      "publishedAt": "2026-12-18T16:53:57Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T18:59:56Z",
+      "day": "2026-12-18",
+      "category": "research",
+      "tags": [
+       "health & bioscience",
+       "machine intelligence",
+       "natural language processing"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
+      },
+      "eventId": "8f6c1dc47e7fdc26",
+      "related": [],
+      "score": {
+       "total": 70.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.2,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-18T18:44:55Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "فراتر از گوشه بطری: نمونه سازی سریع هوش مصنوعی با مدل Specializer",
+        "excerpt": "بهداشت و علوم زیستی",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T18:59:56Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "632eb9575a93c468",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "excerpt": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "lang": "en",
+      "publishedAt": "2026-12-18T16:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T18:59:56Z",
+      "day": "2026-12-18",
+      "category": "hardware",
+      "tags": [
+       "microbes",
+       "bacteria",
+       "biological engineering",
+       "startups",
+       "innovation and entrepreneurship (i&e)",
+       "alumni/ae"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
+       "credit": "Credit: Courtesy of Concerto Biosciences",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "632eb9575a93c468",
+      "related": [],
+      "score": {
+       "total": 69.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.4,
+        "topic": 70.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-18T18:44:55Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کنسرتو علوم زیستی از قدرت جوامع میکروبی استفاده می‌کند",
+        "excerpt": "این شرکت ابتدایی که توسط فارغ التحصیلان تاسیس شده است، تراشه ی اندازه تلفن را تجزیه و تحلیل کرده است و 75 میلیون ترکیب مختلف میکروب را برای کمک به توسعه درمان‌ها و سایر محصولات بررسی کرده است.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T18:59:56Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "fbab2927a803807c",
@@ -404,15 +639,15 @@
       "eventId": "fbab2927a803807c",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.2,
+        "recency": 82.3,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -423,7 +658,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -433,170 +668,56 @@
     },
     {
      "article": {
-      "id": "744102fd44d5a504",
-      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
-      "sourceId": "anthropic-youtube",
-      "sourceName": "Anthropic (YouTube)",
-      "title": "The latest from our biology team",
-      "excerpt": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
+      "id": "f297deb1ca68aec8",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "excerpt": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
       "lang": "en",
-      "publishedAt": "2026-12-17T17:24:23Z",
+      "publishedAt": "2026-12-18T18:44:55Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "mY9lemOtqmU",
-       "url": "https://www.youtube.com/watch?v=mY9lemOtqmU"
-      },
-      "eventId": "744102fd44d5a504",
-      "related": [],
-      "score": {
-       "total": 69.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 82.0,
-        "topic": 100.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-18T14:00:11Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آخرین اطلاعات از تیم بیولوژی ما",
-        "excerpt": "از وقتی که آخرین قسمتمون رو ضبط کردیم، کار تیم بیولوژی ما با کلاود سرعت رو بالا برد. پروژکتور ما قبل از یه خبر بزرگ با تیم تماس گرفت. میخوای از هوش مصنوعی چی بدونی؟ سوالات خود را به podcast@anthropic.com بفرستید. https://anthropic.com/podcast/the-last-from-our-biology-team",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e3eedc50e8c78180",
-      "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "How to make better 3D apps with Gemini and Nano Banana",
-      "excerpt": "Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google Antigravity. What the video covers: *Drafting a scene as an image with Nano Banana before writing any 3D code *Handing that image to Gemini to recreate the scene as an interactive 3D world *Using Nano…",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:00:13Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/Qk0JZ5ca6oU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "Qk0JZ5ca6oU",
-       "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU"
-      },
-      "eventId": "e3eedc50e8c78180",
-      "related": [],
-      "score": {
-       "total": 69.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 84.1,
-        "topic": 100.0,
-        "novelty": 71.4
-       },
-       "asOf": "2026-12-18T14:00:11Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه برنامه‌های 3D بهتری با Gemini و Nano Banana بسازیم",
-        "excerpt": "ژنویف هکسنز از گوگل دیپ مایند سه راه برای استفاده از نانو بانان برای ارتقاء برنامه‌های 3D ساخته شده با دوقلوها را به اشتراک می‌گذارد. این ویدیو را ببینید تا بیشتر بدانید و جریان کار را در Google AI Studio و Google Antigravity امتحان کنید. چیزی که این ویدیو پوشش می‌دهد: * طراحی یک صحنه به عنوان یک تصویر با نانو موز قبل از نوشتن هر کد 3D * ارسال این تصویر به دوقلوها برای بازسازی صحنه به عنوان یک دنیای 3D تعاملی * استفاده از نانو...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "7379159793efdd5e",
-      "url": "https://openai.com/index/global-post-election-report",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "Global post-election report",
-      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "policy",
+      "fetchedAt": "2026-12-18T18:59:56Z",
+      "day": "2026-12-18",
+      "category": "products",
       "tags": [
-       "global affairs"
+       "advanced (300)",
+       "amazon sagemaker ai",
+       "announcements"
       ],
       "entities": [
-       "openai"
+       "amazon"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/policy.svg",
-       "kind": "fallback"
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-1-1.png",
+       "alt": "Scatter plot of 25 deployment options for one model, price per hour on the x axis and p90 latency at 48 concurrent requests on the y axis, with a dashed SLO line at 8.5 seconds. Green circles are unde",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "7379159793efdd5e",
+      "eventId": "f297deb1ca68aec8",
       "related": [],
       "score": {
-       "total": 68.2,
+       "total": 68.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.7,
-        "topic": 85.0,
-        "novelty": 90.9
+        "recency": 100.0,
+        "topic": 65.0,
+        "novelty": 83.3
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
-        "title": "گزارش جهانی پس از انتخابات",
-        "excerpt": "OpenAI بررسی می‌کند که چگونه ChatGPT به رای دهندگان کمک کرد تا اطلاعات قابل اعتماد را در سال 2026 پیدا کنند. این گزارش تلاش‌ها برای جلوگیری از سوء استفاده از هوش مصنوعی و حفاظت از سیستم‌های انتخاباتی را پوشش می‌دهد.",
+        "title": "تعیین اهداف عددی در توصیه‌های نتیجه گیری هوش مصنوعی Amazon SageMaker",
+        "excerpt": "توصیه‌های نتیجه گیری هوش مصنوعی Amazon SageMaker اکنون از اهداف عملکرد عددی پشتیبانی می‌کند. به جای بهینه سازی به سمت یک جهت مانند کمترین هزینه یا کمترین تاخیر، شما دقیق تاخیر، تولید، یا شماره هزینه مورد نیاز برنامه خود را تنظیم می‌کنید و رتبه بندی می‌کنید، توصیه‌های آماده پیاده سازی با علامت MET یا NOT_MET در مقابل آن.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
+        "at": "2026-12-18T18:59:56Z"
        }
       }
      },
-     "rank": 4,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -631,15 +752,15 @@
       "eventId": "2bce7c1a02278a90",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.4,
+        "recency": 83.5,
         "topic": 75.0,
         "novelty": 94.1
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -649,7 +770,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -690,15 +811,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.9,
+        "recency": 81.1,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -706,119 +827,6 @@
         "excerpt": "مدل‌های هوش مصنوعی تمایل دارند تمام محاسبات خود را در طول آموزش بنویسند، اما یک روش جدید به آنها کمک می‌کند که این محاسبات را خلاصه کنند و حافظه را در سخت افزار با قدرت محاسباتی محدود ذخیره کنند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-17T21:31:37Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e86c773126ef292a",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-18T05:00:13Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T06:44:06Z",
-      "day": "2026-12-18",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface",
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
-      },
-      "eventId": "e86c773126ef292a",
-      "related": [],
-      "score": {
-       "total": 67.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 91.7,
-        "topic": 75.0,
-        "novelty": 78.6
-       },
-       "asOf": "2026-12-18T14:00:11Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ASR عربی با NVIDIA Nemotron 3.5 نقل: چرا زبان فوری مهم است",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T06:44:06Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "8485ed6425a7fb12",
-      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "A look back at AI in 2026 with Hannah Fry",
-      "excerpt": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science…",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:00:28Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "l3FJZzTTXl0",
-       "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0"
-      },
-      "eventId": "8485ed6425a7fb12",
-      "related": [],
-      "score": {
-       "total": 67.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 82.5,
-        "topic": 80.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-18T14:00:11Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "نگاهی به هوش مصنوعی در سال 2026 با هانا فرا",
-        "excerpt": "تموم شد! سال ۲۰۲۶ یک سال تاریخی برای تحقیقات هوش مصنوعی بوده است از درک مغز انسان و پیش بینی آب و هوا شدید تا کشف اینکه چگونه مدل‌ها استدلال می‌کنند و جهان پس از هوش مصنوعی چگونه می‌تواند باشد. در این قسمت ویژه سال بررسی گوگل DeepMind: The Podcast، پروفسور هانا فری لحظات برجسته و مکالمات در سراسر گوگل DeepMind را بررسی می‌کند تا به چگونگی هوش مصنوعی و علم...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -833,8 +841,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-18T14:00:11Z",
-   "to": "2026-12-18T14:00:11Z",
+   "from": "2026-11-18T18:44:55Z",
+   "to": "2026-12-18T18:44:55Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -873,15 +881,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 74.9,
+       "total": 74.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 76.9,
+        "recency": 75.8,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -934,15 +942,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 74.6,
+       "total": 74.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 76.4,
+        "recency": 75.4,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -958,6 +966,61 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "d7e1ba763c15f50e",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "lang": "en",
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T18:59:56Z",
+      "day": "2026-12-18",
+      "category": "models",
+      "tags": [
+       "engineering"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "d7e1ba763c15f50e",
+      "related": [],
+      "score": {
+       "total": 72.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.9,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-18T18:44:55Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه ما UI هوشمند را در ChatGPT ساخته ایم",
+        "excerpt": "یاد بگیرید که چگونه OpenAI UI هوشمند را در ChatGPT با استفاده از فرمت پاسخ جدید، کامپایلر طرف سرور، زمان اجرا مشتری و رندرهای بومی سیستم عامل ساخته است.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T18:59:56Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -996,15 +1059,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 72.1,
+       "total": 71.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 62.8,
+        "recency": 62.0,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -1015,70 +1078,11 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 2,
      "reason": [
       "tier-1",
       "voices-2",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "744102fd44d5a504",
-      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
-      "sourceId": "anthropic-youtube",
-      "sourceName": "Anthropic (YouTube)",
-      "title": "The latest from our biology team",
-      "excerpt": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:24:23Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "mY9lemOtqmU",
-       "url": "https://www.youtube.com/watch?v=mY9lemOtqmU"
-      },
-      "eventId": "744102fd44d5a504",
-      "related": [],
-      "score": {
-       "total": 71.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 94.2,
-        "topic": 100.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-18T14:00:11Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آخرین اطلاعات از تیم بیولوژی ما",
-        "excerpt": "از وقتی که آخرین قسمتمون رو ضبط کردیم، کار تیم بیولوژی ما با کلاود سرعت رو بالا برد. پروژکتور ما قبل از یه خبر بزرگ با تیم تماس گرفت. میخوای از هوش مصنوعی چی بدونی؟ سوالات خود را به podcast@anthropic.com بفرستید. https://anthropic.com/podcast/the-last-from-our-biology-team",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -1113,15 +1117,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 71.1,
+       "total": 70.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 87.1,
+        "recency": 85.9,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -1143,48 +1147,51 @@
     },
     {
      "article": {
-      "id": "7379159793efdd5e",
-      "url": "https://openai.com/index/global-post-election-report",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "Global post-election report",
-      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "id": "8f6c1dc47e7fdc26",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "excerpt": "Health & Bioscience",
       "lang": "en",
-      "publishedAt": "2026-12-17T17:00:00Z",
+      "publishedAt": "2026-12-18T16:53:57Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "policy",
+      "fetchedAt": "2026-12-18T18:59:56Z",
+      "day": "2026-12-18",
+      "category": "research",
       "tags": [
-       "global affairs"
+       "health & bioscience",
+       "machine intelligence",
+       "natural language processing"
       ],
       "entities": [
-       "openai"
+       "google"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/policy.svg",
-       "kind": "fallback"
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
       },
-      "eventId": "7379159793efdd5e",
+      "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
        "total": 70.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.1,
-        "topic": 85.0,
-        "novelty": 90.9
+        "recency": 99.5,
+        "topic": 80.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
-        "title": "گزارش جهانی پس از انتخابات",
-        "excerpt": "OpenAI بررسی می‌کند که چگونه ChatGPT به رای دهندگان کمک کرد تا اطلاعات قابل اعتماد را در سال 2026 پیدا کنند. این گزارش تلاش‌ها برای جلوگیری از سوء استفاده از هوش مصنوعی و حفاظت از سیستم‌های انتخاباتی را پوشش می‌دهد.",
+        "title": "فراتر از گوشه بطری: نمونه سازی سریع هوش مصنوعی با مدل Specializer",
+        "excerpt": "بهداشت و علوم زیستی",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
+        "at": "2026-12-18T18:59:56Z"
        }
       }
      },
@@ -1229,15 +1236,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.2,
+        "recency": 93.9,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -1283,15 +1290,15 @@
       "eventId": "2bce7c1a02278a90",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.0,
+        "recency": 94.7,
         "topic": 75.0,
         "novelty": 94.1
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -1345,15 +1352,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 69.8,
+       "total": 69.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 76.7,
+        "recency": 75.7,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
@@ -1375,46 +1382,53 @@
     },
     {
      "article": {
-      "id": "826ff95d406e8277",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "excerpt": "",
+      "id": "632eb9575a93c468",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "excerpt": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
       "lang": "en",
-      "publishedAt": "2026-12-17T19:24:18Z",
+      "publishedAt": "2026-12-18T16:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
+      "fetchedAt": "2026-12-18T18:59:56Z",
+      "day": "2026-12-18",
+      "category": "hardware",
+      "tags": [
+       "microbes",
+       "bacteria",
+       "biological engineering",
+       "startups",
+       "innovation and entrepreneurship (i&e)",
+       "alumni/ae"
       ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm"
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
+       "credit": "Credit: Courtesy of Concerto Biosciences",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "826ff95d406e8277",
+      "eventId": "632eb9575a93c468",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.8,
-        "topic": 75.0,
-        "novelty": 92.9
+        "recency": 99.2,
+        "topic": 70.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-18T14:00:11Z"
+       "asOf": "2026-12-18T18:44:55Z"
       },
       "tr": {
        "fa": {
-        "title": "اضافه کردن بخش بندی و اشاره بدون متن به vLLM برای Molmo 3",
+        "title": "کنسرتو علوم زیستی از قدرت جوامع میکروبی استفاده می‌کند",
+        "excerpt": "این شرکت ابتدایی که توسط فارغ التحصیلان تاسیس شده است، تراشه ی اندازه تلفن را تجزیه و تحلیل کرده است و 75 میلیون ترکیب مختلف میکروب را برای کمک به توسعه درمان‌ها و سایر محصولات بررسی کرده است.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
+        "at": "2026-12-18T18:59:56Z"
        }
       }
      },

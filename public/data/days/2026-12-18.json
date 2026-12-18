@@ -3,6 +3,795 @@
  "day": "2026-12-18",
  "articles": [
   {
+   "id": "f297deb1ca68aec8",
+   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+   "sourceId": "aws-ml",
+   "sourceName": "AWS Machine Learning Blog",
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "excerpt": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked MET or NOT_MET against it.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T18:44:55Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [
+    "advanced (300)",
+    "amazon sagemaker ai",
+    "announcements"
+   ],
+   "entities": [
+    "amazon"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-1-1.png",
+    "alt": "Scatter plot of 25 deployment options for one model, price per hour on the x axis and p90 latency at 48 concurrent requests on the y axis, with a dashed SLO line at 8.5 seconds. Green circles are unde",
+    "kind": "feed",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+   },
+   "eventId": "f297deb1ca68aec8",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "تعیین اهداف عددی در توصیه‌های نتیجه گیری هوش مصنوعی Amazon SageMaker",
+     "excerpt": "توصیه‌های نتیجه گیری هوش مصنوعی Amazon SageMaker اکنون از اهداف عملکرد عددی پشتیبانی می‌کند. به جای بهینه سازی به سمت یک جهت مانند کمترین هزینه یا کمترین تاخیر، شما دقیق تاخیر، تولید، یا شماره هزینه مورد نیاز برنامه خود را تنظیم می‌کنید و رتبه بندی می‌کنید، توصیه‌های آماده پیاده سازی با علامت MET یا NOT_MET در مقابل آن.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "2229bf4ae61bfef8",
+   "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+   "sourceId": "the-decoder",
+   "sourceName": "The Decoder",
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "excerpt": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T18:34:29Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "models",
+   "tags": [
+    "ai in practice",
+    "artificial intelligence",
+    "gemini 4",
+    "gemini 4 helium",
+    "google",
+    "google gemini"
+   ],
+   "entities": [
+    "anthropic",
+    "google"
+   ],
+   "brand": "gemini",
+   "image": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+    "kind": "feed",
+    "sourceUrl": "https://the-decoder.com/feed/"
+   },
+   "eventId": "2229bf4ae61bfef8",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "گوگل Gemini Helium را راه اندازی می‌کند، یک مدل جدید سریع هوش مصنوعی برای کار روزمره و عوامل هوش مصنوعی",
+     "excerpt": "گوگل Gemini Helium را راه اندازی کرده است، یک مدل هوش مصنوعی سریعتر و ارزان‌تر برای کدگذاری، جریان‌های کاری معمول و عوامل هوش مصنوعی که در موازی کار می‌کنند. در بالاترین موقعیت استدلال، هلیوم با کلود اپوس 5.5 در شاخص هوش تجزیه و تحلیل مصنوعی در حدود یک سوم هزینه مطابقت دارد. مقاله گوگل Gemini Helium را راه اندازی می‌کند، یک مدل جدید سریع هوش مصنوعی برای کار روزمره و عوامل هوش مصنوعی اولین بار در Decoder ظاهر شد.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "892b550766625b01",
+   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore",
+   "sourceId": "aws-ml",
+   "sourceName": "AWS Machine Learning Blog",
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+   "excerpt": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T18:17:12Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [
+    "advanced (300)",
+    "amazon bedrock agentcore",
+    "announcements"
+   ],
+   "entities": [
+    "amazon"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-22669/ML-22669-1.gif",
+    "alt": "Animated overview of agent cost visibility in Amazon Bedrock AgentCore Observability",
+    "kind": "feed",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+   },
+   "eventId": "892b550766625b01",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "درک هزینه‌های عامل هوش مصنوعی: دید هزینه‌های سطح عامل با Amazon Bedrock AgentCore",
+     "excerpt": "عوامل هوش مصنوعی مسیر اجرای خود را در زمان اجرا انتخاب می‌کنند، که باعث می‌شود پیش بینی هزینه‌های آنها دشوار باشد. این اولین پست در یک سری در مورد دید هزینه‌های عامل در Amazon Bedrock AgentCore Observability بررسی می‌شود: چگونه هزینه‌های تخمین زده شده را به عوامل، جلسات، ردیابی‌ها و دوره‌ها نسبت دهیم، هشدار هزینه‌های Amazon CloudWatch را تنظیم کنیم و بهره وری هزینه را با موفقیت کار سنجیم.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "c6611ab657630129",
+   "url": "https://www.youtube.com/shorts/-R7LTOhCTrg",
+   "sourceId": "openai-youtube",
+   "sourceName": "OpenAI (YouTube)",
+   "title": "How GPT-6.3 Astra catches bugs across files",
+   "excerpt": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T18:00:34Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "models",
+   "tags": [],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "https://i2.ytimg.com/vi/-R7LTOhCTrg/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "-R7LTOhCTrg",
+    "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg"
+   },
+   "eventId": "c6611ab657630129",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "چگونه GPT-6.3 Astra بگ‌ها را در فایل‌ها می‌گیرد",
+     "excerpt": "یک تغییر ظاهرا بی ضرر در یک فایل می‌تواند چیزی را در یک فایل دیگر خراب کند. هم بنیانگذار و مدیرعامل CodeRabbit Harjot Gill به اشتراک می‌گذارد که چگونه GPT-6.3 Astra یکی از سخت‌ترین بخش‌های بررسی کد هوش مصنوعی را اداره کرد و ارتباطات بین فایل‌هایی را که مدل‌های دیگر اغلب از دست می‌دهند، پیدا کرد.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "0f252200e3f7321a",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+   "sourceId": "ars-ai",
+   "sourceName": "Ars Technica — AI",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "excerpt": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T17:59:32Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "research",
+   "tags": [
+    "ai",
+    "autonomous underwater vehicles",
+    "europe",
+    "greyshark auv",
+    "nato",
+    "physical ai"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+    "alt": "Two dolphins seen swimming alongside a Greyshark autonomous underwater vehicle during NATO's annual ocean exercise called REPMUS held from August through September 2026.",
+    "credit": "Euroatlas",
+    "kind": "feed",
+    "sourceUrl": "https://arstechnica.com/ai/feed/"
+   },
+   "eventId": "0f252200e3f7321a",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "طایفه‌های بدون سرنشین مثل دلفین‌ها حرف می‌زنند تا ارتباطات نظامی رو در حال شکار زیر آب پنهان کنن",
+     "excerpt": "اروپا هواپیماهای بدون سرنشین \"گرای شارک\" رو برای محافظت از کابل‌های زیرزمینی اینترنت و نقشه برداری از مین‌های دریایی خریداری می‌کنه.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "81712eebd4430177",
+   "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time",
+   "sourceId": "the-decoder",
+   "sourceName": "The Decoder",
+   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+   "excerpt": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too. The article GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time appeared first on The…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T17:43:37Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [
+    "ai in practice",
+    "artificial intelligence",
+    "chatgpt",
+    "openai"
+   ],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png",
+    "kind": "feed",
+    "sourceUrl": "https://the-decoder.com/feed/"
+   },
+   "eventId": "81712eebd4430177",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "GPT-Live-1.2 به ChatGPT اجازه می‌دهد همزمان ببیند، بشنود و صحبت کند",
+     "excerpt": "OpenAI حالت صدای پیشرفته خود را با GPT-Live-1.2 جایگزین کرده است، یک مدل صوتی که به طور بومی ویدئو زنده را پردازش می‌کند. ChatGPT حالا می‌تواند در زمان واقعی به آنچه در دوربین یا در یک صفحه مشترک می‌بیند پاسخ دهد و 15 صدا جدید دریافت می‌کند. توسعه دهندگان اکنون می‌توانند از طریق API به ویدئو دوپلیکس کامل دسترسی داشته باشند. مقاله GPT-Live-1.2 به ChatGPT اجازه می‌دهد همزمان ببیند، بشنود و صحبت کند اولین بار در...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "6b262093565eb112",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
+   "sourceId": "guardian-ai",
+   "sourceName": "The Guardian — Artificial intelligence",
+   "title": "Christmas: never as starry as advertised | Brief letters",
+   "excerpt": "Seasonal advertising | Labour and growth | Towns and bands | A good education Christmas attractions that don’t match their billing may seem modern (‘Best part was leaving’: AI-hyped Christmas winter wonderland leaves families cold, 16 December), but surely they’re as old as Christmas itself. In the nativity story, the magi expect to find a king in a palace and instead find a baby in a manger…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T17:34:25Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "policy",
+   "tags": [
+    "christmas",
+    "ai (artificial intelligence)",
+    "labour",
+    "green party",
+    "economic growth (gdp)",
+    "folk music"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "https://i.guim.co.uk/img/media/fa71fd15b8be9e3c2931f979dadcb03ec2019cb5/124_0_6440_5152/master/6440.jpg?width=700&quality=85&auto=format&fit=max&s=aa4ec3715b4eb7d539c5a05f7d09ed63",
+    "credit": "Photograph: Stefano Madrigali/Getty Images",
+    "kind": "feed",
+    "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+   },
+   "eventId": "6b262093565eb112",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "کریسمس: هیچوقت به اندازه ی نامه‌های تبلیغاتی ستاره ای نیست",
+     "excerpt": "تبلیغات فصلی ۰٫ کار و رشد ۰٫ شهرها و گروه‌ها ۰٫ یک جاذبه‌های کریسمس آموزشی که با صورتحساب آنها مطابقت ندارند ممکن است مدرن به نظر برسد (بهترین قسمت از رفتن بود: سرزمین شگفت انگیز زمستان کریسمس با هوش مصنوعی خانواده‌ها را سرد می‌کند، ۱۶ دسامبر)، اما مطمئناً آنها مثل کریسمس هستند. در داستان تولد، جادوگران انتظار دارند که یک پادشاه را در یک قصر پیدا کنند و در عوض یک نوزاد را در حیاط پیدا کنند...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "a8267de170ff57db",
+   "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
+   "sourceId": "openai-youtube",
+   "sourceName": "OpenAI (YouTube)",
+   "title": "ChatGPT for Marketing | Market beyond your means",
+   "excerpt": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer research and brand guidelines, while partner plugins connect the tools you already use to create ads, draft emails, and measure results. Market beyond your means.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T17:11:39Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "https://i4.ytimg.com/vi/3ZQbp3FMCyA/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "3ZQbp3FMCyA",
+    "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA"
+   },
+   "eventId": "73dd2a7b8870ab58",
+   "related": [
+    "73dd2a7b8870ab58"
+   ],
+   "tr": {
+    "fa": {
+     "title": "ChatGPT برای بازاریابی",
+     "excerpt": "این یه ایمیل بود با ChatGPT برای بازاریابی، تیم‌های هر اندازه می‌توانند یک ایده را به یک کمپین کامل تبدیل کنند. افزونه بازاریابی جدید ما بر اساس تحقیقات مشتری و دستورالعمل‌های برند شما استفاده می‌کند، در حالی که افزونه‌های شریک ابزارهایی را که برای ایجاد تبلیغات، طراحی ایمیل‌ها و اندازه گیری نتایج استفاده می‌کنید، متصل می‌کند. بازار فراتر از توانات",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "b92221d49b5db082",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help",
+   "sourceId": "ars-ai",
+   "sourceName": "Ars Technica — AI",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "excerpt": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T17:00:22Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "research",
+   "tags": [
+    "ai",
+    "science",
+    "anthropic claude",
+    "biology",
+    "syndication"
+   ],
+   "entities": [
+    "anthropic"
+   ],
+   "brand": "claude",
+   "image": {
+    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+    "credit": "Photo illustration by Matteo Della Torre/NurPhoto via Getty Images",
+    "kind": "feed",
+    "sourceUrl": "https://arstechnica.com/ai/feed/"
+   },
+   "eventId": "2fd7c44a922f7b9d",
+   "related": [
+    "2fd7c44a922f7b9d"
+   ],
+   "tr": {
+    "fa": {
+     "title": "انسان میخواد زیست شناسی رو حل کنه به کمک دانشمندان نیاز داره",
+     "excerpt": "یک برنامه جدید تا 100 میلیون دلار برای دنبال کردن حدس‌های بیولوژی که کلود ایجاد کرد پیشنهاد می‌کند.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "8f6c1dc47e7fdc26",
+   "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+   "sourceId": "google-research",
+   "sourceName": "Google Research Blog",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+   "excerpt": "Health & Bioscience",
+   "lang": "en",
+   "publishedAt": "2026-12-18T16:53:57Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "research",
+   "tags": [
+    "health & bioscience",
+    "machine intelligence",
+    "natural language processing"
+   ],
+   "entities": [
+    "google"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
+    "kind": "feed",
+    "sourceUrl": "https://research.google/blog/rss/"
+   },
+   "eventId": "8f6c1dc47e7fdc26",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "فراتر از گوشه بطری: نمونه سازی سریع هوش مصنوعی با مدل Specializer",
+     "excerpt": "بهداشت و علوم زیستی",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "89f58738a1f35be5",
+   "url": "https://www.youtube.com/shorts/yjWvA0INj0I",
+   "sourceId": "verge-youtube",
+   "sourceName": "The Verge (YouTube)",
+   "title": "OpenAI's upgrade to Skydive #Vergecast",
+   "excerpt": "OpenAI claims ChatGPT can use your computer faster than you can with Skydive. But is this something anyone actually wants? Subscribe: http://goo.gl/G5RXGs Like The Verge on Facebook: https://goo.gl/2P1aGc Follow on Twitter: https://goo.gl/XTWX61 Follow on Instagram: https://goo.gl/7ZeLv Watch The Vergecast on YouTube: https://bit.ly/40RFRkg The Vergecast Podcast: https://bit.ly/3WQDexZ Decoder…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T16:52:10Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [],
+   "entities": [
+    "meta",
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "https://i2.ytimg.com/vi/yjWvA0INj0I/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCddiUEpeqJcYeBxX1IVBKvQ"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "yjWvA0INj0I",
+    "url": "https://www.youtube.com/watch?v=yjWvA0INj0I"
+   },
+   "eventId": "89f58738a1f35be5",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "ارتقاء OpenAI به Skydive #Vergecast",
+     "excerpt": "OpenAI ادعا می‌کند که ChatGPT می‌تواند کامپیوتر شما را سریعتر از شما با Skydive استفاده کند. اما آیا این چیزی است که واقعاً کسی می‌خواهد؟ اشتراک گذاری: http://goo.gl/G5RXGs Like The Verge در فیس بوک: https://goo.gl/2P1aGc دنبال کردن در توییتر: https://goo.gl/XTWX61 دنبال کردن در اینستاگرام: https://goo.gl/7ZeLv تماشا کردن The Vergecast در یوتیوب: https://bit.ly/40RFRkg The Vergecast Podcast: https://bit.ly/3WQDexZ Decoder...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "06d6426bd3ada8fe",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option",
+   "sourceId": "ars-ai",
+   "sourceName": "Ars Technica — AI",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "excerpt": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T16:33:45Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "models",
+   "tags": [
+    "ai",
+    "google",
+    "artificial intelligence",
+    "gemini"
+   ],
+   "entities": [
+    "google"
+   ],
+   "brand": "gemini",
+   "image": {
+    "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
+    "credit": "Aurich Lawson",
+    "kind": "feed",
+    "sourceUrl": "https://arstechnica.com/ai/feed/"
+   },
+   "eventId": "06d6426bd3ada8fe",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "هیلیوم دوقلوها امروز در دسترس است، جایگزین دوقلوها 4 هیدروژن یک ماهه",
+     "excerpt": "هیلیوم دوقلو با استفاده از توکن‌های کمتری از هیدروژن بالاتر است.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "cbbf4387ffa6857c",
+   "url": "https://www.youtube.com/shorts/nsE4_iojh9s",
+   "sourceId": "verge-youtube",
+   "sourceName": "The Verge (YouTube)",
+   "title": "Lutnick blames everyone #Vergecast",
+   "excerpt": "Commerce Secretary Howard Lutnick denied any missteps in the crackdown on AI chip smuggling, but his attempts to shift the blame mostly fell flat. Subscribe: http://goo.gl/G5RXGs Like The Verge on Facebook: https://goo.gl/2P1aGc Follow on Twitter: https://goo.gl/XTWX61 Follow on Instagram: https://goo.gl/7ZeLv Watch The Vergecast on YouTube: https://bit.ly/40RFRkg The Vergecast Podcast…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T16:27:46Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "hardware",
+   "tags": [],
+   "entities": [
+    "meta"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://i3.ytimg.com/vi/nsE4_iojh9s/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCddiUEpeqJcYeBxX1IVBKvQ"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "nsE4_iojh9s",
+    "url": "https://www.youtube.com/watch?v=nsE4_iojh9s"
+   },
+   "eventId": "cbbf4387ffa6857c",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "لوتنیک همه را مقصر می‌کند #Vergecast",
+     "excerpt": "هاوارد لوتنیک، وزیر تجارت، هرگونه اشتباه در مبارزه با قاچاق تراشه‌های هوش مصنوعی را انکار کرد، اما تلاش‌های او برای تغییر سرزنش بیشتر شکست خورد. اشتراک گذاری: http://goo.gl/G5RXGs Like The Verge در فیس بوک: https://goo.gl/2P1aGc دنبال کردن در توییتر: https://goo.gl/XTWX61 دنبال کردن در اینستاگرام: https://goo.gl/7ZeLv تماشا کردن Vergecast در یوتیوب: https://bit.ly/40RFRkg Podcast Vergecast...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "63b9fcb70722dd1b",
+   "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+   "sourceId": "openai-youtube",
+   "sourceName": "OpenAI (YouTube)",
+   "title": "Meet Live Video in ChatGPT Voice",
+   "excerpt": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap the live video icon in the top right. Try Live Video in ChatGPT Voice: https://chatgpt.com/voice",
+   "lang": "en",
+   "publishedAt": "2026-12-18T16:24:12Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "https://i4.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "WRarB-E3Yyw",
+    "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw"
+   },
+   "eventId": "63b9fcb70722dd1b",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "با صدای ChatGPT با ویدیو زنده آشنا شوید",
+     "excerpt": "ChatGPT حالا می‌تواند همه را همزمان ببیند، بشنود و صحبت کند. با استفاده از ویدئو زنده در ChatGPT Voice، که توسط GPT-Live-1.2 پشتیبانی می‌شود، می‌توانید به ChatGPT نشان دهید که چه چیزی در اطراف شما است، سوالات بپرسید و به آن بگویید که چه زمانی تماس بگیرید. یک مکالمه صوتی را در برنامه ChatGPT در iOS یا Android آغاز کنید، سپس روی آیکون ویدیو زنده در سمت راست بالا ضربه بزنید. ویدیو زنده را در ChatGPT Voice امتحان کنید: https://chatgpt.com/voice",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "0db37e2109359ad9",
+   "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+   "sourceId": "openai-youtube",
+   "sourceName": "OpenAI (YouTube)",
+   "title": "GPT-Live 1.2 is here",
+   "excerpt": "The API now supports live video input, so you can build voice agents that see, listen, and speak at the same time. Also now powering voice in ChatGPT and Codex.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T16:24:05Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "https://i4.ytimg.com/vi/gTyzGrtjL8Y/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "gTyzGrtjL8Y",
+    "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
+   },
+   "eventId": "0db37e2109359ad9",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "GPT-Live 1.2 اومده",
+     "excerpt": "API حالا از ورودی‌های ویدئویی زنده پشتیبانی می‌کند، بنابراین شما می‌توانید عامل‌های صوتی بسازید که همزمان می‌بینند، گوش می‌دهند و صحبت می‌کنند. هم اکنون به صدا در ChatGPT و کدکس کمک می‌کند.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "632eb9575a93c468",
+   "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+   "sourceId": "mit-news-ai",
+   "sourceName": "MIT News — Artificial intelligence",
+   "title": "Concerto Biosciences is tapping into the power of microbial communities",
+   "excerpt": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T16:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "hardware",
+   "tags": [
+    "microbes",
+    "bacteria",
+    "biological engineering",
+    "startups",
+    "innovation and entrepreneurship (i&e)",
+    "alumni/ae"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT_Concerto-Bio-01-press.jpg?itok=oFdPHHfu",
+    "credit": "Credit: Courtesy of Concerto Biosciences",
+    "kind": "feed",
+    "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+   },
+   "eventId": "632eb9575a93c468",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "کنسرتو علوم زیستی از قدرت جوامع میکروبی استفاده می‌کند",
+     "excerpt": "این شرکت ابتدایی که توسط فارغ التحصیلان تاسیس شده است، تراشه ی اندازه تلفن را تجزیه و تحلیل کرده است و 75 میلیون ترکیب مختلف میکروب را برای کمک به توسعه درمان‌ها و سایر محصولات بررسی کرده است.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "d38a54fd2180d31c",
+   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+   "sourceId": "wired-ai",
+   "sourceName": "WIRED — AI",
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "excerpt": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T16:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "hardware",
+   "tags": [
+    "business",
+    "business / tech culture",
+    "backchannel - nl",
+    "chips",
+    "hardware",
+    "nvidia"
+   ],
+   "entities": [
+    "nvidia"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+   },
+   "eventId": "d38a54fd2180d31c",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "یک سوئیچ کشتن برای تراشه‌های هوش مصنوعی یک کابوس امنیتی است",
+     "excerpt": "دولت ایالات متحده در حال بررسی یک فرمان است که می‌تواند چپس‌های هوش مصنوعی را اگر آنها عبور به مناطق لیست سیاه. کارشناسان امنیتی (و Nvidia) از این ایده متنفرند.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "d714817ae2f94085",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+   "sourceId": "techcrunch-ai",
+   "sourceName": "TechCrunch AI",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "excerpt": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T16:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "business",
+   "tags": [
+    "ai",
+    "chatgpt",
+    "gemini",
+    "openai"
+   ],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "images/fallbacks/business.svg",
+    "kind": "fallback"
+   },
+   "eventId": "d714817ae2f94085",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "OpenAI چت ویدیویی زنده را به ChatGPT اضافه می‌کند",
+     "excerpt": "این بدان معنی است که کاربران می‌توانند ChatGPT را از طریق دوربین تلفن خود نشان دهند تا بر اساس آنچه که می‌بینند پاسخ دریافت کنند.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "44e6186653d1baeb",
+   "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report",
+   "sourceId": "the-decoder",
+   "sourceName": "The Decoder",
+   "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+   "excerpt": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over…",
+   "lang": "en",
+   "publishedAt": "2026-12-18T15:10:36Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "policy",
+   "tags": [
+    "ai in practice",
+    "artificial intelligence",
+    "short news",
+    "anthropic",
+    "claude"
+   ],
+   "entities": [
+    "anthropic"
+   ],
+   "brand": "claude",
+   "image": {
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png",
+    "kind": "feed",
+    "sourceUrl": "https://the-decoder.com/feed/"
+   },
+   "eventId": "44e6186653d1baeb",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "پارلمان بریتانیا به این گزارش \"متروپیک\" اجازه نمی‌دهد",
+     "excerpt": "پارلمان انگلستان در مورد گزارش امنیتی \"متر\" فشار زیادی بر \"انترپیک\" میکنه. لیام بیرن رئیس هیئت می‌خواهد به گزارش در اتاق خونریزی امن دسترسی داشته باشد و پیپ وایت، رئیس گروه \"انترپیک\" در انگلستان را به شهادت دعوت کرده است. انتروپیک قبلاً از تحویل این گزارش یا اجازه دادن به قانونگذاران برای بررسی آن به صورت محرمانه، انکار کرده بود. مقاله ای که پارلمان بریتانیا نمیخواد \"انترروپک\" رو آزاد کنه...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "6e19858f2adf6c16",
+   "url": "https://www.datacenterdynamics.com/en/news/power-requirements-for-ai-data-center-in-maritsa-bulgaria-rise-to-105gw",
+   "sourceId": "datacenter-dynamics",
+   "sourceName": "DatacenterDynamics",
+   "title": "Power requirements for AI data center in Maritsa, Bulgaria, rise to 1.05GW",
+   "excerpt": "Named ‘Titan,’ the project is expected to be constructed in two phases",
+   "lang": "en",
+   "publishedAt": "2026-12-18T14:38:59Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "hardware",
+   "tags": [],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "https://media.datacenterdynamics.com/media/images/GettyImages-1445213382.2e16d0ba.fill-750x500.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.datacenterdynamics.com/en/rss/"
+   },
+   "eventId": "6e19858f2adf6c16",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "نیاز به انرژی برای مرکز داده‌های هوش مصنوعی در مارitsa بلغارستان به 1.05GW افزایش می‌یابد",
+     "excerpt": "به نام \"تیتان\"، انتظار می‌رود این پروژه در دو مرحله ساخته شود.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
    "id": "8b0f41d012e29188",
    "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
    "sourceId": "guardian-ai",
@@ -866,6 +1655,76 @@
    }
   },
   {
+   "id": "3aeade938fbaf241",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "sourceId": "openai-news",
+   "sourceName": "OpenAI News",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T08:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [
+    "release"
+   ],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "images/fallbacks/products.svg",
+    "kind": "fallback"
+   },
+   "eventId": "3aeade938fbaf241",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "معرفی GPT-Live-1.2 با ویدیو دوپلکس کامل",
+     "excerpt": "GPT-Live-1.2 ویدئو دوپلیکس کامل را به ChatGPT و API OpenAI می‌آورد. می‌تواند آنچه را که در حال شنیدن و پاسخ دادن به شما در زمان واقعی به اشتراک می‌گذارید را ببیند.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
+   "id": "d7e1ba763c15f50e",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "sourceId": "openai-news",
+   "sourceName": "OpenAI News",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T08:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "models",
+   "tags": [
+    "engineering"
+   ],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "images/fallbacks/models.svg",
+    "kind": "fallback"
+   },
+   "eventId": "d7e1ba763c15f50e",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "چگونه ما UI هوشمند را در ChatGPT ساخته ایم",
+     "excerpt": "یاد بگیرید که چگونه OpenAI UI هوشمند را در ChatGPT با استفاده از فرمت پاسخ جدید، کامپایلر طرف سرور، زمان اجرا مشتری و رندرهای بومی سیستم عامل ساخته است.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
+    }
+   }
+  },
+  {
    "id": "dee8166e326f6196",
    "url": "https://www.datacenterdynamics.com/en/marketwatch/the-new-economics-of-ai-infrastructure",
    "sourceId": "datacenter-dynamics",
@@ -1292,6 +2151,43 @@
      "title": "بهترین آداپتورهای Qwen4: یک آداپتور LoRA برای کدگذاری موثر در هر سطح استدلال",
      "engine": "nllb-200-distilled-600M",
      "at": "2026-12-18T13:59:55Z"
+    }
+   }
+  },
+  {
+   "id": "73dd2a7b8870ab58",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "sourceId": "openai-news",
+   "sourceName": "OpenAI News",
+   "title": "Market beyond your means",
+   "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "lang": "en",
+   "publishedAt": "2026-12-18T00:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-18T18:59:56Z",
+   "day": "2026-12-18",
+   "category": "products",
+   "tags": [
+    "product"
+   ],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "images/fallbacks/products.svg",
+    "kind": "fallback"
+   },
+   "eventId": "73dd2a7b8870ab58",
+   "related": [
+    "a8267de170ff57db"
+   ],
+   "tr": {
+    "fa": {
+     "title": "بازار فراتر از امکانات شما",
+     "excerpt": "از ChatGPT برای بازاریابی برای تبدیل تحقیقات مشتری به خلاصه‌های کمپین، ایمیل‌های برند، تبلیغات و فیلم‌ها با افزونه بازاریابی جدید استفاده کنید.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-18T18:59:56Z"
     }
    }
   }
