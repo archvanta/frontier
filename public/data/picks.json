@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-18T07:00:02Z",
+ "asOf": "2026-12-18T13:45:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,351 +10,363 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-17T07:00:02Z",
-   "to": "2026-12-18T07:00:02Z",
+   "from": "2026-12-17T13:45:00Z",
+   "to": "2026-12-18T13:45:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "e86c773126ef292a",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "excerpt": "",
+      "id": "c6dacd8825f07aea",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Anthropic paid UK staff £1.2m on average last year",
+      "excerpt": "AI developer known for chatbot Claude spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year prior, when the average package stood at £560,000. Continue reading...",
       "lang": "en",
-      "publishedAt": "2026-12-18T05:00:13Z",
+      "publishedAt": "2026-12-18T13:45:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T06:44:06Z",
+      "fetchedAt": "2026-12-18T13:59:55Z",
       "day": "2026-12-18",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface",
-       "nvidia"
+      "category": "models",
+      "tags": [
+       "anthropic",
+       "dario amodei",
+       "technology",
+       "business",
+       "ai (artificial intelligence)",
+       "computing"
       ],
-      "brand": null,
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/69d3b8f1ff3dcb003329920a/b7s-be0ljn8ThuMAeMc-f.jpeg",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+       "url": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=700&quality=85&auto=format&fit=max&s=92d775175d6f69cebb79048717731096",
+       "credit": "Photograph: Dado Ruvić/Reuters",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "e86c773126ef292a",
+      "eventId": "c6dacd8825f07aea",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 67.6,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 89.1,
-        "topic": 75.0,
-        "novelty": 78.6
+        "recency": 100.0,
+        "topic": 100.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
-        "title": "ASR عربی با NVIDIA Nemotron 3.5 نقل: چرا زبان فوری مهم است",
+        "title": "انتروپیک در سال گذشته به طور متوسط 1.2 میلیون پوند به کارکنان انگلستان پرداخت کرد",
+        "excerpt": "کلاود، توسعه دهنده هوش مصنوعی شناخته شده به خاطر چت روت، در سال ۲۰۲۵ ۱۲۰.۸ میلیون پوند را برای ۱۰۳ کارمندش که در بریتانیا کار می‌کنند صرف کرد. کارکنان Anthropic در سال گذشته به طور متوسط ۱.۲ میلیون پوند پرداخت شدند، زیرا رشد سریع هوش مصنوعی دستمزد در بخش فناوری را به اوج‌های جدید می‌رساند. این تقریبا دو برابر هزینه ای است که توسعه دهنده هوش مصنوعی در سال قبل در انگلستان برای حقوق کارکنان خرج کرد، زمانی که بسته متوسط ۵۶۰ هزار پوند بود. ادامه مطلب...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T06:44:06Z"
+        "at": "2026-12-18T13:59:55Z"
        }
       }
      },
      "rank": 1,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "fbab2927a803807c",
-      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Keep the day moving | with ChatGPT",
-      "excerpt": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat.",
+      "id": "02561d1ceccc250f",
+      "url": "https://www.youtube.com/watch?v=q3hoZCmV73s",
+      "sourceId": "verge-youtube",
+      "sourceName": "The Verge (YouTube)",
+      "title": "Nvidia’s China problem keeps getting worse | The Vergecast",
+      "excerpt": "It’s the last Friday episode of 2026! David and Nilay celebrate by watching and discussing a Senate hearing featuring Commerce Secretary Howard Lutnick trying to explain what's going on with Nvidia and China. Then the hosts dig into ChatGPT Skydive, and whether an elaborate hack can ever be the future of AI. Finally, it's time for Brendan Carr is a Dummy, and a moment to revisit our 2026…",
       "lang": "en",
-      "publishedAt": "2026-12-17T22:32:30Z",
+      "publishedAt": "2026-12-18T13:00:20Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T00:45:34Z",
-      "day": "2026-12-17",
-      "category": "models",
+      "fetchedAt": "2026-12-18T13:59:55Z",
+      "day": "2026-12-18",
+      "category": "policy",
       "tags": [],
       "entities": [
+       "nvidia",
        "openai"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/G0-g_luTZMc/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/q3hoZCmV73s/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCddiUEpeqJcYeBxX1IVBKvQ"
       },
       "video": {
        "provider": "youtube",
-       "id": "G0-g_luTZMc",
-       "url": "https://www.youtube.com/watch?v=G0-g_luTZMc"
+       "id": "q3hoZCmV73s",
+       "url": "https://www.youtube.com/watch?v=q3hoZCmV73s"
       },
-      "eventId": "fbab2927a803807c",
+      "eventId": "02561d1ceccc250f",
       "related": [],
       "score": {
-       "total": 64.8,
+       "total": 64.6,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 61.3,
-        "topic": 100.0,
-        "novelty": 75.0
+        "recency": 95.8,
+        "topic": 85.0,
+        "novelty": 86.7
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
-        "title": "روز رو با ChatGPT ادامه بده",
-        "excerpt": "ChatGPT می‌تواند به شما در درک اسناد پیچیده در زمان واقعی در حال حرکت کمک کند تا بتوانید در طول روز خود حرکت کنید و حرکت بعدی خود را بدون از دست دادن ضربان بدانید.",
+        "title": "مشکل ایندیا در چین بدتر میشه",
+        "excerpt": "آخرین قسمت جمعه سال 2026ه! دیوید و نایلی با تماشا کردن و بحث درباره جلسات مجلس سنا با حضور وزیر تجارت هاوارد لوتنیک در تلاش برای توضیح آنچه در حال رخ دادن با Nvidia و چین است جشن می‌گیرند. پس میزبان‌ها به چت جی پی تی اسکای دیو وارد می‌شوند و می‌دانند که آیا یک هک پیچیده می‌تواند آینده ی هوش مصنوعی باشد. بالاخره وقتش رسیده که \"برندن کار\" یه احمق باشه و لحظه ای برای بازنگری از سال ۲۰۲۶...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T00:45:34Z"
+        "at": "2026-12-18T13:59:55Z"
        }
       }
      },
      "rank": 2,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "dfe7d8050536db18",
-      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Make a thought a thing | with ChatGPT",
-      "excerpt": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
+      "id": "6fcaad83a4bba18b",
+      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Doctors fear AI could hurt patients, but they’re still training it",
+      "excerpt": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. “I can at least try my best to…",
       "lang": "en",
-      "publishedAt": "2026-12-17T22:32:30Z",
+      "publishedAt": "2026-12-18T12:51:48Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T00:45:34Z",
-      "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "fetchedAt": "2026-12-18T13:59:55Z",
+      "day": "2026-12-18",
+      "category": "policy",
+      "tags": [
+       "doctors",
+       "ai (artificial intelligence)",
+       "technology",
+       "healthcare industry",
+       "health"
       ],
-      "brand": "openai",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://i2.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
+       "url": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=700&quality=85&auto=format&fit=max&s=ee58406cf12592edd2f991b535dd5e84",
+       "credit": "Photograph: Carolyn Fong/The Guardian",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "ag_WUtb08j8",
-       "url": "https://www.youtube.com/watch?v=ag_WUtb08j8"
-      },
-      "eventId": "dfe7d8050536db18",
+      "eventId": "6fcaad83a4bba18b",
       "related": [],
       "score": {
        "total": 63.9,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 61.3,
-        "topic": 100.0,
-        "novelty": 66.7
+        "recency": 95.0,
+        "topic": 85.0,
+        "novelty": 81.8
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
-        "title": "فکر کن با چت جی پی تی کار کنی",
-        "excerpt": "منظوری داری؟ ChatGPT می‌تواند ایده شما را در زمان واقعی به زندگی برساند و سپس سایت‌ها را مرور کند تا به شما کمک کند تا آن را در مقابل افرادی که می‌توانند کمک کنند تا آن را واقعی کنند، ارائه دهید.",
+        "title": "دکترها میترسن هوش مصنوعی میتونه به بیماران صدمه بزنه اما هنوز داره آموزشش میده",
+        "excerpt": "از طریق مختلف پلتفرم‌های جدید هوش مصنوعی، پزشکان به چاتبات‌های مربی برای ارائه پاسخ‌های تأیید شده توسط کارشناسان، خواندن اسکن‌ها و کمک به تشخیص بیماری‌ها در حدود 20 ساعت در هفته، جفری هوانگ از مراقبت از بیماران دور می‌شود تا مدل‌های هوش مصنوعی را برای تفسیر اسکن‌های CT و MRI مانند یک رادیولوژیست آموزش دهد. شکل دادن به تکنولوژی از درون دارای مزیت است. حداقل میتونم بهترین تلاشم رو بکشم تا...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T00:45:34Z"
+        "at": "2026-12-18T13:59:55Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "e3eedc50e8c78180",
-      "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "How to make better 3D apps with Gemini and Nano Banana",
-      "excerpt": "Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google Antigravity. What the video covers: *Drafting a scene as an image with Nano Banana before writing any 3D code *Handing that image to Gemini to recreate the scene as an interactive 3D world *Using Nano…",
+      "id": "8de3cb6e49ccbd4a",
+      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "excerpt": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
       "lang": "en",
-      "publishedAt": "2026-12-17T20:00:13Z",
+      "publishedAt": "2026-12-18T10:30:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
+      "fetchedAt": "2026-12-18T13:59:55Z",
+      "day": "2026-12-18",
+      "category": "research",
+      "tags": [
+       "politics",
+       "politics / politics news",
+       "privacy",
+       "ethics",
+       "security research",
+       "artificial intelligence"
       ],
-      "brand": "gemini",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://i2.ytimg.com/vi/Qk0JZ5ca6oU/hqdefault.jpg",
+       "url": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "Qk0JZ5ca6oU",
-       "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU"
-      },
-      "eventId": "e3eedc50e8c78180",
+      "eventId": "8de3cb6e49ccbd4a",
       "related": [],
       "score": {
-       "total": 62.7,
+       "total": 62.0,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 53.0,
-        "topic": 100.0,
-        "novelty": 71.4
+        "recency": 82.9,
+        "topic": 80.0,
+        "novelty": 93.8
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه برنامه‌های 3D بهتری با Gemini و Nano Banana بسازیم",
-        "excerpt": "ژنویف هکسنز از گوگل دیپ مایند سه راه برای استفاده از نانو بانان برای ارتقاء برنامه‌های 3D ساخته شده با دوقلوها را به اشتراک می‌گذارد. این ویدیو را ببینید تا بیشتر بدانید و جریان کار را در Google AI Studio و Google Antigravity امتحان کنید. چیزی که این ویدیو پوشش می‌دهد: * طراحی یک صحنه به عنوان یک تصویر با نانو موز قبل از نوشتن هر کد 3D * ارسال این تصویر به دوقلوها برای بازسازی صحنه به عنوان یک دنیای 3D تعاملی * استفاده از نانو...",
+        "title": "شما می‌توانید یک محقق هوش مصنوعی چندجانبه با مجوز کاملاً مخفی باشید، کارشناسان می‌گویند",
+        "excerpt": "تا وقتی که در مورد پولیکول صادق باشی و اهمیتی نداری اگه مامانت بفهمه",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
+        "at": "2026-12-18T13:59:55Z"
        }
       }
      },
      "rank": 4,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "4f53b7c642df2c03",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "excerpt": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+      "id": "d073ae5fe29f631d",
+      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+      "excerpt": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new…",
       "lang": "en",
-      "publishedAt": "2026-12-17T21:00:00Z",
+      "publishedAt": "2026-12-18T13:22:46Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T21:31:37Z",
-      "day": "2026-12-17",
-      "category": "research",
+      "fetchedAt": "2026-12-18T13:59:55Z",
+      "day": "2026-12-18",
+      "category": "models",
       "tags": [
-       "research",
+       "ai in practice",
        "artificial intelligence",
-       "mobile devices",
-       "energy",
-       "computing",
-       "machine learning"
+       "short news",
+       "agents",
+       "benchmarks"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
-       "credit": "Image: Alex Shipps/MIT CSAIL, using assets from AdobeStock.",
+       "url": "https://the-decoder.com/wp-content/uploads/2026/08/Agent-Skill-Pick.png",
        "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "sourceUrl": "https://the-decoder.com/feed/"
       },
-      "eventId": "4f53b7c642df2c03",
+      "eventId": "d073ae5fe29f631d",
       "related": [],
       "score": {
-       "total": 62.3,
+       "total": 61.9,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 56.1,
-        "topic": 80.0,
-        "novelty": 90.9
+        "recency": 97.9,
+        "topic": 100.0,
+        "novelty": 92.9
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
-        "title": "برای تطبیق یک مدل هوش مصنوعی به یک دستگاه کوچک، یادداشت‌های آموزشی را خلاصه نگه دارید",
-        "excerpt": "مدل‌های هوش مصنوعی تمایل دارند تمام محاسبات خود را در طول آموزش بنویسند، اما یک روش جدید به آنها کمک می‌کند که این محاسبات را خلاصه کنند و حافظه را در سخت افزار با قدرت محاسباتی محدود ذخیره کنند.",
+        "title": "ماموران هوش مصنوعی شخصی در تست‌های جدید PSI Bench Scale Labs با نشانه‌های اجتماعی و صداقت برخورد می‌کنند",
+        "excerpt": "آزمایشگاه‌های مقیاس با استفاده از PSI Bench آزمایش می‌کنند که چگونه عوامل هوش مصنوعی وظایف روزمره واقعی را در طول روزها و هفته‌ها از تقویم‌ها تا چت‌های گروهی انجام می‌دهند. نتیجه: حتی بهترین مدل GPT 6.3 Astra، تنها حدود 52 درصد از 85 کار را حل می‌کند. ماموران به خصوص از آگاهی اجتماعی و نظم و انضباطی که قبل از عمل از آنها خواسته می‌شود، محروم هستند. مقاله ای که عوامل هوش مصنوعی شخصی روی نشانه‌های اجتماعی و صداقت در آزمایشگاه‌های مقیاس جدید...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T21:31:37Z"
+        "at": "2026-12-18T13:59:55Z"
        }
       }
      },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-3",
       "first-report",
-      "top-factor-reliability"
+      "top-factor-recency"
      ]
     },
     {
      "article": {
-      "id": "59f1bf3e6f68d026",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "excerpt": "",
+      "id": "2d01740fb775e6fe",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "excerpt": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI",
       "lang": "en",
-      "publishedAt": "2026-12-17T22:51:03Z",
+      "publishedAt": "2026-12-18T13:00:03Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T00:45:34Z",
-      "day": "2026-12-17",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface",
-       "nvidia"
+      "fetchedAt": "2026-12-18T13:59:55Z",
+      "day": "2026-12-18",
+      "category": "research",
+      "tags": [
+       "ai",
+       "anthropic",
+       "news",
+       "science"
       ],
-      "brand": null,
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "59f1bf3e6f68d026",
+      "eventId": "2d01740fb775e6fe",
       "related": [],
       "score": {
-       "total": 61.4,
+       "total": 61.5,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 62.5,
-        "topic": 75.0,
-        "novelty": 76.9
+        "recency": 95.8,
+        "topic": 80.0,
+        "novelty": 63.6
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
-        "title": "تنظیم دقیق NVIDIA Nemotron 3.5 تصمیم برای انتقال مدل در عوامل",
+        "title": "انسان شناسی میخواد دانشمندان هزاران کشف زیست شناسی کلود را آزمایش کنند",
+        "excerpt": "انتروپک می‌گوید عوامل هوش مصنوعی کلاود آن \"ده‌ها هزار\" کشف بالقوه در زیست شناسی ایجاد کرده اند. حالا، این شرکت به دانشمندان انسانی نیاز دارد تا به آزمایش \"تخمینات\" کلاود در دنیای واقعی کمک کنند، و تا ۱۰۰ میلیون دلار کمک مالی برای تشویق آنها به انجام این کار ارائه می‌دهد. در یک پست وبلاگ منتشر شده روز پنجشنبه، هوش مصنوعی",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T00:45:34Z"
+        "at": "2026-12-18T13:59:55Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -362,8 +374,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-11T07:00:02Z",
-   "to": "2026-12-18T07:00:02Z",
+   "from": "2026-12-11T13:45:00Z",
+   "to": "2026-12-18T13:45:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -398,15 +410,15 @@
       "eventId": "fbab2927a803807c",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.2,
+        "recency": 86.4,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -457,15 +469,15 @@
       "eventId": "744102fd44d5a504",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.7,
+        "recency": 82.2,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -516,15 +528,15 @@
       "eventId": "dfe7d8050536db18",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.2,
+        "recency": 86.4,
         "topic": 100.0,
         "novelty": 66.7
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -536,6 +548,59 @@
       }
      },
      "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "2bce7c1a02278a90",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T13:59:55Z",
+      "day": "2026-12-18",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters"
+      },
+      "eventId": "2bce7c1a02278a90",
+      "related": [],
+      "score": {
+       "total": 68.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 87.6,
+        "topic": 75.0,
+        "novelty": 94.1
+       },
+       "asOf": "2026-12-18T13:45:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بهترین آداپتورهای Qwen4: یک آداپتور LoRA برای کدگذاری موثر در هر سطح استدلال",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T13:59:55Z"
+       }
+      }
+     },
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -571,15 +636,15 @@
       "eventId": "7379159793efdd5e",
       "related": [],
       "score": {
-       "total": 69.3,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.4,
+        "recency": 81.9,
         "topic": 85.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -590,7 +655,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -631,15 +696,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 69.2,
+       "total": 68.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.8,
+        "recency": 85.1,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -650,7 +715,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -686,74 +751,21 @@
       "eventId": "e86c773126ef292a",
       "related": [],
       "score": {
-       "total": 68.7,
+       "total": 67.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.1,
+        "recency": 91.9,
         "topic": 75.0,
         "novelty": 78.6
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
         "title": "ASR عربی با NVIDIA Nemotron 3.5 نقل: چرا زبان فوری مهم است",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-18T06:44:06Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "826ff95d406e8277",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:24:18Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm"
-      },
-      "eventId": "826ff95d406e8277",
-      "related": [],
-      "score": {
-       "total": 68.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 89.4,
-        "topic": 75.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-12-18T07:00:02Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "اضافه کردن بخش بندی و اشاره بدون متن به vLLM برای Molmo 3",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
@@ -797,15 +809,15 @@
       "eventId": "8485ed6425a7fb12",
       "related": [],
       "score": {
-       "total": 68.2,
+       "total": 67.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.2,
+        "recency": 82.7,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -827,8 +839,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-18T07:00:02Z",
-   "to": "2026-12-18T07:00:02Z",
+   "from": "2026-11-18T13:45:00Z",
+   "to": "2026-12-18T13:45:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -867,15 +879,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 75.2,
+       "total": 74.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 78.5,
+        "recency": 76.9,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -928,15 +940,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 74.9,
+       "total": 74.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 78.0,
+        "recency": 76.5,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -990,15 +1002,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 72.3,
+       "total": 72.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 64.1,
+        "recency": 62.9,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1049,15 +1061,15 @@
       "eventId": "744102fd44d5a504",
       "related": [],
       "score": {
-       "total": 72.2,
+       "total": 71.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.1,
+        "recency": 94.3,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1107,15 +1119,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 71.4,
+       "total": 71.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 88.8,
+        "recency": 87.1,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1163,15 +1175,15 @@
       "eventId": "7379159793efdd5e",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.0,
+        "recency": 94.2,
         "topic": 85.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1223,15 +1235,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.2,
+        "recency": 95.3,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1243,6 +1255,59 @@
       }
      },
      "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "2bce7c1a02278a90",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T13:59:55Z",
+      "day": "2026-12-18",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters"
+      },
+      "eventId": "2bce7c1a02278a90",
+      "related": [],
+      "score": {
+       "total": 69.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.1,
+        "topic": 75.0,
+        "novelty": 94.1
+       },
+       "asOf": "2026-12-18T13:45:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بهترین آداپتورهای Qwen4: یک آداپتور LoRA برای کدگذاری موثر در هر سطح استدلال",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T13:59:55Z"
+       }
+      }
+     },
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1286,15 +1351,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 70.1,
+       "total": 69.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 78.3,
+        "recency": 76.8,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
@@ -1305,7 +1370,7 @@
        }
       }
      },
-     "rank": 8,
+     "rank": 9,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -1341,78 +1406,19 @@
       "eventId": "826ff95d406e8277",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.7,
+        "recency": 94.8,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-18T07:00:02Z"
+       "asOf": "2026-12-18T13:45:00Z"
       },
       "tr": {
        "fa": {
         "title": "اضافه کردن بخش بندی و اشاره بدون متن به vLLM برای Molmo 3",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "8485ed6425a7fb12",
-      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
-      "sourceId": "deepmind-youtube",
-      "sourceName": "Google DeepMind (YouTube)",
-      "title": "A look back at AI in 2026 with Hannah Fry",
-      "excerpt": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science…",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:00:28Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i1.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "l3FJZzTTXl0",
-       "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0"
-      },
-      "eventId": "8485ed6425a7fb12",
-      "related": [],
-      "score": {
-       "total": 69.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 96.3,
-        "topic": 80.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-18T07:00:02Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "نگاهی به هوش مصنوعی در سال 2026 با هانا فرا",
-        "excerpt": "تموم شد! سال ۲۰۲۶ یک سال تاریخی برای تحقیقات هوش مصنوعی بوده است از درک مغز انسان و پیش بینی آب و هوا شدید تا کشف اینکه چگونه مدل‌ها استدلال می‌کنند و جهان پس از هوش مصنوعی چگونه می‌تواند باشد. در این قسمت ویژه سال بررسی گوگل DeepMind: The Podcast، پروفسور هانا فری لحظات برجسته و مکالمات در سراسر گوگل DeepMind را بررسی می‌کند تا به چگونگی هوش مصنوعی و علم...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-17T20:38:08Z"
        }
