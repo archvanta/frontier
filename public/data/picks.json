@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-17T21:19:42Z",
+ "asOf": "2026-12-18T00:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,63 +10,121 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-16T21:19:42Z",
-   "to": "2026-12-17T21:19:42Z",
+   "from": "2026-12-17T00:00:00Z",
+   "to": "2026-12-18T00:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "4f53b7c642df2c03",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "excerpt": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+      "id": "fbab2927a803807c",
+      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Keep the day moving | with ChatGPT",
+      "excerpt": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat.",
       "lang": "en",
-      "publishedAt": "2026-12-17T21:00:00Z",
+      "publishedAt": "2026-12-17T22:32:30Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T21:31:37Z",
+      "fetchedAt": "2026-12-18T00:45:34Z",
       "day": "2026-12-17",
-      "category": "research",
-      "tags": [
-       "research",
-       "artificial intelligence",
-       "mobile devices",
-       "energy",
-       "computing",
-       "machine learning"
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
       ],
-      "entities": [],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
-       "credit": "Image: Alex Shipps/MIT CSAIL, using assets from AdobeStock.",
+       "url": "https://i4.ytimg.com/vi/G0-g_luTZMc/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
-      "eventId": "4f53b7c642df2c03",
+      "video": {
+       "provider": "youtube",
+       "id": "G0-g_luTZMc",
+       "url": "https://www.youtube.com/watch?v=G0-g_luTZMc"
+      },
+      "eventId": "fbab2927a803807c",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 70.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.1,
-        "topic": 80.0,
-        "novelty": 90.9
+        "recency": 91.9,
+        "topic": 100.0,
+        "novelty": 75.0
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "برای تطبیق یک مدل هوش مصنوعی به یک دستگاه کوچک، یادداشت‌های آموزشی را خلاصه نگه دارید",
-        "excerpt": "مدل‌های هوش مصنوعی تمایل دارند تمام محاسبات خود را در طول آموزش بنویسند، اما یک روش جدید به آنها کمک می‌کند که این محاسبات را خلاصه کنند و حافظه را در سخت افزار با قدرت محاسباتی محدود ذخیره کنند.",
+        "title": "روز رو با ChatGPT ادامه بده",
+        "excerpt": "ChatGPT می‌تواند به شما در درک اسناد پیچیده در زمان واقعی در حال حرکت کمک کند تا بتوانید در طول روز خود حرکت کنید و حرکت بعدی خود را بدون از دست دادن ضربان بدانید.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T21:31:37Z"
+        "at": "2026-12-18T00:45:34Z"
        }
       }
      },
      "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "dfe7d8050536db18",
+      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Make a thought a thing | with ChatGPT",
+      "excerpt": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
+      "lang": "en",
+      "publishedAt": "2026-12-17T22:32:30Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T00:45:34Z",
+      "day": "2026-12-17",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "ag_WUtb08j8",
+       "url": "https://www.youtube.com/watch?v=ag_WUtb08j8"
+      },
+      "eventId": "dfe7d8050536db18",
+      "related": [],
+      "score": {
+       "total": 70.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 91.9,
+        "topic": 100.0,
+        "novelty": 66.7
+       },
+       "asOf": "2026-12-18T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "فکر کن با چت جی پی تی کار کنی",
+        "excerpt": "منظوری داری؟ ChatGPT می‌تواند ایده شما را در زمان واقعی به زندگی برساند و سپس سایت‌ها را مرور کند تا به شما کمک کند تا آن را در مقابل افرادی که می‌توانند کمک کنند تا آن را واقعی کنند، ارائه دهید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T00:45:34Z"
+       }
+      }
+     },
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -106,79 +164,20 @@
       "eventId": "e3eedc50e8c78180",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 68.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.6,
+        "recency": 79.4,
         "topic": 100.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "چگونه برنامه‌های 3D بهتری با Gemini و Nano Banana بسازیم",
         "excerpt": "ژنویف هکسنز از گوگل دیپ مایند سه راه برای استفاده از نانو بانان برای ارتقاء برنامه‌های 3D ساخته شده با دوقلوها را به اشتراک می‌گذارد. این ویدیو را ببینید تا بیشتر بدانید و جریان کار را در Google AI Studio و Google Antigravity امتحان کنید. چیزی که این ویدیو پوشش می‌دهد: * طراحی یک صحنه به عنوان یک تصویر با نانو موز قبل از نوشتن هر کد 3D * ارسال این تصویر به دوقلوها برای بازسازی صحنه به عنوان یک دنیای 3D تعاملی * استفاده از نانو...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "744102fd44d5a504",
-      "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
-      "sourceId": "anthropic-youtube",
-      "sourceName": "Anthropic (YouTube)",
-      "title": "The latest from our biology team",
-      "excerpt": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:24:23Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/mY9lemOtqmU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "mY9lemOtqmU",
-       "url": "https://www.youtube.com/watch?v=mY9lemOtqmU"
-      },
-      "eventId": "744102fd44d5a504",
-      "related": [],
-      "score": {
-       "total": 68.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 79.7,
-        "topic": 100.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-17T21:19:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آخرین اطلاعات از تیم بیولوژی ما",
-        "excerpt": "از وقتی که آخرین قسمتمون رو ضبط کردیم، کار تیم بیولوژی ما با کلاود سرعت رو بالا برد. پروژکتور ما قبل از یه خبر بزرگ با تیم تماس گرفت. میخوای از هوش مصنوعی چی بدونی؟ سوالات خود را به podcast@anthropic.com بفرستید. https://anthropic.com/podcast/the-last-from-our-biology-team",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-17T20:38:08Z"
        }
@@ -194,56 +193,111 @@
     },
     {
      "article": {
-      "id": "80626ec2ed07e34d",
-      "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
-      "excerpt": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates. CodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and…",
+      "id": "4f53b7c642df2c03",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "excerpt": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
       "lang": "en",
-      "publishedAt": "2026-12-17T18:00:11Z",
+      "publishedAt": "2026-12-17T21:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
+      "fetchedAt": "2026-12-17T21:31:37Z",
       "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "category": "research",
+      "tags": [
+       "research",
+       "artificial intelligence",
+       "mobile devices",
+       "energy",
+       "computing",
+       "machine learning"
       ],
-      "brand": "openai",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://i4.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
+       "credit": "Image: Alex Shipps/MIT CSAIL, using assets from AdobeStock.",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "OdtnEOckO10",
-       "url": "https://www.youtube.com/watch?v=OdtnEOckO10"
-      },
-      "eventId": "80626ec2ed07e34d",
+      "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 68.6,
+       "total": 67.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.5,
-        "topic": 100.0,
-        "novelty": 71.4
+        "recency": 84.1,
+        "topic": 80.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه CodeRabbit GPT-6.3 Astra را در هزاران درخواست کشیدن آزمایش کرد",
-        "excerpt": "کد رابیت هزاران درخواست کشیدن از پروژه‌های منبع باز را تکرار کرد تا ببیند که GPT-6.3 Astra چگونه می‌تواند اشکال را که چندین فایل را پوشش می‌دهد، شناسایی کند. در آزمایش‌های اولیه، آسترا تقریباً 20٪ بیشتر از نسل قبلی آسترا و سول با تکرار کمتر، نظرات بررسی کد را تولید کرد. هم بنیانگذار و مدیرعامل CodeRabbit Harjot Gill به اشتراک گذاشته جایی که او بزرگترین پیشرفت‌ها را در بررسی کد هوش مصنوعی مشاهده کرد و...",
+        "title": "برای تطبیق یک مدل هوش مصنوعی به یک دستگاه کوچک، یادداشت‌های آموزشی را خلاصه نگه دارید",
+        "excerpt": "مدل‌های هوش مصنوعی تمایل دارند تمام محاسبات خود را در طول آموزش بنویسند، اما یک روش جدید به آنها کمک می‌کند که این محاسبات را خلاصه کنند و حافظه را در سخت افزار با قدرت محاسباتی محدود ذخیره کنند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
+        "at": "2026-12-17T21:31:37Z"
        }
       }
      },
      "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "59f1bf3e6f68d026",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-17T22:51:03Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T00:45:34Z",
+      "day": "2026-12-17",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface",
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
+      },
+      "eventId": "59f1bf3e6f68d026",
+      "related": [],
+      "score": {
+       "total": 67.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 93.6,
+        "topic": 75.0,
+        "novelty": 76.9
+       },
+       "asOf": "2026-12-18T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "تنظیم دقیق NVIDIA Nemotron 3.5 تصمیم برای انتقال مدل در عوامل",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T00:45:34Z"
+       }
+      }
+     },
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -278,79 +332,19 @@
       "eventId": "826ff95d406e8277",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 65.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.5,
+        "recency": 76.7,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "اضافه کردن بخش بندی و اشاره بدون متن به vLLM برای Molmo 3",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "21ad56452f5f5726",
-      "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Calling your dot from Apple CarPlay",
-      "excerpt": "On his drive home, Romain calls his dot, Croissant, through Apple CarPlay to get ready for a talk. Who’s in the audience, and what would they want to hear? Before they hang up, Croissant spots a demo and two developer docs that still use an older model. Romain asks it to update them for GPT Live 1.1, test the demo, and open a draft pull request for review.",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:13:07Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "products",
-      "tags": [],
-      "entities": [
-       "apple",
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/ATvEGA9jpeM/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "ATvEGA9jpeM",
-       "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM"
-      },
-      "eventId": "21ad56452f5f5726",
-      "related": [],
-      "score": {
-       "total": 67.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 93.8,
-        "topic": 65.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-17T21:19:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تماس با نقطه از Apple CarPlay",
-        "excerpt": "در حال سفر به خانه، رومین از طریق اپل کارپلی به نقطه خود، کروسان، زنگ می‌زند تا برای سخنرانی آماده شود. چه کسانی در بین مخاطبان هستند و چه چیزی می‌خواهند بشنوند؟ قبل از بسته شدن، کروسان یک نمایش و دو مستند توسعه دهنده را که هنوز از یک مدل قدیمی استفاده می‌کنند، می‌بیند. رومین از آن می‌خواهد که آنها را برای GPT Live 1.1 به روز کند، دمو را آزمایش کند و یک پیش نویس را برای بررسی باز کند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-17T20:38:08Z"
        }
@@ -367,10 +361,69 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-10T21:19:42Z",
-   "to": "2026-12-17T21:19:42Z",
+   "from": "2026-12-11T00:00:00Z",
+   "to": "2026-12-18T00:00:00Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "fbab2927a803807c",
+      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Keep the day moving | with ChatGPT",
+      "excerpt": "ChatGPT can help you understand complex documents in real time on the go so you can move through your day and know your next move without missing a beat.",
+      "lang": "en",
+      "publishedAt": "2026-12-17T22:32:30Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T00:45:34Z",
+      "day": "2026-12-17",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/G0-g_luTZMc/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "G0-g_luTZMc",
+       "url": "https://www.youtube.com/watch?v=G0-g_luTZMc"
+      },
+      "eventId": "fbab2927a803807c",
+      "related": [],
+      "score": {
+       "total": 72.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.6,
+        "topic": 100.0,
+        "novelty": 75.0
+       },
+       "asOf": "2026-12-18T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "روز رو با ChatGPT ادامه بده",
+        "excerpt": "ChatGPT می‌تواند به شما در درک اسناد پیچیده در زمان واقعی در حال حرکت کمک کند تا بتوانید در طول روز خود حرکت کنید و حرکت بعدی خود را بدون از دست دادن ضربان بدانید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T00:45:34Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "744102fd44d5a504",
@@ -403,79 +456,20 @@
       "eventId": "744102fd44d5a504",
       "related": [],
       "score": {
-       "total": 72.3,
+       "total": 71.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.3,
+        "recency": 93.8,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "آخرین اطلاعات از تیم بیولوژی ما",
         "excerpt": "از وقتی که آخرین قسمتمون رو ضبط کردیم، کار تیم بیولوژی ما با کلاود سرعت رو بالا برد. پروژکتور ما قبل از یه خبر بزرگ با تیم تماس گرفت. میخوای از هوش مصنوعی چی بدونی؟ سوالات خود را به podcast@anthropic.com بفرستید. https://anthropic.com/podcast/the-last-from-our-biology-team",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e3eedc50e8c78180",
-      "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "How to make better 3D apps with Gemini and Nano Banana",
-      "excerpt": "Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google Antigravity. What the video covers: *Drafting a scene as an image with Nano Banana before writing any 3D code *Handing that image to Gemini to recreate the scene as an interactive 3D world *Using Nano…",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:00:13Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
-      "day": "2026-12-17",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/Qk0JZ5ca6oU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "Qk0JZ5ca6oU",
-       "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU"
-      },
-      "eventId": "e3eedc50e8c78180",
-      "related": [],
-      "score": {
-       "total": 71.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 98.7,
-        "topic": 100.0,
-        "novelty": 71.4
-       },
-       "asOf": "2026-12-17T21:19:42Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه برنامه‌های 3D بهتری با Gemini و Nano Banana بسازیم",
-        "excerpt": "ژنویف هکسنز از گوگل دیپ مایند سه راه برای استفاده از نانو بانان برای ارتقاء برنامه‌های 3D ساخته شده با دوقلوها را به اشتراک می‌گذارد. این ویدیو را ببینید تا بیشتر بدانید و جریان کار را در Google AI Studio و Google Antigravity امتحان کنید. چیزی که این ویدیو پوشش می‌دهد: * طراحی یک صحنه به عنوان یک تصویر با نانو موز قبل از نوشتن هر کد 3D * ارسال این تصویر به دوقلوها برای بازسازی صحنه به عنوان یک دنیای 3D تعاملی * استفاده از نانو...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-17T20:38:08Z"
        }
@@ -491,16 +485,16 @@
     },
     {
      "article": {
-      "id": "80626ec2ed07e34d",
-      "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
+      "id": "dfe7d8050536db18",
+      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
-      "excerpt": "CodeRabbit replayed thousands of pull requests from open-source projects to see how well GPT-6.3 Astra could catch bugs that span multiple files. In early testing, Astra generated roughly 20% more code review comments than the previous generation of Astra and Sol, with fewer duplicates. CodeRabbit co-founder and CEO Harjot Gill shares where he saw the biggest improvements in AI code review and…",
+      "title": "Make a thought a thing | with ChatGPT",
+      "excerpt": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
       "lang": "en",
-      "publishedAt": "2026-12-17T18:00:11Z",
+      "publishedAt": "2026-12-17T22:32:30Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
+      "fetchedAt": "2026-12-18T00:45:34Z",
       "day": "2026-12-17",
       "category": "models",
       "tags": [],
@@ -509,34 +503,34 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i4.ytimg.com/vi/OdtnEOckO10/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "OdtnEOckO10",
-       "url": "https://www.youtube.com/watch?v=OdtnEOckO10"
+       "id": "ag_WUtb08j8",
+       "url": "https://www.youtube.com/watch?v=ag_WUtb08j8"
       },
-      "eventId": "80626ec2ed07e34d",
+      "eventId": "dfe7d8050536db18",
       "related": [],
       "score": {
-       "total": 71.5,
+       "total": 71.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.8,
+        "recency": 98.6,
         "topic": 100.0,
-        "novelty": 71.4
+        "novelty": 66.7
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه CodeRabbit GPT-6.3 Astra را در هزاران درخواست کشیدن آزمایش کرد",
-        "excerpt": "کد رابیت هزاران درخواست کشیدن از پروژه‌های منبع باز را تکرار کرد تا ببیند که GPT-6.3 Astra چگونه می‌تواند اشکال را که چندین فایل را پوشش می‌دهد، شناسایی کند. در آزمایش‌های اولیه، آسترا تقریباً 20٪ بیشتر از نسل قبلی آسترا و سول با تکرار کمتر، نظرات بررسی کد را تولید کرد. هم بنیانگذار و مدیرعامل CodeRabbit Harjot Gill به اشتراک گذاشته جایی که او بزرگترین پیشرفت‌ها را در بررسی کد هوش مصنوعی مشاهده کرد و...",
+        "title": "فکر کن با چت جی پی تی کار کنی",
+        "excerpt": "منظوری داری؟ ChatGPT می‌تواند ایده شما را در زمان واقعی به زندگی برساند و سپس سایت‌ها را مرور کند تا به شما کمک کند تا آن را در مقابل افرادی که می‌توانند کمک کنند تا آن را واقعی کنند، ارائه دهید.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
+        "at": "2026-12-18T00:45:34Z"
        }
       }
      },
@@ -581,15 +575,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.7,
+        "recency": 97.2,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -636,15 +630,15 @@
       "eventId": "7379159793efdd5e",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.9,
+        "recency": 93.5,
         "topic": 85.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -690,15 +684,15 @@
       "eventId": "826ff95d406e8277",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.2,
+        "recency": 95.7,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -748,15 +742,15 @@
       "eventId": "8485ed6425a7fb12",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.9,
+        "recency": 94.4,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -777,52 +771,47 @@
     },
     {
      "article": {
-      "id": "224080d5625f3e12",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "excerpt": "EmbeddingGemma for Biomedicine",
+      "id": "59f1bf3e6f68d026",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-17T17:00:00Z",
+      "publishedAt": "2026-12-17T22:51:03Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-17T20:38:08Z",
+      "fetchedAt": "2026-12-18T00:45:34Z",
       "day": "2026-12-17",
-      "category": "products",
-      "tags": [
-       "google deepmind",
-       "ai",
-       "developer tools",
-       "health"
-      ],
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "google"
+       "huggingface",
+       "nvidia"
       ],
       "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
       },
-      "eventId": "224080d5625f3e12",
+      "eventId": "59f1bf3e6f68d026",
       "related": [],
       "score": {
-       "total": 68.9,
+       "total": 68.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.9,
-        "topic": 65.0,
-        "novelty": 100.0
+        "recency": 98.9,
+        "topic": 75.0,
+        "novelty": 76.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی ادغام Gemma برای بیومیدسین",
-        "excerpt": "ادغامGemma برای بیومدیکنی",
+        "title": "تنظیم دقیق NVIDIA Nemotron 3.5 تصمیم برای انتقال مدل در عوامل",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T20:38:08Z"
+        "at": "2026-12-18T00:45:34Z"
        }
       }
      },
@@ -837,8 +826,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-17T21:19:42Z",
-   "to": "2026-12-17T21:19:42Z",
+   "from": "2026-11-18T00:00:00Z",
+   "to": "2026-12-18T00:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -877,15 +866,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 75.6,
+       "total": 75.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 80.7,
+        "recency": 80.1,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -938,15 +927,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 75.3,
+       "total": 75.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 80.2,
+        "recency": 79.6,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -998,15 +987,15 @@
       "eventId": "744102fd44d5a504",
       "related": [],
       "score": {
-       "total": 72.8,
+       "total": 72.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.9,
+        "recency": 98.1,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1059,15 +1048,15 @@
        "b981da76d36a5bc0"
       ],
       "score": {
-       "total": 72.7,
+       "total": 72.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 65.9,
+        "recency": 65.4,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1117,15 +1106,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 71.9,
+       "total": 71.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 91.3,
+        "recency": 90.6,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1173,15 +1162,15 @@
       "eventId": "7379159793efdd5e",
       "related": [],
       "score": {
-       "total": 71.6,
+       "total": 71.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.8,
+        "recency": 98.0,
         "topic": 85.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1233,15 +1222,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 71.1,
+       "total": 70.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.9,
+        "recency": 99.1,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1296,15 +1285,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 70.5,
+       "total": 70.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 80.5,
+        "recency": 79.9,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1351,15 +1340,15 @@
       "eventId": "826ff95d406e8277",
       "related": [],
       "score": {
-       "total": 70.4,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.4,
+        "recency": 98.7,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1409,15 +1398,15 @@
       "eventId": "8485ed6425a7fb12",
       "related": [],
       "score": {
-       "total": 70.4,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 98.3,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-17T21:19:42Z"
+       "asOf": "2026-12-18T00:00:00Z"
       },
       "tr": {
        "fa": {
