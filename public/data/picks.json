@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-18T13:45:00Z",
+ "asOf": "2026-12-18T14:00:11Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-17T13:45:00Z",
-   "to": "2026-12-18T13:45:00Z",
+   "from": "2026-12-17T14:00:11Z",
+   "to": "2026-12-18T14:00:11Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -49,15 +49,15 @@
       "eventId": "c6dacd8825f07aea",
       "related": [],
       "score": {
-       "total": 67.6,
+       "total": 67.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 98.5,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -69,6 +69,59 @@
       }
      },
      "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "8b0f41d012e29188",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+      "excerpt": "Are we sleepwalking into a catastrophe? See more of Jess Harwood’s cartoons here Continue reading...",
+      "lang": "en",
+      "publishedAt": "2026-12-18T14:00:11Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T14:27:14Z",
+      "day": "2026-12-18",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
+      },
+      "eventId": "8b0f41d012e29188",
+      "related": [],
+      "score": {
+       "total": 65.8,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-18T14:00:11Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "گفتگوی زیرکشی هوش مصنوعی: اطلاعات شب بخیر، زنجیره‌های عرضه شب بخیر جیس هاروود",
+        "excerpt": "ما در حال خواب رفتن به یک فاجعه هستیم؟ بیشتر کارتون‌های جیس هاروود رو اینجا ببینید ادامه مطلب...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T14:27:14Z"
+       }
+      }
+     },
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -109,79 +162,20 @@
       "eventId": "02561d1ceccc250f",
       "related": [],
       "score": {
-       "total": 64.6,
+       "total": 64.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 95.8,
+        "recency": 94.4,
         "topic": 85.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
         "title": "مشکل ایندیا در چین بدتر میشه",
         "excerpt": "آخرین قسمت جمعه سال 2026ه! دیوید و نایلی با تماشا کردن و بحث درباره جلسات مجلس سنا با حضور وزیر تجارت هاوارد لوتنیک در تلاش برای توضیح آنچه در حال رخ دادن با Nvidia و چین است جشن می‌گیرند. پس میزبان‌ها به چت جی پی تی اسکای دیو وارد می‌شوند و می‌دانند که آیا یک هک پیچیده می‌تواند آینده ی هوش مصنوعی باشد. بالاخره وقتش رسیده که \"برندن کار\" یه احمق باشه و لحظه ای برای بازنگری از سال ۲۰۲۶...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T13:59:55Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "6fcaad83a4bba18b",
-      "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Doctors fear AI could hurt patients, but they’re still training it",
-      "excerpt": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. “I can at least try my best to…",
-      "lang": "en",
-      "publishedAt": "2026-12-18T12:51:48Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T13:59:55Z",
-      "day": "2026-12-18",
-      "category": "policy",
-      "tags": [
-       "doctors",
-       "ai (artificial intelligence)",
-       "technology",
-       "healthcare industry",
-       "health"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=700&quality=85&auto=format&fit=max&s=ee58406cf12592edd2f991b535dd5e84",
-       "credit": "Photograph: Carolyn Fong/The Guardian",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "6fcaad83a4bba18b",
-      "related": [],
-      "score": {
-       "total": 63.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 95.0,
-        "topic": 85.0,
-        "novelty": 81.8
-       },
-       "asOf": "2026-12-18T13:45:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "دکترها میترسن هوش مصنوعی میتونه به بیماران صدمه بزنه اما هنوز داره آموزشش میده",
-        "excerpt": "از طریق مختلف پلتفرم‌های جدید هوش مصنوعی، پزشکان به چاتبات‌های مربی برای ارائه پاسخ‌های تأیید شده توسط کارشناسان، خواندن اسکن‌ها و کمک به تشخیص بیماری‌ها در حدود 20 ساعت در هفته، جفری هوانگ از مراقبت از بیماران دور می‌شود تا مدل‌های هوش مصنوعی را برای تفسیر اسکن‌های CT و MRI مانند یک رادیولوژیست آموزش دهد. شکل دادن به تکنولوژی از درون دارای مزیت است. حداقل میتونم بهترین تلاشم رو بکشم تا...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-18T13:59:55Z"
        }
@@ -227,15 +221,15 @@
       "eventId": "8de3cb6e49ccbd4a",
       "related": [],
       "score": {
-       "total": 62.0,
+       "total": 61.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 82.9,
+        "recency": 81.7,
         "topic": 80.0,
         "novelty": 93.8
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -285,15 +279,15 @@
       "eventId": "d073ae5fe29f631d",
       "related": [],
       "score": {
-       "total": 61.9,
+       "total": 61.6,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 97.9,
+        "recency": 96.5,
         "topic": 100.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -344,15 +338,15 @@
       "eventId": "2d01740fb775e6fe",
       "related": [],
       "score": {
-       "total": 61.5,
+       "total": 61.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 95.8,
+        "recency": 94.4,
         "topic": 80.0,
         "novelty": 63.6
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -374,8 +368,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-11T13:45:00Z",
-   "to": "2026-12-18T13:45:00Z",
+   "from": "2026-12-11T14:00:11Z",
+   "to": "2026-12-18T14:00:11Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -410,15 +404,15 @@
       "eventId": "fbab2927a803807c",
       "related": [],
       "score": {
-       "total": 69.8,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.4,
+        "recency": 86.2,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -473,11 +467,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.2,
+        "recency": 82.0,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -498,109 +492,56 @@
     },
     {
      "article": {
-      "id": "dfe7d8050536db18",
-      "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Make a thought a thing | with ChatGPT",
-      "excerpt": "Got a vision? ChatGPT can bring your idea to life in real time then browse sites to help you get it in front of the people who can help make it real.",
+      "id": "e3eedc50e8c78180",
+      "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "How to make better 3D apps with Gemini and Nano Banana",
+      "excerpt": "Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google Antigravity. What the video covers: *Drafting a scene as an image with Nano Banana before writing any 3D code *Handing that image to Gemini to recreate the scene as an interactive 3D world *Using Nano…",
       "lang": "en",
-      "publishedAt": "2026-12-17T22:32:30Z",
+      "publishedAt": "2026-12-17T20:00:13Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T00:45:34Z",
+      "fetchedAt": "2026-12-17T20:38:08Z",
       "day": "2026-12-17",
       "category": "models",
       "tags": [],
       "entities": [
-       "openai"
+       "google"
       ],
-      "brand": "openai",
+      "brand": "gemini",
       "image": {
-       "url": "https://i2.ytimg.com/vi/ag_WUtb08j8/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/Qk0JZ5ca6oU/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
       },
       "video": {
        "provider": "youtube",
-       "id": "ag_WUtb08j8",
-       "url": "https://www.youtube.com/watch?v=ag_WUtb08j8"
+       "id": "Qk0JZ5ca6oU",
+       "url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU"
       },
-      "eventId": "dfe7d8050536db18",
+      "eventId": "e3eedc50e8c78180",
       "related": [],
       "score": {
        "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.4,
+        "recency": 84.1,
         "topic": 100.0,
-        "novelty": 66.7
+        "novelty": 71.4
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
-        "title": "فکر کن با چت جی پی تی کار کنی",
-        "excerpt": "منظوری داری؟ ChatGPT می‌تواند ایده شما را در زمان واقعی به زندگی برساند و سپس سایت‌ها را مرور کند تا به شما کمک کند تا آن را در مقابل افرادی که می‌توانند کمک کنند تا آن را واقعی کنند، ارائه دهید.",
+        "title": "چگونه برنامه‌های 3D بهتری با Gemini و Nano Banana بسازیم",
+        "excerpt": "ژنویف هکسنز از گوگل دیپ مایند سه راه برای استفاده از نانو بانان برای ارتقاء برنامه‌های 3D ساخته شده با دوقلوها را به اشتراک می‌گذارد. این ویدیو را ببینید تا بیشتر بدانید و جریان کار را در Google AI Studio و Google Antigravity امتحان کنید. چیزی که این ویدیو پوشش می‌دهد: * طراحی یک صحنه به عنوان یک تصویر با نانو موز قبل از نوشتن هر کد 3D * ارسال این تصویر به دوقلوها برای بازسازی صحنه به عنوان یک دنیای 3D تعاملی * استفاده از نانو...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T00:45:34Z"
+        "at": "2026-12-17T20:38:08Z"
        }
       }
      },
      "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "2bce7c1a02278a90",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T13:59:55Z",
-      "day": "2026-12-18",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters"
-      },
-      "eventId": "2bce7c1a02278a90",
-      "related": [],
-      "score": {
-       "total": 68.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 87.6,
-        "topic": 75.0,
-        "novelty": 94.1
-       },
-       "asOf": "2026-12-18T13:45:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "بهترین آداپتورهای Qwen4: یک آداپتور LoRA برای کدگذاری موثر در هر سطح استدلال",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T13:59:55Z"
-       }
-      }
-     },
-     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -640,11 +581,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.9,
+        "recency": 81.7,
         "topic": 85.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -652,6 +593,59 @@
         "excerpt": "OpenAI بررسی می‌کند که چگونه ChatGPT به رای دهندگان کمک کرد تا اطلاعات قابل اعتماد را در سال 2026 پیدا کنند. این گزارش تلاش‌ها برای جلوگیری از سوء استفاده از هوش مصنوعی و حفاظت از سیستم‌های انتخاباتی را پوشش می‌دهد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-17T20:38:08Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "2bce7c1a02278a90",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T13:59:55Z",
+      "day": "2026-12-18",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters"
+      },
+      "eventId": "2bce7c1a02278a90",
+      "related": [],
+      "score": {
+       "total": 68.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 87.4,
+        "topic": 75.0,
+        "novelty": 94.1
+       },
+       "asOf": "2026-12-18T14:00:11Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بهترین آداپتورهای Qwen4: یک آداپتور LoRA برای کدگذاری موثر در هر سطح استدلال",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T13:59:55Z"
        }
       }
      },
@@ -700,11 +694,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.1,
+        "recency": 84.9,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -755,11 +749,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.9,
+        "recency": 91.7,
         "topic": 75.0,
         "novelty": 78.6
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -813,11 +807,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.7,
+        "recency": 82.5,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -839,8 +833,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-18T13:45:00Z",
-   "to": "2026-12-18T13:45:00Z",
+   "from": "2026-11-18T14:00:11Z",
+   "to": "2026-12-18T14:00:11Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -887,7 +881,7 @@
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -944,11 +938,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 76.5,
+        "recency": 76.4,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -1006,11 +1000,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 62.9,
+        "recency": 62.8,
         "topic": 100.0,
         "novelty": 20.0
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -1061,15 +1055,15 @@
       "eventId": "744102fd44d5a504",
       "related": [],
       "score": {
-       "total": 71.9,
+       "total": 71.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.3,
+        "recency": 94.2,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -1127,7 +1121,7 @@
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -1179,11 +1173,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.2,
+        "recency": 94.1,
         "topic": 85.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -1235,15 +1229,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.3,
+        "recency": 95.2,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -1293,11 +1287,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.1,
+        "recency": 96.0,
         "topic": 75.0,
         "novelty": 94.1
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -1355,11 +1349,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 76.8,
+        "recency": 76.7,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
@@ -1414,7 +1408,7 @@
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-18T13:45:00Z"
+       "asOf": "2026-12-18T14:00:11Z"
       },
       "tr": {
        "fa": {
