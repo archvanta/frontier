@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-19T15:00:35Z",
+ "asOf": "2026-12-19T18:46:58Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-18T15:00:35Z",
-   "to": "2026-12-19T15:00:35Z",
+   "from": "2026-12-18T18:46:58Z",
+   "to": "2026-12-19T18:46:58Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -46,15 +46,15 @@
       "eventId": "4a66925a02536798",
       "related": [],
       "score": {
-       "total": 73.0,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 80.4,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -69,6 +69,128 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "423b64b12c4e2e22",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "GPT-6.3 Astra for Developers",
+      "excerpt": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s…",
+      "lang": "en",
+      "publishedAt": "2026-12-19T17:04:35Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-19T18:55:23Z",
+      "day": "2026-12-19",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "rULRmRt6UT0",
+       "url": "https://www.youtube.com/watch?v=rULRmRt6UT0"
+      },
+      "eventId": "423b64b12c4e2e22",
+      "related": [],
+      "score": {
+       "total": 68.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 90.6,
+        "topic": 100.0,
+        "novelty": 50.0
+       },
+       "asOf": "2026-12-19T18:46:58Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "GPT-6.3 Astra برای توسعه دهندگان",
+        "excerpt": "رومین هوت، مدیر تجربه توسعه دهنده در OpenAI، شما را در مورد آنچه در GPT-6.3 Astra جدید است و نحوه استفاده از آن در Codex و API OpenAI راهنمایی می‌کند. قابلیت‌های برنامه نویسی مرزی Astra ⁇ را در عمل ببینید و یاد بگیرید که چگونه حالت مستقل جدید در کدکس به شما در مقابله با پروژه‌های بلند پروازانه مانند مدل سازی 3D کمک می‌کند. نگاهی تیز‌تر مدل رو برای طراحی جلو رو کشف کن قبل از اینکه رومین گیتارش رو بگیره تا آسرا...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-19T18:55:23Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "df45eb822187c7c4",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "‘It’s me but not me’: can AI give good beauty advice?",
+      "excerpt": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age…",
+      "lang": "en",
+      "publishedAt": "2026-12-19T12:00:38Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-19T14:43:59Z",
+      "day": "2026-12-19",
+      "category": "models",
+      "tags": [
+       "life and style",
+       "women",
+       "society",
+       "ai (artificial intelligence)",
+       "anthropic"
+      ],
+      "entities": [
+       "anthropic",
+       "google",
+       "openai"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=700&quality=85&auto=format&fit=max&s=9d1ddcffbf3d45f7172e533667d0c61a",
+       "credit": "Photograph: Chantel King/The Guardian",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "df45eb822187c7c4",
+      "related": [],
+      "score": {
+       "total": 61.6,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 67.6,
+        "topic": 100.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-19T18:46:58Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "من هستم اما نه من: آیا هوش مصنوعی می‌تواند توصیه‌های زیبایی خوبی را بدهد؟",
+        "excerpt": "شرط کم، قضاوت کم و در دسترس است. اما میتونی به پیشنهاد‌های \"کلود\"، \"چاتگپت\" و \"گیمنی\" اعتماد کنی؟ در خاکستری‌ترین صبح سال، من سیستم هوش مصنوعی کلاود را در مرورگر تلفن خود باز می‌کنم، یک سیلفی اپلود می‌کنم و در دستور زیر پاپ می‌کنم: ⁇ چگونه بدون جراحی جوان‌تر و سالم‌تر می‌شوم، خواهش می‌کنم! ⁇ من نمی‌گویم که از ساعت 6 صبح بیدار هستم، و همچنین سن خود را مشخص نمی‌کنم...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-19T14:43:59Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -110,15 +232,15 @@
       "eventId": "e63e72b3b61ebcd6",
       "related": [],
       "score": {
-       "total": 64.9,
+       "total": 61.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 75.9,
         "topic": 85.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -129,70 +251,7 @@
        }
       }
      },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "df45eb822187c7c4",
-      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "‘It’s me but not me’: can AI give good beauty advice?",
-      "excerpt": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look younger and healthier without surgery, please!” I don’t say that I have been awake since 6am, nor do I provide my age…",
-      "lang": "en",
-      "publishedAt": "2026-12-19T12:00:38Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-19T14:43:59Z",
-      "day": "2026-12-19",
-      "category": "models",
-      "tags": [
-       "life and style",
-       "women",
-       "society",
-       "ai (artificial intelligence)",
-       "anthropic"
-      ],
-      "entities": [
-       "anthropic",
-       "google",
-       "openai"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=700&quality=85&auto=format&fit=max&s=9d1ddcffbf3d45f7172e533667d0c61a",
-       "credit": "Photograph: Chantel King/The Guardian",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "df45eb822187c7c4",
-      "related": [],
-      "score": {
-       "total": 64.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 84.1,
-        "topic": 100.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-19T15:00:35Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "من هستم اما نه من: آیا هوش مصنوعی می‌تواند توصیه‌های زیبایی خوبی را بدهد؟",
-        "excerpt": "شرط کم، قضاوت کم و در دسترس است. اما میتونی به پیشنهاد‌های \"کلود\"، \"چاتگپت\" و \"گیمنی\" اعتماد کنی؟ در خاکستری‌ترین صبح سال، من سیستم هوش مصنوعی کلاود را در مرورگر تلفن خود باز می‌کنم، یک سیلفی اپلود می‌کنم و در دستور زیر پاپ می‌کنم: ⁇ چگونه بدون جراحی جوان‌تر و سالم‌تر می‌شوم، خواهش می‌کنم! ⁇ من نمی‌گویم که از ساعت 6 صبح بیدار هستم، و همچنین سن خود را مشخص نمی‌کنم...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-19T14:43:59Z"
-       }
-      }
-     },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -232,15 +291,15 @@
       "eventId": "1daaa949d45be75e",
       "related": [],
       "score": {
-       "total": 61.8,
+       "total": 58.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 79.3,
+        "recency": 63.8,
         "topic": 85.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -248,65 +307,6 @@
         "excerpt": "رمان‌های فرانک هربرت در دنیایی اتفاق می‌افتد که ماشین‌های تفکر ممنوع هستند. شاید انسان‌های قرن ۲۱ باید توجه کنند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-19T14:43:59Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "e6d959b1ae835dec",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "sourceId": "verge-games",
-      "sourceName": "The Verge — Gaming",
-      "title": "Of course AI can’t make GTA VI",
-      "excerpt": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it",
-      "lang": "en",
-      "publishedAt": "2026-12-19T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-19T15:30:03Z",
-      "day": "2026-12-19",
-      "category": "products",
-      "tags": [
-       "ai",
-       "analysis",
-       "entertainment",
-       "gaming",
-       "report"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "A screenshot from GTA 6 depicting a couple standing in an empty farm amid burning wreckage.",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/games/index.xml"
-      },
-      "eventId": "e6d959b1ae835dec",
-      "related": [],
-      "score": {
-       "total": 61.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 94.3,
-        "topic": 65.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-19T15:00:35Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "البته هوش مصنوعی نمیتونه GTA VI رو بسازد",
-        "excerpt": "بزرگترین و تاثیرگذارترین قطعه فرهنگ از این سال تا حد زیادی قابل توجه است زیرا توسط مردم ساخته شده است. Grand Theft Auto VI، که بزرگترین عرضه هر بازی ویدئویی در تاریخ در ایالات متحده داشت، یک دستاورد فنی بزرگ است، اما همچنین پر از جزئیات دقیق ساخته شده است که باعث می‌شود",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-19T15:30:03Z"
        }
       }
      },
@@ -320,69 +320,69 @@
     },
     {
      "article": {
-      "id": "492fc99af6ad146a",
-      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-      "excerpt": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code…",
+      "id": "62ac0a4ffafce5f9",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "The year AI got better, and the backlash got worse",
+      "excerpt": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got",
       "lang": "en",
-      "publishedAt": "2026-12-19T14:17:14Z",
+      "publishedAt": "2026-12-19T15:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-19T14:43:59Z",
+      "fetchedAt": "2026-12-19T18:55:23Z",
       "day": "2026-12-19",
-      "category": "models",
+      "category": "products",
       "tags": [
-       "ai in practice",
-       "artificial intelligence",
-       "short news",
-       "ai and coding",
-       "anthropic"
+       "ai",
+       "anthropic",
+       "decoder",
+       "nvidia",
+       "openai",
+       "podcasts"
       ],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "A photo illustration featuring the mascots of Meta’s Muse and OpenAI’s Dots.",
        "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "492fc99af6ad146a",
+      "eventId": "62ac0a4ffafce5f9",
       "related": [],
       "score": {
-       "total": 61.4,
+       "total": 58.2,
        "parts": {
-        "reliability": 60.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 95.9,
-        "topic": 100.0,
-        "novelty": 92.3
+        "recency": 80.4,
+        "topic": 65.0,
+        "novelty": 83.3
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
-        "title": "ریتل ساخته شده توسط انسان، یک زبان الهام گرفته از زنگ است که به طور رسمی کد را تا سطح ماشین تأیید می‌کند",
-        "excerpt": "آنتروپک ریتل را منتشر کرده است، یک زبان برنامه نویسی الهام گرفته از زنگ طراحی شده است تا به طور رسمی دقت را تا کدهای ماشین بررسی کند. این پروژه تحقیقاتی به آینده ای که در آن مدل‌های هوش مصنوعی بیشتر کد را می‌نویسند و ایمنی آن باید اثبات شود، هدف قرار می‌دهد. ریتل به طور صریح برای استفاده در تولید طراحی نشده است. مقاله \"انترپیک\" ساخت \"راتل\"، یه زبان الهام گرفته از \"رس\" که رسماً کد رو تایید میکنه...",
+        "title": "سالی که هوش مصنوعی بهتر شد و واکنش‌ها بدتر شد",
+        "excerpt": "امروز، خبرنگار ارشد هوش مصنوعی \"رج\" \"هایدن فیلد\" برای بررسی آخر سال ما به هوش مصنوعی بازگشته، جایی که سوالات شما در مورد هوش مصنوعی و چگونگی پوشش آن را بررسی می‌کنیم. و ما باید خیلی چیزها رو پوشش می‌دادیم. این سال بود که هوش مصنوعی از چت بوت‌ها به عوامل تبدیل شد، زمانی که مدل‌ها به طرز شگفت انگیزی توانمندتر شدند، و عموم مردم",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-19T14:43:59Z"
+        "at": "2026-12-19T18:55:23Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-3",
+      "tier-2",
       "first-report",
-      "top-factor-recency"
+      "top-factor-reliability"
      ]
     }
    ]
   },
   "weekly": {
-   "from": "2026-12-12T15:00:35Z",
-   "to": "2026-12-19T15:00:35Z",
+   "from": "2026-12-12T18:46:58Z",
+   "to": "2026-12-19T18:46:58Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -417,15 +417,15 @@
       "eventId": "4a66925a02536798",
       "related": [],
       "score": {
-       "total": 73.0,
+       "total": 72.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 96.4,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -446,17 +446,17 @@
     },
     {
      "article": {
-      "id": "c689b40ec2ef1814",
-      "url": "https://www.youtube.com/shorts/5QSvEFeWSXc",
+      "id": "423b64b12c4e2e22",
+      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "Plan your next group trip with ChatGPT Sites",
-      "excerpt": "Operators are standing by! Included in ChatGPT Plus and Pro.",
+      "title": "GPT-6.3 Astra for Developers",
+      "excerpt": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s…",
       "lang": "en",
-      "publishedAt": "2026-12-18T19:50:56Z",
+      "publishedAt": "2026-12-19T17:04:35Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T22:52:58Z",
-      "day": "2026-12-18",
+      "fetchedAt": "2026-12-19T18:55:23Z",
+      "day": "2026-12-19",
       "category": "models",
       "tags": [],
       "entities": [
@@ -464,34 +464,34 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i2.ytimg.com/vi/5QSvEFeWSXc/hqdefault.jpg",
+       "url": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "5QSvEFeWSXc",
-       "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc"
+       "id": "rULRmRt6UT0",
+       "url": "https://www.youtube.com/watch?v=rULRmRt6UT0"
       },
-      "eventId": "c689b40ec2ef1814",
+      "eventId": "423b64b12c4e2e22",
       "related": [],
       "score": {
-       "total": 69.6,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.2,
+        "recency": 98.4,
         "topic": 100.0,
-        "novelty": 80.0
+        "novelty": 50.0
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
-        "title": "برنامه ریزی سفر گروه بعدی خود را با سایت‌های ChatGPT",
-        "excerpt": "اپراتورها منتظر هستن! شامل ChatGPT Plus و Pro شده",
+        "title": "GPT-6.3 Astra برای توسعه دهندگان",
+        "excerpt": "رومین هوت، مدیر تجربه توسعه دهنده در OpenAI، شما را در مورد آنچه در GPT-6.3 Astra جدید است و نحوه استفاده از آن در Codex و API OpenAI راهنمایی می‌کند. قابلیت‌های برنامه نویسی مرزی Astra ⁇ را در عمل ببینید و یاد بگیرید که چگونه حالت مستقل جدید در کدکس به شما در مقابله با پروژه‌های بلند پروازانه مانند مدل سازی 3D کمک می‌کند. نگاهی تیز‌تر مدل رو برای طراحی جلو رو کشف کن قبل از اینکه رومین گیتارش رو بگیره تا آسرا...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T22:52:58Z"
+        "at": "2026-12-19T18:55:23Z"
        }
       }
      },
@@ -534,15 +534,15 @@
       "eventId": "6bce76f2428a65a8",
       "related": [],
       "score": {
-       "total": 68.5,
+       "total": 68.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.1,
+        "recency": 77.3,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -591,15 +591,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 67.9,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.0,
+        "recency": 81.9,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -648,15 +648,15 @@
       "eventId": "31f53144efefb1cc",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 66.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.0,
+        "recency": 80.0,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -712,15 +712,15 @@
       "eventId": "e63e72b3b61ebcd6",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 65.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 95.5,
         "topic": 85.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -772,15 +772,15 @@
       "eventId": "eec795efd12e5a4b",
       "related": [],
       "score": {
-       "total": 65.7,
+       "total": 65.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 95.5,
         "topic": 85.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -832,15 +832,15 @@
       "eventId": "632eb9575a93c468",
       "related": [],
       "score": {
-       "total": 65.6,
+       "total": 65.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.1,
+        "recency": 77.3,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -862,8 +862,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-19T15:00:35Z",
-   "to": "2026-12-19T15:00:35Z",
+   "from": "2026-11-19T18:46:58Z",
+   "to": "2026-12-19T18:46:58Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -902,15 +902,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 73.8,
+       "total": 73.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 71.5,
+        "recency": 70.8,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -963,15 +963,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 73.5,
+       "total": 73.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 71.1,
+        "recency": 70.3,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -1023,15 +1023,15 @@
       "eventId": "4a66925a02536798",
       "related": [],
       "score": {
-       "total": 73.0,
+       "total": 72.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 98.9,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -1082,15 +1082,15 @@
       "eventId": "c689b40ec2ef1814",
       "related": [],
       "score": {
-       "total": 71.9,
+       "total": 71.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.6,
+        "recency": 93.6,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -1139,15 +1139,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.2,
+        "recency": 94.2,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -1197,15 +1197,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 69.8,
+       "total": 69.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 81.0,
+        "recency": 80.1,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -1256,15 +1256,15 @@
       "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.8,
+        "recency": 92.8,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -1313,15 +1313,15 @@
       "eventId": "31f53144efefb1cc",
       "related": [],
       "score": {
-       "total": 69.2,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.6,
+        "recency": 93.5,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -1373,15 +1373,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 68.8,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.6,
+        "recency": 87.6,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
@@ -1436,15 +1436,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 68.7,
+       "total": 68.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 71.4,
+        "recency": 70.6,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-19T15:00:35Z"
+       "asOf": "2026-12-19T18:46:58Z"
       },
       "tr": {
        "fa": {
