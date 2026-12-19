@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-19T00:00:00Z",
+ "asOf": "2026-12-19T06:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-18T00:00:00Z",
-   "to": "2026-12-19T00:00:00Z",
+   "from": "2026-12-18T06:00:00Z",
+   "to": "2026-12-19T06:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -46,15 +46,15 @@
       "eventId": "8d2fc86b720f6a75",
       "related": [],
       "score": {
-       "total": 71.7,
+       "total": 66.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.8,
+        "recency": 69.2,
         "topic": 100.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -66,63 +66,6 @@
       }
      },
      "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "d78bbcf7d262fa9b",
-      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-      "excerpt": "Machine Intelligence",
-      "lang": "en",
-      "publishedAt": "2026-12-18T22:05:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T22:52:58Z",
-      "day": "2026-12-18",
-      "category": "research",
-      "tags": [
-       "machine intelligence",
-       "security, privacy and abuse prevention"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "d78bbcf7d262fa9b",
-      "related": [],
-      "score": {
-       "total": 68.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 89.5,
-        "topic": 80.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-19T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چرا مأموریت به اشتراک گذاری داده‌های جستجو اروپا خصوصیت کاربران را در معرض خطر قرار می‌دهد",
-        "excerpt": "هوش ماشین",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T22:52:58Z"
-       }
-      }
-     },
-     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -162,20 +105,77 @@
       "eventId": "c689b40ec2ef1814",
       "related": [],
       "score": {
-       "total": 68.7,
+       "total": 64.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 78.7,
+        "recency": 55.6,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "برنامه ریزی سفر گروه بعدی خود را با سایت‌های ChatGPT",
         "excerpt": "اپراتورها منتظر هستن! شامل ChatGPT Plus و Pro شده",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-18T22:52:58Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "d78bbcf7d262fa9b",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "excerpt": "Machine Intelligence",
+      "lang": "en",
+      "publishedAt": "2026-12-18T22:05:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-18T22:52:58Z",
+      "day": "2026-12-18",
+      "category": "research",
+      "tags": [
+       "machine intelligence",
+       "security, privacy and abuse prevention"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
+      },
+      "eventId": "d78bbcf7d262fa9b",
+      "related": [],
+      "score": {
+       "total": 63.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 63.3,
+        "topic": 80.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-19T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چرا مأموریت به اشتراک گذاری داده‌های جستجو اروپا خصوصیت کاربران را در معرض خطر قرار می‌دهد",
+        "excerpt": "هوش ماشین",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-18T22:52:58Z"
        }
@@ -219,15 +219,15 @@
       "eventId": "31f53144efefb1cc",
       "related": [],
       "score": {
-       "total": 65.9,
+       "total": 61.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.9,
+        "recency": 55.1,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -277,15 +277,15 @@
       "eventId": "6bce76f2428a65a8",
       "related": [],
       "score": {
-       "total": 65.1,
+       "total": 61.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 63.0,
+        "recency": 44.5,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -334,15 +334,15 @@
       "eventId": "d2f963af8d6bf8f7",
       "related": [],
       "score": {
-       "total": 64.5,
+       "total": 59.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 92.4,
+        "recency": 65.3,
         "topic": 85.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -364,8 +364,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-12T00:00:00Z",
-   "to": "2026-12-19T00:00:00Z",
+   "from": "2026-12-12T06:00:00Z",
+   "to": "2026-12-19T06:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -400,15 +400,15 @@
       "eventId": "c689b40ec2ef1814",
       "related": [],
       "score": {
-       "total": 72.2,
+       "total": 71.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.1,
+        "recency": 90.7,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -459,15 +459,15 @@
       "eventId": "8d2fc86b720f6a75",
       "related": [],
       "score": {
-       "total": 72.1,
+       "total": 70.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.6,
+        "recency": 94.0,
         "topic": 100.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -517,15 +517,15 @@
       "eventId": "6bce76f2428a65a8",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.6,
+        "recency": 87.4,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -574,15 +574,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.2,
+        "recency": 92.7,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -631,15 +631,15 @@
       "eventId": "31f53144efefb1cc",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 68.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.9,
+        "recency": 90.5,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -691,15 +691,15 @@
       "eventId": "632eb9575a93c468",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.6,
+        "recency": 87.4,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -750,15 +750,15 @@
       "eventId": "f297deb1ca68aec8",
       "related": [],
       "score": {
-       "total": 67.1,
+       "total": 66.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.1,
+        "recency": 89.7,
         "topic": 65.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -805,15 +805,15 @@
       "eventId": "7379159793efdd5e",
       "related": [],
       "score": {
-       "total": 66.7,
+       "total": 65.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 74.2,
+        "recency": 70.0,
         "topic": 85.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -835,8 +835,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-19T00:00:00Z",
-   "to": "2026-12-19T00:00:00Z",
+   "from": "2026-11-19T06:00:00Z",
+   "to": "2026-12-19T06:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -875,15 +875,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 74.4,
+       "total": 74.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 74.7,
+        "recency": 73.4,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -936,15 +936,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 74.1,
+       "total": 73.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 74.3,
+        "recency": 73.0,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -996,15 +996,15 @@
       "eventId": "c689b40ec2ef1814",
       "related": [],
       "score": {
-       "total": 72.8,
+       "total": 72.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.8,
+        "recency": 97.1,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1055,15 +1055,15 @@
       "eventId": "a625c6d3164b73bf",
       "related": [],
       "score": {
-       "total": 72.5,
+       "total": 72.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.8,
+        "recency": 97.1,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1111,15 +1111,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 70.8,
+       "total": 70.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.4,
+        "recency": 97.7,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1169,15 +1169,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 70.6,
+       "total": 70.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 84.6,
+        "recency": 83.1,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1228,15 +1228,15 @@
       "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.0,
+        "recency": 96.3,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1285,15 +1285,15 @@
       "eventId": "31f53144efefb1cc",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.8,
+        "recency": 97.1,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1345,15 +1345,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 69.6,
+       "total": 69.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.5,
+        "recency": 90.9,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1374,53 +1374,64 @@
     },
     {
      "article": {
-      "id": "2bce7c1a02278a90",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "excerpt": "",
+      "id": "568ba423a4c2f3bd",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Apple is delaying Siri Recap and Live Rewind",
+      "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson",
       "lang": "en",
-      "publishedAt": "2026-12-18T00:00:00Z",
+      "publishedAt": "2026-12-14T18:16:12Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T13:59:55Z",
-      "day": "2026-12-18",
-      "category": "open-source",
-      "tags": [],
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
+      "category": "products",
+      "tags": [
+       "ai",
+       "apple",
+       "gadgets",
+       "news",
+       "privacy",
+       "tech"
+      ],
       "entities": [
-       "huggingface"
+       "apple"
       ],
       "brand": null,
       "image": {
-       "url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters"
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "2bce7c1a02278a90",
-      "related": [],
+      "eventId": "568ba423a4c2f3bd",
+      "related": [
+       "359b4009f9ec8ec6"
+      ],
       "score": {
-       "total": 69.3,
+       "total": 69.1,
        "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 93.3,
-        "topic": 75.0,
-        "novelty": 94.1
+        "reliability": 80.0,
+        "corroboration": 50.0,
+        "recency": 73.3,
+        "topic": 65.0,
+        "novelty": 81.8
        },
-       "asOf": "2026-12-19T00:00:00Z"
+       "asOf": "2026-12-19T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "بهترین آداپتورهای Qwen4: یک آداپتور LoRA برای کدگذاری موثر در هر سطح استدلال",
+        "title": "اپل سری ریکاپ و Live Rewind را تأخیر می‌کند",
+        "excerpt": "اپل Siri Recap و Live Rewind را تأخیر می‌کند، دو ویژگی که به کاربران اجازه می‌دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه‌های همیشه گوش دادن تبدیل کنند. \"ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می‌اندازیم در حالی که ما ادامه می‌دهیم تا آنها را بهبود بخشیم و به بازخورد مشتریان و جامعه گسترده‌تر پاسخ دهیم\". سخنگوی اپل",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T13:59:55Z"
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
      "rank": 10,
-     "sources": 1,
+     "sources": 2,
      "reason": [
-      "tier-1",
+      "tier-2",
+      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
