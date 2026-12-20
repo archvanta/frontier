@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-20T08:00:03Z",
+ "asOf": "2026-12-20T13:38:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,66 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-19T08:00:03Z",
-   "to": "2026-12-20T08:00:03Z",
+   "from": "2026-12-19T13:38:00Z",
+   "to": "2026-12-20T13:38:00Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "ff3c4a5fccbe29f1",
+      "url": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "The people versus the tech bros: reporting on a year of shifting power",
+      "excerpt": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech billionaires from California have found new reasons to insist that the end of humanity is approaching. It can be hard for people to know whether to believe them, and harder still to pick apart the obscure advances that…",
+      "lang": "en",
+      "publishedAt": "2026-12-20T13:00:07Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-20T13:49:54Z",
+      "day": "2026-12-20",
+      "category": "policy",
+      "tags": [
+       "technology",
+       "ai (artificial intelligence)"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=700&quality=85&auto=format&fit=max&s=46fd7243bcad929f397a8d16ef2b3586",
+       "credit": "Photograph: Christian Sinibaldi/The Guardian",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "ff3c4a5fccbe29f1",
+      "related": [],
+      "score": {
+       "total": 65.1,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 96.4,
+        "topic": 85.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-20T13:38:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مردم در مقابل برادران تکنولوژی: گزارش در سال تغییر قدرت",
+        "excerpt": "این یک سال گردباد برای پوشش صنعت تکنولوژی بوده است. اما این همچنین یک یادآوری است که مردم قدرت بیشتری از آنچه که می‌دانند دارند هفته بعد از هفته در این سال، گروهی از میلیاردرهای فناوری از کالیفرنیا دلایل جدیدی برای اصرار به این که پایان بشریت نزدیک است پیدا کرده اند. ممکنه برای مردم سخت باشه که بفهمن که باید بهشون باور کنن و هنوز هم سخت‌تر باشه که پیشرفت‌های ناشناخته رو که...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-20T13:49:54Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "f507218354890d02",
@@ -45,15 +101,15 @@
       "eventId": "f507218354890d02",
       "related": [],
       "score": {
-       "total": 65.2,
+       "total": 59.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 72.2,
         "topic": 80.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -61,66 +117,6 @@
         "excerpt": "یک تیم از 46 دانشمند، مربی و زبان شناس ناشنوا فرآیند خود را برای اضافه کردن 100 اصطلاح جدید به اشتراک می‌گذارند، که شامل AI slop، chatbot و deepfake بود. ایجاد نشانه‌های جدید برای کاربران زبان اشاره بریتانیا کار آسان نیست، به خصوص زمانی که شما سعی دارید مفاهیم سریع مانند AI slop، chatbot و یادگیری ماشین را ضبط کنید. برای پروژه لغات بی اس ال، یک گروه از 46 دانشمند، معلمان و...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-20T08:20:49Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "f19e92938c7de96e",
-      "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
-      "excerpt": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she needs to borrow some money. It seems out of character but she sounds desperate and of course you want to help. But before you arrange to transfer the cash, you ask for your family’s safe word. At that point the phone line…",
-      "lang": "en",
-      "publishedAt": "2026-12-20T07:00:03Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-20T07:09:20Z",
-      "day": "2026-12-20",
-      "category": "policy",
-      "tags": [
-       "scams",
-       "money",
-       "ai (artificial intelligence)",
-       "cybercrime",
-       "technology",
-       "uk news"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=700&quality=85&auto=format&fit=max&s=f0fd0cd837063d40ff6149a73b5a3d01",
-       "credit": "Photograph: golibo/Getty Images/iStockphoto",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "f19e92938c7de96e",
-      "related": [],
-      "score": {
-       "total": 64.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 94.4,
-        "topic": 85.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-20T08:00:03Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "\"بازوکا\"؟ \"ملون\"؟ مهم نیست چه چیزی باشه، یک کلمه امن خانوادگی میتونه تو رو از کلاهبرداری‌های هوش مصنوعی محافظت کنه",
-        "excerpt": "تکنولوژی برای کلاهبرداران آسان‌تر از هر زمانی شده که تظاهر به مردم کنن اما راه‌هایی برای محافظت وجود داره خواهرت بهم زنگ میزنه و میگه کارت بانکی اش دزدیده شده و باید چندتا پول قرض بگیره به نظر نمیرسه اما اون ناامید به نظر میاد و البته تو میخوای کمک کنی اما قبل از اینکه برنامه ی انتقال پول رو بگیری، از خانواده ات میخوای ازش خبر بگیری. در اون موقع خط تلفن...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-20T07:09:20Z"
        }
       }
      },
@@ -134,241 +130,246 @@
     },
     {
      "article": {
-      "id": "4a66925a02536798",
-      "url": "https://www.youtube.com/shorts/EwzbLgHGjj8",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "What would you build inside ChatGPT in one day?",
-      "excerpt": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain. Meet the builders behind the Built for ChatGPT Hackathon. #ChatGPT #Codex #Hackathon",
+      "id": "c42d35410246bad7",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "excerpt": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually",
       "lang": "en",
-      "publishedAt": "2026-12-19T15:00:35Z",
+      "publishedAt": "2026-12-20T11:59:15Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-19T15:30:03Z",
-      "day": "2026-12-19",
-      "category": "models",
-      "tags": [],
+      "fetchedAt": "2026-12-20T13:49:54Z",
+      "day": "2026-12-20",
+      "category": "products",
+      "tags": [
+       "ai",
+       "news",
+       "openai",
+       "science"
+      ],
       "entities": [
        "openai"
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i2.ytimg.com/vi/EwzbLgHGjj8/hqdefault.jpg",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "EwzbLgHGjj8",
-       "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8"
-      },
-      "eventId": "4a66925a02536798",
+      "eventId": "c42d35410246bad7",
       "related": [],
       "score": {
-       "total": 60.5,
+       "total": 58.8,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 37.5,
-        "topic": 100.0,
-        "novelty": 80.0
+        "recency": 90.9,
+        "topic": 65.0,
+        "novelty": 68.8
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
-        "title": "تو چی رو تو ChatGPT در یک روز می‌سازی؟",
-        "excerpt": "82 پروژه یک روز در مرکز دفتر اوپنآئی توسعه دهندگان افزونه‌های ChatGPT را ساختند که می‌توانند هزینه داشتن دو ماشین را مقایسه کنند، بفهمند که آیا یک میز در آپارتمان شما قرار دارد یا نه و حتی اسکن‌های MRI را به مدل‌های 3D تعاملی مغز تبدیل کنند. با ساختمان هاکاتون ChatGPT آشنا شوید. #ChatGPT #Codex #Hackathon",
+        "title": "OpenAI ادعا می‌کند که یک مشکل معتبر دیگر جایزه هزاره را در ریاضیات حل کرده است",
+        "excerpt": "اوپنآئی می‌گوید که یکی از شرارتی‌ترین مشکلات باز ریاضیات را حل کرده است و بر یک چالش غلبه کرده است که چندین دهه پیش از برخی از بهترین ریاضیدانان جهان فرار کرده است. اگر تایید شود، به یک سری در حال رشد از دستاوردهای ابتکاری هوش مصنوعی اضافه می‌شود که به سرعت این زمینه را تغییر داده و ریاضیدانان را برای پیگیری تلاش می‌کند. به طور تصادفی",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-19T15:30:03Z"
+        "at": "2026-12-20T13:49:54Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "423b64b12c4e2e22",
-      "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "GPT-6.3 Astra for Developers",
-      "excerpt": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s…",
+      "id": "63fd7e0378c1142b",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "excerpt": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
       "lang": "en",
-      "publishedAt": "2026-12-19T17:04:35Z",
+      "publishedAt": "2026-12-20T10:30:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-19T18:55:23Z",
-      "day": "2026-12-19",
-      "category": "models",
-      "tags": [],
+      "fetchedAt": "2026-12-20T13:49:54Z",
+      "day": "2026-12-20",
+      "category": "products",
+      "tags": [
+       "gear",
+       "gear / gear news and events",
+       "ios",
+       "chatgpt",
+       "macos",
+       "openai"
+      ],
       "entities": [
        "openai"
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i3.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
+       "url": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "rULRmRt6UT0",
-       "url": "https://www.youtube.com/watch?v=rULRmRt6UT0"
-      },
-      "eventId": "423b64b12c4e2e22",
+      "eventId": "63fd7e0378c1142b",
       "related": [],
       "score": {
-       "total": 58.4,
+       "total": 58.8,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 42.2,
-        "topic": 100.0,
-        "novelty": 50.0
+        "recency": 83.4,
+        "topic": 65.0,
+        "novelty": 83.3
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
-        "title": "GPT-6.3 Astra برای توسعه دهندگان",
-        "excerpt": "رومین هوت، مدیر تجربه توسعه دهنده در OpenAI، شما را در مورد آنچه در GPT-6.3 Astra جدید است و نحوه استفاده از آن در Codex و API OpenAI راهنمایی می‌کند. قابلیت‌های برنامه نویسی مرزی Astra ⁇ را در عمل ببینید و یاد بگیرید که چگونه حالت مستقل جدید در کدکس به شما در مقابله با پروژه‌های بلند پروازانه مانند مدل سازی 3D کمک می‌کند. نگاهی تیز‌تر مدل رو برای طراحی جلو رو کشف کن قبل از اینکه رومین گیتارش رو بگیره تا آسرا...",
+        "title": "از آیفونم Skydive OpenAI را رها کردم و به سختی می‌توانستم با آن همراه باشم",
+        "excerpt": "مامور کامپیوتری OpenAI Candy Crush را بازی کرد، به DM های TikTok من پاسخ داد و برای یک جفت دوک مارتن‌ها معامله کرد. خیلی ترسناک و سریع بود و من 20 دلار تخفیف گرفتم",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-19T18:55:23Z"
+        "at": "2026-12-20T13:49:54Z"
        }
       }
      },
      "rank": 4,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "db3842156396b615",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "excerpt": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "id": "d08b2d9f08695abf",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "excerpt": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three times as fast. The researchers say developers should first see how far they can…",
       "lang": "en",
-      "publishedAt": "2026-12-19T20:43:28Z",
+      "publishedAt": "2026-12-20T13:15:42Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-19T22:35:46Z",
-      "day": "2026-12-19",
-      "category": "products",
+      "fetchedAt": "2026-12-20T13:49:54Z",
+      "day": "2026-12-20",
+      "category": "research",
       "tags": [
-       "ai",
-       "government & policy",
-       "faa"
+       "ai research",
+       "artificial intelligence",
+       "anthropic",
+       "research"
       ],
-      "entities": [],
+      "entities": [
+       "anthropic",
+       "google"
+      ],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/products.svg",
-       "kind": "fallback"
+       "url": "https://the-decoder.com/wp-content/uploads/2026/12/agent_mess_single_agent.png",
+       "kind": "feed",
+       "sourceUrl": "https://the-decoder.com/feed/"
       },
-      "eventId": "db3842156396b615",
+      "eventId": "d08b2d9f08695abf",
       "related": [],
       "score": {
-       "total": 53.6,
+       "total": 57.8,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 52.1,
-        "topic": 65.0,
-        "novelty": 94.1
+        "recency": 97.9,
+        "topic": 80.0,
+        "novelty": 81.8
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
-        "title": "خبرنگار فا اِی اِی گفت که راه اندازی هوش مصنوعی کنترل کننده‌های ترافیک هوایی را گیج و ناامید می‌کند",
-        "excerpt": "یک کنترل کننده ترافیک هوایی با اداره فدرال هواپیمایی گفت که ادغام سریع یک ابزار هوش مصنوعی به نام سیستم SMART همکارانش را گیج و ناامید کرده است.",
+        "title": "شاید ساخت هوش مصنوعی شما به یک تیم کامل از ماموران احتیاج نداشته باشد",
+        "excerpt": "محققان دانشگاه کمبریج و Google Cloud AI Research سیستم‌های چند عامل را برای آزمایش قرار دادند. در کلود سونت 5 و جیمنی 3.8 فلاش، اجننت‌های تک نفره بهینه شده با هر تیمی که محققان آزمایش کردند مطابقت داشتند یا شکست دادند. آنها همچنین معمولاً کمتر هزینه می‌کنند، گاهی تا یک سوم بیشتر، و تا سه برابر سریع‌تر می‌رفتند. محققان میگن توسعه دهندگان باید اول ببینند که چقدر میتونن...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-19T22:35:46Z"
+        "at": "2026-12-20T13:49:54Z"
        }
       }
      },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-3",
       "first-report",
-      "top-factor-reliability"
+      "top-factor-recency"
      ]
     },
     {
      "article": {
-      "id": "1daaa949d45be75e",
-      "url": "https://www.wired.com/story/dune-ai-weapons-warfare",
-      "sourceId": "wired-ai",
-      "sourceName": "WIRED — AI",
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "excerpt": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "id": "53e94d2a8d4b0780",
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "excerpt": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, Lawrence says, governments indulge in a \"Situation Room complex\" and prefer to take their cues from…",
       "lang": "en",
-      "publishedAt": "2026-12-19T11:00:00Z",
+      "publishedAt": "2026-12-20T11:56:11Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-19T14:43:59Z",
-      "day": "2026-12-19",
-      "category": "policy",
+      "fetchedAt": "2026-12-20T13:49:54Z",
+      "day": "2026-12-20",
+      "category": "research",
       "tags": [
-       "culture",
-       "culture / movies",
-       "culture / books",
-       "dune",
+       "ai and society",
        "artificial intelligence",
-       "books"
+       "short news",
+       "society"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
+       "url": "https://the-decoder.com/wp-content/uploads/2026/12/lawrence_Cambridge-University.png",
        "kind": "feed",
-       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+       "sourceUrl": "https://the-decoder.com/feed/"
       },
-      "eventId": "1daaa949d45be75e",
+      "eventId": "53e94d2a8d4b0780",
       "related": [],
       "score": {
-       "total": 51.9,
+       "total": 57.1,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 29.7,
-        "topic": 85.0,
-        "novelty": 91.7
+        "recency": 90.7,
+        "topic": 80.0,
+        "novelty": 89.5
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
-        "title": "جهان جهان از سلاح‌های هوش مصنوعی متنفر است. همه ما باید",
-        "excerpt": "رمان‌های فرانک هربرت در دنیایی اتفاق می‌افتد که ماشین‌های تفکر ممنوع هستند. شاید انسان‌های قرن ۲۱ باید توجه کنند.",
+        "title": "نیل لارنس می‌گوید هوش مصنوعی اکنون می‌تواند \"تقریباً هر تفکر انتزاعی انتزاعی\" را که انسان‌ها انجام داده اند اداره کند.",
+        "excerpt": "نیل لارنس، محقق هوش مصنوعی کمبریج، نتیجه گیری می‌کند: ماشین‌ها اکنون می‌توانند تقریباً هر فرآیند تفکر انتزاعی و منطقی را اداره کنند. او می‌گوید چالش واقعی هوش اجتماعی است و این سوال که چگونه هوش مصنوعی می‌تواند در مراقبت‌های بهداشتی، آموزش و مراقبت‌های اجتماعی کمک کند. به جای حل مشکلات واقعی، لورنس می‌گوید، دولت‌ها به یک \"مجمع اتاق وضعیت\" مشغول می‌شوند و ترجیح می‌دهند از...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-19T14:43:59Z"
+        "at": "2026-12-20T13:49:54Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-3",
       "first-report",
-      "top-factor-reliability"
+      "top-factor-recency"
      ]
     }
    ]
   },
   "weekly": {
-   "from": "2026-12-13T08:00:03Z",
-   "to": "2026-12-20T08:00:03Z",
+   "from": "2026-12-13T13:38:00Z",
+   "to": "2026-12-20T13:38:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -403,15 +404,15 @@
       "eventId": "4a66925a02536798",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.9,
+        "recency": 80.4,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -462,15 +463,15 @@
       "eventId": "423b64b12c4e2e22",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 66.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.6,
+        "recency": 82.0,
         "topic": 100.0,
         "novelty": 50.0
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -485,6 +486,62 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "ff3c4a5fccbe29f1",
+      "url": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "The people versus the tech bros: reporting on a year of shifting power",
+      "excerpt": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech billionaires from California have found new reasons to insist that the end of humanity is approaching. It can be hard for people to know whether to believe them, and harder still to pick apart the obscure advances that…",
+      "lang": "en",
+      "publishedAt": "2026-12-20T13:00:07Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-20T13:49:54Z",
+      "day": "2026-12-20",
+      "category": "policy",
+      "tags": [
+       "technology",
+       "ai (artificial intelligence)"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=700&quality=85&auto=format&fit=max&s=46fd7243bcad929f397a8d16ef2b3586",
+       "credit": "Photograph: Christian Sinibaldi/The Guardian",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "ff3c4a5fccbe29f1",
+      "related": [],
+      "score": {
+       "total": 65.7,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 99.4,
+        "topic": 85.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-20T13:38:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مردم در مقابل برادران تکنولوژی: گزارش در سال تغییر قدرت",
+        "excerpt": "این یک سال گردباد برای پوشش صنعت تکنولوژی بوده است. اما این همچنین یک یادآوری است که مردم قدرت بیشتری از آنچه که می‌دانند دارند هفته بعد از هفته در این سال، گروهی از میلیاردرهای فناوری از کالیفرنیا دلایل جدیدی برای اصرار به این که پایان بشریت نزدیک است پیدا کرده اند. ممکنه برای مردم سخت باشه که بفهمن که باید بهشون باور کنن و هنوز هم سخت‌تر باشه که پیشرفت‌های ناشناخته رو که...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-20T13:49:54Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -520,15 +577,15 @@
       "eventId": "6bce76f2428a65a8",
       "related": [],
       "score": {
-       "total": 66.1,
+       "total": 65.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 68.0,
+        "recency": 64.4,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -539,7 +596,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -580,15 +637,15 @@
       "eventId": "f19e92938c7de96e",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 64.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 93.8,
         "topic": 85.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -599,7 +656,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -637,15 +694,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 65.3,
+       "total": 64.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 72.1,
+        "recency": 68.3,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -656,68 +713,10 @@
        }
       }
      },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "f507218354890d02",
-      "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
-      "excerpt": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sign Language users is no easy feat, especially when you’re trying to capture fast-moving concepts such as AI slop, chatbot and machine learning. For the BSL Glossary Project, a team of 46 deaf scientists, educators and…",
-      "lang": "en",
-      "publishedAt": "2026-12-20T08:00:03Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-20T08:20:49Z",
-      "day": "2026-12-20",
-      "category": "research",
-      "tags": [
-       "deafness and hearing loss",
-       "health",
-       "society",
-       "ai (artificial intelligence)",
-       "language",
-       "science"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
-      },
-      "eventId": "f507218354890d02",
-      "related": [],
-      "score": {
-       "total": 65.2,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 80.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-20T08:00:03Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "دو دست را روی صورت حرکت دهید: چگونه کارشناسان علائم مربوط به هوش مصنوعی را برای BSL ایجاد می‌کنند",
-        "excerpt": "یک تیم از 46 دانشمند، مربی و زبان شناس ناشنوا فرآیند خود را برای اضافه کردن 100 اصطلاح جدید به اشتراک می‌گذارند، که شامل AI slop، chatbot و deepfake بود. ایجاد نشانه‌های جدید برای کاربران زبان اشاره بریتانیا کار آسان نیست، به خصوص زمانی که شما سعی دارید مفاهیم سریع مانند AI slop، chatbot و یادگیری ماشین را ضبط کنید. برای پروژه لغات بی اس ال، یک گروه از 46 دانشمند، معلمان و...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-20T08:20:49Z"
-       }
-      }
-     },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -753,15 +752,15 @@
       "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 64.5,
+       "total": 63.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 68.6,
+        "recency": 65.0,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -813,15 +812,15 @@
       "eventId": "632eb9575a93c468",
       "related": [],
       "score": {
-       "total": 63.2,
+       "total": 62.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 68.0,
+        "recency": 64.4,
         "topic": 70.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -843,8 +842,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-20T08:00:03Z",
-   "to": "2026-12-20T08:00:03Z",
+   "from": "2026-11-20T13:38:00Z",
+   "to": "2026-12-20T13:38:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -883,15 +882,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 73.1,
+       "total": 72.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 68.1,
+        "recency": 67.0,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -944,15 +943,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 72.8,
+       "total": 72.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 67.7,
+        "recency": 66.6,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -1004,15 +1003,15 @@
       "eventId": "4a66925a02536798",
       "related": [],
       "score": {
-       "total": 72.0,
+       "total": 71.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.2,
+        "recency": 93.7,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -1063,15 +1062,15 @@
       "eventId": "c689b40ec2ef1814",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.1,
+        "recency": 88.6,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -1121,15 +1120,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 69.1,
+       "total": 68.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 77.1,
+        "recency": 75.9,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -1179,15 +1178,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 69.0,
+       "total": 68.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.7,
+        "recency": 89.2,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -1237,15 +1236,15 @@
       "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 68.6,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.3,
+        "recency": 87.9,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -1294,15 +1293,15 @@
       "eventId": "31f53144efefb1cc",
       "related": [],
       "score": {
-       "total": 68.3,
+       "total": 68.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.0,
+        "recency": 88.6,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -1314,66 +1313,6 @@
       }
      },
      "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4f53b7c642df2c03",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "excerpt": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T21:31:37Z",
-      "day": "2026-12-17",
-      "category": "research",
-      "tags": [
-       "research",
-       "artificial intelligence",
-       "mobile devices",
-       "energy",
-       "computing",
-       "machine learning"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
-       "credit": "Image: Alex Shipps/MIT CSAIL, using assets from AdobeStock.",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "4f53b7c642df2c03",
-      "related": [],
-      "score": {
-       "total": 68.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 84.3,
-        "topic": 80.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-20T08:00:03Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "برای تطبیق یک مدل هوش مصنوعی به یک دستگاه کوچک، یادداشت‌های آموزشی را خلاصه نگه دارید",
-        "excerpt": "مدل‌های هوش مصنوعی تمایل دارند تمام محاسبات خود را در طول آموزش بنویسند، اما یک روش جدید به آنها کمک می‌کند که این محاسبات را خلاصه کنند و حافظه را در سخت افزار با قدرت محاسباتی محدود ذخیره کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T21:31:37Z"
-       }
-      }
-     },
-     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1417,15 +1356,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 68.0,
+       "total": 67.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 68.0,
+        "recency": 66.9,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-20T08:00:03Z"
+       "asOf": "2026-12-20T13:38:00Z"
       },
       "tr": {
        "fa": {
@@ -1436,11 +1375,71 @@
        }
       }
      },
-     "rank": 10,
+     "rank": 9,
      "sources": 2,
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "4f53b7c642df2c03",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "excerpt": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+      "lang": "en",
+      "publishedAt": "2026-12-17T21:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-17T21:31:37Z",
+      "day": "2026-12-17",
+      "category": "research",
+      "tags": [
+       "research",
+       "artificial intelligence",
+       "mobile devices",
+       "energy",
+       "computing",
+       "machine learning"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
+       "credit": "Image: Alex Shipps/MIT CSAIL, using assets from AdobeStock.",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "4f53b7c642df2c03",
+      "related": [],
+      "score": {
+       "total": 67.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 83.0,
+        "topic": 80.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-20T13:38:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "برای تطبیق یک مدل هوش مصنوعی به یک دستگاه کوچک، یادداشت‌های آموزشی را خلاصه نگه دارید",
+        "excerpt": "مدل‌های هوش مصنوعی تمایل دارند تمام محاسبات خود را در طول آموزش بنویسند، اما یک روش جدید به آنها کمک می‌کند که این محاسبات را خلاصه کنند و حافظه را در سخت افزار با قدرت محاسباتی محدود ذخیره کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-17T21:31:37Z"
+       }
+      }
+     },
+     "rank": 10,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
