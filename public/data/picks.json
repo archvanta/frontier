@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-20T19:55:19Z",
+ "asOf": "2026-12-20T22:03:31Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-19T19:55:19Z",
-   "to": "2026-12-20T19:55:19Z",
+   "from": "2026-12-19T22:03:31Z",
+   "to": "2026-12-20T22:03:31Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -46,15 +46,15 @@
       "eventId": "11c191c78914c288",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 88.4,
         "topic": 100.0,
         "novelty": 50.0
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -69,6 +69,121 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "62177fdd31689da9",
+      "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+      "excerpt": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like a joke and it is, but only because if I don’t make one I will have a panic…",
+      "lang": "en",
+      "publishedAt": "2026-12-20T22:03:31Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-20T22:54:05Z",
+      "day": "2026-12-20",
+      "category": "policy",
+      "tags": [
+       "hacking",
+       "cybercrime",
+       "ai (artificial intelligence)",
+       "woolworths",
+       "australia news",
+       "technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=88acb4875395bca9860427585bfc62ac",
+       "credit": "Photograph: Christopher Hopkins/AAP",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "62177fdd31689da9",
+      "related": [],
+      "score": {
+       "total": 66.2,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 94.1
+       },
+       "asOf": "2026-12-20T22:03:31Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "خوش آمدید به \"پاکالیپس طوفان\"، جایی که همه چیز آنلاین که همه چیز است می‌تواند به طور مخرب از راه دور کنترل شود",
+        "excerpt": "تصور کن چقدر ارزش گرفتن یک کشور کامل به گروگان غذا داره می‌تونی ببینی این به کجا میاد؟ اونا بهش میگن \"پاکالیپس طوفان\" توسط هوش مصنوعی هدایت شده است، طراحی شده برای پیدا کردن و بهره برداری از آسیب پذیری‌ها، این یک کلمه غیر قابل تلفظ است که برای نوشیدن قهوه صبح و سرخ کردن یکشنبه شما اینجاست. به نظر میاد یه شوخی باشه ولی فقط بخاطر اینکه اگه یه شوخی نکنم وحشت می‌کنم",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-20T22:54:05Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "bf6839663c61665b",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "US Senate passes new chip export controls",
+      "excerpt": "The House could take up the bill on Monday.",
+      "lang": "en",
+      "publishedAt": "2026-12-20T21:05:06Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-20T22:54:05Z",
+      "day": "2026-12-20",
+      "category": "policy",
+      "tags": [
+       "ai",
+       "government & policy",
+       "elizabeth warren"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
+      },
+      "eventId": "bf6839663c61665b",
+      "related": [],
+      "score": {
+       "total": 64.4,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 94.5,
+        "topic": 85.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-20T22:03:31Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "سنا آمریکا کنترل صادرات تراشه‌های جدید را تصویب کرد",
+        "excerpt": "مجلس می‌تواند این مشروع قانون را دوشنبه مطرح کند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-20T22:54:05Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -102,15 +217,15 @@
       "eventId": "ca4e49265755abc0",
       "related": [],
       "score": {
-       "total": 64.1,
+       "total": 62.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 86.7,
+        "recency": 76.6,
         "topic": 90.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -121,7 +236,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -161,15 +276,15 @@
       "eventId": "58dc13e8be4e789a",
       "related": [],
       "score": {
-       "total": 59.4,
+       "total": 57.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 71.0,
+        "recency": 62.8,
         "topic": 80.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -177,117 +292,6 @@
         "excerpt": "نگهبانان نرم افزار نگران هستند که تعداد فزاینده ای از اشکال منجر به نقض‌های امنیتی سایبری شود در سال 2025، نگهبانان نرم افزار مانند دانیل استنبرگ شروع به توصیف یک روند نگران کننده کردند: افزایش گزارش‌های خرابی. این یافته‌های هوش مصنوعی در مورد آسیب پذیری‌های امنیت سایبری بود، فقط به اندازه کافی فنی برای اینکه قابل قبول باشد اما در نهایت بی معنی بود. در امنیت سایبری، نگهبانان نقش...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-20T15:17:52Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "ff3c4a5fccbe29f1",
-      "url": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "The people versus the tech bros: reporting on a year of shifting power",
-      "excerpt": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech billionaires from California have found new reasons to insist that the end of humanity is approaching. It can be hard for people to know whether to believe them, and harder still to pick apart the obscure advances that…",
-      "lang": "en",
-      "publishedAt": "2026-12-20T13:00:07Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-20T13:49:54Z",
-      "day": "2026-12-20",
-      "category": "policy",
-      "tags": [
-       "technology",
-       "ai (artificial intelligence)"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=700&quality=85&auto=format&fit=max&s=46fd7243bcad929f397a8d16ef2b3586",
-       "credit": "Photograph: Christian Sinibaldi/The Guardian",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "ff3c4a5fccbe29f1",
-      "related": [],
-      "score": {
-       "total": 59.3,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 67.1,
-        "topic": 85.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-20T19:55:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مردم در مقابل برادران تکنولوژی: گزارش در سال تغییر قدرت",
-        "excerpt": "این یک سال گردباد برای پوشش صنعت تکنولوژی بوده است. اما این همچنین یک یادآوری است که مردم قدرت بیشتری از آنچه که می‌دانند دارند هفته بعد از هفته در این سال، گروهی از میلیاردرهای فناوری از کالیفرنیا دلایل جدیدی برای اصرار به این که پایان بشریت نزدیک است پیدا کرده اند. ممکنه برای مردم سخت باشه که بفهمن که باید بهشون باور کنن و هنوز هم سخت‌تر باشه که پیشرفت‌های ناشناخته رو که...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-20T13:49:54Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "42f62d9a9131ce53",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "excerpt": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "lang": "en",
-      "publishedAt": "2026-12-20T16:10:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-20T18:54:41Z",
-      "day": "2026-12-20",
-      "category": "business",
-      "tags": [
-       "tc",
-       "venture",
-       "ai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "42f62d9a9131ce53",
-      "related": [],
-      "score": {
-       "total": 57.1,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 80.5,
-        "topic": 55.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-20T19:55:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مارتین کاسادو در هوش مصنوعی خیلی موفق بوده که داره دنیای غربی خودش رو میسازد",
-        "excerpt": "مارتین کاسادو به اندازه ای به هوش مصنوعی پرداخته که در حال ساخت دنیایی پایدار است که از Westworld الهام گرفته شده است، و او خانه اش را به Grokbot داده است و اجازه می‌دهد خانه \"علم عجیب\" را بسازد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-20T18:54:41Z"
        }
       }
      },
@@ -333,15 +337,15 @@
       "eventId": "63fd7e0378c1142b",
       "related": [],
       "score": {
-       "total": 53.7,
+       "total": 52.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 58.0,
+        "recency": 51.3,
         "topic": 65.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -363,8 +367,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-13T19:55:19Z",
-   "to": "2026-12-20T19:55:19Z",
+   "from": "2026-12-13T22:03:31Z",
+   "to": "2026-12-20T22:03:31Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -399,15 +403,15 @@
       "eventId": "11c191c78914c288",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 98.0,
         "topic": 100.0,
         "novelty": 50.0
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -458,15 +462,15 @@
       "eventId": "4a66925a02536798",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 75.7,
+        "recency": 74.2,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -481,6 +485,66 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "62177fdd31689da9",
+      "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled | Anna Spargo-Ryan",
+      "excerpt": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find and exploit vulnerabilities, it’s an unpronounceable word that’s here to take your morning coffee and your Sunday roast. This sounds like a joke and it is, but only because if I don’t make one I will have a panic…",
+      "lang": "en",
+      "publishedAt": "2026-12-20T22:03:31Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-20T22:54:05Z",
+      "day": "2026-12-20",
+      "category": "policy",
+      "tags": [
+       "hacking",
+       "cybercrime",
+       "ai (artificial intelligence)",
+       "woolworths",
+       "australia news",
+       "technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=88acb4875395bca9860427585bfc62ac",
+       "credit": "Photograph: Christopher Hopkins/AAP",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "62177fdd31689da9",
+      "related": [],
+      "score": {
+       "total": 66.2,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 94.1
+       },
+       "asOf": "2026-12-20T22:03:31Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "خوش آمدید به \"پاکالیپس طوفان\"، جایی که همه چیز آنلاین که همه چیز است می‌تواند به طور مخرب از راه دور کنترل شود",
+        "excerpt": "تصور کن چقدر ارزش گرفتن یک کشور کامل به گروگان غذا داره می‌تونی ببینی این به کجا میاد؟ اونا بهش میگن \"پاکالیپس طوفان\" توسط هوش مصنوعی هدایت شده است، طراحی شده برای پیدا کردن و بهره برداری از آسیب پذیری‌ها، این یک کلمه غیر قابل تلفظ است که برای نوشیدن قهوه صبح و سرخ کردن یکشنبه شما اینجاست. به نظر میاد یه شوخی باشه ولی فقط بخاطر اینکه اگه یه شوخی نکنم وحشت می‌کنم",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-20T22:54:05Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -514,15 +578,15 @@
       "eventId": "ca4e49265755abc0",
       "related": [],
       "score": {
-       "total": 66.2,
+       "total": 65.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 97.6,
+        "recency": 95.7,
         "topic": 90.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -533,7 +597,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -543,53 +607,52 @@
     },
     {
      "article": {
-      "id": "ff3c4a5fccbe29f1",
-      "url": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "The people versus the tech bros: reporting on a year of shifting power",
-      "excerpt": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech billionaires from California have found new reasons to insist that the end of humanity is approaching. It can be hard for people to know whether to believe them, and harder still to pick apart the obscure advances that…",
+      "id": "bf6839663c61665b",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "US Senate passes new chip export controls",
+      "excerpt": "The House could take up the bill on Monday.",
       "lang": "en",
-      "publishedAt": "2026-12-20T13:00:07Z",
+      "publishedAt": "2026-12-20T21:05:06Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-20T13:49:54Z",
+      "fetchedAt": "2026-12-20T22:54:05Z",
       "day": "2026-12-20",
       "category": "policy",
       "tags": [
-       "technology",
-       "ai (artificial intelligence)"
+       "ai",
+       "government & policy",
+       "elizabeth warren"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=700&quality=85&auto=format&fit=max&s=46fd7243bcad929f397a8d16ef2b3586",
-       "credit": "Photograph: Christian Sinibaldi/The Guardian",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
       },
-      "eventId": "ff3c4a5fccbe29f1",
+      "eventId": "bf6839663c61665b",
       "related": [],
       "score": {
-       "total": 64.6,
+       "total": 65.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 93.6,
+        "recency": 99.1,
         "topic": 85.0,
-        "novelty": 90.9
+        "novelty": 87.5
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
-        "title": "مردم در مقابل برادران تکنولوژی: گزارش در سال تغییر قدرت",
-        "excerpt": "این یک سال گردباد برای پوشش صنعت تکنولوژی بوده است. اما این همچنین یک یادآوری است که مردم قدرت بیشتری از آنچه که می‌دانند دارند هفته بعد از هفته در این سال، گروهی از میلیاردرهای فناوری از کالیفرنیا دلایل جدیدی برای اصرار به این که پایان بشریت نزدیک است پیدا کرده اند. ممکنه برای مردم سخت باشه که بفهمن که باید بهشون باور کنن و هنوز هم سخت‌تر باشه که پیشرفت‌های ناشناخته رو که...",
+        "title": "سنا آمریکا کنترل صادرات تراشه‌های جدید را تصویب کرد",
+        "excerpt": "مجلس می‌تواند این مشروع قانون را دوشنبه مطرح کند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-20T13:49:54Z"
+        "at": "2026-12-20T22:54:05Z"
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -628,15 +691,15 @@
       "eventId": "6bce76f2428a65a8",
       "related": [],
       "score": {
-       "total": 64.6,
+       "total": 64.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 60.7,
+        "recency": 59.4,
         "topic": 100.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -647,7 +710,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -657,56 +720,53 @@
     },
     {
      "article": {
-      "id": "58dc13e8be4e789a",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "id": "ff3c4a5fccbe29f1",
+      "url": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
       "sourceId": "guardian-ai",
       "sourceName": "The Guardian — Artificial intelligence",
-      "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-      "excerpt": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a worrying trend: the rise of slop reports. These were AI-produced findings of cybersecurity vulnerabilities, just technical enough to be plausible – but, in the end, nonsense. In cybersecurity, maintainers play an…",
+      "title": "The people versus the tech bros: reporting on a year of shifting power",
+      "excerpt": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech billionaires from California have found new reasons to insist that the end of humanity is approaching. It can be hard for people to know whether to believe them, and harder still to pick apart the obscure advances that…",
       "lang": "en",
-      "publishedAt": "2026-12-20T14:00:07Z",
+      "publishedAt": "2026-12-20T13:00:07Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-20T15:17:52Z",
+      "fetchedAt": "2026-12-20T13:49:54Z",
       "day": "2026-12-20",
-      "category": "research",
+      "category": "policy",
       "tags": [
-       "us news",
-       "ai (artificial intelligence)",
        "technology",
-       "cybercrime",
-       "computing"
+       "ai (artificial intelligence)"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=700&quality=85&auto=format&fit=max&s=20e3429de03a2cea77c8c40a2dc9ff5b",
-       "credit": "Photograph: Mike Ngo Photography/wwwintechchat.com",
+       "url": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=700&quality=85&auto=format&fit=max&s=46fd7243bcad929f397a8d16ef2b3586",
+       "credit": "Photograph: Christian Sinibaldi/The Guardian",
        "kind": "feed",
        "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "58dc13e8be4e789a",
+      "eventId": "ff3c4a5fccbe29f1",
       "related": [],
       "score": {
-       "total": 64.1,
+       "total": 64.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 94.5,
-        "topic": 80.0,
-        "novelty": 92.3
+        "recency": 91.7,
+        "topic": 85.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
-        "title": "در حالی که هوش مصنوعی امنیت سایبری را تغییر می‌دهد، شکارچیان \"بگ پاداش\" در یک صنعت در حال تغییر سریع حرکت می‌کنند.",
-        "excerpt": "نگهبانان نرم افزار نگران هستند که تعداد فزاینده ای از اشکال منجر به نقض‌های امنیتی سایبری شود در سال 2025، نگهبانان نرم افزار مانند دانیل استنبرگ شروع به توصیف یک روند نگران کننده کردند: افزایش گزارش‌های خرابی. این یافته‌های هوش مصنوعی در مورد آسیب پذیری‌های امنیت سایبری بود، فقط به اندازه کافی فنی برای اینکه قابل قبول باشد اما در نهایت بی معنی بود. در امنیت سایبری، نگهبانان نقش...",
+        "title": "مردم در مقابل برادران تکنولوژی: گزارش در سال تغییر قدرت",
+        "excerpt": "این یک سال گردباد برای پوشش صنعت تکنولوژی بوده است. اما این همچنین یک یادآوری است که مردم قدرت بیشتری از آنچه که می‌دانند دارند هفته بعد از هفته در این سال، گروهی از میلیاردرهای فناوری از کالیفرنیا دلایل جدیدی برای اصرار به این که پایان بشریت نزدیک است پیدا کرده اند. ممکنه برای مردم سخت باشه که بفهمن که باید بهشون باور کنن و هنوز هم سخت‌تر باشه که پیشرفت‌های ناشناخته رو که...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-20T15:17:52Z"
+        "at": "2026-12-20T13:49:54Z"
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -744,15 +804,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 63.8,
+       "total": 63.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 64.3,
+        "recency": 63.0,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -760,64 +820,6 @@
         "excerpt": "هوش ماشین",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-18T22:52:58Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "8f6c1dc47e7fdc26",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "excerpt": "Health & Bioscience",
-      "lang": "en",
-      "publishedAt": "2026-12-18T16:53:57Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T18:59:56Z",
-      "day": "2026-12-18",
-      "category": "research",
-      "tags": [
-       "health & bioscience",
-       "machine intelligence",
-       "natural language processing"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "8f6c1dc47e7fdc26",
-      "related": [],
-      "score": {
-       "total": 63.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 61.2,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-20T19:55:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "فراتر از گوشه بطری: نمونه سازی سریع هوش مصنوعی با مدل Specializer",
-        "excerpt": "بهداشت و علوم زیستی",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T18:59:56Z"
        }
       }
      },
@@ -832,8 +834,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-20T19:55:19Z",
-   "to": "2026-12-20T19:55:19Z",
+   "from": "2026-11-20T22:03:31Z",
+   "to": "2026-12-20T22:03:31Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -872,15 +874,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 72.7,
+       "total": 72.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 65.8,
+        "recency": 65.4,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -933,15 +935,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 72.4,
+       "total": 72.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 65.4,
+        "recency": 65.0,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -993,15 +995,15 @@
       "eventId": "4a66925a02536798",
       "related": [],
       "score": {
-       "total": 71.4,
+       "total": 71.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.0,
+        "recency": 91.4,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -1052,15 +1054,15 @@
       "eventId": "c689b40ec2ef1814",
       "related": [],
       "score": {
-       "total": 70.4,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.0,
+        "recency": 86.5,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -1110,15 +1112,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 68.5,
+       "total": 68.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 74.5,
+        "recency": 74.0,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -1168,15 +1170,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.6,
+        "recency": 87.1,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -1226,15 +1228,15 @@
       "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 68.0,
+       "total": 67.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.3,
+        "recency": 85.8,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -1283,15 +1285,15 @@
       "eventId": "31f53144efefb1cc",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.0,
+        "recency": 86.5,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -1346,15 +1348,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 67.6,
+       "total": 67.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 65.7,
+        "recency": 65.3,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
@@ -1407,15 +1409,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 67.4,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.5,
+        "recency": 81.0,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-20T19:55:19Z"
+       "asOf": "2026-12-20T22:03:31Z"
       },
       "tr": {
        "fa": {
