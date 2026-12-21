@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-21T05:00:00Z",
+ "asOf": "2026-12-21T09:36:21Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,70 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-20T05:00:00Z",
-   "to": "2026-12-21T05:00:00Z",
+   "from": "2026-12-20T09:36:21Z",
+   "to": "2026-12-21T09:36:21Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "dee85004bd7f2727",
+      "url": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Bank cyber-attacks: how to pick a second account so you can get cash",
+      "excerpt": "From a back-up account to a credit card, precautions you can take to help you if your primary account is out of action There has been growing concern about the threat to our finances from cyber-attacks and tech meltdowns, and this week Andy Burnham said it was possible hackers could leave people unable to access their bank account. Britons have been told to consider having a backup account with…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T07:00:28Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T09:47:08Z",
+      "day": "2026-12-21",
+      "category": "policy",
+      "tags": [
+       "banks and building societies",
+       "banking",
+       "cybercrime",
+       "hacking",
+       "ai (artificial intelligence)",
+       "money"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/c479cbfb9096ae113204df275ffe8b472bd74020/0_0_7212_5773/master/7212.jpg?width=700&quality=85&auto=format&fit=max&s=a2eb70af1d7784f5d8895703afb043cc",
+       "credit": "Photograph: Images By Tang Ming Tung/Getty Images",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "dee85004bd7f2727",
+      "related": [],
+      "score": {
+       "total": 62.6,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 86.1,
+        "topic": 85.0,
+        "novelty": 86.7
+       },
+       "asOf": "2026-12-21T09:36:21Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "حملات سایبری بانکی: چگونه یک حساب دوم را انتخاب کنید تا بتوانید پول نقد دریافت کنید",
+        "excerpt": "از یک حساب پشتیبان تا یک کارت اعتباری، اقدامات احتیاطی که می‌توانید برای کمک به شما انجام دهید اگر حساب اصلی شما از کار خارج شود نگرانی‌های فزاینده ای در مورد تهدیدهای مالی ما از حملات سایبری و بحران‌های فناوری وجود دارد، و این هفته اندی برنهام گفت که ممکن است هکر‌ها بتوانند مردم را از دسترسی به حساب بانکی خود محروم کنند. به انگلیسی‌ها گفته شده که در مورد داشتن حساب پشتیبانی با...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T09:47:08Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "11c191c78914c288",
@@ -46,15 +106,15 @@
       "eventId": "11c191c78914c288",
       "related": [],
       "score": {
-       "total": 61.8,
+       "total": 59.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 59.2,
+        "recency": 45.4,
         "topic": 100.0,
         "novelty": 50.0
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -65,7 +125,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -75,51 +135,49 @@
     },
     {
      "article": {
-      "id": "fb3987892c2f70ca",
-      "url": "https://arxiv.org/abs/2612.29686",
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI (new submissions)",
-      "title": "ActivationSMC: Sequential Monte Carlo for Optimizing Activation Steering",
-      "excerpt": "Activation steering controls pretrained language models and beyond at inference by modifying internal activations, but its effectiveness hinges on jointly deciding where and how strongly to intervene. This creates a hard optimization over a mixed discrete-continuous space with coupled layer choices and often non-differentiable rewards, poorly handled by fixed grids or greedy decoupled search. We…",
+      "id": "9d18eefd8cf321ee",
+      "url": "https://www.datacenterdynamics.com/en/news/lithuania-to-build-130-million-ai-supercomputer",
+      "sourceId": "datacenter-dynamics",
+      "sourceName": "DatacenterDynamics",
+      "title": "Lithuania to build €130 million AI supercomputer",
+      "excerpt": "Telecentras to host new AI cluster",
       "lang": "en",
-      "publishedAt": "2026-12-21T05:00:00Z",
+      "publishedAt": "2026-12-21T09:36:21Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T05:52:06Z",
+      "fetchedAt": "2026-12-21T09:47:08Z",
       "day": "2026-12-21",
-      "category": "research",
-      "tags": [
-       "cs.lg",
-       "cs.ai"
-      ],
+      "category": "hardware",
+      "tags": [],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
+       "url": "https://media.datacenterdynamics.com/media/images/Telecentras_Vilnius_--_Viconus.2e16d0ba.fill-750x500.png",
+       "kind": "feed",
+       "sourceUrl": "https://www.datacenterdynamics.com/en/rss/"
       },
-      "eventId": "fb3987892c2f70ca",
+      "eventId": "9d18eefd8cf321ee",
       "related": [],
       "score": {
-       "total": 60.0,
+       "total": 56.5,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
         "recency": 100.0,
-        "topic": 80.0,
-        "novelty": 100.0
+        "topic": 70.0,
+        "novelty": 80.0
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
-        "title": "فعال سازیSMC: ترتیب مونت کارلو برای بهینه سازی هدایت فعال سازی",
-        "excerpt": "فرماندهی فعال سازی مدل‌های زبان پیش از آموزش و فراتر از آن را با تغییر فعال سازی‌های داخلی کنترل می‌کند، اما اثربخشی آن بستگی به تصمیم گیری مشترک در کجا و چگونه به شدت مداخله می‌کند. این باعث ایجاد بهینه سازی سخت بر روی یک فضای مختلط متمایز و مداوم با گزینه‌های لایه‌های متصل و اغلب پاداش‌های غیر قابل تشخیص می‌شود، که توسط شبکه‌های ثابت یا جستجوی غریبه جدا شده ضعیف اداره می‌شود. ما...",
+        "title": "لیتوانی برای ساخت سوپر کامپیوتری هوش مصنوعی 130 میلیون یورو",
+        "excerpt": "تلسنترها برای میزبانی کلستر هوش مصنوعی جدید",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T05:52:06Z"
+        "at": "2026-12-21T09:47:08Z"
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-3",
@@ -160,15 +218,15 @@
       "eventId": "62177fdd31689da9",
       "related": [],
       "score": {
-       "total": 59.6,
+       "total": 56.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 67.0,
+        "recency": 51.3,
         "topic": 85.0,
         "novelty": 94.1
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -179,66 +237,12 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
       "first-report",
       "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fe5af478b921cdf9",
-      "url": "https://arxiv.org/abs/2612.30845",
-      "sourceId": "arxiv-cs-ai",
-      "sourceName": "arXiv cs.AI (new submissions)",
-      "title": "The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters",
-      "excerpt": "A central challenge in unsupervised clustering lies in the heavy dependence of algorithmic performance on hyperparameter configurations. Without external guidance, navigating this parameter selection is non-trivial. Arguably the most crucial choice is the number of clusters $k$, which must be known a priori for many algorithms. Although the optimal $k$ can depend on task-specific factors such as…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T05:52:06Z",
-      "day": "2026-12-21",
-      "category": "research",
-      "tags": [
-       "cs.lg",
-       "cs.ai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
-      },
-      "eventId": "fe5af478b921cdf9",
-      "related": [],
-      "score": {
-       "total": 59.4,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 80.0,
-        "novelty": 94.4
-       },
-       "asOf": "2026-12-21T05:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مشکل شمارش خوشه‌ها: یک معیار سیستماتیک و راهنمای بهترین شیوه‌ها برای تعیین تعداد خوشه‌ها",
-        "excerpt": "یک چالش اصلی در گروه بندی بدون نظارت، وابستگی سنگین عملکرد الگوریتم به پیکربندی‌های هیپر پارامتر است. بدون راهنمایی خارجی، حرکت در این انتخاب پارامتر غیر معمولی است. مسلماً مهم‌ترین انتخاب تعداد کلستر $k$ است که باید برای بسیاری از الگوریتم‌ها شناخته شود. هر چند که مطلوبی $k$ می‌تونه به عوامل خاص کار وابسته باشه مثل...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T05:52:06Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-recency"
      ]
     },
     {
@@ -274,15 +278,15 @@
       "eventId": "305e0e084d57ace6",
       "related": [],
       "score": {
-       "total": 59.4,
+       "total": 55.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 84.3,
+        "recency": 64.6,
         "topic": 65.0,
         "novelty": 88.2
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -303,62 +307,54 @@
     },
     {
      "article": {
-      "id": "fcedd58368ca1f5e",
-      "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "US Senate passes export-control bill amid Nvidia concerns",
-      "excerpt": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO. The Senate-passed bill – which is expected to be considered by the US…",
+      "id": "fb3987892c2f70ca",
+      "url": "https://arxiv.org/abs/2612.29686",
+      "sourceId": "arxiv-cs-ai",
+      "sourceName": "arXiv cs.AI (new submissions)",
+      "title": "ActivationSMC: Sequential Monte Carlo for Optimizing Activation Steering",
+      "excerpt": "Activation steering controls pretrained language models and beyond at inference by modifying internal activations, but its effectiveness hinges on jointly deciding where and how strongly to intervene. This creates a hard optimization over a mixed discrete-continuous space with coupled layer choices and often non-differentiable rewards, poorly handled by fixed grids or greedy decoupled search. We…",
       "lang": "en",
-      "publishedAt": "2026-12-21T00:19:42Z",
+      "publishedAt": "2026-12-21T05:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T02:43:48Z",
+      "fetchedAt": "2026-12-21T05:52:06Z",
       "day": "2026-12-21",
-      "category": "policy",
+      "category": "research",
       "tags": [
-       "us senate",
-       "nvidia",
-       "us news",
-       "us politics",
-       "china",
-       "ai (artificial intelligence)"
+       "cs.lg",
+       "cs.ai"
       ],
-      "entities": [
-       "nvidia"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=700&quality=85&auto=format&fit=max&s=11ef4987b3aa76941fcf2fcec8ebbe36",
-       "credit": "Photograph: Win McNamee/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "url": "images/fallbacks/research.svg",
+       "kind": "fallback"
       },
-      "eventId": "fcedd58368ca1f5e",
+      "eventId": "fb3987892c2f70ca",
       "related": [],
       "score": {
-       "total": 59.0,
+       "total": 55.3,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 76.3,
-        "topic": 85.0,
-        "novelty": 70.0
+        "recency": 76.6,
+        "topic": 80.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
-        "title": "مجلس سنا آمریکا مشروع قانون کنترل صادرات را در میان نگرانی‌های Nvidia تصویب کرد",
-        "excerpt": "نمایندگان مجلس در حالی که فشار برای محدود کردن دسترسی چین به تراشه‌های پیشرفته ایالات متحده افزایش می‌یابد، قانونگذاری‌های مربوط به کنترل صادرات را در اوایل روز یکشنبه در مجلس سنا آمریکا تصویب کرد، بعد از اینکه در جریان رسوایی که شرکت تراشه ساز Nvidia و مدیرعامل آن را تحت تاثیر قرار می‌دهد، فشار بر نمایندگان مجلس برای جلوگیری از دسترسی چین به فناوری‌های حساس آمریکا افزایش یافته است. مشروع قانون مجلس سنا که انتظار می‌رود توسط ایالات متحده در نظر گرفته شود...",
+        "title": "فعال سازیSMC: ترتیب مونت کارلو برای بهینه سازی هدایت فعال سازی",
+        "excerpt": "فرماندهی فعال سازی مدل‌های زبان پیش از آموزش و فراتر از آن را با تغییر فعال سازی‌های داخلی کنترل می‌کند، اما اثربخشی آن بستگی به تصمیم گیری مشترک در کجا و چگونه به شدت مداخله می‌کند. این باعث ایجاد بهینه سازی سخت بر روی یک فضای مختلط متمایز و مداوم با گزینه‌های لایه‌های متصل و اغلب پاداش‌های غیر قابل تشخیص می‌شود، که توسط شبکه‌های ثابت یا جستجوی غریبه جدا شده ضعیف اداره می‌شود. ما...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T02:43:48Z"
+        "at": "2026-12-21T05:52:06Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-3",
       "first-report",
       "top-factor-reliability"
      ]
@@ -366,8 +362,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-14T05:00:00Z",
-   "to": "2026-12-21T05:00:00Z",
+   "from": "2026-12-14T09:36:21Z",
+   "to": "2026-12-21T09:36:21Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -402,15 +398,15 @@
       "eventId": "11c191c78914c288",
       "related": [],
       "score": {
-       "total": 68.3,
+       "total": 67.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.6,
+        "recency": 87.7,
         "topic": 100.0,
         "novelty": 50.0
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -461,15 +457,15 @@
       "eventId": "4a66925a02536798",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 66.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 69.4,
+        "recency": 66.4,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -484,6 +480,66 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "dee85004bd7f2727",
+      "url": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Bank cyber-attacks: how to pick a second account so you can get cash",
+      "excerpt": "From a back-up account to a credit card, precautions you can take to help you if your primary account is out of action There has been growing concern about the threat to our finances from cyber-attacks and tech meltdowns, and this week Andy Burnham said it was possible hackers could leave people unable to access their bank account. Britons have been told to consider having a backup account with…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T07:00:28Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T09:47:08Z",
+      "day": "2026-12-21",
+      "category": "policy",
+      "tags": [
+       "banks and building societies",
+       "banking",
+       "cybercrime",
+       "hacking",
+       "ai (artificial intelligence)",
+       "money"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/c479cbfb9096ae113204df275ffe8b472bd74020/0_0_7212_5773/master/7212.jpg?width=700&quality=85&auto=format&fit=max&s=a2eb70af1d7784f5d8895703afb043cc",
+       "credit": "Photograph: Images By Tang Ming Tung/Getty Images",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "dee85004bd7f2727",
+      "related": [],
+      "score": {
+       "total": 64.9,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 97.5,
+        "topic": 85.0,
+        "novelty": 86.7
+       },
+       "asOf": "2026-12-21T09:36:21Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "حملات سایبری بانکی: چگونه یک حساب دوم را انتخاب کنید تا بتوانید پول نقد دریافت کنید",
+        "excerpt": "از یک حساب پشتیبان تا یک کارت اعتباری، اقدامات احتیاطی که می‌توانید برای کمک به شما انجام دهید اگر حساب اصلی شما از کار خارج شود نگرانی‌های فزاینده ای در مورد تهدیدهای مالی ما از حملات سایبری و بحران‌های فناوری وجود دارد، و این هفته اندی برنهام گفت که ممکن است هکر‌ها بتوانند مردم را از دسترسی به حساب بانکی خود محروم کنند. به انگلیسی‌ها گفته شده که در مورد داشتن حساب پشتیبانی با...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T09:47:08Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -521,15 +577,15 @@
       "eventId": "62177fdd31689da9",
       "related": [],
       "score": {
-       "total": 64.9,
+       "total": 64.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 93.5,
+        "recency": 89.5,
         "topic": 85.0,
         "novelty": 94.1
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -540,7 +596,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -577,15 +633,15 @@
       "eventId": "ca4e49265755abc0",
       "related": [],
       "score": {
-       "total": 64.6,
+       "total": 63.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 89.5,
+        "recency": 85.6,
         "topic": 90.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -593,61 +649,6 @@
         "excerpt": "تیموتا چالمات چهارمین دوره خود را با یک بمب اف و یک درخواست به صنعت هوش مصنوعی به پایان رساند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-20T18:54:41Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "bf6839663c61665b",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "US Senate passes new chip export controls",
-      "excerpt": "The House could take up the bill on Monday.",
-      "lang": "en",
-      "publishedAt": "2026-12-20T21:05:06Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-20T22:54:05Z",
-      "day": "2026-12-20",
-      "category": "policy",
-      "tags": [
-       "ai",
-       "government & policy",
-       "elizabeth warren"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/policy.svg",
-       "kind": "fallback"
-      },
-      "eventId": "bf6839663c61665b",
-      "related": [],
-      "score": {
-       "total": 64.0,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 92.7,
-        "topic": 85.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-21T05:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "سنا آمریکا کنترل صادرات تراشه‌های جدید را تصویب کرد",
-        "excerpt": "مجلس می‌تواند این مشروع قانون را دوشنبه مطرح کند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-20T22:54:05Z"
        }
       }
      },
@@ -695,15 +696,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 64.0,
+       "total": 63.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 22.7,
+        "recency": 21.7,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -725,49 +726,48 @@
     },
     {
      "article": {
-      "id": "ff3c4a5fccbe29f1",
-      "url": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "The people versus the tech bros: reporting on a year of shifting power",
-      "excerpt": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech billionaires from California have found new reasons to insist that the end of humanity is approaching. It can be hard for people to know whether to believe them, and harder still to pick apart the obscure advances that…",
+      "id": "bf6839663c61665b",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "US Senate passes new chip export controls",
+      "excerpt": "The House could take up the bill on Monday.",
       "lang": "en",
-      "publishedAt": "2026-12-20T13:00:07Z",
+      "publishedAt": "2026-12-20T21:05:06Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-20T13:49:54Z",
+      "fetchedAt": "2026-12-20T22:54:05Z",
       "day": "2026-12-20",
       "category": "policy",
       "tags": [
-       "technology",
-       "ai (artificial intelligence)"
+       "ai",
+       "government & policy",
+       "elizabeth warren"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=700&quality=85&auto=format&fit=max&s=46fd7243bcad929f397a8d16ef2b3586",
-       "credit": "Photograph: Christian Sinibaldi/The Guardian",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "url": "images/fallbacks/policy.svg",
+       "kind": "fallback"
       },
-      "eventId": "ff3c4a5fccbe29f1",
+      "eventId": "bf6839663c61665b",
       "related": [],
       "score": {
-       "total": 63.0,
+       "total": 63.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 85.7,
+        "recency": 88.6,
         "topic": 85.0,
-        "novelty": 90.9
+        "novelty": 87.5
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
-        "title": "مردم در مقابل برادران تکنولوژی: گزارش در سال تغییر قدرت",
-        "excerpt": "این یک سال گردباد برای پوشش صنعت تکنولوژی بوده است. اما این همچنین یک یادآوری است که مردم قدرت بیشتری از آنچه که می‌دانند دارند هفته بعد از هفته در این سال، گروهی از میلیاردرهای فناوری از کالیفرنیا دلایل جدیدی برای اصرار به این که پایان بشریت نزدیک است پیدا کرده اند. ممکنه برای مردم سخت باشه که بفهمن که باید بهشون باور کنن و هنوز هم سخت‌تر باشه که پیشرفت‌های ناشناخته رو که...",
+        "title": "سنا آمریکا کنترل صادرات تراشه‌های جدید را تصویب کرد",
+        "excerpt": "مجلس می‌تواند این مشروع قانون را دوشنبه مطرح کند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-20T13:49:54Z"
+        "at": "2026-12-20T22:54:05Z"
        }
       }
      },
@@ -809,15 +809,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 62.7,
+       "total": 62.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 58.9,
+        "recency": 56.4,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -839,8 +839,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-21T05:00:00Z",
-   "to": "2026-12-21T05:00:00Z",
+   "from": "2026-11-21T09:36:21Z",
+   "to": "2026-12-21T09:36:21Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -879,15 +879,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 72.3,
+       "total": 72.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 64.1,
+        "recency": 63.3,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -940,15 +940,15 @@
        "77921cb5c7b3b91b"
       ],
       "score": {
-       "total": 72.0,
+       "total": 71.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 63.7,
+        "recency": 62.9,
         "topic": 100.0,
         "novelty": 77.8
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -1000,15 +1000,15 @@
       "eventId": "4a66925a02536798",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 70.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.6,
+        "recency": 88.4,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -1029,17 +1029,17 @@
     },
     {
      "article": {
-      "id": "c689b40ec2ef1814",
-      "url": "https://www.youtube.com/shorts/5QSvEFeWSXc",
+      "id": "2ec07fa7e26ffbe6",
+      "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "Plan your next group trip with ChatGPT Sites",
-      "excerpt": "Operators are standing by! Included in ChatGPT Plus and Pro.",
+      "title": "Audio and Video Understanding in GPT-6.3 Astra",
+      "excerpt": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
       "lang": "en",
-      "publishedAt": "2026-12-18T19:50:56Z",
+      "publishedAt": "2026-12-11T21:07:55Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-18T22:52:58Z",
-      "day": "2026-12-18",
+      "fetchedAt": "2026-12-11T22:28:19Z",
+      "day": "2026-12-11",
       "category": "models",
       "tags": [],
       "entities": [
@@ -1047,42 +1047,44 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i2.ytimg.com/vi/5QSvEFeWSXc/hqdefault.jpg",
+       "url": "https://i1.ytimg.com/vi/DGDYHz6j2-8/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "5QSvEFeWSXc",
-       "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc"
+       "id": "DGDYHz6j2-8",
+       "url": "https://www.youtube.com/watch?v=DGDYHz6j2-8"
       },
-      "eventId": "c689b40ec2ef1814",
-      "related": [],
+      "eventId": "b981da76d36a5bc0",
+      "related": [
+       "b981da76d36a5bc0"
+      ],
       "score": {
-       "total": 70.0,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 84.8,
+        "corroboration": 50.0,
+        "recency": 51.7,
         "topic": 100.0,
-        "novelty": 80.0
+        "novelty": 20.0
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
-        "title": "برنامه ریزی سفر گروه بعدی خود را با سایت‌های ChatGPT",
-        "excerpt": "اپراتورها منتظر هستن! شامل ChatGPT Plus و Pro شده",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T22:52:58Z"
+        "title": "درک صدا و ویدئو در GPT-6.3 Astra",
+        "excerpt": "حالا چه خواهید ساخت که پروژه‌های شما می‌توانند ببینند و بشنوند؟ GPT-6.3 Astra درک صوتی و ویدئویی را به Codex، API پاسخ، و Agents API ارائه می‌دهد. Astra می‌تواند درک کند که چگونه گفتار، صدا و حرکت در طول زمان مناسب است. HTTPS://openai.com/index/iend 6-3-astra /",
+        "engine": "argos-en_fa-1.5",
+        "at": "2026-12-11T22:28:19Z"
        }
       }
      },
      "rank": 4,
-     "sources": 1,
+     "sources": 2,
      "reason": [
       "tier-1",
-      "first-report",
+      "voices-2",
       "top-factor-reliability"
      ]
     },
@@ -1117,15 +1119,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 68.2,
+       "total": 68.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 72.6,
+        "recency": 71.6,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -1175,15 +1177,15 @@
       "eventId": "d78bbcf7d262fa9b",
       "related": [],
       "score": {
-       "total": 68.0,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.3,
+        "recency": 84.2,
         "topic": 80.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -1233,15 +1235,15 @@
       "eventId": "8f6c1dc47e7fdc26",
       "related": [],
       "score": {
-       "total": 67.6,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.1,
+        "recency": 83.0,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -1290,15 +1292,15 @@
       "eventId": "31f53144efefb1cc",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 67.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.7,
+        "recency": 83.6,
         "topic": 80.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -1353,15 +1355,15 @@
        "359b4009f9ec8ec6"
       ],
       "score": {
-       "total": 67.2,
+       "total": 67.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 64.0,
+        "recency": 63.1,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
@@ -1414,15 +1416,15 @@
       "eventId": "4f53b7c642df2c03",
       "related": [],
       "score": {
-       "total": 67.0,
+       "total": 66.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 79.4,
+        "recency": 78.3,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-21T05:00:00Z"
+       "asOf": "2026-12-21T09:36:21Z"
       },
       "tr": {
        "fa": {
