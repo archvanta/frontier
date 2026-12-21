@@ -3,6 +3,143 @@
  "day": "2026-12-21",
  "articles": [
   {
+   "id": "fb3987892c2f70ca",
+   "url": "https://arxiv.org/abs/2612.29686",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI (new submissions)",
+   "title": "ActivationSMC: Sequential Monte Carlo for Optimizing Activation Steering",
+   "excerpt": "Activation steering controls pretrained language models and beyond at inference by modifying internal activations, but its effectiveness hinges on jointly deciding where and how strongly to intervene. This creates a hard optimization over a mixed discrete-continuous space with coupled layer choices and often non-differentiable rewards, poorly handled by fixed grids or greedy decoupled search. We…",
+   "lang": "en",
+   "publishedAt": "2026-12-21T05:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-21T05:52:06Z",
+   "day": "2026-12-21",
+   "category": "research",
+   "tags": [
+    "cs.lg",
+    "cs.ai"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "images/fallbacks/research.svg",
+    "kind": "fallback"
+   },
+   "eventId": "fb3987892c2f70ca",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "فعال سازیSMC: ترتیب مونت کارلو برای بهینه سازی هدایت فعال سازی",
+     "excerpt": "فرماندهی فعال سازی مدل‌های زبان پیش از آموزش و فراتر از آن را با تغییر فعال سازی‌های داخلی کنترل می‌کند، اما اثربخشی آن بستگی به تصمیم گیری مشترک در کجا و چگونه به شدت مداخله می‌کند. این باعث ایجاد بهینه سازی سخت بر روی یک فضای مختلط متمایز و مداوم با گزینه‌های لایه‌های متصل و اغلب پاداش‌های غیر قابل تشخیص می‌شود، که توسط شبکه‌های ثابت یا جستجوی غریبه جدا شده ضعیف اداره می‌شود. ما...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-21T05:52:06Z"
+    }
+   }
+  },
+  {
+   "id": "fe5af478b921cdf9",
+   "url": "https://arxiv.org/abs/2612.30845",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI (new submissions)",
+   "title": "The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters",
+   "excerpt": "A central challenge in unsupervised clustering lies in the heavy dependence of algorithmic performance on hyperparameter configurations. Without external guidance, navigating this parameter selection is non-trivial. Arguably the most crucial choice is the number of clusters $k$, which must be known a priori for many algorithms. Although the optimal $k$ can depend on task-specific factors such as…",
+   "lang": "en",
+   "publishedAt": "2026-12-21T05:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-21T05:52:06Z",
+   "day": "2026-12-21",
+   "category": "research",
+   "tags": [
+    "cs.lg",
+    "cs.ai"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "images/fallbacks/research.svg",
+    "kind": "fallback"
+   },
+   "eventId": "fe5af478b921cdf9",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "مشکل شمارش خوشه‌ها: یک معیار سیستماتیک و راهنمای بهترین شیوه‌ها برای تعیین تعداد خوشه‌ها",
+     "excerpt": "یک چالش اصلی در گروه بندی بدون نظارت، وابستگی سنگین عملکرد الگوریتم به پیکربندی‌های هیپر پارامتر است. بدون راهنمایی خارجی، حرکت در این انتخاب پارامتر غیر معمولی است. مسلماً مهم‌ترین انتخاب تعداد کلستر $k$ است که باید برای بسیاری از الگوریتم‌ها شناخته شود. هر چند که مطلوبی $k$ می‌تونه به عوامل خاص کار وابسته باشه مثل...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-21T05:52:06Z"
+    }
+   }
+  },
+  {
+   "id": "ff3f8e4e4ea042e0",
+   "url": "https://arxiv.org/abs/2310.06272",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI (new submissions)",
+   "title": "Let Models Speak Ciphers: Multiagent Debate through Embeddings",
+   "excerpt": "Discussion and debate among Large Language Models (LLMs) have gained considerable attention due to their potential to enhance the reasoning ability of LLMs. Although natural language is an obvious choice for communication due to LLM's language understanding capability, the token sampling step needed when generating natural language poses a potential risk of information loss, as it uses only one…",
+   "lang": "en",
+   "publishedAt": "2026-12-21T05:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-21T05:52:06Z",
+   "day": "2026-12-21",
+   "category": "research",
+   "tags": [
+    "cs.cl",
+    "cs.ai",
+    "cs.lg"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "images/fallbacks/research.svg",
+    "kind": "fallback"
+   },
+   "eventId": "ff3f8e4e4ea042e0",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "اجازه دهید مدل‌ها سیفر صحبت کنند: بحث چند عامل از طریق ادغام",
+     "excerpt": "بحث و بحث در میان مدل‌های بزرگ زبان (LLM) به دلیل توانایی آنها در افزایش توانایی استدلال LLM توجه قابل توجهی را به دست آورده است. اگرچه زبان طبیعی به دلیل توانایی درک زبان LLM، یک انتخاب بدیهی برای ارتباطات است، اما مرحله نمونه گیری نشانه ای که هنگام تولید زبان طبیعی مورد نیاز است، خطر بالقوه از دست دادن اطلاعات را ایجاد می‌کند، زیرا تنها از یک...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-21T05:52:06Z"
+    }
+   }
+  },
+  {
+   "id": "ff8e9ecac944d983",
+   "url": "https://arxiv.org/abs/2612.30972",
+   "sourceId": "arxiv-cs-ai",
+   "sourceName": "arXiv cs.AI (new submissions)",
+   "title": "ReFactor: Reflection-Augmented Agentic Video Generation",
+   "excerpt": "Narrative video generation requires coordinating multiple tools and adapting subsequent operations to intermediate outputs. Existing approaches typically rely on fixed pipelines or one-shot plans, which often fail when generated outputs deviate from expectations and lack mechanisms for autonomous recovery. We propose ReFactor, a multi-turn agentic framework that formulates narrative video…",
+   "lang": "en",
+   "publishedAt": "2026-12-21T05:00:00Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-21T05:52:06Z",
+   "day": "2026-12-21",
+   "category": "research",
+   "tags": [
+    "cs.cv",
+    "cs.ai"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "images/fallbacks/research.svg",
+    "kind": "fallback"
+   },
+   "eventId": "ff8e9ecac944d983",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "ReFactor: تولید ویدیوی آژانتک تقویت شده با بازتاب",
+     "excerpt": "تولید ویدئو روایت نیاز به هماهنگی ابزارهای متعدد و سازگاری عملیات بعدی با خروجی‌های میانگین دارد. رویکردهای موجود به طور معمول بر خطوط لوله ثابت یا برنامه‌های یکبارانه تکیه می‌کنند، که اغلب زمانی شکست می‌خورند که تولیدات تولید شده از انتظارات منحرف می‌شوند و مکانیسم‌هایی برای بازیافت مستقل ندارند. ما پیشنهاد می‌کنیم ReFactor، یک فریم ورک چند مرحله ای که ویدیوی روایت را شکل می‌دهد...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-21T05:52:06Z"
+    }
+   }
+  },
+  {
    "id": "305e0e084d57ace6",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
    "sourceId": "verge-ai",
