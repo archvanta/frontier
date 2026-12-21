@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-21T15:00:00Z",
+ "asOf": "2026-12-21T19:30:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,22 +10,22 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-20T15:00:00Z",
-   "to": "2026-12-21T15:00:00Z",
+   "from": "2026-12-20T19:30:00Z",
+   "to": "2026-12-21T19:30:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "cf418f10f2c02070",
-      "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "id": "df100e94766c821d",
+      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "The future of game development",
-      "excerpt": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also built Bite Size Town from scratch in Unreal Engine, drawing on what we learned from experts at Epic Games. Read the full…",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "excerpt": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to…",
       "lang": "en",
-      "publishedAt": "2026-12-21T14:12:43Z",
+      "publishedAt": "2026-12-21T19:00:34Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
+      "fetchedAt": "2026-12-21T19:33:55Z",
       "day": "2026-12-21",
       "category": "models",
       "tags": [],
@@ -34,38 +34,684 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i3.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "Fe1KhJWR-UI",
-       "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI"
+       "id": "Q1ZCj4CJ8-o",
+       "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o"
       },
-      "eventId": "cf418f10f2c02070",
+      "eventId": "df100e94766c821d",
+      "related": [],
+      "score": {
+       "total": 72.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.2,
+        "topic": 100.0,
+        "novelty": 81.8
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه Qodo از GPT-6 برای بهبود بررسی کد هوش مصنوعی استفاده می‌کند",
+        "excerpt": "کودو ماهی میلیون‌ها درخواست کشی رو بررسی میکنه یکی از راه‌هایی که تیم موفقیت را اندازه گیری می‌کند این است که از طریق ردیابی سهم اشکال نشان داده شده توسعه دهندگان عمل می‌کنند. هنگامی که تیم از GPT-5.6 Sol به GPT-6 Sol نقل مکان کرد، سهم اشکال نشان داده شده که توسعه دهندگان روی آن عمل کردند، حدود 20 درصد افزایش یافت. در این Spotlight Startup، یکی از بنیانگذاران Qodo و Dedy Kredo CPO توضیح می‌دهد که چگونه تیمش از مدل‌های OpenAI و چندین عامل هوش مصنوعی برای...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "921596a8794dd9f9",
+      "url": "https://www.youtube.com/watch?v=53M1MRb08bw",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "Building Gen Jam: Testing musical reasoning with Gemini",
+      "excerpt": "To put Gemini's musical reasoning to the test, Aaron Wade and Alvin Ghousas created Gen Jam. The build parses structured JSON directly into MIDI, explains musical concepts, explores ways to revamp classic tunes, and displays sheet music to play along in real life. Watch to learn how they utilized Gemini to speak in chords, MIDI, and sheet music. 🔗 Resources: Try building today →…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:00:07Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/53M1MRb08bw/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "53M1MRb08bw",
+       "url": "https://www.youtube.com/watch?v=53M1MRb08bw"
+      },
+      "eventId": "921596a8794dd9f9",
+      "related": [],
+      "score": {
+       "total": 71.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 86.6,
+        "topic": 100.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ساخت Gen Jam: آزمایش استدلال موسیقی با دوقلوها",
+        "excerpt": "Aron Wade و Alvin Ghousas برای آزمایش استدلال موسیقی Gemini، Gen Jam را ایجاد کردند. ساخت JSON را به طور مستقیم به MIDI ساختار می‌دهد، مفاهیم موسیقی را توضیح می‌دهد، راه‌هایی را برای بازسازی آهنگ‌های کلاسیک کشف می‌کند و نوار موسیقی را برای بازی در زندگی واقعی نمایش می‌دهد. تماشا کنید تا بدانید که چگونه از دوقلوها برای صحبت کردن با آکورد‌ها، میدی و نوار موسیقی استفاده می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "6a53c733a7108e1b",
+      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Last One Out | A Skydive Holiday Short",
+      "excerpt": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:25:22Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i1.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "xEXg5UPsouw",
+       "url": "https://www.youtube.com/watch?v=xEXg5UPsouw"
+      },
+      "eventId": "6a53c733a7108e1b",
+      "related": [],
+      "score": {
+       "total": 70.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 88.7,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آخرین یکی که بیرون اومده یک تعطیلات اسکای دیو",
+        "excerpt": "همه آماده اند تا در سال 2027 غرق شوند. تقریباً همه عید مبارک از اوپنآئی با Skydive آشنا شوید: https://openai.com/index/meet-skydive/",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "4b502bee879edf96",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "excerpt": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:55:13Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [
+       "foundational (100)",
+       "technical how-to"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-1.png",
+       "alt": "Figure 1: The cross-app-local-ai menu bar icon expanded to show “Provider: bedrock” status, a Settings keyboard shortcut (Cmd+comma), and a Quit option (Cmd+Q)",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "video": {
+       "provider": "file",
+       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-21155/FastLang-PromoVideo.mp4",
+       "type": "video/mp4"
+      },
+      "eventId": "4b502bee879edf96",
+      "related": [],
+      "score": {
+       "total": 69.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.7,
+        "topic": 75.0,
+        "novelty": 86.7
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "هوش مصنوعی محلی منبع باز برای متن، سخنرانی و LLM با حافظه در macOS",
+        "excerpt": "cross-app-local-ai یک برنامه MacOS بومی منبع باز است که تولید متن، سخنرانی به متن و متن به سخنرانی را به هر برنامه ای از طریق یک کلید گرم می‌آورد. هر سه قابلیت هوش مصنوعی می‌توانند کاملاً در دستگاه اجرا شوند، با اختیاری نتیجه گیری ابر آمازون Bedrock. یک سیستم حافظه در هر اپلیکیشن ترجیحات نوشتن شما را در طول زمان یاد می‌گیرد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "a1a890e0b687450f",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:12:39Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      },
+      "eventId": "a1a890e0b687450f",
+      "related": [],
+      "score": {
+       "total": 68.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 92.8,
+        "topic": 75.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "تا 4.5x سریعتر LFM3 در لپ تاپ‌ها و تلفن‌های همراه با DFlash2 drafters",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "fd5314a234c7d942",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:01:49Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "products",
+      "tags": [
+       "amazon ec2",
+       "best practices",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-1.gif",
+       "alt": "Traditional static routing sends packets along a single fixed path, so congestion or a failure stalls the flow",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "fd5314a234c7d942",
+      "related": [],
+      "score": {
+       "total": 68.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.3,
+        "topic": 65.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی EFAv5: نزدیک به یک دهه مهندسی در AWS Nitro",
+        "excerpt": "EFAv5 نسل پنجم آداپتور پارچه ایلاستیک AWS است که بر اساس سیستم نیترو AWS ساخته شده و در Amazon EC2 P7n UltraServers همراه با نمونه‌های Trn3SR، Trn4 و C9gn در دسترس است. این تا 10 برابر بهبود سرعت پیام، 4 برابر تولید بیشتر و تغییر مرحله ای در تاخیر نسبت به EFAv4 را ارائه می‌دهد. ما به اصول که ما را به اینجا آوردند نگاه می‌کنیم.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    }
+   ]
+  },
+  "weekly": {
+   "from": "2026-12-14T19:30:00Z",
+   "to": "2026-12-21T19:30:00Z",
+   "halfLifeHours": 72,
+   "picks": [
+    {
+     "article": {
+      "id": "921596a8794dd9f9",
+      "url": "https://www.youtube.com/watch?v=53M1MRb08bw",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "Building Gen Jam: Testing musical reasoning with Gemini",
+      "excerpt": "To put Gemini's musical reasoning to the test, Aaron Wade and Alvin Ghousas created Gen Jam. The build parses structured JSON directly into MIDI, explains musical concepts, explores ways to revamp classic tunes, and displays sheet music to play along in real life. Watch to learn how they utilized Gemini to speak in chords, MIDI, and sheet music. 🔗 Resources: Try building today →…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:00:07Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/53M1MRb08bw/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "53M1MRb08bw",
+       "url": "https://www.youtube.com/watch?v=53M1MRb08bw"
+      },
+      "eventId": "921596a8794dd9f9",
+      "related": [],
+      "score": {
+       "total": 73.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.6,
+        "topic": 100.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ساخت Gen Jam: آزمایش استدلال موسیقی با دوقلوها",
+        "excerpt": "Aron Wade و Alvin Ghousas برای آزمایش استدلال موسیقی Gemini، Gen Jam را ایجاد کردند. ساخت JSON را به طور مستقیم به MIDI ساختار می‌دهد، مفاهیم موسیقی را توضیح می‌دهد، راه‌هایی را برای بازسازی آهنگ‌های کلاسیک کشف می‌کند و نوار موسیقی را برای بازی در زندگی واقعی نمایش می‌دهد. تماشا کنید تا بدانید که چگونه از دوقلوها برای صحبت کردن با آکورد‌ها، میدی و نوار موسیقی استفاده می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "df100e94766c821d",
+      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "excerpt": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:00:34Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Q1ZCj4CJ8-o",
+       "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o"
+      },
+      "eventId": "df100e94766c821d",
+      "related": [],
+      "score": {
+       "total": 73.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.5,
+        "topic": 100.0,
+        "novelty": 81.8
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه Qodo از GPT-6 برای بهبود بررسی کد هوش مصنوعی استفاده می‌کند",
+        "excerpt": "کودو ماهی میلیون‌ها درخواست کشی رو بررسی میکنه یکی از راه‌هایی که تیم موفقیت را اندازه گیری می‌کند این است که از طریق ردیابی سهم اشکال نشان داده شده توسعه دهندگان عمل می‌کنند. هنگامی که تیم از GPT-5.6 Sol به GPT-6 Sol نقل مکان کرد، سهم اشکال نشان داده شده که توسعه دهندگان روی آن عمل کردند، حدود 20 درصد افزایش یافت. در این Spotlight Startup، یکی از بنیانگذاران Qodo و Dedy Kredo CPO توضیح می‌دهد که چگونه تیمش از مدل‌های OpenAI و چندین عامل هوش مصنوعی برای...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "6a53c733a7108e1b",
+      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Last One Out | A Skydive Holiday Short",
+      "excerpt": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:25:22Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i1.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "xEXg5UPsouw",
+       "url": "https://www.youtube.com/watch?v=xEXg5UPsouw"
+      },
+      "eventId": "6a53c733a7108e1b",
+      "related": [],
+      "score": {
+       "total": 72.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.0,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آخرین یکی که بیرون اومده یک تعطیلات اسکای دیو",
+        "excerpt": "همه آماده اند تا در سال 2027 غرق شوند. تقریباً همه عید مبارک از اوپنآئی با Skydive آشنا شوید: https://openai.com/index/meet-skydive/",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "a1a890e0b687450f",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:12:39Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      },
+      "eventId": "a1a890e0b687450f",
       "related": [],
       "score": {
        "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.6,
-        "topic": 100.0,
-        "novelty": 60.0
+        "recency": 98.8,
+        "topic": 75.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-21T15:00:00Z"
+       "asOf": "2026-12-21T19:30:00Z"
       },
       "tr": {
        "fa": {
-        "title": "آینده توسعه بازی",
-        "excerpt": "بیشتر در مورد چگونگی ساخت دو بازی در دو هفته با GPT-Ada، اولین مدل در OpenAI Voyager بدانید. ما با سازندگان فیلم در Native Foreign و Amersia کار کردیم تا فیلمبرداری و هنر مفهومی از CRITTERZ را به دنیای 3D قابل بازی تبدیل کنیم در حالی که فیلم هنوز در حال تولید بود. ما همچنین از نو در Unreal Engine شهر اندازه بایت را ساخته ایم، با استفاده از آنچه از کارشناسان بازی‌های اپیک آموخته ایم. کاملش رو بخون...",
+        "title": "تا 4.5x سریعتر LFM3 در لپ تاپ‌ها و تلفن‌های همراه با DFlash2 drafters",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
+        "at": "2026-12-21T19:33:55Z"
        }
       }
      },
-     "rank": 1,
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "d7185ea5b9e127b4",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:08:49Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      },
+      "eventId": "d7185ea5b9e127b4",
+      "related": [],
+      "score": {
+       "total": 70.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.8,
+        "topic": 75.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "از فوری تا عمل: کنترل عامل میکرودوک در آیزاک سیم و جتسون اورین نانو",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "4b502bee879edf96",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "excerpt": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:55:13Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [
+       "foundational (100)",
+       "technical how-to"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-1.png",
+       "alt": "Figure 1: The cross-app-local-ai menu bar icon expanded to show “Provider: bedrock” status, a Settings keyboard shortcut (Cmd+comma), and a Quit option (Cmd+Q)",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "video": {
+       "provider": "file",
+       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-21155/FastLang-PromoVideo.mp4",
+       "type": "video/mp4"
+      },
+      "eventId": "4b502bee879edf96",
+      "related": [],
+      "score": {
+       "total": 69.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.4,
+        "topic": 75.0,
+        "novelty": 86.7
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "هوش مصنوعی محلی منبع باز برای متن، سخنرانی و LLM با حافظه در macOS",
+        "excerpt": "cross-app-local-ai یک برنامه MacOS بومی منبع باز است که تولید متن، سخنرانی به متن و متن به سخنرانی را به هر برنامه ای از طریق یک کلید گرم می‌آورد. هر سه قابلیت هوش مصنوعی می‌توانند کاملاً در دستگاه اجرا شوند، با اختیاری نتیجه گیری ابر آمازون Bedrock. یک سیستم حافظه در هر اپلیکیشن ترجیحات نوشتن شما را در طول زمان یاد می‌گیرد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -103,15 +749,15 @@
        "0e0e9619427492c3"
       ],
       "score": {
-       "total": 68.9,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 94.8,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T15:00:00Z"
+       "asOf": "2026-12-21T19:30:00Z"
       },
       "tr": {
        "fa": {
@@ -122,7 +768,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -132,251 +778,129 @@
     },
     {
      "article": {
-      "id": "f75d721b8f2156f5",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
-      "excerpt": "Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the online shopping platform and allow it to store customer data Millions of online shoppers have been caught in a data breach of Yotpo, a software platform many had “never heard of”. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and…",
+      "id": "fd5314a234c7d942",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
       "lang": "en",
-      "publishedAt": "2026-12-21T14:00:38Z",
+      "publishedAt": "2026-12-21T19:01:49Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "policy",
-      "tags": [
-       "hacking",
-       "cybercrime",
-       "ai (artificial intelligence)",
-       "australia news",
-       "retail industry"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/fcc2571d25b03ef10c1b3955d0d4e6fa844589ee/341_0_5303_4242/master/5303.jpg?width=700&quality=85&auto=format&fit=max&s=8c7b53e48ca255188038afc194b7ce24",
-       "credit": "Photograph: THP Creative/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "f75d721b8f2156f5",
-      "related": [],
-      "score": {
-       "total": 64.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 94.4,
-        "topic": 85.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "یوتپو چیست؟ شرکت شخص ثالث در هر خبرنامه ایمیل حمله سایبری",
-        "excerpt": "آکیا، لیورپول FC و Kmart استرالیا در میان هزاران شرکت در سراسر جهان هستند که از پلت فرم خرید آنلاین استفاده می‌کنند و به آن اجازه می‌دهند داده‌های مشتری را ذخیره کند میلیون‌ها خریدار آنلاین در یک نقض داده ی یوتپو، یک پلت فرم نرم افزاری که بسیاری از آنها هرگز از آن خبر نداشتند، گرفتار شده اند. آکیا، لیورپول FC و Kmart استرالیا در میان هزاران شرکت در سراسر جهان هستند که از پلتفرم شخص ثالث استفاده می‌کنند و...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "6f66ab28bc635518",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the",
-      "lang": "en",
-      "publishedAt": "2026-12-21T15:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
+      "fetchedAt": "2026-12-21T19:33:55Z",
       "day": "2026-12-21",
       "category": "products",
       "tags": [
-       "ai",
-       "anthropic",
-       "decoder",
-       "nvidia",
-       "openai",
-       "podcasts"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "A photo illustration featuring the email symbol.",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "6f66ab28bc635518",
-      "related": [],
-      "score": {
-       "total": 62.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 65.0,
-        "novelty": 86.7
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "نایلی پتل به سوالات شما در مورد بیل گیتس، ایلون ماسک و هوش مصنوعی پاسخ می‌دهد",
-        "excerpt": "این مصاحبه با توجه به طول و وضوح به طور ساده ترمیم شده است. Greg Ott: سلام، و خوش آمدید به Decoder، برنامه Nilay Patel درباره ایده‌های بزرگ و مشکلات دیگر. من گریگ ات هستم، پروژکتور ارشد برنامه، البته همراه نیک استات، پروژکتور ارشد ناترس ما در برنامه، و مهمان امروز ما، نلای پاتل،",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "239a2d3d90de44f3",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "excerpt": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T14:52:36Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "products",
-      "tags": [
-       "ai",
-       "commerce",
-       "ai agents",
-       "amazon",
-       "instinct",
-       "online shopping"
+       "amazon ec2",
+       "best practices",
+       "intermediate (200)"
       ],
       "entities": [
        "amazon"
       ],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/products.svg",
-       "kind": "fallback"
-      },
-      "eventId": "239a2d3d90de44f3",
-      "related": [],
-      "score": {
-       "total": 61.1,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 99.3,
-        "topic": 65.0,
-        "novelty": 75.0
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آژانس هوش مصنوعی Instinct حالا به شما اجازه می‌دهد تا از آمازون مرور کنید، اما شما باید از الکسا برای بررسی استفاده کنید",
-        "excerpt": "آمازون و Instinct در تجارت اجنسی با هم همکاری کردند اما معامله آمازون الکسا رو در حال خبر نگه داره",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "130099018c78206b",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "excerpt": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which",
-      "lang": "en",
-      "publishedAt": "2026-12-21T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "products",
-      "tags": [
-       "ai",
-       "amazon",
-       "news",
-       "tech"
-      ],
-      "entities": [
-       "amazon",
-       "meta"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "An illustration of the Amazon logo on a black and orange backdrop.",
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-1.gif",
+       "alt": "Traditional static routing sends packets along a single fixed path, so congestion or a failure stalls the flow",
        "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "130099018c78206b",
+      "eventId": "fd5314a234c7d942",
       "related": [],
       "score": {
-       "total": 60.6,
+       "total": 68.8,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 99.5,
         "topic": 65.0,
-        "novelty": 80.0
+        "novelty": 91.7
        },
-       "asOf": "2026-12-21T15:00:00Z"
+       "asOf": "2026-12-21T19:30:00Z"
       },
       "tr": {
        "fa": {
-        "title": "Instinct اولین عامل هوش مصنوعی است که به لیست‌های آمازون دسترسی دارد",
-        "excerpt": "Instinct با آمازون همکاری کرده است که به آژانس هوش مصنوعی اجازه می‌دهد لیست‌های آمازون را در توصیه‌های محصول قرار دهد. این باعث می‌شود که Instinct اولین دستیار شخصی هوش مصنوعی شخص ثالث باشد که یک یکپارچه سازی خرید آمازون را تایید کند، پس از اینکه آمازون از خرید در پلتفرم خود از جمله متا Muse را مسدود کرد. این یک دستاورد مهم برای غریزه است، که",
+        "title": "معرفی EFAv5: نزدیک به یک دهه مهندسی در AWS Nitro",
+        "excerpt": "EFAv5 نسل پنجم آداپتور پارچه ایلاستیک AWS است که بر اساس سیستم نیترو AWS ساخته شده و در Amazon EC2 P7n UltraServers همراه با نمونه‌های Trn3SR، Trn4 و C9gn در دسترس است. این تا 10 برابر بهبود سرعت پیام، 4 برابر تولید بیشتر و تغییر مرحله ای در تاخیر نسبت به EFAv4 را ارائه می‌دهد. ما به اصول که ما را به اینجا آوردند نگاه می‌کنیم.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
+        "at": "2026-12-21T19:33:55Z"
        }
       }
      },
-     "rank": 6,
+     "rank": 8,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     }
    ]
   },
-  "weekly": {
-   "from": "2026-12-14T15:00:00Z",
-   "to": "2026-12-21T15:00:00Z",
-   "halfLifeHours": 72,
+  "monthly": {
+   "from": "2026-11-21T19:30:00Z",
+   "to": "2026-12-21T19:30:00Z",
+   "halfLifeHours": 240,
    "picks": [
+    {
+     "article": {
+      "id": "921596a8794dd9f9",
+      "url": "https://www.youtube.com/watch?v=53M1MRb08bw",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "Building Gen Jam: Testing musical reasoning with Gemini",
+      "excerpt": "To put Gemini's musical reasoning to the test, Aaron Wade and Alvin Ghousas created Gen Jam. The build parses structured JSON directly into MIDI, explains musical concepts, explores ways to revamp classic tunes, and displays sheet music to play along in real life. Watch to learn how they utilized Gemini to speak in chords, MIDI, and sheet music. 🔗 Resources: Try building today →…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:00:07Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/53M1MRb08bw/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "53M1MRb08bw",
+       "url": "https://www.youtube.com/watch?v=53M1MRb08bw"
+      },
+      "eventId": "921596a8794dd9f9",
+      "related": [],
+      "score": {
+       "total": 73.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.3,
+        "topic": 100.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ساخت Gen Jam: آزمایش استدلال موسیقی با دوقلوها",
+        "excerpt": "Aron Wade و Alvin Ghousas برای آزمایش استدلال موسیقی Gemini، Gen Jam را ایجاد کردند. ساخت JSON را به طور مستقیم به MIDI ساختار می‌دهد، مفاهیم موسیقی را توضیح می‌دهد، راه‌هایی را برای بازسازی آهنگ‌های کلاسیک کشف می‌کند و نوار موسیقی را برای بازی در زندگی واقعی نمایش می‌دهد. تماشا کنید تا بدانید که چگونه از دوقلوها برای صحبت کردن با آکورد‌ها، میدی و نوار موسیقی استفاده می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "161319e6b534ba7a",
@@ -405,75 +929,20 @@
       "eventId": "161319e6b534ba7a",
       "related": [],
       "score": {
-       "total": 72.7,
+       "total": 73.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 96.2,
         "topic": 100.0,
         "novelty": 93.3
        },
-       "asOf": "2026-12-21T15:00:00Z"
+       "asOf": "2026-12-21T19:30:00Z"
       },
       "tr": {
        "fa": {
         "title": "GPT-Ada به فیزیکدانان کمک می‌کند تا در مورد مشکلات دهه ای پیشرفت کنند",
         "excerpt": "در دو پیش چاپ، فیزیکدانان توصیف می‌کنند که چگونه GPT-Ada به آنها کمک کرد تا یک جهان تسریع شده را مدل کنند و به شبیه سازی مدل استاندارد در زمان واقعی نزدیک شوند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "f63c4d8b71c53fa6",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "The next generation of game development",
-      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T05:44:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [
-       "publication"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "f63c4d8b71c53fa6",
-      "related": [],
-      "score": {
-       "total": 72.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 91.5,
-        "topic": 100.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "نسل بعدی توسعه بازی",
-        "excerpt": "OpenAI با استفاده از GPT-Ada دو بازی را در دو هفته ساخت. ما با سازندگان فیلم CRITTERZ را تطبیق کردیم و شهر اندازه گاز را از نو ساختیم.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-21T15:43:32Z"
        }
@@ -489,16 +958,16 @@
     },
     {
      "article": {
-      "id": "cf418f10f2c02070",
-      "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+      "id": "df100e94766c821d",
+      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
       "sourceId": "openai-youtube",
       "sourceName": "OpenAI (YouTube)",
-      "title": "The future of game development",
-      "excerpt": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also built Bite Size Town from scratch in Unreal Engine, drawing on what we learned from experts at Epic Games. Read the full…",
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "excerpt": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to…",
       "lang": "en",
-      "publishedAt": "2026-12-21T14:12:43Z",
+      "publishedAt": "2026-12-21T19:00:34Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
+      "fetchedAt": "2026-12-21T19:33:55Z",
       "day": "2026-12-21",
       "category": "models",
       "tags": [],
@@ -507,395 +976,38 @@
       ],
       "brand": "openai",
       "image": {
-       "url": "https://i3.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
+       "url": "https://i2.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
        "kind": "feed",
        "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
       },
       "video": {
        "provider": "youtube",
-       "id": "Fe1KhJWR-UI",
-       "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI"
+       "id": "Q1ZCj4CJ8-o",
+       "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o"
       },
-      "eventId": "cf418f10f2c02070",
+      "eventId": "df100e94766c821d",
       "related": [],
       "score": {
-       "total": 70.8,
+       "total": 73.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.2,
+        "recency": 99.9,
         "topic": 100.0,
-        "novelty": 60.0
+        "novelty": 81.8
        },
-       "asOf": "2026-12-21T15:00:00Z"
+       "asOf": "2026-12-21T19:30:00Z"
       },
       "tr": {
        "fa": {
-        "title": "آینده توسعه بازی",
-        "excerpt": "بیشتر در مورد چگونگی ساخت دو بازی در دو هفته با GPT-Ada، اولین مدل در OpenAI Voyager بدانید. ما با سازندگان فیلم در Native Foreign و Amersia کار کردیم تا فیلمبرداری و هنر مفهومی از CRITTERZ را به دنیای 3D قابل بازی تبدیل کنیم در حالی که فیلم هنوز در حال تولید بود. ما همچنین از نو در Unreal Engine شهر اندازه بایت را ساخته ایم، با استفاده از آنچه از کارشناسان بازی‌های اپیک آموخته ایم. کاملش رو بخون...",
+        "title": "چگونه Qodo از GPT-6 برای بهبود بررسی کد هوش مصنوعی استفاده می‌کند",
+        "excerpt": "کودو ماهی میلیون‌ها درخواست کشی رو بررسی میکنه یکی از راه‌هایی که تیم موفقیت را اندازه گیری می‌کند این است که از طریق ردیابی سهم اشکال نشان داده شده توسعه دهندگان عمل می‌کنند. هنگامی که تیم از GPT-5.6 Sol به GPT-6 Sol نقل مکان کرد، سهم اشکال نشان داده شده که توسعه دهندگان روی آن عمل کردند، حدود 20 درصد افزایش یافت. در این Spotlight Startup، یکی از بنیانگذاران Qodo و Dedy Kredo CPO توضیح می‌دهد که چگونه تیمش از مدل‌های OpenAI و چندین عامل هوش مصنوعی برای...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
+        "at": "2026-12-21T19:33:55Z"
        }
       }
      },
      "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "f75d721b8f2156f5",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
-      "excerpt": "Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the online shopping platform and allow it to store customer data Millions of online shoppers have been caught in a data breach of Yotpo, a software platform many had “never heard of”. Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the third-party platform and…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T14:00:38Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "policy",
-      "tags": [
-       "hacking",
-       "cybercrime",
-       "ai (artificial intelligence)",
-       "australia news",
-       "retail industry"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/fcc2571d25b03ef10c1b3955d0d4e6fa844589ee/341_0_5303_4242/master/5303.jpg?width=700&quality=85&auto=format&fit=max&s=8c7b53e48ca255188038afc194b7ce24",
-       "credit": "Photograph: THP Creative/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "f75d721b8f2156f5",
-      "related": [],
-      "score": {
-       "total": 65.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 99.1,
-        "topic": 85.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "یوتپو چیست؟ شرکت شخص ثالث در هر خبرنامه ایمیل حمله سایبری",
-        "excerpt": "آکیا، لیورپول FC و Kmart استرالیا در میان هزاران شرکت در سراسر جهان هستند که از پلت فرم خرید آنلاین استفاده می‌کنند و به آن اجازه می‌دهند داده‌های مشتری را ذخیره کند میلیون‌ها خریدار آنلاین در یک نقض داده ی یوتپو، یک پلت فرم نرم افزاری که بسیاری از آنها هرگز از آن خبر نداشتند، گرفتار شده اند. آکیا، لیورپول FC و Kmart استرالیا در میان هزاران شرکت در سراسر جهان هستند که از پلتفرم شخص ثالث استفاده می‌کنند و...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "dee85004bd7f2727",
-      "url": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Bank cyber-attacks: how to pick a second account so you can get cash",
-      "excerpt": "From a back-up account to a credit card, precautions you can take to help you if your primary account is out of action There has been growing concern about the threat to our finances from cyber-attacks and tech meltdowns, and this week Andy Burnham said it was possible hackers could leave people unable to access their bank account. Britons have been told to consider having a backup account with…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T07:00:28Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T09:47:08Z",
-      "day": "2026-12-21",
-      "category": "policy",
-      "tags": [
-       "banks and building societies",
-       "banking",
-       "cybercrime",
-       "hacking",
-       "ai (artificial intelligence)",
-       "money"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/c479cbfb9096ae113204df275ffe8b472bd74020/0_0_7212_5773/master/7212.jpg?width=700&quality=85&auto=format&fit=max&s=a2eb70af1d7784f5d8895703afb043cc",
-       "credit": "Photograph: Images By Tang Ming Tung/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "dee85004bd7f2727",
-      "related": [],
-      "score": {
-       "total": 63.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 92.6,
-        "topic": 85.0,
-        "novelty": 86.7
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "حملات سایبری بانکی: چگونه یک حساب دوم را انتخاب کنید تا بتوانید پول نقد دریافت کنید",
-        "excerpt": "از یک حساب پشتیبان تا یک کارت اعتباری، اقدامات احتیاطی که می‌توانید برای کمک به شما انجام دهید اگر حساب اصلی شما از کار خارج شود نگرانی‌های فزاینده ای در مورد تهدیدهای مالی ما از حملات سایبری و بحران‌های فناوری وجود دارد، و این هفته اندی برنهام گفت که ممکن است هکر‌ها بتوانند مردم را از دسترسی به حساب بانکی خود محروم کنند. به انگلیسی‌ها گفته شده که در مورد داشتن حساب پشتیبانی با...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T09:47:08Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "ca4e49265755abc0",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "excerpt": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "lang": "en",
-      "publishedAt": "2026-12-20T17:26:34Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-20T18:54:41Z",
-      "day": "2026-12-20",
-      "category": "safety",
-      "tags": [
-       "ai",
-       "media & entertainment",
-       "ai safety",
-       "saturday night live"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "ca4e49265755abc0",
-      "related": [],
-      "score": {
-       "total": 63.0,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 81.3,
-        "topic": 90.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تیموتھیو چالمات SNL را با درخواست محافظت از هوش مصنوعی تعطیل می‌کند",
-        "excerpt": "تیموتا چالمات چهارمین دوره خود را با یک بمب اف و یک درخواست به صنعت هوش مصنوعی به پایان رساند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-20T18:54:41Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "590a5bff973cd79f",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "When we look at AI all we see is ourselves",
-      "excerpt": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips",
-      "lang": "en",
-      "publishedAt": "2026-12-21T12:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "hardware",
-      "tags": [
-       "ai",
-       "culture",
-       "entertainment",
-       "internet culture",
-       "tech"
-      ],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "590a5bff973cd79f",
-      "related": [],
-      "score": {
-       "total": 62.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 97.2,
-        "topic": 70.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "وقتی به هوش مصنوعی نگاه می‌کنیم تنها چیزی که می‌بینیم خودمان هستیم.",
-        "excerpt": "بیشتر اوقات، وقتی مردم در مورد هوش مصنوعی صحبت می‌کنند، تنها چیزی که می‌بینند، خودشان هستند. به همین دلیل است که مارک زاکربرگ تصور می‌کند زندگی شخصی و خانوادگی خود را خودکار کند؛ به همین دلیل است که داریو امودی و سام آلتمن تصور می‌کنند یک ماشین خدایی که، تصادفی نیست، آنها را قدرتمندترین مردان روی زمین می‌کند؛ به همین دلیل است که جنسن هوانگ اصرار می‌کند تراشه‌های Nvidia را بفروشد",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "6f66ab28bc635518",
-      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-      "excerpt": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the",
-      "lang": "en",
-      "publishedAt": "2026-12-21T15:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "products",
-      "tags": [
-       "ai",
-       "anthropic",
-       "decoder",
-       "nvidia",
-       "openai",
-       "podcasts"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "A photo illustration featuring the email symbol.",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "6f66ab28bc635518",
-      "related": [],
-      "score": {
-       "total": 62.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 65.0,
-        "novelty": 86.7
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "نایلی پتل به سوالات شما در مورد بیل گیتس، ایلون ماسک و هوش مصنوعی پاسخ می‌دهد",
-        "excerpt": "این مصاحبه با توجه به طول و وضوح به طور ساده ترمیم شده است. Greg Ott: سلام، و خوش آمدید به Decoder، برنامه Nilay Patel درباره ایده‌های بزرگ و مشکلات دیگر. من گریگ ات هستم، پروژکتور ارشد برنامه، البته همراه نیک استات، پروژکتور ارشد ناترس ما در برنامه، و مهمان امروز ما، نلای پاتل،",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    }
-   ]
-  },
-  "monthly": {
-   "from": "2026-11-21T15:00:00Z",
-   "to": "2026-12-21T15:00:00Z",
-   "halfLifeHours": 240,
-   "picks": [
-    {
-     "article": {
-      "id": "161319e6b534ba7a",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T06:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [
-       "science"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "161319e6b534ba7a",
-      "related": [],
-      "score": {
-       "total": 73.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 97.4,
-        "topic": 100.0,
-        "novelty": 93.3
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "GPT-Ada به فیزیکدانان کمک می‌کند تا در مورد مشکلات دهه ای پیشرفت کنند",
-        "excerpt": "در دو پیش چاپ، فیزیکدانان توصیف می‌کنند که چگونه GPT-Ada به آنها کمک کرد تا یک جهان تسریع شده را مدل کنند و به شبیه سازی مدل استاندارد در زمان واقعی نزدیک شوند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 1,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -931,15 +1043,15 @@
       "eventId": "f63c4d8b71c53fa6",
       "related": [],
       "score": {
-       "total": 73.2,
+       "total": 73.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 96.1,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-21T15:00:00Z"
+       "asOf": "2026-12-21T19:30:00Z"
       },
       "tr": {
        "fa": {
@@ -950,7 +1062,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -960,125 +1072,287 @@
     },
     {
      "article": {
-      "id": "a88f38f77d6d1d53",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps,",
+      "id": "d7185ea5b9e127b4",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-14T19:00:00Z",
+      "publishedAt": "2026-12-21T17:08:49Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
-      "category": "models",
-      "tags": [
-       "ai",
-       "apps",
-       "news",
-       "openai",
-       "tech"
-      ],
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "openai"
+       "huggingface"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "The OpenAI and Skydive logos",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
       },
-      "eventId": "a88f38f77d6d1d53",
-      "related": [
-       "2bba2d861368d83b"
-      ],
+      "eventId": "d7185ea5b9e127b4",
+      "related": [],
       "score": {
-       "total": 72.0,
+       "total": 70.4,
        "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 62.3,
-        "topic": 100.0,
-        "novelty": 80.0
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.3,
+        "topic": 75.0,
+        "novelty": 92.9
        },
-       "asOf": "2026-12-21T15:00:00Z"
+       "asOf": "2026-12-21T19:30:00Z"
       },
       "tr": {
        "fa": {
-        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
-        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
+        "title": "از فوری تا عمل: کنترل عامل میکرودوک در آیزاک سیم و جتسون اورین نانو",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-21T19:33:55Z"
        }
       }
      },
-     "rank": 3,
-     "sources": 2,
+     "rank": 5,
+     "sources": 1,
      "reason": [
-      "tier-2",
-      "voices-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "b9eb9198d5406156",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Google’s new Gemini agent takes on Muse and Instinct",
-      "excerpt": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "id": "a1a890e0b687450f",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-14T17:00:00Z",
+      "publishedAt": "2026-12-21T18:12:39Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
-      "category": "models",
-      "tags": [
-       "ai",
-       "apps",
-       "google",
-       "instinct"
-      ],
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [],
       "entities": [
-       "google"
+       "huggingface"
       ],
-      "brand": "gemini",
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
       },
-      "eventId": "b9eb9198d5406156",
-      "related": [
-       "77921cb5c7b3b91b"
-      ],
+      "eventId": "a1a890e0b687450f",
+      "related": [],
       "score": {
-       "total": 71.7,
+       "total": 70.3,
        "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 61.9,
-        "topic": 100.0,
-        "novelty": 77.8
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.6,
+        "topic": 75.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-21T15:00:00Z"
+       "asOf": "2026-12-21T19:30:00Z"
       },
       "tr": {
        "fa": {
-        "title": "مامور جدید گوگلی Gemini با Muse و Instinct مبارزه میکنه",
-        "excerpt": "گوگل عامل جدید جمینی را برای کاربران در ایالات متحده، کانادا، استرالیا و کره جنوبی در دسترس قرار می‌دهد.",
+        "title": "تا 4.5x سریعتر LFM3 در لپ تاپ‌ها و تلفن‌های همراه با DFlash2 drafters",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-21T19:33:55Z"
        }
       }
      },
-     "rank": 4,
-     "sources": 2,
+     "rank": 6,
+     "sources": 1,
      "reason": [
-      "tier-2",
-      "voices-2",
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "4b502bee879edf96",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "excerpt": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:55:13Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [
+       "foundational (100)",
+       "technical how-to"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-1.png",
+       "alt": "Figure 1: The cross-app-local-ai menu bar icon expanded to show “Provider: bedrock” status, a Settings keyboard shortcut (Cmd+comma), and a Quit option (Cmd+Q)",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "video": {
+       "provider": "file",
+       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-21155/FastLang-PromoVideo.mp4",
+       "type": "video/mp4"
+      },
+      "eventId": "4b502bee879edf96",
+      "related": [],
+      "score": {
+       "total": 69.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.8,
+        "topic": 75.0,
+        "novelty": 86.7
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "هوش مصنوعی محلی منبع باز برای متن، سخنرانی و LLM با حافظه در macOS",
+        "excerpt": "cross-app-local-ai یک برنامه MacOS بومی منبع باز است که تولید متن، سخنرانی به متن و متن به سخنرانی را به هر برنامه ای از طریق یک کلید گرم می‌آورد. هر سه قابلیت هوش مصنوعی می‌توانند کاملاً در دستگاه اجرا شوند، با اختیاری نتیجه گیری ابر آمازون Bedrock. یک سیستم حافظه در هر اپلیکیشن ترجیحات نوشتن شما را در طول زمان یاد می‌گیرد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "fd5314a234c7d942",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:01:49Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "products",
+      "tags": [
+       "amazon ec2",
+       "best practices",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-1.gif",
+       "alt": "Traditional static routing sends packets along a single fixed path, so congestion or a failure stalls the flow",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "fd5314a234c7d942",
+      "related": [],
+      "score": {
+       "total": 68.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.9,
+        "topic": 65.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی EFAv5: نزدیک به یک دهه مهندسی در AWS Nitro",
+        "excerpt": "EFAv5 نسل پنجم آداپتور پارچه ایلاستیک AWS است که بر اساس سیستم نیترو AWS ساخته شده و در Amazon EC2 P7n UltraServers همراه با نمونه‌های Trn3SR، Trn4 و C9gn در دسترس است. این تا 10 برابر بهبود سرعت پیام، 4 برابر تولید بیشتر و تغییر مرحله ای در تاخیر نسبت به EFAv4 را ارائه می‌دهد. ما به اصول که ما را به اینجا آوردند نگاه می‌کنیم.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "621fffd28b4c0751",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "excerpt": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:57:41Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "products",
+      "tags": [
+       "advanced (300)",
+       "amazon sagemaker ai",
+       "customer solutions"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22019-1-1.png",
+       "alt": "TrendAI Vision One portal showing the model’s analysis and associated threat alerts for an investigation",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "621fffd28b4c0751",
+      "related": [],
+      "score": {
+       "total": 68.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.8,
+        "topic": 65.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-21T19:30:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آموزش کارشناسی ارشد امنیت سایبری و نتیجه گیری در زمینه طولانی در TrendAI",
+        "excerpt": "یاد بگیرید که چگونه TrendAI و AWS Forward Deployed Engineering کیفیت استدلال و بهره وری نتیجه گیری در زمینه طولانی را برای یک LLM امنیت سایبری تولید بهبود بخشید، کاهش تاخیر P95 در us-east-1 از 214 ثانیه به 25 ثانیه در حالی که بهبود تشخیص در هر کار ارزیابی شده.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 9,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1114,15 +1388,15 @@
        "abd11cb3bd40f8e3"
       ],
       "score": {
-       "total": 67.7,
+       "total": 67.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 70.5,
+        "recency": 69.6,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-21T15:00:00Z"
+       "asOf": "2026-12-21T19:30:00Z"
       },
       "tr": {
        "fa": {
@@ -1133,307 +1407,11 @@
        }
       }
      },
-     "rank": 5,
-     "sources": 2,
-     "reason": [
-      "tier-2",
-      "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "d78bbcf7d262fa9b",
-      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-      "excerpt": "Machine Intelligence",
-      "lang": "en",
-      "publishedAt": "2026-12-18T22:05:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T22:52:58Z",
-      "day": "2026-12-18",
-      "category": "research",
-      "tags": [
-       "machine intelligence",
-       "security, privacy and abuse prevention"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "d78bbcf7d262fa9b",
-      "related": [],
-      "score": {
-       "total": 67.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 82.9,
-        "topic": 80.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چرا مأموریت به اشتراک گذاری داده‌های جستجو اروپا خصوصیت کاربران را در معرض خطر قرار می‌دهد",
-        "excerpt": "هوش ماشین",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T22:52:58Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "8f6c1dc47e7fdc26",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "excerpt": "Health & Bioscience",
-      "lang": "en",
-      "publishedAt": "2026-12-18T16:53:57Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T18:59:56Z",
-      "day": "2026-12-18",
-      "category": "research",
-      "tags": [
-       "health & bioscience",
-       "machine intelligence",
-       "natural language processing"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "8f6c1dc47e7fdc26",
-      "related": [],
-      "score": {
-       "total": 67.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 81.7,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "فراتر از گوشه بطری: نمونه سازی سریع هوش مصنوعی با مدل Specializer",
-        "excerpt": "بهداشت و علوم زیستی",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T18:59:56Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "31f53144efefb1cc",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Mathematical proof discovery with Gemini",
-      "excerpt": "Algorithms & Theory",
-      "lang": "en",
-      "publishedAt": "2026-12-18T19:40:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-18T22:52:58Z",
-      "day": "2026-12-18",
-      "category": "research",
-      "tags": [
-       "algorithms & theory",
-       "machine intelligence"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "31f53144efefb1cc",
-      "related": [],
-      "score": {
-       "total": 66.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 82.3,
-        "topic": 80.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "کشف اثبات ریاضی با دوقلوها",
-        "excerpt": "الگوریتم‌ها و نظریه",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-18T22:52:58Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "568ba423a4c2f3bd",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "excerpt": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" Apple spokesperson",
-      "lang": "en",
-      "publishedAt": "2026-12-14T18:16:12Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
-      "category": "products",
-      "tags": [
-       "ai",
-       "apple",
-       "gadgets",
-       "news",
-       "privacy",
-       "tech"
-      ],
-      "entities": [
-       "apple"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "568ba423a4c2f3bd",
-      "related": [
-       "359b4009f9ec8ec6"
-      ],
-      "score": {
-       "total": 66.8,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 62.1,
-        "topic": 65.0,
-        "novelty": 81.8
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "اپل سری ریکاپ و Live Rewind را تأخیر می‌کند",
-        "excerpt": "اپل Siri Recap و Live Rewind را تأخیر می‌کند، دو ویژگی که به کاربران اجازه می‌دهد تا Apple Watch Series 12 و Ultra 4 را به دستگاه‌های همیشه گوش دادن تبدیل کنند. \"ما انتشار عمومی Siri Recap و Live Rewind را به تاخیر می‌اندازیم در حالی که ما ادامه می‌دهیم تا آنها را بهبود بخشیم و به بازخورد مشتریان و جامعه گسترده‌تر پاسخ دهیم\". سخنگوی اپل",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 2,
-     "reason": [
-      "tier-2",
-      "voices-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4f53b7c642df2c03",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "excerpt": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-17T21:31:37Z",
-      "day": "2026-12-17",
-      "category": "research",
-      "tags": [
-       "research",
-       "artificial intelligence",
-       "mobile devices",
-       "energy",
-       "computing",
-       "machine learning"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf",
-       "credit": "Image: Alex Shipps/MIT CSAIL, using assets from AdobeStock.",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "4f53b7c642df2c03",
-      "related": [],
-      "score": {
-       "total": 66.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 77.1,
-        "topic": 80.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-21T15:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "برای تطبیق یک مدل هوش مصنوعی به یک دستگاه کوچک، یادداشت‌های آموزشی را خلاصه نگه دارید",
-        "excerpt": "مدل‌های هوش مصنوعی تمایل دارند تمام محاسبات خود را در طول آموزش بنویسند، اما یک روش جدید به آنها کمک می‌کند که این محاسبات را خلاصه کنند و حافظه را در سخت افزار با قدرت محاسباتی محدود ذخیره کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-17T21:31:37Z"
-       }
-      }
-     },
      "rank": 10,
-     "sources": 1,
+     "sources": 2,
      "reason": [
-      "tier-1",
+      "tier-2",
+      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
