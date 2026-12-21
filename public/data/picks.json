@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-21T19:30:00Z",
+ "asOf": "2026-12-21T23:05:26Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,125 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-20T19:30:00Z",
-   "to": "2026-12-21T19:30:00Z",
+   "from": "2026-12-20T23:05:26Z",
+   "to": "2026-12-21T23:05:26Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "dd8070af335a11f8",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:58:28Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T23:06:03Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [
+       "amazon bedrock",
+       "announcements",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon",
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ml-22349-fig1.png",
+       "alt": "Amazon Bedrock console Playground with Claude Opus 5.6 selected from the Anthropic model list",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "945597f48594e545",
+      "related": [
+       "945597f48594e545"
+      ],
+      "score": {
+       "total": 78.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 50.0,
+        "recency": 83.5,
+        "topic": 100.0,
+        "novelty": 37.5
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی کلود اپوس 5.6 و کلود سونت 5.6 در AWS",
+        "excerpt": "کلود اپوس 5.6 و کلود سونت 5.6 در حال حاضر در آمازون Bedrock و پلاتفرم کلود در AWS در دسترس هستند. یاد بگیرید که چه چیزی در هر مدل جدید است، چگونه این دو با هم کار می‌کنند، و چگونه شروع به ساخت با آنها در آمازون Bedrock کنید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T23:06:03Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 2,
+     "reason": [
+      "tier-1",
+      "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "324d29ff2f86e8c3",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Hardening Neural Networks for Space",
+      "excerpt": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T21:30:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T23:06:03Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
+       "alt": "ATLAS detector at CERN, a nuclear reactor core, and the James Webb Space Telescope",
+       "kind": "feed",
+       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
+      },
+      "eventId": "324d29ff2f86e8c3",
+      "related": [],
+      "score": {
+       "total": 72.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 91.2,
+        "topic": 100.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "سخت کردن شبکه‌های عصبی برای فضا",
+        "excerpt": "با توجه به هیجان اخیر در مورد انتشار پلتفرم‌های محاسباتی جدید به فضا، مشخص است که مدل‌های یادگیری عمیق آینده به طور فزاینده ای در محیط‌های بسیار خصمانه اجرا می‌شوند ⁇ ماهایی که خود سخت افزار را محافظت کردن دشوار است، مانند فضاپیما، آشکارگر ذرات و راکتورها. وزن یک مدل که در حافظه ذخیره می‌شود، در معرض تخریب ذره ای با انرژی بالا است که می‌تواند قطعات...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T23:06:03Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "df100e94766c821d",
@@ -46,138 +161,20 @@
       "eventId": "df100e94766c821d",
       "related": [],
       "score": {
-       "total": 72.6,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.2,
+        "recency": 79.0,
         "topic": 100.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
         "title": "چگونه Qodo از GPT-6 برای بهبود بررسی کد هوش مصنوعی استفاده می‌کند",
         "excerpt": "کودو ماهی میلیون‌ها درخواست کشی رو بررسی میکنه یکی از راه‌هایی که تیم موفقیت را اندازه گیری می‌کند این است که از طریق ردیابی سهم اشکال نشان داده شده توسعه دهندگان عمل می‌کنند. هنگامی که تیم از GPT-5.6 Sol به GPT-6 Sol نقل مکان کرد، سهم اشکال نشان داده شده که توسعه دهندگان روی آن عمل کردند، حدود 20 درصد افزایش یافت. در این Spotlight Startup، یکی از بنیانگذاران Qodo و Dedy Kredo CPO توضیح می‌دهد که چگونه تیمش از مدل‌های OpenAI و چندین عامل هوش مصنوعی برای...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "921596a8794dd9f9",
-      "url": "https://www.youtube.com/watch?v=53M1MRb08bw",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "Building Gen Jam: Testing musical reasoning with Gemini",
-      "excerpt": "To put Gemini's musical reasoning to the test, Aaron Wade and Alvin Ghousas created Gen Jam. The build parses structured JSON directly into MIDI, explains musical concepts, explores ways to revamp classic tunes, and displays sheet music to play along in real life. Watch to learn how they utilized Gemini to speak in chords, MIDI, and sheet music. 🔗 Resources: Try building today →…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T17:00:07Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/53M1MRb08bw/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "53M1MRb08bw",
-       "url": "https://www.youtube.com/watch?v=53M1MRb08bw"
-      },
-      "eventId": "921596a8794dd9f9",
-      "related": [],
-      "score": {
-       "total": 71.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 86.6,
-        "topic": 100.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ساخت Gen Jam: آزمایش استدلال موسیقی با دوقلوها",
-        "excerpt": "Aron Wade و Alvin Ghousas برای آزمایش استدلال موسیقی Gemini، Gen Jam را ایجاد کردند. ساخت JSON را به طور مستقیم به MIDI ساختار می‌دهد، مفاهیم موسیقی را توضیح می‌دهد، راه‌هایی را برای بازسازی آهنگ‌های کلاسیک کشف می‌کند و نوار موسیقی را برای بازی در زندگی واقعی نمایش می‌دهد. تماشا کنید تا بدانید که چگونه از دوقلوها برای صحبت کردن با آکورد‌ها، میدی و نوار موسیقی استفاده می‌کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "6a53c733a7108e1b",
-      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Last One Out | A Skydive Holiday Short",
-      "excerpt": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
-      "lang": "en",
-      "publishedAt": "2026-12-21T17:25:22Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i1.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "xEXg5UPsouw",
-       "url": "https://www.youtube.com/watch?v=xEXg5UPsouw"
-      },
-      "eventId": "6a53c733a7108e1b",
-      "related": [],
-      "score": {
-       "total": 70.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 88.7,
-        "topic": 100.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آخرین یکی که بیرون اومده یک تعطیلات اسکای دیو",
-        "excerpt": "همه آماده اند تا در سال 2027 غرق شوند. تقریباً همه عید مبارک از اوپنآئی با Skydive آشنا شوید: https://openai.com/index/meet-skydive/",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-21T19:33:55Z"
        }
@@ -193,56 +190,46 @@
     },
     {
      "article": {
-      "id": "4b502bee879edf96",
-      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "excerpt": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+      "id": "b809d75988a6d8c1",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Learning Continually from Inference Compute",
+      "excerpt": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation…",
       "lang": "en",
-      "publishedAt": "2026-12-21T18:55:13Z",
+      "publishedAt": "2026-12-21T20:54:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
+      "fetchedAt": "2026-12-21T23:06:03Z",
       "day": "2026-12-21",
-      "category": "open-source",
-      "tags": [
-       "foundational (100)",
-       "technical how-to"
-      ],
-      "entities": [
-       "amazon"
-      ],
+      "category": "research",
+      "tags": [],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-1.png",
-       "alt": "Figure 1: The cross-app-local-ai menu bar icon expanded to show “Provider: bedrock” status, a Settings keyboard shortcut (Cmd+comma), and a Quit option (Cmd+Q)",
+       "url": "https://bair.berkeley.edu/static/blog/population-serving/figures/population_serving_bots.svg",
+       "alt": "Population serving. Today: the same model, theta with a lock, is served as identical copies, and its queries are not scored. Population serving: 1 perturb the source model theta_t, 2 serve and score: ",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
       },
-      "video": {
-       "provider": "file",
-       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-21155/FastLang-PromoVideo.mp4",
-       "type": "video/mp4"
-      },
-      "eventId": "4b502bee879edf96",
+      "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 69.3,
+       "total": 68.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.7,
-        "topic": 75.0,
-        "novelty": 86.7
+        "recency": 88.1,
+        "topic": 80.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
-        "title": "هوش مصنوعی محلی منبع باز برای متن، سخنرانی و LLM با حافظه در macOS",
-        "excerpt": "cross-app-local-ai یک برنامه MacOS بومی منبع باز است که تولید متن، سخنرانی به متن و متن به سخنرانی را به هر برنامه ای از طریق یک کلید گرم می‌آورد. هر سه قابلیت هوش مصنوعی می‌توانند کاملاً در دستگاه اجرا شوند، با اختیاری نتیجه گیری ابر آمازون Bedrock. یک سیستم حافظه در هر اپلیکیشن ترجیحات نوشتن شما را در طول زمان یاد می‌گیرد.",
+        "title": "یادگیری مداوم از محاسبات انفرنس",
+        "excerpt": "شکل ۱ جمعیت خدمت می‌کنه چپ: امروز، هر کاربر دقیقا همان مدل را ارائه می‌دهد، و محاسباتی که برای ارائه آن هزینه می‌شوند، دوباره استفاده نمی‌شوند. درست: ما ارائه جمعیت خدمت، که در آن (1) ما اضافه کردن مقدار کمی از غوس شور به یک منبع مشترک مدل \\(\\theta_t\\) برای ایجاد جمعیت از \\(N\\) اختلال و خدمت کاربران یک جمعیت از مدل به جای یک مدل واحد، (2) هر اختلال...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
+        "at": "2026-12-21T23:06:03Z"
        }
       }
      },
@@ -256,46 +243,52 @@
     },
     {
      "article": {
-      "id": "a1a890e0b687450f",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "excerpt": "",
+      "id": "83d30b4ca2c003ac",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
       "lang": "en",
-      "publishedAt": "2026-12-21T18:12:39Z",
+      "publishedAt": "2026-12-21T21:20:55Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
+      "fetchedAt": "2026-12-21T23:06:03Z",
       "day": "2026-12-21",
-      "category": "open-source",
-      "tags": [],
+      "category": "research",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock agentcore",
+       "technical how-to"
+      ],
       "entities": [
-       "huggingface"
+       "amazon"
       ],
       "brand": null,
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-1.png",
+       "alt": "Architecture for calibrating an LLM judge with dataset generation, from the agent that produces sessions to the versioned judge and dataset",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "a1a890e0b687450f",
+      "eventId": "83d30b4ca2c003ac",
       "related": [],
       "score": {
-       "total": 68.9,
+       "total": 68.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.8,
-        "topic": 75.0,
-        "novelty": 90.9
+        "recency": 90.4,
+        "topic": 80.0,
+        "novelty": 80.0
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
-        "title": "تا 4.5x سریعتر LFM3 در لپ تاپ‌ها و تلفن‌های همراه با DFlash2 drafters",
+        "title": "قضاوت‌های LLM را با کارشناسان انسانی با استفاده از تولید مجموعه داده‌ها در ارزیابی Amazon Bedrock AgentCore تنظیم کنید",
+        "excerpt": "یک ارزیابی کننده LLM به عنوان یک قاضی را با رتبه بندی‌های کارشناسان انسانی با استفاده از تولید مجموعه داده در آمازون Bedrock AgentCore هماهنگ کنید. مجموعه ای از کالیبراسیون‌ها را از جلسات ذخیره شده بسازید، حقیقت و نمره‌های اصلی شرکت‌های کوچک و متوسط را ضبط کنید، قاضیان کاندیداها را با این مرجع مقایسه کنید و قاضی و مجموعه داده را نسخه کنید تا تغییرات در آینده توسط عوامل با همان استاندارد اندازه گیری شود.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
+        "at": "2026-12-21T23:06:03Z"
        }
       }
      },
@@ -309,52 +302,53 @@
     },
     {
      "article": {
-      "id": "fd5314a234c7d942",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-      "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+      "id": "4403731ce73be3b7",
+      "url": "https://www.youtube.com/shorts/wNLnak_6GvQ",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "🎶 Jamming with Gemini: Inside the Gen Jam music experiment",
+      "excerpt": "Bring chords, sheet music, and real instruments into your Gemini builds. Built by musicians and coders Aaron Wade and Alvin Ghousas, Gen Jam turns structured JSON into playable MIDI and live sheet music so you can remix classic tunes and jam along in real life. 🔗 Grab the open-source skills and code on GitHub → https://goo.gle/4jLqTH9 Subscribe to Google for Developers →…",
       "lang": "en",
-      "publishedAt": "2026-12-21T19:01:49Z",
+      "publishedAt": "2026-12-21T20:00:21Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
+      "fetchedAt": "2026-12-21T23:06:03Z",
       "day": "2026-12-21",
-      "category": "products",
-      "tags": [
-       "amazon ec2",
-       "best practices",
-       "intermediate (200)"
-      ],
+      "category": "research",
+      "tags": [],
       "entities": [
-       "amazon"
+       "google",
+       "microsoft"
       ],
-      "brand": null,
+      "brand": "gemini",
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-1.gif",
-       "alt": "Traditional static routing sends packets along a single fixed path, so congestion or a failure stalls the flow",
+       "url": "https://i4.ytimg.com/vi/wNLnak_6GvQ/hqdefault.jpg",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
       },
-      "eventId": "fd5314a234c7d942",
+      "video": {
+       "provider": "youtube",
+       "id": "wNLnak_6GvQ",
+       "url": "https://www.youtube.com/watch?v=wNLnak_6GvQ"
+      },
+      "eventId": "4403731ce73be3b7",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 66.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.3,
-        "topic": 65.0,
-        "novelty": 91.7
+        "recency": 83.7,
+        "topic": 80.0,
+        "novelty": 72.7
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
-        "title": "معرفی EFAv5: نزدیک به یک دهه مهندسی در AWS Nitro",
-        "excerpt": "EFAv5 نسل پنجم آداپتور پارچه ایلاستیک AWS است که بر اساس سیستم نیترو AWS ساخته شده و در Amazon EC2 P7n UltraServers همراه با نمونه‌های Trn3SR، Trn4 و C9gn در دسترس است. این تا 10 برابر بهبود سرعت پیام، 4 برابر تولید بیشتر و تغییر مرحله ای در تاخیر نسبت به EFAv4 را ارائه می‌دهد. ما به اصول که ما را به اینجا آوردند نگاه می‌کنیم.",
+        "title": "⁇ جام کردن با دوقلوها: داخل تجربه موسیقی Gen Jam",
+        "excerpt": "آکورد‌ها، نوت‌ها و ابزارهای واقعی را وارد ساخت دوقلوها کنید. Gen Jam توسط موسیقیدان و برنامه نویسان آرون وید و آلفین غوساس ساخته شده است، JSON ساختار یافته را به موسیقی MIDI و نوار زنده ای تبدیل می‌کند تا بتوانید آهنگ‌های کلاسیک و جام را در زندگی واقعی ترکیب کنید. ⁇ مهارت‌های منبع باز و کد را در GitHub دریافت کنید → https://goo.gle/4jLqTH9 برای گوگل برای توسعه دهندگان →...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
+        "at": "2026-12-21T23:06:03Z"
        }
       }
      },
@@ -369,10 +363,125 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-14T19:30:00Z",
-   "to": "2026-12-21T19:30:00Z",
+   "from": "2026-12-14T23:05:26Z",
+   "to": "2026-12-21T23:05:26Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "dd8070af335a11f8",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:58:28Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T23:06:03Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [
+       "amazon bedrock",
+       "announcements",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon",
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ml-22349-fig1.png",
+       "alt": "Amazon Bedrock console Playground with Claude Opus 5.6 selected from the Anthropic model list",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "945597f48594e545",
+      "related": [
+       "945597f48594e545"
+      ],
+      "score": {
+       "total": 80.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 50.0,
+        "recency": 97.0,
+        "topic": 100.0,
+        "novelty": 37.5
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی کلود اپوس 5.6 و کلود سونت 5.6 در AWS",
+        "excerpt": "کلود اپوس 5.6 و کلود سونت 5.6 در حال حاضر در آمازون Bedrock و پلاتفرم کلود در AWS در دسترس هستند. یاد بگیرید که چه چیزی در هر مدل جدید است، چگونه این دو با هم کار می‌کنند، و چگونه شروع به ساخت با آنها در آمازون Bedrock کنید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T23:06:03Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 2,
+     "reason": [
+      "tier-1",
+      "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "324d29ff2f86e8c3",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Hardening Neural Networks for Space",
+      "excerpt": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T21:30:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T23:06:03Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
+       "alt": "ATLAS detector at CERN, a nuclear reactor core, and the James Webb Space Telescope",
+       "kind": "feed",
+       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
+      },
+      "eventId": "324d29ff2f86e8c3",
+      "related": [],
+      "score": {
+       "total": 73.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.5,
+        "topic": 100.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "سخت کردن شبکه‌های عصبی برای فضا",
+        "excerpt": "با توجه به هیجان اخیر در مورد انتشار پلتفرم‌های محاسباتی جدید به فضا، مشخص است که مدل‌های یادگیری عمیق آینده به طور فزاینده ای در محیط‌های بسیار خصمانه اجرا می‌شوند ⁇ ماهایی که خود سخت افزار را محافظت کردن دشوار است، مانند فضاپیما، آشکارگر ذرات و راکتورها. وزن یک مدل که در حافظه ذخیره می‌شود، در معرض تخریب ذره ای با انرژی بالا است که می‌تواند قطعات...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T23:06:03Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "921596a8794dd9f9",
@@ -405,15 +514,15 @@
       "eventId": "921596a8794dd9f9",
       "related": [],
       "score": {
-       "total": 73.4,
+       "total": 72.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.6,
+        "recency": 94.3,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
@@ -424,7 +533,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -434,56 +543,50 @@
     },
     {
      "article": {
-      "id": "df100e94766c821d",
-      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How Qodo uses GPT-6 to improve AI code review",
-      "excerpt": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to…",
+      "id": "b809d75988a6d8c1",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Learning Continually from Inference Compute",
+      "excerpt": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation…",
       "lang": "en",
-      "publishedAt": "2026-12-21T19:00:34Z",
+      "publishedAt": "2026-12-21T20:54:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
+      "fetchedAt": "2026-12-21T23:06:03Z",
       "day": "2026-12-21",
-      "category": "models",
+      "category": "research",
       "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://i2.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
+       "url": "https://bair.berkeley.edu/static/blog/population-serving/figures/population_serving_bots.svg",
+       "alt": "Population serving. Today: the same model, theta with a lock, is served as identical copies, and its queries are not scored. Population serving: 1 perturb the source model theta_t, 2 serve and score: ",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "Q1ZCj4CJ8-o",
-       "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o"
-      },
-      "eventId": "df100e94766c821d",
+      "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 73.1,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.5,
-        "topic": 100.0,
-        "novelty": 81.8
+        "recency": 97.9,
+        "topic": 80.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
-        "title": "چگونه Qodo از GPT-6 برای بهبود بررسی کد هوش مصنوعی استفاده می‌کند",
-        "excerpt": "کودو ماهی میلیون‌ها درخواست کشی رو بررسی میکنه یکی از راه‌هایی که تیم موفقیت را اندازه گیری می‌کند این است که از طریق ردیابی سهم اشکال نشان داده شده توسعه دهندگان عمل می‌کنند. هنگامی که تیم از GPT-5.6 Sol به GPT-6 Sol نقل مکان کرد، سهم اشکال نشان داده شده که توسعه دهندگان روی آن عمل کردند، حدود 20 درصد افزایش یافت. در این Spotlight Startup، یکی از بنیانگذاران Qodo و Dedy Kredo CPO توضیح می‌دهد که چگونه تیمش از مدل‌های OpenAI و چندین عامل هوش مصنوعی برای...",
+        "title": "یادگیری مداوم از محاسبات انفرنس",
+        "excerpt": "شکل ۱ جمعیت خدمت می‌کنه چپ: امروز، هر کاربر دقیقا همان مدل را ارائه می‌دهد، و محاسباتی که برای ارائه آن هزینه می‌شوند، دوباره استفاده نمی‌شوند. درست: ما ارائه جمعیت خدمت، که در آن (1) ما اضافه کردن مقدار کمی از غوس شور به یک منبع مشترک مدل \\(\\theta_t\\) برای ایجاد جمعیت از \\(N\\) اختلال و خدمت کاربران یک جمعیت از مدل به جای یک مدل واحد، (2) هر اختلال...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
+        "at": "2026-12-21T23:06:03Z"
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -493,56 +596,56 @@
     },
     {
      "article": {
-      "id": "6a53c733a7108e1b",
-      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Last One Out | A Skydive Holiday Short",
-      "excerpt": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
+      "id": "83d30b4ca2c003ac",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
       "lang": "en",
-      "publishedAt": "2026-12-21T17:25:22Z",
+      "publishedAt": "2026-12-21T21:20:55Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
+      "fetchedAt": "2026-12-21T23:06:03Z",
       "day": "2026-12-21",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
+      "category": "research",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock agentcore",
+       "technical how-to"
       ],
-      "brand": "openai",
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
       "image": {
-       "url": "https://i1.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-1.png",
+       "alt": "Architecture for calibrating an LLM judge with dataset generation, from the agent that produces sessions to the versioned judge and dataset",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "xEXg5UPsouw",
-       "url": "https://www.youtube.com/watch?v=xEXg5UPsouw"
-      },
-      "eventId": "6a53c733a7108e1b",
+      "eventId": "83d30b4ca2c003ac",
       "related": [],
       "score": {
-       "total": 72.6,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.0,
-        "topic": 100.0,
+        "recency": 98.3,
+        "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
-        "title": "آخرین یکی که بیرون اومده یک تعطیلات اسکای دیو",
-        "excerpt": "همه آماده اند تا در سال 2027 غرق شوند. تقریباً همه عید مبارک از اوپنآئی با Skydive آشنا شوید: https://openai.com/index/meet-skydive/",
+        "title": "قضاوت‌های LLM را با کارشناسان انسانی با استفاده از تولید مجموعه داده‌ها در ارزیابی Amazon Bedrock AgentCore تنظیم کنید",
+        "excerpt": "یک ارزیابی کننده LLM به عنوان یک قاضی را با رتبه بندی‌های کارشناسان انسانی با استفاده از تولید مجموعه داده در آمازون Bedrock AgentCore هماهنگ کنید. مجموعه ای از کالیبراسیون‌ها را از جلسات ذخیره شده بسازید، حقیقت و نمره‌های اصلی شرکت‌های کوچک و متوسط را ضبط کنید، قاضیان کاندیداها را با این مرجع مقایسه کنید و قاضی و مجموعه داده را نسخه کنید تا تغییرات در آینده توسط عوامل با همان استاندارد اندازه گیری شود.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
+        "at": "2026-12-21T23:06:03Z"
        }
       }
      },
-     "rank": 3,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -577,15 +680,15 @@
       "eventId": "a1a890e0b687450f",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.8,
+        "recency": 95.4,
         "topic": 75.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
@@ -595,7 +698,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -630,15 +733,15 @@
       "eventId": "d7185ea5b9e127b4",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.8,
+        "recency": 94.4,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
@@ -648,7 +751,521 @@
        }
       }
      },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "4403731ce73be3b7",
+      "url": "https://www.youtube.com/shorts/wNLnak_6GvQ",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "🎶 Jamming with Gemini: Inside the Gen Jam music experiment",
+      "excerpt": "Bring chords, sheet music, and real instruments into your Gemini builds. Built by musicians and coders Aaron Wade and Alvin Ghousas, Gen Jam turns structured JSON into playable MIDI and live sheet music so you can remix classic tunes and jam along in real life. 🔗 Grab the open-source skills and code on GitHub → https://goo.gle/4jLqTH9 Subscribe to Google for Developers →…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T20:00:21Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T23:06:03Z",
+      "day": "2026-12-21",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google",
+       "microsoft"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/wNLnak_6GvQ/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "wNLnak_6GvQ",
+       "url": "https://www.youtube.com/watch?v=wNLnak_6GvQ"
+      },
+      "eventId": "4403731ce73be3b7",
+      "related": [],
+      "score": {
+       "total": 68.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.1,
+        "topic": 80.0,
+        "novelty": 72.7
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "⁇ جام کردن با دوقلوها: داخل تجربه موسیقی Gen Jam",
+        "excerpt": "آکورد‌ها، نوت‌ها و ابزارهای واقعی را وارد ساخت دوقلوها کنید. Gen Jam توسط موسیقیدان و برنامه نویسان آرون وید و آلفین غوساس ساخته شده است، JSON ساختار یافته را به موسیقی MIDI و نوار زنده ای تبدیل می‌کند تا بتوانید آهنگ‌های کلاسیک و جام را در زندگی واقعی ترکیب کنید. ⁇ مهارت‌های منبع باز و کد را در GitHub دریافت کنید → https://goo.gle/4jLqTH9 برای گوگل برای توسعه دهندگان →...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T23:06:03Z"
+       }
+      }
+     },
+     "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    }
+   ]
+  },
+  "monthly": {
+   "from": "2026-11-21T23:05:26Z",
+   "to": "2026-12-21T23:05:26Z",
+   "halfLifeHours": 240,
+   "picks": [
+    {
+     "article": {
+      "id": "dd8070af335a11f8",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:58:28Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T23:06:03Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [
+       "amazon bedrock",
+       "announcements",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon",
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ml-22349-fig1.png",
+       "alt": "Amazon Bedrock console Playground with Claude Opus 5.6 selected from the Anthropic model list",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "945597f48594e545",
+      "related": [
+       "945597f48594e545"
+      ],
+      "score": {
+       "total": 81.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 50.0,
+        "recency": 99.1,
+        "topic": 100.0,
+        "novelty": 37.5
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی کلود اپوس 5.6 و کلود سونت 5.6 در AWS",
+        "excerpt": "کلود اپوس 5.6 و کلود سونت 5.6 در حال حاضر در آمازون Bedrock و پلاتفرم کلود در AWS در دسترس هستند. یاد بگیرید که چه چیزی در هر مدل جدید است، چگونه این دو با هم کار می‌کنند، و چگونه شروع به ساخت با آنها در آمازون Bedrock کنید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T23:06:03Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 2,
+     "reason": [
+      "tier-1",
+      "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "324d29ff2f86e8c3",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Hardening Neural Networks for Space",
+      "excerpt": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T21:30:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T23:06:03Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
+       "alt": "ATLAS detector at CERN, a nuclear reactor core, and the James Webb Space Telescope",
+       "kind": "feed",
+       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
+      },
+      "eventId": "324d29ff2f86e8c3",
+      "related": [],
+      "score": {
+       "total": 73.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.5,
+        "topic": 100.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "سخت کردن شبکه‌های عصبی برای فضا",
+        "excerpt": "با توجه به هیجان اخیر در مورد انتشار پلتفرم‌های محاسباتی جدید به فضا، مشخص است که مدل‌های یادگیری عمیق آینده به طور فزاینده ای در محیط‌های بسیار خصمانه اجرا می‌شوند ⁇ ماهایی که خود سخت افزار را محافظت کردن دشوار است، مانند فضاپیما، آشکارگر ذرات و راکتورها. وزن یک مدل که در حافظه ذخیره می‌شود، در معرض تخریب ذره ای با انرژی بالا است که می‌تواند قطعات...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T23:06:03Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "921596a8794dd9f9",
+      "url": "https://www.youtube.com/watch?v=53M1MRb08bw",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "Building Gen Jam: Testing musical reasoning with Gemini",
+      "excerpt": "To put Gemini's musical reasoning to the test, Aaron Wade and Alvin Ghousas created Gen Jam. The build parses structured JSON directly into MIDI, explains musical concepts, explores ways to revamp classic tunes, and displays sheet music to play along in real life. Watch to learn how they utilized Gemini to speak in chords, MIDI, and sheet music. 🔗 Resources: Try building today →…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:00:07Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i2.ytimg.com/vi/53M1MRb08bw/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "53M1MRb08bw",
+       "url": "https://www.youtube.com/watch?v=53M1MRb08bw"
+      },
+      "eventId": "921596a8794dd9f9",
+      "related": [],
+      "score": {
+       "total": 73.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.3,
+        "topic": 100.0,
+        "novelty": 88.9
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ساخت Gen Jam: آزمایش استدلال موسیقی با دوقلوها",
+        "excerpt": "Aron Wade و Alvin Ghousas برای آزمایش استدلال موسیقی Gemini، Gen Jam را ایجاد کردند. ساخت JSON را به طور مستقیم به MIDI ساختار می‌دهد، مفاهیم موسیقی را توضیح می‌دهد، راه‌هایی را برای بازسازی آهنگ‌های کلاسیک کشف می‌کند و نوار موسیقی را برای بازی در زندگی واقعی نمایش می‌دهد. تماشا کنید تا بدانید که چگونه از دوقلوها برای صحبت کردن با آکورد‌ها، میدی و نوار موسیقی استفاده می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "161319e6b534ba7a",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T06:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T15:43:32Z",
+      "day": "2026-12-21",
+      "category": "models",
+      "tags": [
+       "science"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/models.svg",
+       "kind": "fallback"
+      },
+      "eventId": "161319e6b534ba7a",
+      "related": [],
+      "score": {
+       "total": 73.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 95.2,
+        "topic": 100.0,
+        "novelty": 93.3
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "GPT-Ada به فیزیکدانان کمک می‌کند تا در مورد مشکلات دهه ای پیشرفت کنند",
+        "excerpt": "در دو پیش چاپ، فیزیکدانان توصیف می‌کنند که چگونه GPT-Ada به آنها کمک کرد تا یک جهان تسریع شده را مدل کنند و به شبیه سازی مدل استاندارد در زمان واقعی نزدیک شوند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T15:43:32Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "b809d75988a6d8c1",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
+      "sourceId": "bair",
+      "sourceName": "Berkeley AI Research (BAIR) Blog",
+      "title": "Learning Continually from Inference Compute",
+      "excerpt": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation…",
+      "lang": "en",
+      "publishedAt": "2026-12-21T20:54:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T23:06:03Z",
+      "day": "2026-12-21",
+      "category": "research",
+      "tags": [],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://bair.berkeley.edu/static/blog/population-serving/figures/population_serving_bots.svg",
+       "alt": "Population serving. Today: the same model, theta with a lock, is served as identical copies, and its queries are not scored. Population serving: 1 perturb the source model theta_t, 2 serve and score: ",
+       "kind": "feed",
+       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
+      },
+      "eventId": "b809d75988a6d8c1",
+      "related": [],
+      "score": {
+       "total": 70.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.4,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "یادگیری مداوم از محاسبات انفرنس",
+        "excerpt": "شکل ۱ جمعیت خدمت می‌کنه چپ: امروز، هر کاربر دقیقا همان مدل را ارائه می‌دهد، و محاسباتی که برای ارائه آن هزینه می‌شوند، دوباره استفاده نمی‌شوند. درست: ما ارائه جمعیت خدمت، که در آن (1) ما اضافه کردن مقدار کمی از غوس شور به یک منبع مشترک مدل \\(\\theta_t\\) برای ایجاد جمعیت از \\(N\\) اختلال و خدمت کاربران یک جمعیت از مدل به جای یک مدل واحد، (2) هر اختلال...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T23:06:03Z"
+       }
+      }
+     },
      "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "d7185ea5b9e127b4",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:08:49Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+      },
+      "eventId": "d7185ea5b9e127b4",
+      "related": [],
+      "score": {
+       "total": 70.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.3,
+        "topic": 75.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "از فوری تا عمل: کنترل عامل میکرودوک در آیزاک سیم و جتسون اورین نانو",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "a1a890e0b687450f",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:12:39Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T19:33:55Z",
+      "day": "2026-12-21",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      },
+      "eventId": "a1a890e0b687450f",
+      "related": [],
+      "score": {
+       "total": 70.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.6,
+        "topic": 75.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "تا 4.5x سریعتر LFM3 در لپ تاپ‌ها و تلفن‌های همراه با DFlash2 drafters",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T19:33:55Z"
+       }
+      }
+     },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "83d30b4ca2c003ac",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
+      "lang": "en",
+      "publishedAt": "2026-12-21T21:20:55Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-21T23:06:03Z",
+      "day": "2026-12-21",
+      "category": "research",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock agentcore",
+       "technical how-to"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-1.png",
+       "alt": "Architecture for calibrating an LLM judge with dataset generation, from the agent that produces sessions to the versioned judge and dataset",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "83d30b4ca2c003ac",
+      "related": [],
+      "score": {
+       "total": 69.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.5,
+        "topic": 80.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-21T23:05:26Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "قضاوت‌های LLM را با کارشناسان انسانی با استفاده از تولید مجموعه داده‌ها در ارزیابی Amazon Bedrock AgentCore تنظیم کنید",
+        "excerpt": "یک ارزیابی کننده LLM به عنوان یک قاضی را با رتبه بندی‌های کارشناسان انسانی با استفاده از تولید مجموعه داده در آمازون Bedrock AgentCore هماهنگ کنید. مجموعه ای از کالیبراسیون‌ها را از جلسات ذخیره شده بسازید، حقیقت و نمره‌های اصلی شرکت‌های کوچک و متوسط را ضبط کنید، قاضیان کاندیداها را با این مرجع مقایسه کنید و قاضی و مجموعه داده را نسخه کنید تا تغییرات در آینده توسط عوامل با همان استاندارد اندازه گیری شود.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-21T23:06:03Z"
+       }
+      }
+     },
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -692,15 +1309,15 @@
       "eventId": "4b502bee879edf96",
       "related": [],
       "score": {
-       "total": 69.8,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.4,
+        "recency": 98.8,
         "topic": 75.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
@@ -711,7 +1328,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -749,15 +1366,15 @@
        "0e0e9619427492c3"
       ],
       "score": {
-       "total": 69.0,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.8,
+        "recency": 97.4,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T19:30:00Z"
+       "asOf": "2026-12-21T23:05:26Z"
       },
       "tr": {
        "fa": {
@@ -768,650 +1385,10 @@
        }
       }
      },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fd5314a234c7d942",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-      "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T19:01:49Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "products",
-      "tags": [
-       "amazon ec2",
-       "best practices",
-       "intermediate (200)"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-1.gif",
-       "alt": "Traditional static routing sends packets along a single fixed path, so congestion or a failure stalls the flow",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "fd5314a234c7d942",
-      "related": [],
-      "score": {
-       "total": 68.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.5,
-        "topic": 65.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی EFAv5: نزدیک به یک دهه مهندسی در AWS Nitro",
-        "excerpt": "EFAv5 نسل پنجم آداپتور پارچه ایلاستیک AWS است که بر اساس سیستم نیترو AWS ساخته شده و در Amazon EC2 P7n UltraServers همراه با نمونه‌های Trn3SR، Trn4 و C9gn در دسترس است. این تا 10 برابر بهبود سرعت پیام، 4 برابر تولید بیشتر و تغییر مرحله ای در تاخیر نسبت به EFAv4 را ارائه می‌دهد. ما به اصول که ما را به اینجا آوردند نگاه می‌کنیم.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    }
-   ]
-  },
-  "monthly": {
-   "from": "2026-11-21T19:30:00Z",
-   "to": "2026-12-21T19:30:00Z",
-   "halfLifeHours": 240,
-   "picks": [
-    {
-     "article": {
-      "id": "921596a8794dd9f9",
-      "url": "https://www.youtube.com/watch?v=53M1MRb08bw",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "Building Gen Jam: Testing musical reasoning with Gemini",
-      "excerpt": "To put Gemini's musical reasoning to the test, Aaron Wade and Alvin Ghousas created Gen Jam. The build parses structured JSON directly into MIDI, explains musical concepts, explores ways to revamp classic tunes, and displays sheet music to play along in real life. Watch to learn how they utilized Gemini to speak in chords, MIDI, and sheet music. 🔗 Resources: Try building today →…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T17:00:07Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/53M1MRb08bw/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "53M1MRb08bw",
-       "url": "https://www.youtube.com/watch?v=53M1MRb08bw"
-      },
-      "eventId": "921596a8794dd9f9",
-      "related": [],
-      "score": {
-       "total": 73.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.3,
-        "topic": 100.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ساخت Gen Jam: آزمایش استدلال موسیقی با دوقلوها",
-        "excerpt": "Aron Wade و Alvin Ghousas برای آزمایش استدلال موسیقی Gemini، Gen Jam را ایجاد کردند. ساخت JSON را به طور مستقیم به MIDI ساختار می‌دهد، مفاهیم موسیقی را توضیح می‌دهد، راه‌هایی را برای بازسازی آهنگ‌های کلاسیک کشف می‌کند و نوار موسیقی را برای بازی در زندگی واقعی نمایش می‌دهد. تماشا کنید تا بدانید که چگونه از دوقلوها برای صحبت کردن با آکورد‌ها، میدی و نوار موسیقی استفاده می‌کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "161319e6b534ba7a",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T06:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [
-       "science"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "161319e6b534ba7a",
-      "related": [],
-      "score": {
-       "total": 73.6,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 96.2,
-        "topic": 100.0,
-        "novelty": 93.3
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "GPT-Ada به فیزیکدانان کمک می‌کند تا در مورد مشکلات دهه ای پیشرفت کنند",
-        "excerpt": "در دو پیش چاپ، فیزیکدانان توصیف می‌کنند که چگونه GPT-Ada به آنها کمک کرد تا یک جهان تسریع شده را مدل کنند و به شبیه سازی مدل استاندارد در زمان واقعی نزدیک شوند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "df100e94766c821d",
-      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How Qodo uses GPT-6 to improve AI code review",
-      "excerpt": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T19:00:34Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "Q1ZCj4CJ8-o",
-       "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o"
-      },
-      "eventId": "df100e94766c821d",
-      "related": [],
-      "score": {
-       "total": 73.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.9,
-        "topic": 100.0,
-        "novelty": 81.8
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه Qodo از GPT-6 برای بهبود بررسی کد هوش مصنوعی استفاده می‌کند",
-        "excerpt": "کودو ماهی میلیون‌ها درخواست کشی رو بررسی میکنه یکی از راه‌هایی که تیم موفقیت را اندازه گیری می‌کند این است که از طریق ردیابی سهم اشکال نشان داده شده توسعه دهندگان عمل می‌کنند. هنگامی که تیم از GPT-5.6 Sol به GPT-6 Sol نقل مکان کرد، سهم اشکال نشان داده شده که توسعه دهندگان روی آن عمل کردند، حدود 20 درصد افزایش یافت. در این Spotlight Startup، یکی از بنیانگذاران Qodo و Dedy Kredo CPO توضیح می‌دهد که چگونه تیمش از مدل‌های OpenAI و چندین عامل هوش مصنوعی برای...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "f63c4d8b71c53fa6",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "The next generation of game development",
-      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T05:44:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [
-       "publication"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
-      },
-      "eventId": "f63c4d8b71c53fa6",
-      "related": [],
-      "score": {
-       "total": 73.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 96.1,
-        "topic": 100.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "نسل بعدی توسعه بازی",
-        "excerpt": "OpenAI با استفاده از GPT-Ada دو بازی را در دو هفته ساخت. ما با سازندگان فیلم CRITTERZ را تطبیق کردیم و شهر اندازه گاز را از نو ساختیم.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "d7185ea5b9e127b4",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-21T17:08:49Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-      },
-      "eventId": "d7185ea5b9e127b4",
-      "related": [],
-      "score": {
-       "total": 70.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.3,
-        "topic": 75.0,
-        "novelty": 92.9
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "از فوری تا عمل: کنترل عامل میکرودوک در آیزاک سیم و جتسون اورین نانو",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "a1a890e0b687450f",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-21T18:12:39Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-      },
-      "eventId": "a1a890e0b687450f",
-      "related": [],
-      "score": {
-       "total": 70.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.6,
-        "topic": 75.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تا 4.5x سریعتر LFM3 در لپ تاپ‌ها و تلفن‌های همراه با DFlash2 drafters",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4b502bee879edf96",
-      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "excerpt": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T18:55:13Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "open-source",
-      "tags": [
-       "foundational (100)",
-       "technical how-to"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-1.png",
-       "alt": "Figure 1: The cross-app-local-ai menu bar icon expanded to show “Provider: bedrock” status, a Settings keyboard shortcut (Cmd+comma), and a Quit option (Cmd+Q)",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "video": {
-       "provider": "file",
-       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-21155/FastLang-PromoVideo.mp4",
-       "type": "video/mp4"
-      },
-      "eventId": "4b502bee879edf96",
-      "related": [],
-      "score": {
-       "total": 69.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.8,
-        "topic": 75.0,
-        "novelty": 86.7
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "هوش مصنوعی محلی منبع باز برای متن، سخنرانی و LLM با حافظه در macOS",
-        "excerpt": "cross-app-local-ai یک برنامه MacOS بومی منبع باز است که تولید متن، سخنرانی به متن و متن به سخنرانی را به هر برنامه ای از طریق یک کلید گرم می‌آورد. هر سه قابلیت هوش مصنوعی می‌توانند کاملاً در دستگاه اجرا شوند، با اختیاری نتیجه گیری ابر آمازون Bedrock. یک سیستم حافظه در هر اپلیکیشن ترجیحات نوشتن شما را در طول زمان یاد می‌گیرد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fd5314a234c7d942",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
-      "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T19:01:49Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "products",
-      "tags": [
-       "amazon ec2",
-       "best practices",
-       "intermediate (200)"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-20859-1.gif",
-       "alt": "Traditional static routing sends packets along a single fixed path, so congestion or a failure stalls the flow",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "fd5314a234c7d942",
-      "related": [],
-      "score": {
-       "total": 68.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.9,
-        "topic": 65.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی EFAv5: نزدیک به یک دهه مهندسی در AWS Nitro",
-        "excerpt": "EFAv5 نسل پنجم آداپتور پارچه ایلاستیک AWS است که بر اساس سیستم نیترو AWS ساخته شده و در Amazon EC2 P7n UltraServers همراه با نمونه‌های Trn3SR، Trn4 و C9gn در دسترس است. این تا 10 برابر بهبود سرعت پیام، 4 برابر تولید بیشتر و تغییر مرحله ای در تاخیر نسبت به EFAv4 را ارائه می‌دهد. ما به اصول که ما را به اینجا آوردند نگاه می‌کنیم.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "621fffd28b4c0751",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Cyber security LLM training and long-context inference at TrendAI",
-      "excerpt": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T18:57:41Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "products",
-      "tags": [
-       "advanced (300)",
-       "amazon sagemaker ai",
-       "customer solutions"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22019-1-1.png",
-       "alt": "TrendAI Vision One portal showing the model’s analysis and associated threat alerts for an investigation",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "621fffd28b4c0751",
-      "related": [],
-      "score": {
-       "total": 68.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.8,
-        "topic": 65.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آموزش کارشناسی ارشد امنیت سایبری و نتیجه گیری در زمینه طولانی در TrendAI",
-        "excerpt": "یاد بگیرید که چگونه TrendAI و AWS Forward Deployed Engineering کیفیت استدلال و بهره وری نتیجه گیری در زمینه طولانی را برای یک LLM امنیت سایبری تولید بهبود بخشید، کاهش تاخیر P95 در us-east-1 از 214 ثانیه به 25 ثانیه در حالی که بهبود تشخیص در هر کار ارزیابی شده.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c871c7e258dc7245",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "excerpt": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "lang": "en",
-      "publishedAt": "2026-12-16T14:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-16T14:56:02Z",
-      "day": "2026-12-16",
-      "category": "business",
-      "tags": [
-       "ai",
-       "adobe",
-       "photoshop",
-       "generative ai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "c871c7e258dc7245",
-      "related": [
-       "abd11cb3bd40f8e3"
-      ],
-      "score": {
-       "total": 67.6,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 69.6,
-        "topic": 55.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-21T19:30:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "آدوبی اجازه می‌دهد کاربران فوتوشاپ و لایت روم هوش مصنوعی تولید کننده را خاموش کنند",
-        "excerpt": "تنظیمات جدید Adobe ویژگی‌هایی مانند Generative Fill را خاموش می‌کند. این اقدام به دنبال شکایات عکاسان از ابزارهای ویرایش هوش مصنوعی و نگرانی‌ها در مورد مصداقیت تصاویر آنها است.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T14:56:02Z"
-       }
-      }
-     },
      "rank": 10,
-     "sources": 2,
+     "sources": 1,
      "reason": [
-      "tier-2",
-      "voices-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
