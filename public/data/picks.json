@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-22T19:11:10Z",
+ "asOf": "2026-12-22T21:40:14Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,129 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-21T19:11:10Z",
-   "to": "2026-12-22T19:11:10Z",
+   "from": "2026-12-21T21:40:14Z",
+   "to": "2026-12-22T21:40:14Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "67118c98804b1f18",
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Create live music videos with Skydive",
+      "excerpt": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:00:18Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T22:30:45Z",
+      "day": "2026-12-22",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Ja10jidCRf8",
+       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
+      },
+      "eventId": "67118c98804b1f18",
+      "related": [],
+      "score": {
+       "total": 72.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.2,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-22T21:40:14Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "با Skydive ویدئوهای موسیقی زنده ایجاد کنید",
+        "excerpt": "یک نمایشگر زنده که شما می‌توانید در حال حاضر ویرایش با اسکای دیو در ChatGPT",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T22:30:45Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "59a41472e1617e1c",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "excerpt": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "lang": "en",
+      "publishedAt": "2026-12-22T20:15:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T22:30:45Z",
+      "day": "2026-12-22",
+      "category": "research",
+      "tags": [
+       "awards, honors and fellowships",
+       "invention",
+       "faculty",
+       "alumni/ae",
+       "materials science and engineering",
+       "artificial intelligence"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB",
+       "credit": "Photos courtesy of the subjects.",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "59a41472e1617e1c",
+      "related": [],
+      "score": {
+       "total": 69.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 92.1,
+        "topic": 80.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-22T21:40:14Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اعضای جامعه MIT برای سال 2026 به آکادمی ملی اختراع کنندگان انتخاب شدند",
+        "excerpt": "پروفسوران ژوجون هو و دینا کاتابی، و 13 فارغ التحصیل دیگر MIT، به خاطر اختراع‌های بسیار تاثیرگذار، افتخار می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T22:30:45Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "aeb6ccc70b9b6bc6",
@@ -40,17 +159,19 @@
        "kind": "fallback"
       },
       "eventId": "aeb6ccc70b9b6bc6",
-      "related": [],
+      "related": [
+       "1d9fa19a60a107e3"
+      ],
       "score": {
-       "total": 71.9,
+       "total": 69.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.9,
+        "recency": 85.7,
         "topic": 100.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -61,7 +182,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -71,56 +192,115 @@
     },
     {
      "article": {
-      "id": "75f3e8c313dcd26a",
-      "url": "https://www.youtube.com/shorts/XBz1yGo2NH4",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "What happens when writing code gets easy?",
-      "excerpt": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software. Co-founder and CPO Dedy Kredo shares why they bet on code quality becoming one of the biggest challenges in software development.",
+      "id": "d1de6f71c32c5bac",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "excerpt": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
       "lang": "en",
-      "publishedAt": "2026-12-22T19:00:30Z",
+      "publishedAt": "2026-12-22T21:40:14Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-22T19:26:16Z",
+      "fetchedAt": "2026-12-22T22:30:45Z",
       "day": "2026-12-22",
       "category": "products",
-      "tags": [],
-      "entities": [
-       "openai"
+      "tags": [
+       "amazon bedrock agentcore",
+       "foundational (100)",
+       "technical how-to"
       ],
-      "brand": "openai",
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
       "image": {
-       "url": "https://i1.ytimg.com/vi/XBz1yGo2NH4/hqdefault.jpg",
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22483-1.png",
+       "alt": "Kiro CLI session where the skill reports that four of the six rules became forbid policies that pass local checks, with a table of each rule, its action, and its effect",
        "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "video": {
-       "provider": "youtube",
-       "id": "XBz1yGo2NH4",
-       "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4"
-      },
-      "eventId": "75f3e8c313dcd26a",
+      "eventId": "d1de6f71c32c5bac",
       "related": [],
       "score": {
-       "total": 68.3,
+       "total": 66.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 100.0,
         "topic": 65.0,
-        "novelty": 87.5
+        "novelty": 69.2
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
-        "title": "چه اتفاقی می‌افتد وقتی نوشتن کد آسان می‌شود؟",
-        "excerpt": "قبل از اینکه ChatGPT راه اندازی شود، بنیانگذاران Qodo از اینکه چه اتفاقی می‌افتد زمانی که هوش مصنوعی بیشتر نرم افزار‌های ما را می‌نویسد، سوال می‌کردند. یکی از بنیانگذاران و مدیرعامل Dedy Kredo توضیح می‌دهد که چرا آنها بر کیفیت کد شرط می‌بندند که یکی از بزرگترین چالش‌های توسعه نرم افزار باشد.",
+        "title": "نویسنده سیستم‌های \"دوگ ووود\" در مامور برنامه نویسی شما برای \"آمازون بدروک\"",
+        "excerpt": "مهارت نوشتن-کارگری-سیاسات اصلی، قوانین سیاست‌های زبان طبیعی را به سیاست‌های Dogwood تایید شده برای آمازون Bedrock AgentCore تبدیل می‌کند، درست داخل آژانس کد نویسی شما. این پست نشان می‌دهد که چگونه مهارت ترجمه یک سند سیاست بانک است، چه تصمیمی تصمیمات آن را می‌گیرد، و چگونه عبارت یک قانون شکل سیاست شما دریافت.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-22T19:26:16Z"
+        "at": "2026-12-22T22:30:45Z"
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "ea0a5cfaebe23fe3",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "excerpt": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:42:53Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T22:30:45Z",
+      "day": "2026-12-22",
+      "category": "products",
+      "tags": [
+       "advanced (300)",
+       "amazon nova",
+       "customer solutions"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22304-1.png",
+       "alt": "Bar chart comparing CodeBLEU and pass rate across base, SFT, and CPT checkpoints on the SAP Ariba evaluation",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "ea0a5cfaebe23fe3",
+      "related": [],
+      "score": {
+       "total": 66.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 89.3,
+        "topic": 65.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-22T21:40:14Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه SAP پس از آموزش آمازون نووا برای ABAP و کد تجاری اختصاصی با آمازون نووا فورج",
+        "excerpt": "کد LLM ها در زبان‌های رایج در داده‌های عمومی و ضعیف در زبان‌هایی که نیستند، عملکرد خوبی دارند. این پست یک تعامل مشترک AWS و SAP را پوشش می‌دهد که پس از آموزش Amazon Nova 2 Lite برای ABAP و پایگاه کد SAP Ariba با استفاده از دو مرحله پیش از آموزش مداوم و دستور کار تنظیم دقیق تحت نظارت، با ارزیابی مبتنی بر اجرای در یک سیستم SAP زنده انجام می‌شود.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T22:30:45Z"
+       }
+      }
+     },
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -160,15 +340,15 @@
       "eventId": "42986ca7bf65b985",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 65.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.0,
+        "recency": 71.9,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -179,190 +359,10 @@
        }
       }
      },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "dd8070af335a11f8",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T19:58:28Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T23:06:03Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [
-       "amazon bedrock",
-       "announcements",
-       "intermediate (200)"
-      ],
-      "entities": [
-       "amazon",
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ml-22349-fig1.png",
-       "alt": "Amazon Bedrock console Playground with Claude Opus 5.6 selected from the Anthropic model list",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "945597f48594e545",
-      "related": [
-       "945597f48594e545"
-      ],
-      "score": {
-       "total": 66.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 50.0,
-        "recency": 26.2,
-        "topic": 100.0,
-        "novelty": 37.5
-       },
-       "asOf": "2026-12-22T19:11:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی کلود اپوس 5.6 و کلود سونت 5.6 در AWS",
-        "excerpt": "کلود اپوس 5.6 و کلود سونت 5.6 در حال حاضر در آمازون Bedrock و پلاتفرم کلود در AWS در دسترس هستند. یاد بگیرید که چه چیزی در هر مدل جدید است، چگونه این دو با هم کار می‌کنند، و چگونه شروع به ساخت با آنها در آمازون Bedrock کنید.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T23:06:03Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 2,
-     "reason": [
-      "tier-1",
-      "voices-2",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c8e6d13d924c44aa",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/ai-agents-openai-wedding-planner",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
-      "excerpt": "AI companies are recklessly unleashing experimental AIs on to the public, with no regard for the consequences Why would machines ever want to take over the world? They might do what they’re told in an unintended way, like the fabled AI “paperclip maximizer” converting the iron in our blood into office supplies, once it is instructed to make paperclips. Or the machines might pursue goals of their…",
-      "lang": "en",
-      "publishedAt": "2026-12-22T18:30:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-22T19:26:16Z",
-      "day": "2026-12-22",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "us news",
-       "silicon valley",
-       "chatgpt",
-       "openai",
-       "technology"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/eb1178366a65ee1f55e69c30b22ad3f008ae323a/247_0_2505_2006/master/2505.jpg?width=700&quality=85&auto=format&fit=max&s=827c42b2193a7c6deb30d9ea34a6818f",
-       "credit": "Photograph: Karl Mondon/AFP/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "c8e6d13d924c44aa",
-      "related": [],
-      "score": {
-       "total": 64.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 96.1,
-        "topic": 85.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-22T19:11:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ماموران هوش مصنوعی به دنبال اهداف خودشان هستند. تا زمانی که وصلش رو قطع کنیم شاید خیلی دیر شده باشه",
-        "excerpt": "شرکت‌های هوش مصنوعی به طرز بی پرواانه ای هوش مصنوعی تجربی را برای عموم منتشر می‌کنند، بدون توجه به عواقب چرا ماشین‌ها می‌خواهند جهان را کنترل کنند؟ آنها ممکن است آنچه که به آنها گفته می‌شود را به طور ناخواسته انجام دهند، مانند هوش مصنوعی افسانه ای که دمای خون ما را به لوازم اداری تبدیل می‌کند، هنگامی که به آنها دستور داده می‌شود که کاغذی بسازند. یا ماشین‌ها ممکن است اهداف خود را دنبال...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-22T19:26:16Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "b805ed85c5d92aca",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/17/artificial-intelligence-tech-executives",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Machines aren’t out of control right now, humans are",
-      "excerpt": "If we can’t rein in corporate executives, we won’t be able to rein in their technology Welcome back to How We Win, a Guardian opinion series with bold ideas for America’s political future. Today’s edition was written by Rashad Robinson, a social justice leader and the national bestselling author of From Presence to Power: How to Take on the Fights That Matter – and Win. With increasing force…",
-      "lang": "en",
-      "publishedAt": "2026-12-22T18:28:33Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-22T19:26:16Z",
-      "day": "2026-12-22",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "technology",
-       "anthropic",
-       "openai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/2f8de6f654120c850d0f7a51880eb6372245f7ec/644_0_5001_4000/master/5001.jpg?width=700&quality=85&auto=format&fit=max&s=2320ec58e857b794d813b4e7c5fdcdbe",
-       "credit": "Photograph: Julius Constantine Motal/The Guardian",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "b805ed85c5d92aca",
-      "related": [],
-      "score": {
-       "total": 64.1,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 96.0,
-        "topic": 85.0,
-        "novelty": 81.8
-       },
-       "asOf": "2026-12-22T19:11:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ماشین‌ها الان از کنترل خارج نیستن، انسان‌ها",
-        "excerpt": "اگه نتونیم بر مدیران شرکت‌ها غلبه کنیم، نتونیم بر تکنولوژی آنها غلبه کنیم. خوش آمدید به How We Win، یه سری نظرات گاردین با ایدهای جسور برای آینده سیاسی آمریکا. نسخه امروز توسط رشاد رابینسون، یک رهبر عدالت اجتماعی و نویسنده بهترین فروش ملی از حضور به قدرت: چگونه به مبارزه ای که مهم است و برنده شوید، نوشته شده است. با افزایش قدرت...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-22T19:26:16Z"
-       }
-      }
-     },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -370,8 +370,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-15T19:11:10Z",
-   "to": "2026-12-22T19:11:10Z",
+   "from": "2026-12-15T21:40:14Z",
+   "to": "2026-12-22T21:40:14Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -409,15 +409,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 77.2,
+       "total": 76.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 80.0,
+        "recency": 78.1,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -433,6 +433,65 @@
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "67118c98804b1f18",
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Create live music videos with Skydive",
+      "excerpt": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:00:18Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T22:30:45Z",
+      "day": "2026-12-22",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Ja10jidCRf8",
+       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
+      },
+      "eventId": "67118c98804b1f18",
+      "related": [],
+      "score": {
+       "total": 72.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.4,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-22T21:40:14Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "با Skydive ویدئوهای موسیقی زنده ایجاد کنید",
+        "excerpt": "یک نمایشگر زنده که شما می‌توانید در حال حاضر ویرایش با اسکای دیو در ChatGPT",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T22:30:45Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -462,17 +521,19 @@
        "kind": "fallback"
       },
       "eventId": "aeb6ccc70b9b6bc6",
-      "related": [],
+      "related": [
+       "1d9fa19a60a107e3"
+      ],
       "score": {
-       "total": 72.1,
+       "total": 71.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.8,
+        "recency": 97.5,
         "topic": 100.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -483,7 +544,67 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "59a41472e1617e1c",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "excerpt": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "lang": "en",
+      "publishedAt": "2026-12-22T20:15:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T22:30:45Z",
+      "day": "2026-12-22",
+      "category": "research",
+      "tags": [
+       "awards, honors and fellowships",
+       "invention",
+       "faculty",
+       "alumni/ae",
+       "materials science and engineering",
+       "artificial intelligence"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB",
+       "credit": "Photos courtesy of the subjects.",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "59a41472e1617e1c",
+      "related": [],
+      "score": {
+       "total": 70.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.6,
+        "topic": 80.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-22T21:40:14Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اعضای جامعه MIT برای سال 2026 به آکادمی ملی اختراع کنندگان انتخاب شدند",
+        "excerpt": "پروفسوران ژوجون هو و دینا کاتابی، و 13 فارغ التحصیل دیگر MIT، به خاطر اختراع‌های بسیار تاثیرگذار، افتخار می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T22:30:45Z"
+       }
+      }
+     },
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -523,15 +644,15 @@
       "eventId": "42986ca7bf65b985",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.9,
+        "recency": 94.7,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -542,60 +663,7 @@
        }
       }
      },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "324d29ff2f86e8c3",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
-      "sourceId": "bair",
-      "sourceName": "Berkeley AI Research (BAIR) Blog",
-      "title": "Hardening Neural Networks for Space",
-      "excerpt": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T21:30:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T23:06:03Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
-       "alt": "ATLAS detector at CERN, a nuclear reactor core, and the James Webb Space Telescope",
-       "kind": "feed",
-       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
-      },
-      "eventId": "324d29ff2f86e8c3",
-      "related": [],
-      "score": {
-       "total": 70.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 81.2,
-        "topic": 100.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-22T19:11:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "سخت کردن شبکه‌های عصبی برای فضا",
-        "excerpt": "با توجه به هیجان اخیر در مورد انتشار پلتفرم‌های محاسباتی جدید به فضا، مشخص است که مدل‌های یادگیری عمیق آینده به طور فزاینده ای در محیط‌های بسیار خصمانه اجرا می‌شوند ⁇ ماهایی که خود سخت افزار را محافظت کردن دشوار است، مانند فضاپیما، آشکارگر ذرات و راکتورها. وزن یک مدل که در حافظه ذخیره می‌شود، در معرض تخریب ذره ای با انرژی بالا است که می‌تواند قطعات...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T23:06:03Z"
-       }
-      }
-     },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -636,15 +704,15 @@
       "eventId": "2f219fe512840085",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.5,
+        "recency": 89.4,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -655,7 +723,66 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "ea0a5cfaebe23fe3",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "excerpt": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:42:53Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T22:30:45Z",
+      "day": "2026-12-22",
+      "category": "products",
+      "tags": [
+       "advanced (300)",
+       "amazon nova",
+       "customer solutions"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22304-1.png",
+       "alt": "Bar chart comparing CodeBLEU and pass rate across base, SFT, and CPT checkpoints on the SAP Ariba evaluation",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "ea0a5cfaebe23fe3",
+      "related": [],
+      "score": {
+       "total": 68.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.1,
+        "topic": 65.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-22T21:40:14Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه SAP پس از آموزش آمازون نووا برای ABAP و کد تجاری اختصاصی با آمازون نووا فورج",
+        "excerpt": "کد LLM ها در زبان‌های رایج در داده‌های عمومی و ضعیف در زبان‌هایی که نیستند، عملکرد خوبی دارند. این پست یک تعامل مشترک AWS و SAP را پوشش می‌دهد که پس از آموزش Amazon Nova 2 Lite برای ABAP و پایگاه کد SAP Ariba با استفاده از دو مرحله پیش از آموزش مداوم و دستور کار تنظیم دقیق تحت نظارت، با ارزیابی مبتنی بر اجرای در یک سیستم SAP زنده انجام می‌شود.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T22:30:45Z"
+       }
+      }
+     },
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -695,15 +822,15 @@
       "eventId": "75f3e8c313dcd26a",
       "related": [],
       "score": {
-       "total": 68.5,
+       "total": 68.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.8,
+        "recency": 97.5,
         "topic": 65.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -711,113 +838,6 @@
         "excerpt": "قبل از اینکه ChatGPT راه اندازی شود، بنیانگذاران Qodo از اینکه چه اتفاقی می‌افتد زمانی که هوش مصنوعی بیشتر نرم افزار‌های ما را می‌نویسد، سوال می‌کردند. یکی از بنیانگذاران و مدیرعامل Dedy Kredo توضیح می‌دهد که چرا آنها بر کیفیت کد شرط می‌بندند که یکی از بزرگترین چالش‌های توسعه نرم افزار باشد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-22T19:26:16Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "05b4320b4b5f3f7d",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "sourceId": "google-deepmind",
-      "sourceName": "Google DeepMind Blog",
-      "title": "Bringing real-time security oversight to AI agents",
-      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "lang": "en",
-      "publishedAt": "2026-12-22T14:02:46Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-22T17:16:21Z",
-      "day": "2026-12-22",
-      "category": "products",
-      "tags": [],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
-       "kind": "feed",
-       "sourceUrl": "https://deepmind.google/blog/rss.xml"
-      },
-      "eventId": "05b4320b4b5f3f7d",
-      "related": [],
-      "score": {
-       "total": 67.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 95.2,
-        "topic": 65.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-22T19:11:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ارائه نظارت امنیتی در زمان واقعی به عوامل هوش مصنوعی",
-        "excerpt": "یک ارزیابی اولیه از عامل نظارت امنیتی داخلی Google DeepMind.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-22T17:16:21Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "b809d75988a6d8c1",
-      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
-      "sourceId": "bair",
-      "sourceName": "Berkeley AI Research (BAIR) Blog",
-      "title": "Learning Continually from Inference Compute",
-      "excerpt": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T20:54:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T23:06:03Z",
-      "day": "2026-12-21",
-      "category": "research",
-      "tags": [],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://bair.berkeley.edu/static/blog/population-serving/figures/population_serving_bots.svg",
-       "alt": "Population serving. Today: the same model, theta with a lock, is served as identical copies, and its queries are not scored. Population serving: 1 perturb the source model theta_t, 2 serve and score: ",
-       "kind": "feed",
-       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
-      },
-      "eventId": "b809d75988a6d8c1",
-      "related": [],
-      "score": {
-       "total": 66.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 80.7,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-22T19:11:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "یادگیری مداوم از محاسبات انفرنس",
-        "excerpt": "شکل ۱ جمعیت خدمت می‌کنه چپ: امروز، هر کاربر دقیقا همان مدل را ارائه می‌دهد، و محاسباتی که برای ارائه آن هزینه می‌شوند، دوباره استفاده نمی‌شوند. درست: ما ارائه جمعیت خدمت، که در آن (1) ما اضافه کردن مقدار کمی از غوس شور به یک منبع مشترک مدل \\(\\theta_t\\) برای ایجاد جمعیت از \\(N\\) اختلال و خدمت کاربران یک جمعیت از مدل به جای یک مدل واحد، (2) هر اختلال...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T23:06:03Z"
        }
       }
      },
@@ -832,8 +852,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-22T19:11:10Z",
-   "to": "2026-12-22T19:11:10Z",
+   "from": "2026-11-22T21:40:14Z",
+   "to": "2026-12-22T21:40:14Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -871,15 +891,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 80.0,
+       "total": 79.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 93.5,
+        "recency": 92.8,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -895,6 +915,65 @@
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "67118c98804b1f18",
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Create live music videos with Skydive",
+      "excerpt": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:00:18Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T22:30:45Z",
+      "day": "2026-12-22",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Ja10jidCRf8",
+       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
+      },
+      "eventId": "67118c98804b1f18",
+      "related": [],
+      "score": {
+       "total": 73.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.8,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-22T21:40:14Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "با Skydive ویدئوهای موسیقی زنده ایجاد کنید",
+        "excerpt": "یک نمایشگر زنده که شما می‌توانید در حال حاضر ویرایش با اسکای دیو در ChatGPT",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T22:30:45Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -924,15 +1003,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 72.5,
+       "total": 72.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.9,
+        "recency": 93.3,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -943,7 +1022,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -983,15 +1062,15 @@
       "eventId": "921596a8794dd9f9",
       "related": [],
       "score": {
-       "total": 72.4,
+       "total": 72.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.7,
+        "recency": 92.1,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -1002,7 +1081,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1012,52 +1091,57 @@
     },
     {
      "article": {
-      "id": "161319e6b534ba7a",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "id": "59a41472e1617e1c",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "excerpt": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
       "lang": "en",
-      "publishedAt": "2026-12-21T06:00:00Z",
+      "publishedAt": "2026-12-22T20:15:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T15:43:32Z",
-      "day": "2026-12-21",
-      "category": "models",
+      "fetchedAt": "2026-12-22T22:30:45Z",
+      "day": "2026-12-22",
+      "category": "research",
       "tags": [
-       "science"
+       "awards, honors and fellowships",
+       "invention",
+       "faculty",
+       "alumni/ae",
+       "materials science and engineering",
+       "artificial intelligence"
       ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "images/fallbacks/models.svg",
-       "kind": "fallback"
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB",
+       "credit": "Photos courtesy of the subjects.",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "161319e6b534ba7a",
+      "eventId": "59a41472e1617e1c",
       "related": [],
       "score": {
-       "total": 72.3,
+       "total": 71.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.8,
-        "topic": 100.0,
-        "novelty": 93.3
+        "recency": 99.6,
+        "topic": 80.0,
+        "novelty": 90.9
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
-        "title": "GPT-Ada به فیزیکدانان کمک می‌کند تا در مورد مشکلات دهه ای پیشرفت کنند",
-        "excerpt": "در دو پیش چاپ، فیزیکدانان توصیف می‌کنند که چگونه GPT-Ada به آنها کمک کرد تا یک جهان تسریع شده را مدل کنند و به شبیه سازی مدل استاندارد در زمان واقعی نزدیک شوند.",
+        "title": "اعضای جامعه MIT برای سال 2026 به آکادمی ملی اختراع کنندگان انتخاب شدند",
+        "excerpt": "پروفسوران ژوجون هو و دینا کاتابی، و 13 فارغ التحصیل دیگر MIT، به خاطر اختراع‌های بسیار تاثیرگذار، افتخار می‌کنند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T15:43:32Z"
+        "at": "2026-12-22T22:30:45Z"
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1098,15 +1182,15 @@
       "eventId": "2f219fe512840085",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 96.7,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -1117,7 +1201,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1157,15 +1241,15 @@
       "eventId": "42986ca7bf65b985",
       "related": [],
       "score": {
-       "total": 70.6,
+       "total": 70.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.1,
+        "recency": 98.4,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -1176,7 +1260,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1210,15 +1294,15 @@
       "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.8,
+        "recency": 93.1,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -1229,7 +1313,7 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1264,15 +1348,15 @@
       "eventId": "d7185ea5b9e127b4",
       "related": [],
       "score": {
-       "total": 69.1,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.8,
+        "recency": 92.1,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
@@ -1282,7 +1366,7 @@
        }
       }
      },
-     "rank": 8,
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1317,80 +1401,21 @@
       "eventId": "a1a890e0b687450f",
       "related": [],
       "score": {
-       "total": 68.9,
+       "total": 68.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.0,
+        "recency": 92.4,
         "topic": 75.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-22T19:11:10Z"
+       "asOf": "2026-12-22T21:40:14Z"
       },
       "tr": {
        "fa": {
         "title": "تا 4.5x سریعتر LFM3 در لپ تاپ‌ها و تلفن‌های همراه با DFlash2 drafters",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-21T19:33:55Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "83d30b4ca2c003ac",
-      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T21:20:55Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T23:06:03Z",
-      "day": "2026-12-21",
-      "category": "research",
-      "tags": [
-       "advanced (300)",
-       "amazon bedrock agentcore",
-       "technical how-to"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-1.png",
-       "alt": "Architecture for calibrating an LLM judge with dataset generation, from the agent that produces sessions to the versioned judge and dataset",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "83d30b4ca2c003ac",
-      "related": [],
-      "score": {
-       "total": 68.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 93.9,
-        "topic": 80.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-22T19:11:10Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "قضاوت‌های LLM را با کارشناسان انسانی با استفاده از تولید مجموعه داده‌ها در ارزیابی Amazon Bedrock AgentCore تنظیم کنید",
-        "excerpt": "یک ارزیابی کننده LLM به عنوان یک قاضی را با رتبه بندی‌های کارشناسان انسانی با استفاده از تولید مجموعه داده در آمازون Bedrock AgentCore هماهنگ کنید. مجموعه ای از کالیبراسیون‌ها را از جلسات ذخیره شده بسازید، حقیقت و نمره‌های اصلی شرکت‌های کوچک و متوسط را ضبط کنید، قاضیان کاندیداها را با این مرجع مقایسه کنید و قاضی و مجموعه داده را نسخه کنید تا تغییرات در آینده توسط عوامل با همان استاندارد اندازه گیری شود.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T23:06:03Z"
        }
       }
      },
