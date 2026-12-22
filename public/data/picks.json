@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-22T11:38:34Z",
+ "asOf": "2026-12-22T16:48:34Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,59 +10,58 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-21T11:38:34Z",
-   "to": "2026-12-22T11:38:34Z",
+   "from": "2026-12-21T16:48:34Z",
+   "to": "2026-12-22T16:48:34Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "2f219fe512840085",
-      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-      "excerpt": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+      "id": "42986ca7bf65b985",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "excerpt": "Machine Intelligence",
       "lang": "en",
-      "publishedAt": "2026-12-22T10:00:00Z",
+      "publishedAt": "2026-12-22T15:57:40Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-22T11:44:56Z",
+      "fetchedAt": "2026-12-22T17:16:21Z",
       "day": "2026-12-22",
       "category": "research",
       "tags": [
-       "research",
-       "artificial intelligence",
-       "energy",
-       "renewable energy",
-       "sustainability",
-       "emissions"
+       "machine intelligence",
+       "natural language processing",
+       "responsible ai",
+       "security, privacy and abuse prevention"
       ],
-      "entities": [],
+      "entities": [
+       "google"
+      ],
       "brand": null,
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
-       "credit": "Credit: MIT News; Getty Images",
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
        "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "sourceUrl": "https://research.google/blog/rss/"
       },
-      "eventId": "2f219fe512840085",
+      "eventId": "42986ca7bf65b985",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.9,
+        "recency": 95.2,
         "topic": 80.0,
-        "novelty": 91.7
+        "novelty": 87.5
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
-        "title": "مهندسان MIT از هوش مصنوعی برای کاهش خستگی در تولید هیدروژن سبز استفاده می‌کنند",
-        "excerpt": "یک سیستم جدید شرایط نوسان را کنترل می‌کند تا مشخص کند که چگونه الکترولایزر‌های هیدروژن باید به بالا یا پایین روند، و به حداقل رساندن تخریب مواد.",
+        "title": "کشف موضوع بدون ادغام در گوگل شاپینگ",
+        "excerpt": "هوش ماشین",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-22T11:44:56Z"
+        "at": "2026-12-22T17:16:21Z"
        }
       }
      },
@@ -109,15 +108,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 69.3,
+       "total": 67.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 40.5,
+        "recency": 30.0,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -138,132 +137,125 @@
     },
     {
      "article": {
-      "id": "30bba5a56bc35d51",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
-      "excerpt": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes In handwritten notes, made-from-scratch recipes and snail-mail packages, I’m finding a way to gently but firmly push back against a culture that has become – at least for my taste – all too impersonal and all too obsessed with artificial intelligence. In fact, all too…",
+      "id": "ef7d4dbb02720c08",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "excerpt": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
       "lang": "en",
-      "publishedAt": "2026-12-22T11:00:01Z",
+      "publishedAt": "2026-12-22T16:48:34Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-22T11:44:56Z",
+      "fetchedAt": "2026-12-22T17:16:21Z",
       "day": "2026-12-22",
-      "category": "policy",
+      "category": "products",
       "tags": [
-       "christmas",
-       "ai (artificial intelligence)",
-       "technology",
-       "life and style"
+       "amazon bedrock agentcore",
+       "announcements",
+       "intermediate (200)"
       ],
-      "entities": [],
+      "entities": [
+       "amazon"
+      ],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/c16996afbb0547259690b617dfd3174709af5d4c/320_0_3359_2686/master/3359.jpg?width=700&quality=85&auto=format&fit=max&s=5959162ff8ee1c0c984ed1c4ba90b1af",
-       "credit": "Photograph: Izel Photography/IP3/Alamy",
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22039-1.png",
+       "alt": "Bar chart comparing Session Success Rate with the skill off versus on across four generalization conditions",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "30bba5a56bc35d51",
+      "eventId": "ef7d4dbb02720c08",
       "related": [],
       "score": {
-       "total": 65.1,
+       "total": 66.4,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.4,
-        "topic": 85.0,
-        "novelty": 90.9
+        "recency": 100.0,
+        "topic": 65.0,
+        "novelty": 66.7
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
-        "title": "چقدر به آرامی با هوش مصنوعی در این فصل تعطیلات مقاومت می‌کنم",
-        "excerpt": "من لودیت نیستم. اما همانطور که تکنولوژی به زندگی ما نفوذ می‌کند، من به کارت‌های دست نوشته و دستورات خانوادگی در یادداشت‌های دست نوشته، دستورات ساخته شده از ابتدا و بسته‌های پست تخمک، من می‌خواهم راهی پیدا کنم که به آرامی اما محکم علیه یک فرهنگ که حداقل برای سلیقه من بیش از حد غیر شخصی شده است و بیش از حد با هوش مصنوعی مغرور شده است. در واقع، همشون...",
+        "title": "معرفی مهارت‌های مهاجرت از ارزیابی کننده به عامل اصلی: مهاجرت خودکار از ارزیابی کنندگان سفارشی به Amazon Bedrock AgentCore",
+        "excerpt": "مهارت مهاجرت از ارزیابی کننده به مرکز عامل در ابزار عامل برای AWS، ارزیابی کننده‌های سفارشی موجود شما را به ارزیابی‌های مرکز عامل آمازون Bedrock منتقل می‌کند. این هر ارزیابی کننده را به یک مسیر پیاده سازی نقشه می‌زند، دستیاران، بسته‌ها را با AWS CDK تولید می‌کند و هر مهاجرت را با نمرات اصلی شما تأیید می‌کند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-22T11:44:56Z"
+        "at": "2026-12-22T17:16:21Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "be82086b4ee9cb9d",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-      "excerpt": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases, and other public sources, their AI models…",
+      "id": "05b4320b4b5f3f7d",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind Blog",
+      "title": "Bringing real-time security oversight to AI agents",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "lang": "en",
-      "publishedAt": "2026-12-22T11:00:02Z",
+      "publishedAt": "2026-12-22T14:02:46Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-22T11:44:56Z",
+      "fetchedAt": "2026-12-22T17:16:21Z",
       "day": "2026-12-22",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "biology",
-       "anthropic",
-       "us news",
-       "science",
-       "technology"
-      ],
+      "category": "products",
+      "tags": [],
       "entities": [
-       "anthropic"
+       "google"
       ],
-      "brand": "claude",
+      "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/67db80e248a2c49e927b2098f2b79d3ece876ed7/333_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=a5da957f5a67239f02d2758406df0b02",
-       "credit": "Photograph: Dado Ruvić/Reuters",
+       "url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://deepmind.google/blog/rss.xml"
       },
-      "eventId": "be82086b4ee9cb9d",
+      "eventId": "05b4320b4b5f3f7d",
       "related": [],
       "score": {
-       "total": 65.0,
+       "total": 65.5,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.4,
-        "topic": 85.0,
-        "novelty": 89.5
+        "recency": 85.2,
+        "topic": 65.0,
+        "novelty": 87.5
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
-        "title": "پیشنهاد اینترنسیون برای تمویل تحقیقات بیولوژی انسان‌ها رو به ابزار‌های هوش مصنوعی تبدیل میکنه",
-        "excerpt": "طرح این شرکت برای حمایت از مدل‌های خود، قیاسات آن را تضعیف می‌کند که تحقیقات علمی چیست و چگونه از آن بهره مند می‌شویم. هوش مصنوعی برای زیست شناسی می‌آید. هفته گذشته Anthropic، پیشرفت‌های احتمالی جدیدی در تحقیقات زیست شناسی را اعلام کرد، آنهایی که ممکن است همیشه زیر بینی ما بوده باشند. با مرور چندین دهه از مقالات تحقیقاتی، پایگاه داده‌های ژنومی و منابع عمومی دیگر، مدل‌های هوش مصنوعی آنها...",
+        "title": "ارائه نظارت امنیتی در زمان واقعی به عوامل هوش مصنوعی",
+        "excerpt": "یک ارزیابی اولیه از عامل نظارت امنیتی داخلی Google DeepMind.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-22T11:44:56Z"
+        "at": "2026-12-22T17:16:21Z"
        }
       }
      },
      "rank": 4,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "9b001f6d8a83741e",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
-      "sourceId": "mit-tech-review-ai",
-      "sourceName": "MIT Technology Review — AI",
-      "title": "AI in science: 5 existential questions, answered",
-      "excerpt": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+      "id": "2f219fe512840085",
+      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "excerpt": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
       "lang": "en",
       "publishedAt": "2026-12-22T10:00:00Z",
       "dateEstimated": false,
@@ -271,34 +263,38 @@
       "day": "2026-12-22",
       "category": "research",
       "tags": [
+       "research",
        "artificial intelligence",
-       "app",
-       "features and investigations"
+       "energy",
+       "renewable energy",
+       "sustainability",
+       "emissions"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
+       "credit": "Credit: MIT News; Getty Images",
        "kind": "feed",
-       "sourceUrl": "https://www.technologyreview.com/topic/artificial-intelligence/feed"
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
       },
-      "eventId": "9b001f6d8a83741e",
+      "eventId": "2f219fe512840085",
       "related": [],
       "score": {
-       "total": 63.3,
+       "total": 64.7,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.9,
+        "recency": 67.5,
         "topic": 80.0,
-        "novelty": 90.9
+        "novelty": 91.7
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
-        "title": "هوش مصنوعی در علم: 5 سوال وجودی، پاسخ داده شده",
-        "excerpt": "اولین ربات که برای انجام تحقیقات علمی به تنهایی طراحی شده بود آدم نامیده شد. دقیقاً یک آندروید با برگ انجیر نیست، سه بازوی مکانیکی، یک سانتریفیوژ و یک مغز هوش مصنوعی پر از حقایق علمی داشت. در اواسط ماه‌های نوین، از آدم خواسته شد که جنبه‌های ناشناخته ژنتیک مخمیر را مطالعه کند، عملکرد شگفت انگیزی داشت:",
+        "title": "مهندسان MIT از هوش مصنوعی برای کاهش خستگی در تولید هیدروژن سبز استفاده می‌کنند",
+        "excerpt": "یک سیستم جدید شرایط نوسان را کنترل می‌کند تا مشخص کند که چگونه الکترولایزر‌های هیدروژن باید به بالا یا پایین روند، و به حداقل رساندن تخریب مواد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-22T11:44:56Z"
        }
@@ -307,60 +303,69 @@
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "324d29ff2f86e8c3",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
-      "sourceId": "bair",
-      "sourceName": "Berkeley AI Research (BAIR) Blog",
-      "title": "Hardening Neural Networks for Space",
-      "excerpt": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits…",
+      "id": "bb7d1ad33bac53c8",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+      "excerpt": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old Mathias Habib took his own life. The youngest of five siblings living in Rabieh near Beirut, Lebanon, Mathias’s family and friends say they were floored by the actions of the teenager they knew as academic, creative…",
       "lang": "en",
-      "publishedAt": "2026-12-21T21:30:00Z",
+      "publishedAt": "2026-12-22T14:00:07Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T23:06:03Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [],
-      "entities": [],
-      "brand": null,
+      "fetchedAt": "2026-12-22T17:16:21Z",
+      "day": "2026-12-22",
+      "category": "policy",
+      "tags": [
+       "chatbots",
+       "lebanon",
+       "technology",
+       "ai (artificial intelligence)",
+       "chatgpt",
+       "mental health"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
       "image": {
-       "url": "https://bair.berkeley.edu/static/blog/hardening-intelligence/image1.jpg",
-       "alt": "ATLAS detector at CERN, a nuclear reactor core, and the James Webb Space Telescope",
+       "url": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=700&quality=85&auto=format&fit=max&s=61b1e8b52ea1898fd2cf9a332d3b5031",
+       "credit": "Photograph: supplied",
        "kind": "feed",
-       "sourceUrl": "https://bair.berkeley.edu/blog/feed.xml"
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "324d29ff2f86e8c3",
+      "eventId": "bb7d1ad33bac53c8",
       "related": [],
       "score": {
-       "total": 62.6,
+       "total": 62.9,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 44.2,
-        "topic": 100.0,
-        "novelty": 87.5
+        "recency": 85.0,
+        "topic": 85.0,
+        "novelty": 91.7
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
-        "title": "سخت کردن شبکه‌های عصبی برای فضا",
-        "excerpt": "با توجه به هیجان اخیر در مورد انتشار پلتفرم‌های محاسباتی جدید به فضا، مشخص است که مدل‌های یادگیری عمیق آینده به طور فزاینده ای در محیط‌های بسیار خصمانه اجرا می‌شوند ⁇ ماهایی که خود سخت افزار را محافظت کردن دشوار است، مانند فضاپیما، آشکارگر ذرات و راکتورها. وزن یک مدل که در حافظه ذخیره می‌شود، در معرض تخریب ذره ای با انرژی بالا است که می‌تواند قطعات...",
+        "title": "⁇ ما مراقب ایمنیش بودیم، اما ChatGPT از هیچ جا آمد ⁇: چرا من مصمم هستم که در مورد مرگ پسرم صحبت کنم ⁇",
+        "excerpt": "چاربل حبیب علیه سام آلتمن و اوپن آی یک پرونده مرگ غیرقانونی دادخواست کرد پس از اینکه پسر ۱۵ ساله اش متیاس در اوایل امسال خودکشی کرد در آوریل امسال، ۱۵ ساله متیاس حبیب خودکشی کرد. جوانترین پنج برادر و خواهر که در رابیه، نزدیک بیروت، لبنان زندگی می‌کنند، خانواده و دوستان ماتیاس می‌گویند که آنها از اقدامات نوجوانانی که می‌دانستند به عنوان دانشگاهی، خلاق...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T23:06:03Z"
+        "at": "2026-12-22T17:16:21Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -368,8 +373,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-15T11:38:34Z",
-   "to": "2026-12-22T11:38:34Z",
+   "from": "2026-12-15T16:48:34Z",
+   "to": "2026-12-22T16:48:34Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -407,15 +412,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 78.5,
+       "total": 77.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 86.0,
+        "recency": 81.8,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -431,6 +436,65 @@
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "42986ca7bf65b985",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "excerpt": "Machine Intelligence",
+      "lang": "en",
+      "publishedAt": "2026-12-22T15:57:40Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T17:16:21Z",
+      "day": "2026-12-22",
+      "category": "research",
+      "tags": [
+       "machine intelligence",
+       "natural language processing",
+       "responsible ai",
+       "security, privacy and abuse prevention"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
+      },
+      "eventId": "42986ca7bf65b985",
+      "related": [],
+      "score": {
+       "total": 70.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.2,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-22T16:48:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کشف موضوع بدون ادغام در گوگل شاپینگ",
+        "excerpt": "هوش ماشین",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T17:16:21Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -460,15 +524,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 71.2,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.3,
+        "recency": 83.0,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -479,7 +543,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -520,15 +584,15 @@
       "eventId": "2f219fe512840085",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.4,
+        "recency": 93.7,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -539,7 +603,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -579,15 +643,15 @@
       "eventId": "921596a8794dd9f9",
       "related": [],
       "score": {
-       "total": 70.6,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.6,
+        "recency": 79.5,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -598,7 +662,61 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "05b4320b4b5f3f7d",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind Blog",
+      "title": "Bringing real-time security oversight to AI agents",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "lang": "en",
+      "publishedAt": "2026-12-22T14:02:46Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T17:16:21Z",
+      "day": "2026-12-22",
+      "category": "products",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+       "kind": "feed",
+       "sourceUrl": "https://deepmind.google/blog/rss.xml"
+      },
+      "eventId": "05b4320b4b5f3f7d",
+      "related": [],
+      "score": {
+       "total": 68.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.4,
+        "topic": 65.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-22T16:48:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ارائه نظارت امنیتی در زمان واقعی به عوامل هوش مصنوعی",
+        "excerpt": "یک ارزیابی اولیه از عامل نظارت امنیتی داخلی Google DeepMind.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T17:16:21Z"
+       }
+      }
+     },
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -632,15 +750,15 @@
       "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.8,
+        "recency": 82.6,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -648,118 +766,6 @@
         "excerpt": "شکل ۱ جمعیت خدمت می‌کنه چپ: امروز، هر کاربر دقیقا همان مدل را ارائه می‌دهد، و محاسباتی که برای ارائه آن هزینه می‌شوند، دوباره استفاده نمی‌شوند. درست: ما ارائه جمعیت خدمت، که در آن (1) ما اضافه کردن مقدار کمی از غوس شور به یک منبع مشترک مدل \\(\\theta_t\\) برای ایجاد جمعیت از \\(N\\) اختلال و خدمت کاربران یک جمعیت از مدل به جای یک مدل واحد، (2) هر اختلال...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-21T23:06:03Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "83d30b4ca2c003ac",
-      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
-      "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T21:20:55Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T23:06:03Z",
-      "day": "2026-12-21",
-      "category": "research",
-      "tags": [
-       "advanced (300)",
-       "amazon bedrock agentcore",
-       "technical how-to"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21844-1.png",
-       "alt": "Architecture for calibrating an LLM judge with dataset generation, from the agent that produces sessions to the versioned judge and dataset",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "83d30b4ca2c003ac",
-      "related": [],
-      "score": {
-       "total": 67.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 87.1,
-        "topic": 80.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-22T11:38:34Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "قضاوت‌های LLM را با کارشناسان انسانی با استفاده از تولید مجموعه داده‌ها در ارزیابی Amazon Bedrock AgentCore تنظیم کنید",
-        "excerpt": "یک ارزیابی کننده LLM به عنوان یک قاضی را با رتبه بندی‌های کارشناسان انسانی با استفاده از تولید مجموعه داده در آمازون Bedrock AgentCore هماهنگ کنید. مجموعه ای از کالیبراسیون‌ها را از جلسات ذخیره شده بسازید، حقیقت و نمره‌های اصلی شرکت‌های کوچک و متوسط را ضبط کنید، قاضیان کاندیداها را با این مرجع مقایسه کنید و قاضی و مجموعه داده را نسخه کنید تا تغییرات در آینده توسط عوامل با همان استاندارد اندازه گیری شود.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T23:06:03Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "a1a890e0b687450f",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-21T18:12:39Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-      },
-      "eventId": "a1a890e0b687450f",
-      "related": [],
-      "score": {
-       "total": 67.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 84.6,
-        "topic": 75.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-22T11:38:34Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تا 4.5x سریعتر LFM3 در لپ تاپ‌ها و تلفن‌های همراه با DFlash2 drafters",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
        }
       }
      },
@@ -798,15 +804,15 @@
       "eventId": "d7185ea5b9e127b4",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 66.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.7,
+        "recency": 79.6,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -827,8 +833,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-22T11:38:34Z",
-   "to": "2026-12-22T11:38:34Z",
+   "from": "2026-11-22T16:48:34Z",
+   "to": "2026-12-22T16:48:34Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -866,15 +872,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 80.4,
+       "total": 80.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 95.6,
+        "recency": 94.2,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -919,15 +925,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 73.0,
+       "total": 72.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.0,
+        "recency": 94.6,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -978,15 +984,15 @@
       "eventId": "921596a8794dd9f9",
       "related": [],
       "score": {
-       "total": 72.8,
+       "total": 72.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.8,
+        "recency": 93.4,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -1033,15 +1039,15 @@
       "eventId": "161319e6b534ba7a",
       "related": [],
       "score": {
-       "total": 72.7,
+       "total": 72.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.8,
+        "recency": 90.4,
         "topic": 100.0,
         "novelty": 93.3
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -1093,15 +1099,15 @@
       "eventId": "2f219fe512840085",
       "related": [],
       "score": {
-       "total": 71.1,
+       "total": 70.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.5,
+        "recency": 98.1,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -1113,6 +1119,65 @@
       }
      },
      "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "42986ca7bf65b985",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "excerpt": "Machine Intelligence",
+      "lang": "en",
+      "publishedAt": "2026-12-22T15:57:40Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T17:16:21Z",
+      "day": "2026-12-22",
+      "category": "research",
+      "tags": [
+       "machine intelligence",
+       "natural language processing",
+       "responsible ai",
+       "security, privacy and abuse prevention"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
+      },
+      "eventId": "42986ca7bf65b985",
+      "related": [],
+      "score": {
+       "total": 70.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.8,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-22T16:48:34Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کشف موضوع بدون ادغام در گوگل شاپینگ",
+        "excerpt": "هوش ماشین",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T17:16:21Z"
+       }
+      }
+     },
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1146,15 +1211,15 @@
       "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.8,
+        "recency": 94.4,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -1165,7 +1230,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1200,15 +1265,15 @@
       "eventId": "d7185ea5b9e127b4",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.8,
+        "recency": 93.4,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -1218,7 +1283,7 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1253,15 +1318,15 @@
       "eventId": "a1a890e0b687450f",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.1,
+        "recency": 93.7,
         "topic": 75.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -1271,7 +1336,7 @@
        }
       }
      },
-     "rank": 8,
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1311,15 +1376,15 @@
       "eventId": "83d30b4ca2c003ac",
       "related": [],
       "score": {
-       "total": 69.2,
+       "total": 68.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.0,
+        "recency": 94.5,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-22T11:38:34Z"
+       "asOf": "2026-12-22T16:48:34Z"
       },
       "tr": {
        "fa": {
@@ -1327,69 +1392,6 @@
         "excerpt": "یک ارزیابی کننده LLM به عنوان یک قاضی را با رتبه بندی‌های کارشناسان انسانی با استفاده از تولید مجموعه داده در آمازون Bedrock AgentCore هماهنگ کنید. مجموعه ای از کالیبراسیون‌ها را از جلسات ذخیره شده بسازید، حقیقت و نمره‌های اصلی شرکت‌های کوچک و متوسط را ضبط کنید، قاضیان کاندیداها را با این مرجع مقایسه کنید و قاضی و مجموعه داده را نسخه کنید تا تغییرات در آینده توسط عوامل با همان استاندارد اندازه گیری شود.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-21T23:06:03Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4b502bee879edf96",
-      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "excerpt": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T18:55:13Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "open-source",
-      "tags": [
-       "foundational (100)",
-       "technical how-to"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-21155-1.png",
-       "alt": "Figure 1: The cross-app-local-ai menu bar icon expanded to show “Provider: bedrock” status, a Settings keyboard shortcut (Cmd+comma), and a Quit option (Cmd+Q)",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "video": {
-       "provider": "file",
-       "url": "https://d2908q01vomqb2.cloudfront.net/artifacts/DBSBlogs/ML-21155/FastLang-PromoVideo.mp4",
-       "type": "video/mp4"
-      },
-      "eventId": "4b502bee879edf96",
-      "related": [],
-      "score": {
-       "total": 69.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 95.3,
-        "topic": 75.0,
-        "novelty": 86.7
-       },
-       "asOf": "2026-12-22T11:38:34Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "هوش مصنوعی محلی منبع باز برای متن، سخنرانی و LLM با حافظه در macOS",
-        "excerpt": "cross-app-local-ai یک برنامه MacOS بومی منبع باز است که تولید متن، سخنرانی به متن و متن به سخنرانی را به هر برنامه ای از طریق یک کلید گرم می‌آورد. هر سه قابلیت هوش مصنوعی می‌توانند کاملاً در دستگاه اجرا شوند، با اختیاری نتیجه گیری ابر آمازون Bedrock. یک سیستم حافظه در هر اپلیکیشن ترجیحات نوشتن شما را در طول زمان یاد می‌گیرد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
        }
       }
      },
