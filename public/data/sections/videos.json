@@ -2,8 +2,87 @@
  "schemaVersion": 3,
  "section": "videos",
  "windowDays": 90,
- "total": 457,
+ "total": 459,
  "articles": [
+  {
+   "id": "75f3e8c313dcd26a",
+   "url": "https://www.youtube.com/shorts/XBz1yGo2NH4",
+   "sourceId": "openai-youtube",
+   "sourceName": "OpenAI (YouTube)",
+   "title": "What happens when writing code gets easy?",
+   "excerpt": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software. Co-founder and CPO Dedy Kredo shares why they bet on code quality becoming one of the biggest challenges in software development.",
+   "lang": "en",
+   "publishedAt": "2026-12-22T19:00:30Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-22T19:26:16Z",
+   "day": "2026-12-22",
+   "category": "products",
+   "tags": [],
+   "entities": [
+    "openai"
+   ],
+   "brand": "openai",
+   "image": {
+    "url": "https://i1.ytimg.com/vi/XBz1yGo2NH4/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "XBz1yGo2NH4",
+    "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4"
+   },
+   "eventId": "75f3e8c313dcd26a",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "چه اتفاقی می‌افتد وقتی نوشتن کد آسان می‌شود؟",
+     "excerpt": "قبل از اینکه ChatGPT راه اندازی شود، بنیانگذاران Qodo از اینکه چه اتفاقی می‌افتد زمانی که هوش مصنوعی بیشتر نرم افزار‌های ما را می‌نویسد، سوال می‌کردند. یکی از بنیانگذاران و مدیرعامل Dedy Kredo توضیح می‌دهد که چرا آنها بر کیفیت کد شرط می‌بندند که یکی از بزرگترین چالش‌های توسعه نرم افزار باشد.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-22T19:26:16Z"
+    }
+   }
+  },
+  {
+   "id": "b488a9def3af2382",
+   "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+   "sourceId": "two-minute-papers",
+   "sourceName": "Two Minute Papers (YouTube)",
+   "title": "AI Is Running Out Of Impossible Math Problems",
+   "excerpt": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges, B Shang, Carlos Galarza…",
+   "lang": "en",
+   "publishedAt": "2026-12-22T17:09:08Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-22T19:26:16Z",
+   "day": "2026-12-22",
+   "category": "hardware",
+   "tags": [],
+   "entities": [
+    "microsoft",
+    "openai"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+    "kind": "feed",
+    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg"
+   },
+   "video": {
+    "provider": "youtube",
+    "id": "DUvM458rSL4",
+    "url": "https://www.youtube.com/watch?v=DUvM458rSL4"
+   },
+   "eventId": "b488a9def3af2382",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "هوش مصنوعی از مشکلات ریاضی ناممکن خارج می‌شود",
+     "excerpt": "❤️ در اینجا Lambda را بررسی کنید و برای GPU Cloud خود ثبت نام کنید: https://lambda.com/papers ⁇ مقاله در اینجا در دسترس است: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf 🙏 ما می‌خواهیم از طرفداران سخاوتمندانه Patreon که دو دقیقه کاغذ را ممکن می‌کنند تشکر کنیم: آدام برجز، B Shang، کارلوس گلارزا...",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-22T19:26:16Z"
+    }
+   }
+  },
   {
    "id": "40ca8e90611d21b5",
    "url": "https://www.youtube.com/watch?v=OPCnNlEWd3o",
@@ -2276,84 +2355,6 @@
     "fa": {
      "title": "⁇ تصمیمات فوری چند مدل با تصمیم دوقلوها 2",
      "excerpt": "برای کسب اطلاعات بیشتر در مورد اینکه چگونه API تصمیمات جمینی ورودی‌ها را در متن، تصاویر، صوتی، ویدیو یا PDF ارزیابی می‌کند و تا 1000 تصمیم را در یک درخواست که می‌توانید بلافاصله بر روی آن عمل کنید، نشان می‌دهد، تماشا کنید. جدیدترین مدل آن را امتحان کنید، Gemini Decision 2 که امروز راه اندازی شد! ⁇ منابع: Gemini Decision 2 در Google AI Studio → https://goo.gle/4BuL1mO Gemini Decision 2 راهنمای مهاجرت → https://goo.gle/49Z0RKJ...",
-     "engine": "nllb-200-distilled-600M",
-     "at": "2026-12-16T03:15:40Z"
-    }
-   }
-  },
-  {
-   "id": "dcf03f0b70e19218",
-   "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
-   "sourceId": "openai-youtube",
-   "sourceName": "OpenAI (YouTube)",
-   "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
-   "excerpt": "When the corner store where they work goes up for sale, Trey and his co-workers have a wild idea: what if they buy it themselves? With ChatGPT, you can take on things you’ve never done before and use your dot to break down new concepts, handle the paperwork, and guide your next steps. Make a Day Do Anything with ChatGPT. Music: “Gimme Some Lovin” by The Spencer Davis Group “Can you get to that”…",
-   "lang": "en",
-   "publishedAt": "2026-12-15T19:30:15Z",
-   "dateEstimated": false,
-   "fetchedAt": "2026-12-15T21:49:23Z",
-   "day": "2026-12-15",
-   "category": "models",
-   "tags": [],
-   "entities": [
-    "openai"
-   ],
-   "brand": "openai",
-   "image": {
-    "url": "https://i3.ytimg.com/vi/v7i4x1S1PqQ/hqdefault.jpg",
-    "kind": "feed",
-    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-   },
-   "video": {
-    "provider": "youtube",
-    "id": "v7i4x1S1PqQ",
-    "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ"
-   },
-   "eventId": "dcf03f0b70e19218",
-   "related": [],
-   "tr": {
-    "fa": {
-     "title": "آخرین روز رو بگیر هر کاری که میخوای با ChatGPT انجام بدی",
-     "excerpt": "وقتی که فروشگاه گوشه ای که در آن کار می‌کنند به فروش می‌رسد، تری و همکارانش یک ایده وحشی دارند: اگر خودشان آن را بخرند چه می‌شود؟ با ChatGPT، شما می‌توانید کارهایی را که قبلاً انجام نداده اید انجام دهید و از نقطه خود برای شکستن مفاهیم جدید، مدیریت کاغذی و راهنمایی گام‌های بعدی خود استفاده کنید. یه روز با ChatGPT هر کاری بکن موسیقی: ⁇ Gimme Some Lovin ⁇ توسط گروه اسپنسر دیویس ⁇ آیا می‌تونید به اون برسید...",
-     "engine": "nllb-200-distilled-600M",
-     "at": "2026-12-16T19:57:26Z"
-    }
-   }
-  },
-  {
-   "id": "0ae2a4cba835adc0",
-   "url": "https://www.youtube.com/watch?v=liKb8Gef6F0",
-   "sourceId": "openai-youtube",
-   "sourceName": "OpenAI (YouTube)",
-   "title": "Connect ChatGPT to your work",
-   "excerpt": "Prepare for your next meeting with a brief based on your emails, messages, and calendar. Then turn a Slack thread into an action plan and see how ChatGPT can use your computer to handle everyday tasks across apps and browser tabs. Try it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn…",
-   "lang": "en",
-   "publishedAt": "2026-12-15T18:00:41Z",
-   "dateEstimated": false,
-   "fetchedAt": "2026-12-15T21:49:23Z",
-   "day": "2026-12-15",
-   "category": "models",
-   "tags": [],
-   "entities": [
-    "openai"
-   ],
-   "brand": "openai",
-   "image": {
-    "url": "https://i1.ytimg.com/vi/liKb8Gef6F0/hqdefault.jpg",
-    "kind": "feed",
-    "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-   },
-   "video": {
-    "provider": "youtube",
-    "id": "liKb8Gef6F0",
-    "url": "https://www.youtube.com/watch?v=liKb8Gef6F0"
-   },
-   "eventId": "0ae2a4cba835adc0",
-   "related": [],
-   "tr": {
-    "fa": {
-     "title": "ChatGPT را به کار خود متصل کنید",
-     "excerpt": "برای جلسه بعدی خود را آماده کنید و بر اساس ایمیل‌ها، پیام‌ها و تقویم خود خلاصه کنید. سپس یک رشته Slack را به یک برنامه عمل تبدیل کنید و ببینید که چگونه ChatGPT می‌تواند از کامپیوتر شما برای انجام وظایف روزمره در برنامه‌ها و تب‌های مرورگر استفاده کند. خودت امتحان کن اطلاعات و راهنمایی‌های قدم به قدم رو در ChatGPT بدست بیار...",
      "engine": "nllb-200-distilled-600M",
      "at": "2026-12-16T03:15:40Z"
     }
