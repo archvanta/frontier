@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-21T23:05:26Z",
+ "asOf": "2026-12-22T00:01:48Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-20T23:05:26Z",
-   "to": "2026-12-21T23:05:26Z",
+   "from": "2026-12-21T00:01:48Z",
+   "to": "2026-12-22T00:01:48Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -49,15 +49,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 78.0,
+       "total": 77.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 83.5,
+        "recency": 79.1,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -73,6 +73,65 @@
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "40ca8e90611d21b5",
+      "url": "https://www.youtube.com/watch?v=OPCnNlEWd3o",
+      "sourceId": "google-developers-youtube",
+      "sourceName": "Google for Developers (YouTube)",
+      "title": "Introducing Gemini Titanium, a new cybersecurity model for defenders",
+      "excerpt": "Google DeepMind's Chief Information Security Officer John \"Four\" Flynn and Raluca Ada Popa, Head of Gemini Security, join host Logan Kilpatrick to introduce Gemini Titanium, Google's new cybersecurity model. Their conversation digs into how Titanium helps find, validate, and patch vulnerabilities, how the Fairwind program balances access and risk, and what startups and large companies should do…",
+      "lang": "en",
+      "publishedAt": "2026-12-22T00:00:31Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T01:54:25Z",
+      "day": "2026-12-22",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/OPCnNlEWd3o/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "OPCnNlEWd3o",
+       "url": "https://www.youtube.com/watch?v=OPCnNlEWd3o"
+      },
+      "eventId": "40ca8e90611d21b5",
+      "related": [],
+      "score": {
+       "total": 72.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.9,
+        "topic": 100.0,
+        "novelty": 71.4
+       },
+       "asOf": "2026-12-22T00:01:48Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "معرفی Gemini Titanium، یک مدل جدید امنیت سایبری برای مدافعان",
+        "excerpt": "جان \"۴\" فلین، رئیس امنیت اطلاعات گوگل DeepMind و رالوکا آدا پوپا، رئیس امنیت جمینی، برای معرفی مدل جدید امنیت سایبری گوگل جمینی تیتانیوم، به میزبان لوگان کیلپاتریک پیوستند. گفتگویشون در مورد چگونگی کمک تیتانیوم به پیدا کردن، تایید کردن و اصلاح آسیب پذیری‌ها، چگونگی تعادل برنامه Fairwind با دسترسی و ریسک، و آنچه استارت آپ‌ها و شرکت‌های بزرگ باید انجام دهند...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T01:54:25Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -102,15 +161,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 72.0,
+       "total": 71.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.2,
+        "recency": 86.4,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -118,65 +177,6 @@
         "excerpt": "با توجه به هیجان اخیر در مورد انتشار پلتفرم‌های محاسباتی جدید به فضا، مشخص است که مدل‌های یادگیری عمیق آینده به طور فزاینده ای در محیط‌های بسیار خصمانه اجرا می‌شوند ⁇ ماهایی که خود سخت افزار را محافظت کردن دشوار است، مانند فضاپیما، آشکارگر ذرات و راکتورها. وزن یک مدل که در حافظه ذخیره می‌شود، در معرض تخریب ذره ای با انرژی بالا است که می‌تواند قطعات...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-21T23:06:03Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "df100e94766c821d",
-      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "How Qodo uses GPT-6 to improve AI code review",
-      "excerpt": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy Kredo explains how his team uses OpenAI models and multiple AI agents to…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T19:00:34Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i2.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "Q1ZCj4CJ8-o",
-       "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o"
-      },
-      "eventId": "df100e94766c821d",
-      "related": [],
-      "score": {
-       "total": 69.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 79.0,
-        "topic": 100.0,
-        "novelty": 81.8
-       },
-       "asOf": "2026-12-21T23:05:26Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه Qodo از GPT-6 برای بهبود بررسی کد هوش مصنوعی استفاده می‌کند",
-        "excerpt": "کودو ماهی میلیون‌ها درخواست کشی رو بررسی میکنه یکی از راه‌هایی که تیم موفقیت را اندازه گیری می‌کند این است که از طریق ردیابی سهم اشکال نشان داده شده توسعه دهندگان عمل می‌کنند. هنگامی که تیم از GPT-5.6 Sol به GPT-6 Sol نقل مکان کرد، سهم اشکال نشان داده شده که توسعه دهندگان روی آن عمل کردند، حدود 20 درصد افزایش یافت. در این Spotlight Startup، یکی از بنیانگذاران Qodo و Dedy Kredo CPO توضیح می‌دهد که چگونه تیمش از مدل‌های OpenAI و چندین عامل هوش مصنوعی برای...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
        }
       }
      },
@@ -214,15 +214,15 @@
       "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 67.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.1,
+        "recency": 83.5,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -273,15 +273,15 @@
       "eventId": "83d30b4ca2c003ac",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.4,
+        "recency": 85.7,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -333,15 +333,15 @@
       "eventId": "4403731ce73be3b7",
       "related": [],
       "score": {
-       "total": 66.0,
+       "total": 65.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.7,
+        "recency": 79.3,
         "topic": 80.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -363,8 +363,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-14T23:05:26Z",
-   "to": "2026-12-21T23:05:26Z",
+   "from": "2026-12-15T00:01:48Z",
+   "to": "2026-12-22T00:01:48Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -402,15 +402,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 80.7,
+       "total": 80.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 97.0,
+        "recency": 96.2,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -455,15 +455,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 73.5,
+       "total": 73.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.5,
+        "recency": 97.6,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -514,15 +514,15 @@
       "eventId": "921596a8794dd9f9",
       "related": [],
       "score": {
-       "total": 72.8,
+       "total": 72.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.3,
+        "recency": 93.5,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -567,15 +567,15 @@
       "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.9,
+        "recency": 97.0,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -626,15 +626,15 @@
       "eventId": "83d30b4ca2c003ac",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.3,
+        "recency": 97.5,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -680,15 +680,15 @@
       "eventId": "a1a890e0b687450f",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.4,
+        "recency": 94.6,
         "topic": 75.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -733,15 +733,15 @@
       "eventId": "d7185ea5b9e127b4",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 93.6,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -792,15 +792,15 @@
       "eventId": "4403731ce73be3b7",
       "related": [],
       "score": {
-       "total": 68.7,
+       "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.1,
+        "recency": 96.2,
         "topic": 80.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -822,8 +822,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-21T23:05:26Z",
-   "to": "2026-12-21T23:05:26Z",
+   "from": "2026-11-22T00:01:48Z",
+   "to": "2026-12-22T00:01:48Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -861,15 +861,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 81.1,
+       "total": 81.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 99.1,
+        "recency": 98.8,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -914,15 +914,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 73.7,
+       "total": 73.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.5,
+        "recency": 99.3,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -977,11 +977,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.3,
+        "recency": 98.0,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -1028,15 +1028,15 @@
       "eventId": "161319e6b534ba7a",
       "related": [],
       "score": {
-       "total": 73.4,
+       "total": 73.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.2,
+        "recency": 94.9,
         "topic": 100.0,
         "novelty": 93.3
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -1085,11 +1085,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.4,
+        "recency": 99.1,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -1135,15 +1135,15 @@
       "eventId": "d7185ea5b9e127b4",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.3,
+        "recency": 98.0,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -1188,15 +1188,15 @@
       "eventId": "a1a890e0b687450f",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.6,
+        "recency": 98.3,
         "topic": 75.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -1246,15 +1246,15 @@
       "eventId": "83d30b4ca2c003ac",
       "related": [],
       "score": {
-       "total": 69.9,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.5,
+        "recency": 99.2,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -1309,15 +1309,15 @@
       "eventId": "4b502bee879edf96",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.8,
+        "recency": 98.5,
         "topic": 75.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
@@ -1366,15 +1366,15 @@
        "0e0e9619427492c3"
       ],
       "score": {
-       "total": 69.5,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 97.1,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-21T23:05:26Z"
+       "asOf": "2026-12-22T00:01:48Z"
       },
       "tr": {
        "fa": {
