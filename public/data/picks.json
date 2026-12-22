@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-22T00:01:48Z",
+ "asOf": "2026-12-22T03:55:45Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-21T00:01:48Z",
-   "to": "2026-12-22T00:01:48Z",
+   "from": "2026-12-21T03:55:45Z",
+   "to": "2026-12-22T03:55:45Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -49,15 +49,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 77.1,
+       "total": 73.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 79.1,
+        "recency": 63.2,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -108,15 +108,15 @@
       "eventId": "40ca8e90611d21b5",
       "related": [],
       "score": {
-       "total": 72.1,
+       "total": 68.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.9,
+        "recency": 79.7,
         "topic": 100.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -161,15 +161,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 67.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.4,
+        "recency": 69.0,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -184,6 +184,66 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "d67985c77bf88902",
+      "url": "https://www.theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Why are China and the EU unhappy about a US law to restrict chip exports – and will Trump veto it?",
+      "excerpt": "Export controls bill passed through Congress with overwhelming support in the House but has riled Beijing and allies in Europe The US Congress has voted overwhelmingly to approve legislation aimed at tightening US semiconductor export controls amid pressure to crack down on China’s access to sensitive American technology. It is unclear if President Donald Trump will sign the bill into law, given…",
+      "lang": "en",
+      "publishedAt": "2026-12-22T03:55:45Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T03:58:07Z",
+      "day": "2026-12-22",
+      "category": "policy",
+      "tags": [
+       "trump administration",
+       "nvidia",
+       "technology",
+       "china",
+       "business",
+       "european union"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/3626125367e665caeafb883a345898f66439429a/0_0_5433_4347/master/5433.jpg?width=700&quality=85&auto=format&fit=max&s=881b70503484d283db9c0834b0544ce3",
+       "credit": "Photograph: Tyrone Siu/Reuters",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "d67985c77bf88902",
+      "related": [],
+      "score": {
+       "total": 65.0,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 82.4
+       },
+       "asOf": "2026-12-22T03:55:45Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چرا چین و اتحادیه اروپا از قانون آمریکا که صادرات تراشه‌ها را محدود می‌کند ناراضی هستند و آیا ترامپ به آن ویتو خواهد کرد؟",
+        "excerpt": "لایحه کنترل صادرات در کنگره با حمایت گسترده ای در مجلس نمایندگان تصویب شد اما به پکن و متحدانش در اروپا خشمگین شده است کنگره ایالات متحده با اکثریت قریب به اتفاق برای تصویب قانون سازی با هدف سخت‌تر کردن کنترل صادرات نیمه رسانا ایالات متحده در وسط فشار برای سرکوب دسترسی چین به فناوری‌های حساس آمریکایی رای داده است. هنوز مشخص نیست که آیا رئیس جمهور دونالد ترامپ این لایحه را به عنوان قانون امضا خواهد کرد، با توجه به...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T03:58:07Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -214,15 +274,15 @@
       "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 67.5,
+       "total": 64.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.5,
+        "recency": 66.6,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -233,7 +293,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -273,80 +333,20 @@
       "eventId": "83d30b4ca2c003ac",
       "related": [],
       "score": {
-       "total": 67.1,
+       "total": 63.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.7,
+        "recency": 68.4,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
         "title": "قضاوت‌های LLM را با کارشناسان انسانی با استفاده از تولید مجموعه داده‌ها در ارزیابی Amazon Bedrock AgentCore تنظیم کنید",
         "excerpt": "یک ارزیابی کننده LLM به عنوان یک قاضی را با رتبه بندی‌های کارشناسان انسانی با استفاده از تولید مجموعه داده در آمازون Bedrock AgentCore هماهنگ کنید. مجموعه ای از کالیبراسیون‌ها را از جلسات ذخیره شده بسازید، حقیقت و نمره‌های اصلی شرکت‌های کوچک و متوسط را ضبط کنید، قاضیان کاندیداها را با این مرجع مقایسه کنید و قاضی و مجموعه داده را نسخه کنید تا تغییرات در آینده توسط عوامل با همان استاندارد اندازه گیری شود.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T23:06:03Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4403731ce73be3b7",
-      "url": "https://www.youtube.com/shorts/wNLnak_6GvQ",
-      "sourceId": "google-developers-youtube",
-      "sourceName": "Google for Developers (YouTube)",
-      "title": "🎶 Jamming with Gemini: Inside the Gen Jam music experiment",
-      "excerpt": "Bring chords, sheet music, and real instruments into your Gemini builds. Built by musicians and coders Aaron Wade and Alvin Ghousas, Gen Jam turns structured JSON into playable MIDI and live sheet music so you can remix classic tunes and jam along in real life. 🔗 Grab the open-source skills and code on GitHub → https://goo.gle/4jLqTH9 Subscribe to Google for Developers →…",
-      "lang": "en",
-      "publishedAt": "2026-12-21T20:00:21Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T23:06:03Z",
-      "day": "2026-12-21",
-      "category": "research",
-      "tags": [],
-      "entities": [
-       "google",
-       "microsoft"
-      ],
-      "brand": "gemini",
-      "image": {
-       "url": "https://i4.ytimg.com/vi/wNLnak_6GvQ/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "wNLnak_6GvQ",
-       "url": "https://www.youtube.com/watch?v=wNLnak_6GvQ"
-      },
-      "eventId": "4403731ce73be3b7",
-      "related": [],
-      "score": {
-       "total": 65.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 79.3,
-        "topic": 80.0,
-        "novelty": 72.7
-       },
-       "asOf": "2026-12-22T00:01:48Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "⁇ جام کردن با دوقلوها: داخل تجربه موسیقی Gen Jam",
-        "excerpt": "آکورد‌ها، نوت‌ها و ابزارهای واقعی را وارد ساخت دوقلوها کنید. Gen Jam توسط موسیقیدان و برنامه نویسان آرون وید و آلفین غوساس ساخته شده است، JSON ساختار یافته را به موسیقی MIDI و نوار زنده ای تبدیل می‌کند تا بتوانید آهنگ‌های کلاسیک و جام را در زندگی واقعی ترکیب کنید. ⁇ مهارت‌های منبع باز و کد را در GitHub دریافت کنید → https://goo.gle/4jLqTH9 برای گوگل برای توسعه دهندگان →...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-21T23:06:03Z"
        }
@@ -363,8 +363,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-15T00:01:48Z",
-   "to": "2026-12-22T00:01:48Z",
+   "from": "2026-12-15T03:55:45Z",
+   "to": "2026-12-22T03:55:45Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -402,15 +402,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 80.5,
+       "total": 79.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 96.2,
+        "recency": 92.6,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -455,15 +455,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 73.3,
+       "total": 72.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.6,
+        "recency": 94.0,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -514,15 +514,15 @@
       "eventId": "921596a8794dd9f9",
       "related": [],
       "score": {
-       "total": 72.6,
+       "total": 71.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.5,
+        "recency": 90.0,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -567,15 +567,15 @@
       "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 70.2,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.0,
+        "recency": 93.5,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -626,15 +626,15 @@
       "eventId": "83d30b4ca2c003ac",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 68.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.5,
+        "recency": 93.9,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -680,15 +680,15 @@
       "eventId": "a1a890e0b687450f",
       "related": [],
       "score": {
-       "total": 69.3,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.6,
+        "recency": 91.1,
         "topic": 75.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -733,15 +733,15 @@
       "eventId": "d7185ea5b9e127b4",
       "related": [],
       "score": {
-       "total": 69.3,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.6,
+        "recency": 90.1,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -792,15 +792,15 @@
       "eventId": "4403731ce73be3b7",
       "related": [],
       "score": {
-       "total": 68.5,
+       "total": 67.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.2,
+        "recency": 92.7,
         "topic": 80.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -822,8 +822,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-22T00:01:48Z",
-   "to": "2026-12-22T00:01:48Z",
+   "from": "2026-11-22T03:55:45Z",
+   "to": "2026-12-22T03:55:45Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -861,15 +861,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 81.0,
+       "total": 80.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 98.8,
+        "recency": 97.7,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -914,15 +914,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 73.6,
+       "total": 73.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.3,
+        "recency": 98.2,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -973,15 +973,15 @@
       "eventId": "921596a8794dd9f9",
       "related": [],
       "score": {
-       "total": 73.5,
+       "total": 73.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.0,
+        "recency": 96.9,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -1028,15 +1028,15 @@
       "eventId": "161319e6b534ba7a",
       "related": [],
       "score": {
-       "total": 73.3,
+       "total": 73.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.9,
+        "recency": 93.9,
         "topic": 100.0,
         "novelty": 93.3
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -1081,15 +1081,15 @@
       "eventId": "b809d75988a6d8c1",
       "related": [],
       "score": {
-       "total": 70.6,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.1,
+        "recency": 98.0,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -1135,15 +1135,15 @@
       "eventId": "d7185ea5b9e127b4",
       "related": [],
       "score": {
-       "total": 70.1,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.0,
+        "recency": 96.9,
         "topic": 75.0,
         "novelty": 92.9
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -1188,15 +1188,15 @@
       "eventId": "a1a890e0b687450f",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.3,
+        "recency": 97.2,
         "topic": 75.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -1246,15 +1246,15 @@
       "eventId": "83d30b4ca2c003ac",
       "related": [],
       "score": {
-       "total": 69.8,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.2,
+        "recency": 98.1,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -1309,15 +1309,15 @@
       "eventId": "4b502bee879edf96",
       "related": [],
       "score": {
-       "total": 69.6,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.5,
+        "recency": 97.4,
         "topic": 75.0,
         "novelty": 86.7
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
@@ -1366,15 +1366,15 @@
        "0e0e9619427492c3"
       ],
       "score": {
-       "total": 69.4,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.1,
+        "recency": 96.1,
         "topic": 80.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-22T00:01:48Z"
+       "asOf": "2026-12-22T03:55:45Z"
       },
       "tr": {
        "fa": {
