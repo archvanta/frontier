@@ -3,6 +3,162 @@
  "day": "2026-12-22",
  "articles": [
   {
+   "id": "8426a1b67f6dce7d",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+   "sourceId": "aws-ml",
+   "sourceName": "AWS Machine Learning Blog",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "excerpt": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+   "lang": "en",
+   "publishedAt": "2026-12-22T23:26:22Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-23T00:33:15Z",
+   "day": "2026-12-22",
+   "category": "products",
+   "tags": [
+    "amazon bedrock agentcore",
+    "amazon sagemaker ai",
+    "customer solutions",
+    "intermediate (200)"
+   ],
+   "entities": [
+    "amazon",
+    "anthropic"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22462-1.png",
+    "alt": "Workflow of Zuora’s CRE agent on AgentCore runtime. An anomaly alert goes to the agent, which looks up the tenant, finds query templates, computes time windows, queries the telemetry database, and ret",
+    "kind": "feed",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+   },
+   "eventId": "8426a1b67f6dce7d",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "Zuora حلقه بهینه سازی عامل را بسته است: تغییر مسیر تولید برای RL عامل با آمازون Bedrock AgentCore و آمازون SageMaker AI",
+     "excerpt": "زورا از کلود سونت 4.5 به مدل Qwen3.6-27B با استفاده از تنها ردی‌های تولید در حال حرکت است. با بهینه سازی آمازون Bedrock AgentCore و یادگیری تقویت چند نوبت آمازون SageMaker AI، Zuora بازنگری حادثه P2 را از 45.3٪ به 93.3٪ در ترافیک سایه زنده افزایش داد، بدون نیاز به داده‌های لیبل انسانی.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-23T00:33:15Z"
+    }
+   }
+  },
+  {
+   "id": "ea938a8a6c71a6a1",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
+   "sourceId": "aws-ml",
+   "sourceName": "AWS Machine Learning Blog",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "excerpt": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+   "lang": "en",
+   "publishedAt": "2026-12-22T23:03:22Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-23T00:33:15Z",
+   "day": "2026-12-22",
+   "category": "products",
+   "tags": [
+    "amazon bedrock",
+    "customer solutions",
+    "intermediate (200)"
+   ],
+   "entities": [
+    "amazon"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22243-1.jpg",
+    "alt": "Nice One search request flow from Amazon CloudFront through the search API to Amazon Bedrock, Amazon OpenSearch Service, and Amazon ElastiCache",
+    "kind": "feed",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+   },
+   "eventId": "ea938a8a6c71a6a1",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "از کلمات کلیدی تا هدف: چگونه Nice One جستجوی محصول عربی مبتنی بر هوش مصنوعی را در آمازون Bedrock ساخته است",
+     "excerpt": "نیس ون، یک پلتفرم تجاری الکترونیکی معروف زیبایی و مراقبت‌های شخصی در عربستان سعودی، جستجوی کلمات کلیدی را با جستجوی معنوی مبتنی بر هوش مصنوعی در آمازون Bedrock و Amazon OpenSearch Service جایگزین کرد. ببینید که تیم چگونه جستجوی عربی آگاهانه را ساخته است، انتخاب‌های مهندسی عملی که آنها انجام داده اند، و نتایج ارائه شده برای مشتریان.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-23T00:33:15Z"
+    }
+   }
+  },
+  {
+   "id": "21babb00ff7ff72f",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "sourceId": "verge-ai",
+   "sourceName": "The Verge — AI",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "excerpt": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of",
+   "lang": "en",
+   "publishedAt": "2026-12-22T22:54:35Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-23T00:33:15Z",
+   "day": "2026-12-22",
+   "category": "policy",
+   "tags": [
+    "ai",
+    "news",
+    "tech"
+   ],
+   "entities": [],
+   "brand": null,
+   "image": {
+    "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+    "alt": "A screenshot of a draft Verge post in Google Docs with an AI-generated Grammarly comment using Nilay Patel’s name",
+    "kind": "feed",
+    "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+   },
+   "eventId": "21babb00ff7ff72f",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "گرامرلی از نویسندگان در مورد ویژگی بررسی هوش مصنوعی ⁇ متخصص ⁇ خود شکایت می‌کند",
+     "excerpt": "شرکت مادری گرامرلی Superhuman موافقت کرده تا ۳ تا ۳.۵ میلیون دلار پرداخت کند تا یک دعوی در مورد ویژگی هوش مصنوعی \"Expert Review\" خود که نام اعضای کارکنان Verge و سایر کارشناسان را بدون اجازه استفاده می‌کند، حل کند. ژورنالیست جولیا انگین در اوایل امسال دعوی گروهی را مطرح کرد که ادعا می‌کند سوپر هومن از حقوق حریم خصوصی و تبلیغات",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-23T00:33:15Z"
+    }
+   }
+  },
+  {
+   "id": "ef059b55ee808069",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+   "sourceId": "aws-ml",
+   "sourceName": "AWS Machine Learning Blog",
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "excerpt": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+   "lang": "en",
+   "publishedAt": "2026-12-22T22:45:37Z",
+   "dateEstimated": false,
+   "fetchedAt": "2026-12-23T00:33:15Z",
+   "day": "2026-12-22",
+   "category": "products",
+   "tags": [
+    "advanced (300)",
+    "amazon bedrock",
+    "technical how-to"
+   ],
+   "entities": [
+    "amazon"
+   ],
+   "brand": null,
+   "image": {
+    "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-21389-1.png",
+    "alt": "Architecture diagram of the self-correcting Text-to-SQL agent showing the semantic cache check, knowledge base retrieval, SQL generation and execution, and the self-correction loop on Amazon Bedrock",
+    "kind": "feed",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+   },
+   "eventId": "ef059b55ee808069",
+   "related": [],
+   "tr": {
+    "fa": {
+     "title": "ایجاد یک عامل خود تصحیح کننده از متن به SQL با حافظه پیشگیری معنوی در آمازون Bedrock",
+     "excerpt": "یک عامل خود تصحیح کننده متن به SQL را در Amazon Bedrock با SDK Strands Agents پیاده سازی کنید. یک قالب AWS CloudFormation واحد ذخیره ویکتور، حافظه کش معنوی و کانکتورهای چند موتور را برای Amazon Redshift، Amazon RDS و Snowflake فراهم می‌کند که در کمتر از 30 دقیقه در زمان اجرا AgentCore با مشاهده کامل قابل استفاده است.",
+     "engine": "nllb-200-distilled-600M",
+     "at": "2026-12-23T00:33:15Z"
+    }
+   }
+  },
+  {
    "id": "d1de6f71c32c5bac",
    "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
    "sourceId": "aws-ml",
