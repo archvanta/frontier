@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-23T15:45:06Z",
+ "asOf": "2026-12-23T18:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-22T15:45:06Z",
-   "to": "2026-12-23T15:45:06Z",
+   "from": "2026-12-22T18:00:00Z",
+   "to": "2026-12-23T18:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -45,15 +45,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 71.5,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.7,
+        "recency": 85.8,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -105,15 +105,15 @@
       "eventId": "db812162e11990c5",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.9,
+        "recency": 82.5,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -164,15 +164,15 @@
        "41bdf147202ec167"
       ],
       "score": {
-       "total": 67.5,
+       "total": 65.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 90.7,
+        "recency": 79.6,
         "topic": 55.0,
         "novelty": 46.2
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -188,6 +188,125 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "9160d05c2d995356",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "excerpt": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+      "lang": "en",
+      "publishedAt": "2026-12-23T16:21:50Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-23T18:15:06Z",
+      "day": "2026-12-23",
+      "category": "products",
+      "tags": [
+       "announcements",
+       "aws quick",
+       "intermediate (200)"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22668-1-1.png",
+       "alt": "Flow diagram of BI migration from a source Tableau or Power BI file to a finished Quick Sight analysis",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "9160d05c2d995356",
+      "related": [],
+      "score": {
+       "total": 65.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 91.0,
+        "topic": 65.0,
+        "novelty": 72.7
+       },
+       "asOf": "2026-12-23T18:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "داشبورد‌های خود را در AWS Quick با مهاجرت BI اجنسی متمرکز کنید",
+        "excerpt": "مهاجرت BI در AWS Quick یک داشبورد Tableau یا Power BI موجود را به عنوان تجزیه و تحلیل AWS Quick Sight از یک مکالمه در Quick chat بازسازی می‌کند. یک فایل را بارگذاری کنید یا یکی را از یک حساب متصل انتخاب کنید، یک برنامه مهاجرت را تأیید کنید، و یک تجزیه و تحلیل کاری و همچنین یک گزارش از آنچه که مهاجرت شده، تخمین زده شده، یا باقی مانده تا تکمیل شود، دریافت کنید.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-23T18:15:06Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "67479726d62947fb",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/23/ben-jennings-ai-hacks-christmas-cartoon",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Ben Jennings on AI-enabled hacks at Christmas – cartoon",
+      "excerpt": "Continue reading...",
+      "lang": "en",
+      "publishedAt": "2026-12-23T17:56:11Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-23T18:15:06Z",
+      "day": "2026-12-23",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "cybercrime",
+       "christmas",
+       "technology",
+       "internet",
+       "uk news"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/212ef2baae286d5503cf34ae8af41497b27a0b6c/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=8ac01fa0d5308ca4b066091854fede9d",
+       "credit": "Illustration: Ben Jennings/The Guardian",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "67479726d62947fb",
+      "related": [],
+      "score": {
+       "total": 64.8,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 99.6,
+        "topic": 85.0,
+        "novelty": 81.8
+       },
+       "asOf": "2026-12-23T18:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بن جینینگز در هک‌های فعال شده توسط هوش مصنوعی در کریسمس",
+        "excerpt": "ادامه مطلب...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-23T18:15:06Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -223,142 +342,20 @@
       "eventId": "5998c93a595b856c",
       "related": [],
       "score": {
-       "total": 66.7,
+       "total": 64.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 97.0,
+        "recency": 85.2,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "کلود الان از انجام ریاضیات اعراض کرده",
         "excerpt": "روز دوشنبه، انتروپک کلود اوپوس 5.6 و کلود سونت 5.6 را منتشر کرد، دو مدل هوش مصنوعی هوشمندانه و با توانایی که تا به حال در دسترس عموم قرار داده است. به نظر میرسه اینقدر توانا بود که شرکت احساس میکرد مجبور باشه اونا رو خنک کنه آنترپیک کلود را از کمک به پیش آموزش مدل‌های جدید هوش مصنوعی جلوگیری کرده و آنچه را که به عنوان محافظت‌های \"محافظه کار\" توصیف می‌کند پیاده سازی کرده است",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T15:51:21Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "858f24eb9bae02ce",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-      "excerpt": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of birth and postcodes had been obtained…",
-      "lang": "en",
-      "publishedAt": "2026-12-23T12:48:31Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T15:51:21Z",
-      "day": "2026-12-23",
-      "category": "policy",
-      "tags": [
-       "cybercrime",
-       "pensions industry",
-       "business",
-       "hacking",
-       "technology sector",
-       "ai (artificial intelligence)"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=700&quality=85&auto=format&fit=max&s=dc215a4aecc66871d933f83c7f476290",
-       "credit": "Photograph: Rafe Swan/Alamy",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "858f24eb9bae02ce",
-      "related": [],
-      "score": {
-       "total": 62.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 84.4,
-        "topic": 85.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-23T15:45:06Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ارائه دهنده بازنشستگی گفت داده‌های مشتری در حمله سایبری دزدیده شده",
-        "excerpt": "نام‌ها، ایمیل‌ها، تاریخ تولد و رموز پستی بدست آمده، و شرکت به طور مستقیم با افرادی که تحت تأثیر قرار گرفته اند تماس می‌گیرد کسب و کار زنده ⁇ آخرین به روز رسانی‌های ارائه دهنده بازنشستگی فیدلیت انترناسیونال به آخرین کسب و کار بزرگ شرکت تبدیل شده است که به یک حمله سایبری دچار شده است پس از اینکه گفت داده‌های مشتری توسط هکرها دزدیده شده است. فیدلتی گفت اسم‌ها، آدرس‌های ایمیل، تاریخ تولد و کد پستال...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T15:51:21Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "86f6fc738b061807",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-      "excerpt": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to a glut of secondhand GPUs, or artificial intelligence chips, a product that has become the lifeblood of the AI economy. The admission by the CEO of Nvidia, Jensen Huang, that he had an affair with an alleged Chinese…",
-      "lang": "en",
-      "publishedAt": "2026-12-23T14:38:20Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T15:51:21Z",
-      "day": "2026-12-23",
-      "category": "hardware",
-      "tags": [
-       "ai (artificial intelligence)",
-       "computing",
-       "technology sector",
-       "nvidia",
-       "technology",
-       "world news"
-      ],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67/667_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=e62a9ee3160f1930ad1cfd5a105f805e",
-       "credit": "Photograph: Ann Wang/Reuters",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "86f6fc738b061807",
-      "related": [],
-      "score": {
-       "total": 61.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 93.8,
-        "topic": 70.0,
-        "novelty": 84.6
-       },
-       "asOf": "2026-12-23T15:45:06Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "سفارشات Nvidia در بازار تراشه‌های هوش مصنوعی دست دوم لغو شد",
-        "excerpt": "⁇ صدم عرضه ⁇ پس از سرکوب صادرات ایالات متحده پس از اینکه رئیس Nvidia Jensen Huang به رابطه ای با جاسوس چینی اعتراف کرد سفارشات لغو شده برای تراشه‌های رایانه ای ساخته شده توسط Nvidia منجر به بیش از حد GPU های دست دوم یا تراشه‌های هوش مصنوعی شده است، یک محصول که تبدیل به خون زندگی اقتصاد هوش مصنوعی شده است. اعتراف مدیرعامل Nvidia Jensen Huang که رابطه ای با یک چینی داشت",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-23T15:51:21Z"
        }
@@ -375,8 +372,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-16T15:45:06Z",
-   "to": "2026-12-23T15:45:06Z",
+   "from": "2026-12-16T18:00:00Z",
+   "to": "2026-12-23T18:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -414,15 +411,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 74.4,
+       "total": 74.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 65.6,
+        "recency": 64.2,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -472,15 +469,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 71.9,
+       "total": 71.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.6,
+        "recency": 97.5,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -532,15 +529,15 @@
       "eventId": "db812162e11990c5",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 96.8,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -590,15 +587,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 70.7,
+       "total": 70.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 83.7,
+        "recency": 81.9,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -650,15 +647,15 @@
       "eventId": "67118c98804b1f18",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.5,
+        "recency": 81.7,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -707,15 +704,15 @@
        "1d9fa19a60a107e3"
       ],
       "score": {
-       "total": 68.5,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.9,
+        "recency": 80.1,
         "topic": 100.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -767,15 +764,15 @@
       "eventId": "59a41472e1617e1c",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.9,
+        "recency": 81.1,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -796,60 +793,59 @@
     },
     {
      "article": {
-      "id": "858f24eb9bae02ce",
-      "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-      "excerpt": "Names, emails, dates of birth and postcodes obtained, and firm will contact people affected directly Business live – latest updates The pension provider Fidelity International has become the latest major corporate business to experience a cyber-attack after it said customer data had been stolen by hackers. Fidelity said the names, email addresses, dates of birth and postcodes had been obtained…",
+      "id": "9160d05c2d995356",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "excerpt": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
       "lang": "en",
-      "publishedAt": "2026-12-23T12:48:31Z",
+      "publishedAt": "2026-12-23T16:21:50Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-23T15:51:21Z",
+      "fetchedAt": "2026-12-23T18:15:06Z",
       "day": "2026-12-23",
-      "category": "policy",
+      "category": "products",
       "tags": [
-       "cybercrime",
-       "pensions industry",
-       "business",
-       "hacking",
-       "technology sector",
-       "ai (artificial intelligence)"
+       "announcements",
+       "aws quick",
+       "intermediate (200)"
       ],
-      "entities": [],
+      "entities": [
+       "amazon"
+      ],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/fb4084cb1ddb2a1407afdd73b0fbca567e7477ff/993_16_4495_3595/master/4495.jpg?width=700&quality=85&auto=format&fit=max&s=dc215a4aecc66871d933f83c7f476290",
-       "credit": "Photograph: Rafe Swan/Alamy",
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22668-1-1.png",
+       "alt": "Flow diagram of BI migration from a source Tableau or Power BI file to a finished Quick Sight analysis",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "858f24eb9bae02ce",
+      "eventId": "9160d05c2d995356",
       "related": [],
       "score": {
-       "total": 65.3,
+       "total": 66.7,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.2,
-        "topic": 85.0,
-        "novelty": 90.9
+        "recency": 98.4,
+        "topic": 65.0,
+        "novelty": 72.7
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "ارائه دهنده بازنشستگی گفت داده‌های مشتری در حمله سایبری دزدیده شده",
-        "excerpt": "نام‌ها، ایمیل‌ها، تاریخ تولد و رموز پستی بدست آمده، و شرکت به طور مستقیم با افرادی که تحت تأثیر قرار گرفته اند تماس می‌گیرد کسب و کار زنده ⁇ آخرین به روز رسانی‌های ارائه دهنده بازنشستگی فیدلیت انترناسیونال به آخرین کسب و کار بزرگ شرکت تبدیل شده است که به یک حمله سایبری دچار شده است پس از اینکه گفت داده‌های مشتری توسط هکرها دزدیده شده است. فیدلتی گفت اسم‌ها، آدرس‌های ایمیل، تاریخ تولد و کد پستال...",
+        "title": "داشبورد‌های خود را در AWS Quick با مهاجرت BI اجنسی متمرکز کنید",
+        "excerpt": "مهاجرت BI در AWS Quick یک داشبورد Tableau یا Power BI موجود را به عنوان تجزیه و تحلیل AWS Quick Sight از یک مکالمه در Quick chat بازسازی می‌کند. یک فایل را بارگذاری کنید یا یکی را از یک حساب متصل انتخاب کنید، یک برنامه مهاجرت را تأیید کنید، و یک تجزیه و تحلیل کاری و همچنین یک گزارش از آنچه که مهاجرت شده، تخمین زده شده، یا باقی مانده تا تکمیل شود، دریافت کنید.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T15:51:21Z"
+        "at": "2026-12-23T18:15:06Z"
        }
       }
      },
      "rank": 8,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -857,8 +853,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-23T15:45:06Z",
-   "to": "2026-12-23T15:45:06Z",
+   "from": "2026-11-23T18:00:00Z",
+   "to": "2026-12-23T18:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -896,15 +892,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 78.9,
+       "total": 78.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 88.1,
+        "recency": 87.6,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -954,15 +950,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 72.9,
+       "total": 72.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 94.8,
+        "recency": 94.2,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1013,15 +1009,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 72.0,
+       "total": 71.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.9,
+        "recency": 99.2,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1072,15 +1068,15 @@
       "eventId": "67118c98804b1f18",
       "related": [],
       "score": {
-       "total": 71.9,
+       "total": 71.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.7,
+        "recency": 94.1,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1125,15 +1121,15 @@
       "eventId": "324d29ff2f86e8c3",
       "related": [],
       "score": {
-       "total": 71.5,
+       "total": 71.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.5,
+        "recency": 87.9,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1184,15 +1180,15 @@
       "eventId": "921596a8794dd9f9",
       "related": [],
       "score": {
-       "total": 71.4,
+       "total": 71.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.4,
+        "recency": 86.8,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1244,15 +1240,15 @@
       "eventId": "db812162e11990c5",
       "related": [],
       "score": {
-       "total": 71.1,
+       "total": 71.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.7,
+        "recency": 99.0,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1304,15 +1300,15 @@
       "eventId": "59a41472e1617e1c",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.5,
+        "recency": 93.9,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1364,15 +1360,15 @@
       "eventId": "2f219fe512840085",
       "related": [],
       "score": {
-       "total": 69.5,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.8,
+        "recency": 91.2,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1393,46 +1389,48 @@
     },
     {
      "article": {
-      "id": "d7185ea5b9e127b4",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "excerpt": "",
+      "id": "47c8b3394061b9a3",
+      "url": "https://openai.com/index/animating-worlds",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "Animating worlds",
+      "excerpt": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "lang": "en",
-      "publishedAt": "2026-12-21T17:08:49Z",
+      "publishedAt": "2026-12-23T00:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-21T19:33:55Z",
-      "day": "2026-12-21",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
+      "fetchedAt": "2026-12-23T18:15:06Z",
+      "day": "2026-12-23",
+      "category": "products",
+      "tags": [
+       "research"
       ],
-      "brand": null,
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
       "image": {
-       "url": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+       "url": "images/fallbacks/products.svg",
+       "kind": "fallback"
       },
-      "eventId": "d7185ea5b9e127b4",
+      "eventId": "47c8b3394061b9a3",
       "related": [],
       "score": {
-       "total": 68.0,
+       "total": 68.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.4,
-        "topic": 75.0,
-        "novelty": 92.9
+        "recency": 94.9,
+        "topic": 65.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-23T15:45:06Z"
+       "asOf": "2026-12-23T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "از فوری تا عمل: کنترل عامل میکرودوک در آیزاک سیم و جتسون اورین نانو",
+        "title": "جهان‌های متحرک",
+        "excerpt": "پیش نمایش عمیق‌تر از اینکه چگونه هنرمندان می‌توانند از هوش مصنوعی برای ایجاد و اصلاح انیمیشن‌های کاملا قابل ویرایش استفاده کنند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T19:33:55Z"
+        "at": "2026-12-23T18:15:06Z"
        }
       }
      },
