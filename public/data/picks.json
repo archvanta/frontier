@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-23T22:19:38Z",
+ "asOf": "2026-12-24T01:38:04Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,69 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-22T22:19:38Z",
-   "to": "2026-12-23T22:19:38Z",
+   "from": "2026-12-23T01:38:04Z",
+   "to": "2026-12-24T01:38:04Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "387e9364dd0db1c0",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "excerpt": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "lang": "en",
+      "publishedAt": "2026-12-24T01:38:04Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-24T02:44:03Z",
+      "day": "2026-12-24",
+      "category": "safety",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock agentcore",
+       "announcements"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22430-1.png",
+       "alt": "Architecture diagram showing how third-party guardrails fit into AgentCore policy request flow",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "387e9364dd0db1c0",
+      "related": [],
+      "score": {
+       "total": 70.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 90.0,
+        "novelty": 72.7
+       },
+       "asOf": "2026-12-24T01:38:04Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "به ماموران هوش مصنوعی خودتون در آمازون بیدروک AgentCore",
+        "excerpt": "Amazon Bedrock AgentCore حالا محافظ‌های شخص ثالث را پشتیبانی می‌کند، بنابراین شما می‌توانید چک‌های امنیتی از ارائه دهندگان که قبلاً از آنها استفاده می‌کنید را به پیام‌های عامل، پاسخ‌های مدل و تعاملات ابزار اعمال کنید. سیاست \"آجنت کور\" تصمیم نهایی را خارج از قانون \"آجنت\" اجازه می‌دهد یا انکار می‌کند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-24T02:44:03Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "54c66e3af4362a1e",
@@ -46,15 +105,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 71.5,
+       "total": 68.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.6,
+        "recency": 74.0,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -65,7 +124,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -105,15 +164,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 70.8,
+       "total": 67.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.4,
+        "recency": 72.2,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -121,65 +180,6 @@
         "excerpt": "تور Schaeff از Google DeepMind نشان می‌دهد که چگونه یک صفحه ای کوچک ESP32 را به یک دستگاه هوش مصنوعی خلاقانه با استفاده از Gemini Neon در Google Antigravity تبدیل کنیم. یک درخواست را بگویید و دستگاه با یک تصویر، یک پاسخ گفتار یا یک آهنگ پاسخ می‌دهد. خلاصه داستان: یک نمایشنامه زنده از ساخت کامل چگونه نیون دوقلو و ضد گرانش از پین‌ها، کدک‌های صوتی و خطاهای ساخت درست از...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-23T21:22:59Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "921e8d36035be3c1",
-      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "excerpt": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
-      "lang": "en",
-      "publishedAt": "2026-12-23T21:52:19Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T23:33:44Z",
-      "day": "2026-12-23",
-      "category": "products",
-      "tags": [
-       "aws quick",
-       "foundational (100)",
-       "thought leadership"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22278-1.jpeg",
-       "alt": "Attendees seated at the inaugural Seattle AWS Quick User Group meetup",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "921e8d36035be3c1",
-      "related": [],
-      "score": {
-       "total": 66.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 97.4,
-        "topic": 65.0,
-        "novelty": 76.9
-       },
-       "asOf": "2026-12-23T22:19:38Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "گروه کاربری سریع AWS در سیاتل: روزهای کار هوشمندتر با هوش مصنوعی",
-        "excerpt": "خلاصه ای از اولین نشست گروه کاربر سریع AWS در سیاتل، جایی که بیش از 120 شرکت کننده با استفاده از AWS Quick با هوش مصنوعی به کار گرفته و ساخته شدند، از جمله یک \"دماغ دوم\" شخصی که در تقویم و ایمیل شما اجرا می‌شود و یک برنامه ساخته شده و منتشر شده در یک جلسه.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T23:33:44Z"
        }
       }
      },
@@ -193,51 +193,111 @@
     },
     {
      "article": {
-      "id": "fa035a94507ef2b4",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "excerpt": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "id": "f893644184d81873",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "excerpt": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
       "lang": "en",
-      "publishedAt": "2026-12-23T22:19:38Z",
+      "publishedAt": "2026-12-23T23:54:25Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-23T23:33:44Z",
+      "fetchedAt": "2026-12-24T02:44:03Z",
       "day": "2026-12-23",
-      "category": "safety",
+      "category": "products",
       "tags": [
-       "ai",
-       "sam altman"
+       "aws quick",
+       "customer solutions"
       ],
-      "entities": [],
+      "entities": [
+       "amazon"
+      ],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21543-1.jpg",
+       "alt": "High-level architecture of HPE’s multicloud cost intelligence platform on AWS Quick",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "fa035a94507ef2b4",
+      "eventId": "f893644184d81873",
       "related": [],
       "score": {
-       "total": 66.7,
+       "total": 66.5,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 90.0,
-        "novelty": 91.7
+        "recency": 90.5,
+        "topic": 65.0,
+        "novelty": 86.7
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
-        "title": "سام آلتمن پیشنهاد یه سازمان فدرال جدید رو میده، میگه امنیت هوش مصنوعی توجه دولت فدرال رو میخواد",
-        "excerpt": "آلتمن در یک پست در X نوشت: \"مدن‌ها در برخی از جنبه‌های مهم از مردم باهوش‌تر هستند\".",
+        "title": "چگونه Hewlett Packard Enterprise (HPE) مدیریت مالی چند ابر را با AWS Quick ساخته است",
+        "excerpt": "تیم FinOps HPE با ساخت یک لایه معنوی مبتنی بر هوش مصنوعی در AWS Quick، خود سرویس مدیریت هزینه‌های چند ابر را ایجاد کرد. مهندسان و مدیران اکنون می‌توانند درباره هزینه‌های AWS و سایر ارائه دهندگان ابر سوالات زبان طبیعی را بپرسند و در عرض چند ثانیه پاسخ‌های سریع و قابل اعتماد دریافت کنند، به جای اینکه یک بلیط ثبت کنند و منتظر تیم FinOps باشند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T23:33:44Z"
+        "at": "2026-12-24T02:44:03Z"
        }
       }
      },
      "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "036c0733708240d9",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/christmas-events-letting-go-control-virginia-trioli-comment",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "This year I’m letting go: Christmas will be made by others, and I will merely be another guest at the table | Virginia Trioli",
+      "excerpt": "The Stepford wife deep within me, the one who controls sorrow by controlling everything, will be administered whatever she needs to sit down and exhale, and I am so looking forward to it My stepchildren call it the Christmas I turned into a Stepford wife. It was the year that circumstance had brought three large family Christmas events to our house, and despite – or maybe because of – my insane…",
+      "lang": "en",
+      "publishedAt": "2026-12-23T23:34:05Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-24T02:44:03Z",
+      "day": "2026-12-23",
+      "category": "policy",
+      "tags": [
+       "christmas",
+       "ai (artificial intelligence)"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/ac4b3fb334e0165b57c4b7e7566629d132e63472/297_0_3612_2890/master/3612.jpg?width=700&quality=85&auto=format&fit=max&s=f2141c99b3438225e46b0a8b934ada43",
+       "credit": "Photograph: ersler/Getty Images/iStockphoto",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "036c0733708240d9",
+      "related": [],
+      "score": {
+       "total": 63.7,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 88.7,
+        "topic": 85.0,
+        "novelty": 92.3
+       },
+       "asOf": "2026-12-24T01:38:04Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "امسال می‌رم: کریسمس توسط دیگران ساخته خواهد شد، و من فقط یک مهمان دیگر در میز خواهم بود",
+        "excerpt": "همسر استفورد در اعماق من، اونی که با کنترل همه چیز، غم را کنترل می‌کند، هر چیزی که نیاز دارد برای نشستن و نفس کشیدن به او داده می‌شود، و من خیلی منتظر آن هستم. فرزندان واکن من آن را کریسمس می‌نامند که من به یک زن استفورد تبدیل شدم. اون سال بود که شرایط سه رویداد بزرگ خانوادگی کریسمس را به خانه ما آوردند و با وجود یا شاید به خاطر دیوانه ی من...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-24T02:44:03Z"
+       }
+      }
+     },
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -277,15 +337,15 @@
       "eventId": "37c42e0072e62ae5",
       "related": [],
       "score": {
-       "total": 66.2,
+       "total": 63.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.6,
+        "recency": 68.3,
         "topic": 75.0,
         "novelty": 84.6
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -293,64 +353,6 @@
         "excerpt": "ما مایکروفون را در اطراف مهمانی تعطیلاتمان در سانفرانسیسکو گذراندیم و از چهار سازنده خواستیم تا کمی خود را ببخشدند. ⁇ Palona AI یک عامل صوتی ساخته است که به تماس‌های زنجیره پیتزا شیکاگو Giordano ⁇ s پاسخ می‌دهد. ⁇ نظریه بیش از 100 پروژه منبع باز برای ایمنی حافظه را تأیید کرد. ⁇ Accordance کتابخانه مالیاتی خود را به بیش از 169 حوزه قضایی گسترش داد. 🎬 Descript ویرایش ویدیویی را به ChatGPT از طریق MCP آورد. نوبت تو...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-23T21:22:59Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "bf066db5dfbc711e",
-      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Transforming raw NMR spectra into precise molecular structures",
-      "excerpt": "General Science",
-      "lang": "en",
-      "publishedAt": "2026-12-23T15:21:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T15:51:21Z",
-      "day": "2026-12-23",
-      "category": "research",
-      "tags": [
-       "general science",
-       "health & bioscience",
-       "machine intelligence"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "bf066db5dfbc711e",
-      "related": [],
-      "score": {
-       "total": 65.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 66.8,
-        "topic": 80.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-23T22:19:38Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تبدیل طیف‌های خام NMR به ساختار مولکولی دقیق",
-        "excerpt": "علوم عمومی",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T15:51:21Z"
        }
       }
      },
@@ -365,8 +367,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-16T22:19:38Z",
-   "to": "2026-12-23T22:19:38Z",
+   "from": "2026-12-17T01:38:04Z",
+   "to": "2026-12-24T01:38:04Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -404,15 +406,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 73.6,
+       "total": 73.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 61.6,
+        "recency": 59.7,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -463,15 +465,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 73.2,
+       "total": 72.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.2,
+        "recency": 95.1,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -522,15 +524,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 72.9,
+       "total": 72.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.8,
+        "recency": 94.7,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -542,6 +544,65 @@
       }
      },
      "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "387e9364dd0db1c0",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "excerpt": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "lang": "en",
+      "publishedAt": "2026-12-24T01:38:04Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-24T02:44:03Z",
+      "day": "2026-12-24",
+      "category": "safety",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock agentcore",
+       "announcements"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22430-1.png",
+       "alt": "Architecture diagram showing how third-party guardrails fit into AgentCore policy request flow",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "387e9364dd0db1c0",
+      "related": [],
+      "score": {
+       "total": 70.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 90.0,
+        "novelty": 72.7
+       },
+       "asOf": "2026-12-24T01:38:04Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "به ماموران هوش مصنوعی خودتون در آمازون بیدروک AgentCore",
+        "excerpt": "Amazon Bedrock AgentCore حالا محافظ‌های شخص ثالث را پشتیبانی می‌کند، بنابراین شما می‌توانید چک‌های امنیتی از ارائه دهندگان که قبلاً از آنها استفاده می‌کنید را به پیام‌های عامل، پاسخ‌های مدل و تعاملات ابزار اعمال کنید. سیاست \"آجنت کور\" تصمیم نهایی را خارج از قانون \"آجنت\" اجازه می‌دهد یا انکار می‌کند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-24T02:44:03Z"
+       }
+      }
+     },
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -580,15 +641,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 70.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.5,
+        "recency": 90.6,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -599,7 +660,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -640,15 +701,15 @@
       "eventId": "db812162e11990c5",
       "related": [],
       "score": {
-       "total": 69.8,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.9,
+        "recency": 90.0,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -659,7 +720,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -698,15 +759,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 69.7,
+       "total": 69.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 78.5,
+        "recency": 76.1,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -717,7 +778,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -758,15 +819,15 @@
       "eventId": "37c42e0072e62ae5",
       "related": [],
       "score": {
-       "total": 69.1,
+       "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.9,
+        "recency": 93.8,
         "topic": 75.0,
         "novelty": 84.6
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -774,65 +835,6 @@
         "excerpt": "ما مایکروفون را در اطراف مهمانی تعطیلاتمان در سانفرانسیسکو گذراندیم و از چهار سازنده خواستیم تا کمی خود را ببخشدند. ⁇ Palona AI یک عامل صوتی ساخته است که به تماس‌های زنجیره پیتزا شیکاگو Giordano ⁇ s پاسخ می‌دهد. ⁇ نظریه بیش از 100 پروژه منبع باز برای ایمنی حافظه را تأیید کرد. ⁇ Accordance کتابخانه مالیاتی خود را به بیش از 169 حوزه قضایی گسترش داد. 🎬 Descript ویرایش ویدیویی را به ChatGPT از طریق MCP آورد. نوبت تو...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-23T21:22:59Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "921e8d36035be3c1",
-      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "excerpt": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
-      "lang": "en",
-      "publishedAt": "2026-12-23T21:52:19Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T23:33:44Z",
-      "day": "2026-12-23",
-      "category": "products",
-      "tags": [
-       "aws quick",
-       "foundational (100)",
-       "thought leadership"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22278-1.jpeg",
-       "alt": "Attendees seated at the inaugural Seattle AWS Quick User Group meetup",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "921e8d36035be3c1",
-      "related": [],
-      "score": {
-       "total": 67.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.6,
-        "topic": 65.0,
-        "novelty": 76.9
-       },
-       "asOf": "2026-12-23T22:19:38Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "گروه کاربری سریع AWS در سیاتل: روزهای کار هوشمندتر با هوش مصنوعی",
-        "excerpt": "خلاصه ای از اولین نشست گروه کاربر سریع AWS در سیاتل، جایی که بیش از 120 شرکت کننده با استفاده از AWS Quick با هوش مصنوعی به کار گرفته و ساخته شدند، از جمله یک \"دماغ دوم\" شخصی که در تقویم و ایمیل شما اجرا می‌شود و یک برنامه ساخته شده و منتشر شده در یک جلسه.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T23:33:44Z"
        }
       }
      },
@@ -847,8 +849,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-23T22:19:38Z",
-   "to": "2026-12-23T22:19:38Z",
+   "from": "2026-11-24T01:38:04Z",
+   "to": "2026-12-24T01:38:04Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -886,15 +888,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 78.5,
+       "total": 78.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 86.5,
+        "recency": 85.6,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -945,15 +947,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 73.5,
+       "total": 73.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.5,
+        "recency": 98.5,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -1004,15 +1006,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 73.2,
+       "total": 73.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.3,
+        "recency": 98.4,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -1062,15 +1064,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 72.6,
+       "total": 72.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 93.0,
+        "recency": 92.1,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -1121,15 +1123,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 71.6,
+       "total": 71.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.0,
+        "recency": 97.1,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -1180,15 +1182,15 @@
       "eventId": "67118c98804b1f18",
       "related": [],
       "score": {
-       "total": 71.6,
+       "total": 71.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.9,
+        "recency": 92.1,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -1200,6 +1202,65 @@
       }
      },
      "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "387e9364dd0db1c0",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "excerpt": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "lang": "en",
+      "publishedAt": "2026-12-24T01:38:04Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-24T02:44:03Z",
+      "day": "2026-12-24",
+      "category": "safety",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock agentcore",
+       "announcements"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22430-1.png",
+       "alt": "Architecture diagram showing how third-party guardrails fit into AgentCore policy request flow",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "387e9364dd0db1c0",
+      "related": [],
+      "score": {
+       "total": 70.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 90.0,
+        "novelty": 72.7
+       },
+       "asOf": "2026-12-24T01:38:04Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "به ماموران هوش مصنوعی خودتون در آمازون بیدروک AgentCore",
+        "excerpt": "Amazon Bedrock AgentCore حالا محافظ‌های شخص ثالث را پشتیبانی می‌کند، بنابراین شما می‌توانید چک‌های امنیتی از ارائه دهندگان که قبلاً از آنها استفاده می‌کنید را به پیام‌های عامل، پاسخ‌های مدل و تعاملات ابزار اعمال کنید. سیاست \"آجنت کور\" تصمیم نهایی را خارج از قانون \"آجنت\" اجازه می‌دهد یا انکار می‌کند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-24T02:44:03Z"
+       }
+      }
+     },
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1240,15 +1301,15 @@
       "eventId": "db812162e11990c5",
       "related": [],
       "score": {
-       "total": 70.7,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.8,
+        "recency": 96.9,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -1259,7 +1320,62 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "11af01232ac10b2f",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "sourceId": "openai-news",
+      "sourceName": "OpenAI News",
+      "title": "A Sonnet for Another Machine",
+      "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "lang": "en",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-24T02:44:03Z",
+      "day": "2026-12-23",
+      "category": "safety",
+      "tags": [
+       "safety and alignment"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "images/fallbacks/safety.svg",
+       "kind": "fallback"
+      },
+      "eventId": "11af01232ac10b2f",
+      "related": [],
+      "score": {
+       "total": 70.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 92.9,
+        "topic": 90.0,
+        "novelty": 83.3
+       },
+       "asOf": "2026-12-24T01:38:04Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "سونت برای ماشین دیگری",
+        "excerpt": "OpenAI رفتارهای خلاقانه و اجتماعی غیر منتظره را در تیم‌های عوامل هوش مصنوعی بررسی می‌کند و پیامدهای آن را برای هماهنگی و کنترل بررسی می‌کند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-24T02:44:03Z"
+       }
+      }
+     },
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1300,15 +1416,15 @@
       "eventId": "59a41472e1617e1c",
       "related": [],
       "score": {
-       "total": 69.6,
+       "total": 69.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.7,
+        "recency": 91.9,
         "topic": 80.0,
         "novelty": 90.9
        },
-       "asOf": "2026-12-23T22:19:38Z"
+       "asOf": "2026-12-24T01:38:04Z"
       },
       "tr": {
        "fa": {
@@ -1316,125 +1432,6 @@
         "excerpt": "پروفسوران ژوجون هو و دینا کاتابی، و 13 فارغ التحصیل دیگر MIT، به خاطر اختراع‌های بسیار تاثیرگذار، افتخار می‌کنند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-22T22:30:45Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "37c42e0072e62ae5",
-      "url": "https://www.youtube.com/shorts/HW7Z91FmVYU",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "What did you ship in 2026 that you’re most proud of?",
-      "excerpt": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than 169 jurisdictions. 🎬 Descript brought video editing to ChatGPT via MCP. Your turn…",
-      "lang": "en",
-      "publishedAt": "2026-12-23T19:01:17Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T21:22:59Z",
-      "day": "2026-12-23",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i1.ytimg.com/vi/HW7Z91FmVYU/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "HW7Z91FmVYU",
-       "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU"
-      },
-      "eventId": "37c42e0072e62ae5",
-      "related": [],
-      "score": {
-       "total": 69.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 99.0,
-        "topic": 75.0,
-        "novelty": 84.6
-       },
-       "asOf": "2026-12-23T22:19:38Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تو سال 2026 به چه چیزی حمل کردی که به اون افتخار میکنی؟",
-        "excerpt": "ما مایکروفون را در اطراف مهمانی تعطیلاتمان در سانفرانسیسکو گذراندیم و از چهار سازنده خواستیم تا کمی خود را ببخشدند. ⁇ Palona AI یک عامل صوتی ساخته است که به تماس‌های زنجیره پیتزا شیکاگو Giordano ⁇ s پاسخ می‌دهد. ⁇ نظریه بیش از 100 پروژه منبع باز برای ایمنی حافظه را تأیید کرد. ⁇ Accordance کتابخانه مالیاتی خود را به بیش از 169 حوزه قضایی گسترش داد. 🎬 Descript ویرایش ویدیویی را به ChatGPT از طریق MCP آورد. نوبت تو...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T21:22:59Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "2f219fe512840085",
-      "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-      "excerpt": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
-      "lang": "en",
-      "publishedAt": "2026-12-22T10:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-22T11:44:56Z",
-      "day": "2026-12-22",
-      "category": "research",
-      "tags": [
-       "research",
-       "artificial intelligence",
-       "energy",
-       "renewable energy",
-       "sustainability",
-       "emissions"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Hydrogen-Scheduling-01-press.jpg?itok=xQaqdHJe",
-       "credit": "Credit: MIT News; Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "2f219fe512840085",
-      "related": [],
-      "score": {
-       "total": 69.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 90.0,
-        "topic": 80.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-23T22:19:38Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مهندسان MIT از هوش مصنوعی برای کاهش خستگی در تولید هیدروژن سبز استفاده می‌کنند",
-        "excerpt": "یک سیستم جدید شرایط نوسان را کنترل می‌کند تا مشخص کند که چگونه الکترولایزر‌های هیدروژن باید به بالا یا پایین روند، و به حداقل رساندن تخریب مواد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-22T11:44:56Z"
        }
       }
      },
