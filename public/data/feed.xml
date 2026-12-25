@@ -5,8 +5,26 @@
     <link>https://archvanta.github.io/frontier/</link>
     <description>The newest technology stories from their original sources, with each story's original title and link.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 17:30:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:35:47 +0000</lastBuildDate>
     <atom:link href="https://archvanta.github.io/frontier/data/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-25/e020786751e1df1d/</link>
+      <guid isPermaLink="false">frontier-e020786751e1df1d</guid>
+      <pubDate>Fri, 25 Dec 2026 19:35:47 +0000</pubDate>
+      <source url="https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use">The Decoder</source>
+      <category>open-source</category>
+      <description>Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to…</description>
+    </item>
+    <item>
+      <title>Nvidia's open-source nano-code2video agent turns code into editable 3D scenes</title>
+      <link>https://archvanta.github.io/frontier/story/2026-12-25/38c461d5ce5aeb6e/</link>
+      <guid isPermaLink="false">frontier-38c461d5ce5aeb6e</guid>
+      <pubDate>Fri, 25 Dec 2026 18:45:28 +0000</pubDate>
+      <source url="https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes">The Decoder</source>
+      <category>open-source</category>
+      <description>Nvidia's Nanolize team has open-sourced a code-to-video agent called "nano-code2video" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new "nano-skill" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on…</description>
+    </item>
     <item>
       <title>The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial</title>
       <link>https://archvanta.github.io/frontier/story/2026-12-25/928704e82a21f9ef/</link>
@@ -438,24 +456,6 @@
       <source url="https://arxiv.org/abs/2612.38682">arXiv cs.AI (new submissions)</source>
       <category>research</category>
       <description>We study regret lower bounds for best-of-both-worlds bandits under a self-bounding constraint. For $K$ arms and $T$ rounds, the constraint requires regret to be at least the gap parameter $\Delta$ times the expected number of selections of arms other than a fixed arm $i^*$ minus the corruption level $C$. When losses may depend on past actions, we prove a minimax lower bound of order…</description>
-    </item>
-    <item>
-      <title>VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-24/fb5bfbf4f97f01a1/</link>
-      <guid isPermaLink="false">frontier-fb5bfbf4f97f01a1</guid>
-      <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
-      <source url="https://arxiv.org/abs/2612.38122">arXiv cs.AI (new submissions)</source>
-      <category>research</category>
-      <description>Physical AI foundation models need to be fine-tuned for deployment scenarios that may be underrepresented in training data. This can be done by data mixing, which adjusts sampling rates to improve validation performance. Existing methods reweight fixed sources, overlooking fine-grained operational diversity within each source. We propose VALID, Validation-Aware Leaf Influence-weighted Data…</description>
-    </item>
-    <item>
-      <title>Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems</title>
-      <link>https://archvanta.github.io/frontier/story/2026-12-24/fe023f36f79f912f/</link>
-      <guid isPermaLink="false">frontier-fe023f36f79f912f</guid>
-      <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
-      <source url="https://arxiv.org/abs/2612.37946">arXiv cs.AI (new submissions)</source>
-      <category>products</category>
-      <description>In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited…</description>
     </item>
   </channel>
 </rss>

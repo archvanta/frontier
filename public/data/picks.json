@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-25T17:30:01Z",
+ "asOf": "2026-12-25T19:35:47Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-24T17:30:01Z",
-   "to": "2026-12-25T17:30:01Z",
+   "from": "2026-12-24T19:35:47Z",
+   "to": "2026-12-25T19:35:47Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -49,15 +49,15 @@
       "eventId": "80d19c6baf50b9f0",
       "related": [],
       "score": {
-       "total": 65.2,
+       "total": 63.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 99.6,
+        "recency": 88.3,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -108,15 +108,15 @@
       "eventId": "928704e82a21f9ef",
       "related": [],
       "score": {
-       "total": 64.8,
+       "total": 62.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 88.6,
         "topic": 85.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -137,52 +137,53 @@
     },
     {
      "article": {
-      "id": "f61830cceca65b26",
-      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web",
+      "id": "e020786751e1df1d",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
       "sourceId": "the-decoder",
       "sourceName": "The Decoder",
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "excerpt": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder.",
+      "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "excerpt": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to…",
       "lang": "en",
-      "publishedAt": "2026-12-25T14:32:20Z",
+      "publishedAt": "2026-12-25T19:35:47Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-25T17:50:17Z",
+      "fetchedAt": "2026-12-25T23:03:08Z",
       "day": "2026-12-25",
-      "category": "models",
+      "category": "open-source",
       "tags": [
        "ai in practice",
        "artificial intelligence",
-       "chatgpt",
-       "openai"
+       "computer use",
+       "openai",
+       "skydive"
       ],
       "entities": [
        "openai"
       ],
       "brand": "openai",
       "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
+       "url": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
        "kind": "feed",
        "sourceUrl": "https://the-decoder.com/feed/"
       },
-      "eventId": "f61830cceca65b26",
+      "eventId": "e020786751e1df1d",
       "related": [],
       "score": {
-       "total": 58.2,
+       "total": 57.8,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 84.3,
-        "topic": 100.0,
-        "novelty": 83.3
+        "recency": 100.0,
+        "topic": 75.0,
+        "novelty": 85.7
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
-        "title": "OpenAI توضیح می‌دهد که چگونه داده‌های شخصی شما آنچه را که ChatGPT در وب پیدا می‌کند را شکل می‌دهد",
-        "excerpt": "ChatGPT می‌تواند نتایج جستجوی شما را شخصی کند حتی اگر حافظه را خاموش کرده باشید. مکان شما، پیام‌های قبلی و حتی سایر موتورهای جستجو می‌توانند بر این تأثیر بگذارند که از چه منابع استفاده می‌کند و چگونه به سوالات شما پاسخ می‌دهد. برای پاسخ‌های خنثی، باید از یک مکالمه موقت استفاده کنید. مقاله OpenAI توضیح می‌دهد که چگونه داده‌های شخصی شما چیزی را که ChatGPT در وب پیدا می‌کند شکل می‌دهد.",
+        "title": "FlashCUA یک جایگزین سریع و منبع باز برای Skydive OpenAI برای استفاده از کامپیوتر است",
+        "excerpt": "محققان دانشگاه کارنگی ملون FlashCUA را معرفی کردند، یک ابزارک منبع باز که مدل‌های باز را به عوامل هوش مصنوعی تبدیل می‌کند که می‌توانند یک کامپیوتر را بدون آموزش تخصصی در زمان واقعی اجرا کنند. با FlashCUA، Qwen4-35B-A3B در حدود 100 میلی ثانیه در هر مرحله در یک GPU B300 واحد پاسخ می‌دهد، تقریبا دو برابر سریع‌تر از Skydive OpenAI است. مقاله FlashCUA یک جایگزین سریع و منبع باز برای...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-25T17:50:17Z"
+        "at": "2026-12-25T23:03:08Z"
        }
       }
      },
@@ -191,7 +192,67 @@
      "reason": [
       "tier-3",
       "first-report",
-      "top-factor-reliability"
+      "top-factor-recency"
+     ]
+    },
+    {
+     "article": {
+      "id": "38c461d5ce5aeb6e",
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "excerpt": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on…",
+      "lang": "en",
+      "publishedAt": "2026-12-25T18:45:28Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-25T23:03:08Z",
+      "day": "2026-12-25",
+      "category": "open-source",
+      "tags": [
+       "ai in practice",
+       "artificial intelligence",
+       "short news",
+       "ai and video",
+       "nvidia"
+      ],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+       "kind": "feed",
+       "sourceUrl": "https://the-decoder.com/feed/"
+      },
+      "eventId": "38c461d5ce5aeb6e",
+      "related": [],
+      "score": {
+       "total": 57.5,
+       "parts": {
+        "reliability": 60.0,
+        "corroboration": 0.0,
+        "recency": 95.3,
+        "topic": 75.0,
+        "novelty": 91.7
+       },
+       "asOf": "2026-12-25T19:35:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "آژانس نانو کد 2 ویدئو منبع باز Nvidia کد را به صحنه‌های 3D قابل ویرایش تبدیل می‌کند",
+        "excerpt": "تیم Nvidia Nanolize یک عامل کد به ویدئو با نام \"nano-code2video\" را با منبع باز ایجاد کرده است که صحنه‌های 3D قابل ویرایش را در Blender ایجاد می‌کند. یک نمایش مسابقه ریلی کامل با فیزیک تایر 515 عامل، 33 ساعت و حدود 4500 دلار طول کشید. یک \"نانو مهارت\" جدید با هدف کاهش هزینه‌های هوش مصنوعی است. مقاله ای که توسط مامور نانو کد2 ویدیویی Nvidia به صورت صحنه‌های 3D قابل ویرایش تبدیل شد اولین بار در...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-25T23:03:08Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-3",
+      "first-report",
+      "top-factor-recency"
      ]
     },
     {
@@ -228,15 +289,15 @@
       "eventId": "c1091c55604d60f6",
       "related": [],
       "score": {
-       "total": 57.5,
+       "total": 55.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 72.8,
+        "recency": 64.5,
         "topic": 65.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -247,69 +308,10 @@
        }
       }
      },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "206f623fc3554167",
-      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-      "excerpt": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply. The article Dutch court orders Meta to stop…",
-      "lang": "en",
-      "publishedAt": "2026-12-25T14:43:05Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-25T17:50:17Z",
-      "day": "2026-12-25",
-      "category": "policy",
-      "tags": [
-       "ai and society",
-       "artificial intelligence",
-       "meta"
-      ],
-      "entities": [
-       "meta"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
-       "alt": "Hand holding Ray-Ban meta-AI headset, surrounded by cameras, circuits and eyes in colorful collage, visualizing data streams.",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
-      },
-      "eventId": "206f623fc3554167",
-      "related": [],
-      "score": {
-       "total": 55.3,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 85.2,
-        "topic": 85.0,
-        "novelty": 75.0
-       },
-       "asOf": "2026-12-25T17:30:01Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "دادگاه هلند دستور داد که متا فوراً فروش عینک‌های هوشمند هوش مصنوعی خود را متوقف کند",
-        "excerpt": "یک دادگاه هلندی دستور داده که میتا فوراً فروش عینک‌های هوشمند هوش مصنوعی خود را متوقف کند و شرکت را از پردازش ضبط برای آموزش هوش مصنوعی منع کرده است. دادگاه دریافت که طراحی دقیق عینک‌ها فیلمبرداری افراد را بدون دانستن آنها آسان‌تر می‌کند و میتا در حال نقض GDPR است. میتا در صورت عدم رعایت این قانون با جریمه ی تا 10 میلیون یورو مواجه می‌شود. دادگاه هلندی دستور میتا رو داد که متوقف کنه...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-25T17:50:17Z"
-       }
-      }
-     },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-3",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -343,15 +345,15 @@
       "eventId": "f6df893f3a84affd",
       "related": [],
       "score": {
-       "total": 55.0,
+       "total": 52.9,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 81.2,
         "topic": 65.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -367,14 +369,14 @@
      "reason": [
       "tier-3",
       "first-report",
-      "top-factor-recency"
+      "top-factor-reliability"
      ]
     }
    ]
   },
   "weekly": {
-   "from": "2026-12-18T17:30:01Z",
-   "to": "2026-12-25T17:30:01Z",
+   "from": "2026-12-18T19:35:47Z",
+   "to": "2026-12-25T19:35:47Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -412,15 +414,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 69.4,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 40.6,
+        "recency": 39.8,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -436,6 +438,65 @@
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "54c66e3af4362a1e",
+      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Holiday Fireplace with dots",
+      "excerpt": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
+      "lang": "en",
+      "publishedAt": "2026-12-23T20:25:21Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-23T21:22:59Z",
+      "day": "2026-12-23",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "wEkJ3qe5adM",
+       "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
+      },
+      "eventId": "54c66e3af4362a1e",
+      "related": [],
+      "score": {
+       "total": 66.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 63.5,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-25T19:35:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "شومینه تعطیلات با نقطه‌ها",
+        "excerpt": "برای چند تا وظیفه آخر سالت یه کم همراهی کن نقطه خود را در ChatGPT ملاقات کنید. https://chatgpt.com/get-dot/",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-23T21:22:59Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -472,15 +533,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 66.5,
+       "total": 66.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 78.7,
+        "recency": 77.2,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -488,65 +549,6 @@
         "excerpt": "از مالی آب و هوا و بازارهای کربن تا نوآوری انرژی پاک، جامعه MIT دیدگاه‌هایی را به بحث‌های جهانی آب و هوا که منجر به پیشرفت در دنیای واقعی شد، آورد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-24T17:49:06Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "54c66e3af4362a1e",
-      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Holiday Fireplace with dots",
-      "excerpt": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T20:25:21Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T21:22:59Z",
-      "day": "2026-12-23",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "wEkJ3qe5adM",
-       "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
-      },
-      "eventId": "54c66e3af4362a1e",
-      "related": [],
-      "score": {
-       "total": 66.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 64.8,
-        "topic": 100.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-25T17:30:01Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "شومینه تعطیلات با نقطه‌ها",
-        "excerpt": "برای چند تا وظیفه آخر سالت یه کم همراهی کن نقطه خود را در ChatGPT ملاقات کنید. https://chatgpt.com/get-dot/",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T21:22:59Z"
        }
       }
      },
@@ -590,15 +592,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 66.2,
+       "total": 66.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 64.5,
+        "recency": 63.2,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -652,15 +654,15 @@
       "eventId": "80d19c6baf50b9f0",
       "related": [],
       "score": {
-       "total": 65.3,
+       "total": 64.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 99.9,
+        "recency": 97.9,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -710,15 +712,15 @@
       "eventId": "fe22329a900c5aad",
       "related": [],
       "score": {
-       "total": 65.3,
+       "total": 64.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 97.8,
+        "recency": 95.8,
         "topic": 85.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -769,15 +771,15 @@
       "eventId": "387e9364dd0db1c0",
       "related": [],
       "score": {
-       "total": 64.4,
+       "total": 64.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 68.1,
+        "recency": 66.8,
         "topic": 90.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -827,15 +829,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 64.3,
+       "total": 64.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 61.7,
+        "recency": 60.5,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -857,8 +859,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-25T17:30:01Z",
-   "to": "2026-12-25T17:30:01Z",
+   "from": "2026-11-25T19:35:47Z",
+   "to": "2026-12-25T19:35:47Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -896,15 +898,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 76.5,
+       "total": 76.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 76.3,
+        "recency": 75.9,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -955,15 +957,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 71.1,
+       "total": 71.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.8,
+        "recency": 87.3,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -1014,15 +1016,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 70.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.7,
+        "recency": 87.2,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -1072,15 +1074,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 70.4,
+       "total": 70.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 82.1,
+        "recency": 81.6,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -1096,6 +1098,65 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "67118c98804b1f18",
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+      "sourceId": "openai-youtube",
+      "sourceName": "OpenAI (YouTube)",
+      "title": "Create live music videos with Skydive",
+      "excerpt": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:00:18Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-22T22:30:45Z",
+      "day": "2026-12-22",
+      "category": "models",
+      "tags": [],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://i3.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "Ja10jidCRf8",
+       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
+      },
+      "eventId": "67118c98804b1f18",
+      "related": [],
+      "score": {
+       "total": 69.3,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 81.6,
+        "topic": 100.0,
+        "novelty": 80.0
+       },
+       "asOf": "2026-12-25T19:35:47Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "با Skydive ویدئوهای موسیقی زنده ایجاد کنید",
+        "excerpt": "یک نمایشگر زنده که شما می‌توانید در حال حاضر ویرایش با اسکای دیو در ChatGPT",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-22T22:30:45Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1133,15 +1194,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.1,
+        "recency": 92.5,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -1149,65 +1210,6 @@
         "excerpt": "از مالی آب و هوا و بازارهای کربن تا نوآوری انرژی پاک، جامعه MIT دیدگاه‌هایی را به بحث‌های جهانی آب و هوا که منجر به پیشرفت در دنیای واقعی شد، آورد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-24T17:49:06Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "67118c98804b1f18",
-      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Create live music videos with Skydive",
-      "excerpt": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
-      "lang": "en",
-      "publishedAt": "2026-12-22T21:00:18Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-22T22:30:45Z",
-      "day": "2026-12-22",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i3.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "Ja10jidCRf8",
-       "url": "https://www.youtube.com/watch?v=Ja10jidCRf8"
-      },
-      "eventId": "67118c98804b1f18",
-      "related": [],
-      "score": {
-       "total": 69.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 82.1,
-        "topic": 100.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-25T17:30:01Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "با Skydive ویدئوهای موسیقی زنده ایجاد کنید",
-        "excerpt": "یک نمایشگر زنده که شما می‌توانید در حال حاضر ویرایش با اسکای دیو در ChatGPT",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-22T22:30:45Z"
        }
       }
      },
@@ -1250,15 +1252,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 69.3,
+       "total": 69.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.5,
+        "recency": 86.0,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -1309,15 +1311,15 @@
       "eventId": "387e9364dd0db1c0",
       "related": [],
       "score": {
-       "total": 68.6,
+       "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 89.1,
+        "recency": 88.6,
         "topic": 90.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -1369,15 +1371,15 @@
       "eventId": "db812162e11990c5",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 86.3,
+        "recency": 85.8,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
@@ -1424,15 +1426,15 @@
       "eventId": "11af01232ac10b2f",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.8,
+        "recency": 82.3,
         "topic": 90.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-25T17:30:01Z"
+       "asOf": "2026-12-25T19:35:47Z"
       },
       "tr": {
        "fa": {
