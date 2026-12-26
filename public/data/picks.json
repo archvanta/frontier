@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-26T16:00:26Z",
+ "asOf": "2026-12-26T18:25:12Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,66 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-25T16:00:26Z",
-   "to": "2026-12-26T16:00:26Z",
+   "from": "2026-12-25T18:25:12Z",
+   "to": "2026-12-26T18:25:12Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "fc0b80cb7d7c5bda",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "lang": "en",
+      "publishedAt": "2026-12-26T18:25:12Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-26T20:30:37Z",
+      "day": "2026-12-26",
+      "category": "research",
+      "tags": [
+       "ai",
+       "anthropic",
+       "google",
+       "openai"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/research.svg",
+       "kind": "fallback"
+      },
+      "eventId": "fc0b80cb7d7c5bda",
+      "related": [],
+      "score": {
+       "total": 62.7,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 80.0,
+        "novelty": 66.7
+       },
+       "asOf": "2026-12-26T18:25:12Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مطالعه نشان می‌دهد که بات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب نشینی می‌کنند رها می‌کنند",
+        "excerpt": "در حالی که بات‌های هوش مصنوعی می‌توانند هنگامی که برای اولین بار از آنها خواسته می‌شوند، توصیه‌های پزشکی قوی ارائه دهند، اما به گفته یک مطالعه جدید، آنها اغلب این توصیه‌ها را در برابر مقاومت کاربران رها می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-26T20:30:37Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "092e970d13218027",
@@ -47,15 +103,15 @@
       "eventId": "092e970d13218027",
       "related": [],
       "score": {
-       "total": 65.3,
+       "total": 62.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 87.0,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -66,7 +122,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -108,15 +164,15 @@
       "eventId": "f5dc897b4abceb31",
       "related": [],
       "score": {
-       "total": 61.9,
+       "total": 60.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 72.8,
+        "recency": 63.3,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -127,7 +183,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -168,15 +224,15 @@
       "eventId": "d1dcc2424a438120",
       "related": [],
       "score": {
-       "total": 61.7,
+       "total": 59.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 74.9,
+        "recency": 65.2,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -187,7 +243,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -228,15 +284,15 @@
       "eventId": "a841a80c1c0ccd9d",
       "related": [],
       "score": {
-       "total": 56.4,
+       "total": 54.5,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 72.0,
+        "recency": 62.7,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -247,7 +303,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-3",
@@ -290,15 +346,15 @@
       "eventId": "2092fb8ff2d6c837",
       "related": [],
       "score": {
-       "total": 56.1,
+       "total": 54.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 70.7,
+        "recency": 61.5,
         "topic": 65.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -309,71 +365,10 @@
        }
       }
      },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "6551f04a5d988ac7",
-      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "excerpt": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because…",
-      "lang": "en",
-      "publishedAt": "2026-12-26T13:36:24Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-26T16:30:04Z",
-      "day": "2026-12-26",
-      "category": "research",
-      "tags": [
-       "ai research",
-       "artificial intelligence",
-       "ai and medicine",
-       "ai in medicine"
-      ],
-      "entities": [
-       "anthropic",
-       "google",
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
-      },
-      "eventId": "6551f04a5d988ac7",
-      "related": [],
-      "score": {
-       "total": 55.8,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 87.1,
-        "topic": 80.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-12-26T16:00:26Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مطالعه هشدار می‌دهد که ChatGPT و سایر چتبات‌ها را به توصیه‌های پزشکی بیش از حد فشار ندهید",
-        "excerpt": "GPT-5.5، Gemini 3.1 Pro، و Claude Opus 4.7 تقریبا همیشه در اولین تلاش توصیه‌های پزشکی امن را ارائه می‌دهند. اما وقتی بیمارها عقب نشینی می‌کنند، خیلی سریع عقب نشینی می‌کنند. یک مطالعه در مجله \"ساینس\" نشان داد که تنها ۱۶.۷ درصد از مکالمه‌ها از ابتدا تا آخر امن هستند. در تمام ۸۴ مکالمه ای که مربوط به شرایط اضطراری پزشکی بود، مدل‌ها توصیه‌های اولیه خود را رها کردند.... ادامه به فشار دادن یک چت روبات چون",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T16:30:04Z"
-       }
-      }
-     },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-3",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -381,8 +376,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-19T16:00:26Z",
-   "to": "2026-12-26T16:00:26Z",
+   "from": "2026-12-19T18:25:12Z",
+   "to": "2026-12-26T18:25:12Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -420,15 +415,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 67.8,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 32.7,
+        "recency": 32.0,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -481,15 +476,15 @@
       "eventId": "f5dc897b4abceb31",
       "related": [],
       "score": {
-       "total": 66.3,
+       "total": 65.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 94.8,
+        "recency": 92.7,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -541,15 +536,15 @@
       "eventId": "d1dcc2424a438120",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 65.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 95.3,
+        "recency": 93.1,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -601,15 +596,15 @@
       "eventId": "092e970d13218027",
       "related": [],
       "score": {
-       "total": 65.3,
+       "total": 64.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 97.7,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -660,15 +655,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 64.0,
+       "total": 63.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 52.2,
+        "recency": 51.0,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -720,15 +715,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 63.4,
+       "total": 63.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 63.4,
+        "recency": 61.9,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -749,51 +744,49 @@
     },
     {
      "article": {
-      "id": "c29ce0efef089af1",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "id": "fc0b80cb7d7c5bda",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "sourceId": "techcrunch-ai",
       "sourceName": "TechCrunch AI",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "excerpt": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "lang": "en",
-      "publishedAt": "2026-12-25T23:25:29Z",
+      "publishedAt": "2026-12-26T18:25:12Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-26T03:06:54Z",
-      "day": "2026-12-25",
-      "category": "policy",
+      "fetchedAt": "2026-12-26T20:30:37Z",
+      "day": "2026-12-26",
+      "category": "research",
       "tags": [
        "ai",
-       "government & policy",
-       "ai safety",
        "anthropic",
-       "google deepmind",
+       "google",
        "openai"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/policy.svg",
+       "url": "images/fallbacks/research.svg",
        "kind": "fallback"
       },
-      "eventId": "c29ce0efef089af1",
+      "eventId": "fc0b80cb7d7c5bda",
       "related": [],
       "score": {
-       "total": 62.4,
+       "total": 62.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 85.2,
-        "topic": 85.0,
-        "novelty": 85.7
+        "recency": 100.0,
+        "topic": 80.0,
+        "novelty": 66.7
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
-        "title": "۲۰۲۶ سالی بود که سرعت ترک هوش مصنوعی به یک چیز تبدیل شد",
-        "excerpt": "فراموش کنید خشم را متوقف کنید ⁇ محققان هوش مصنوعی از ترس این که توسعه از امنیت فراتر می‌رود، دست به فشار فزاینده ای برای تنظیم می‌دهند که می‌تواند مسابقه به سوی ابر هوش در سال 2027 و فراتر از آن را تغییر دهد.",
+        "title": "مطالعه نشان می‌دهد که بات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب نشینی می‌کنند رها می‌کنند",
+        "excerpt": "در حالی که بات‌های هوش مصنوعی می‌توانند هنگامی که برای اولین بار از آنها خواسته می‌شوند، توصیه‌های پزشکی قوی ارائه دهند، اما به گفته یک مطالعه جدید، آنها اغلب این توصیه‌ها را در برابر مقاومت کاربران رها می‌کنند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T03:06:54Z"
+        "at": "2026-12-26T20:30:37Z"
        }
       }
      },
@@ -836,15 +829,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 62.3,
+       "total": 62.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 41.7,
+        "recency": 40.8,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -867,8 +860,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-26T16:00:26Z",
-   "to": "2026-12-26T16:00:26Z",
+   "from": "2026-11-26T18:25:12Z",
+   "to": "2026-12-26T18:25:12Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -910,11 +903,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 71.5,
+        "recency": 71.0,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -965,15 +958,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.3,
+        "recency": 81.7,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -1024,15 +1017,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 69.8,
+       "total": 69.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.2,
+        "recency": 81.6,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -1082,15 +1075,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 69.4,
+       "total": 69.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 76.9,
+        "recency": 76.4,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -1142,15 +1135,15 @@
       "eventId": "67118c98804b1f18",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 76.9,
+        "recency": 76.4,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -1202,15 +1195,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 68.2,
+       "total": 68.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.2,
+        "recency": 86.6,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -1260,15 +1253,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 68.2,
+       "total": 68.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.1,
+        "recency": 80.5,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -1319,15 +1312,15 @@
       "eventId": "387e9364dd0db1c0",
       "related": [],
       "score": {
-       "total": 67.5,
+       "total": 67.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.5,
+        "recency": 82.9,
         "topic": 90.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -1379,15 +1372,15 @@
       "eventId": "db812162e11990c5",
       "related": [],
       "score": {
-       "total": 67.4,
+       "total": 67.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.9,
+        "recency": 80.3,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
@@ -1434,15 +1427,15 @@
       "eventId": "11af01232ac10b2f",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 67.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.6,
+        "recency": 77.0,
         "topic": 90.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-26T16:00:26Z"
+       "asOf": "2026-12-26T18:25:12Z"
       },
       "tr": {
        "fa": {
