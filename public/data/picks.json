@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-26T18:25:12Z",
+ "asOf": "2026-12-26T19:10:36Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,66 +10,10 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-25T18:25:12Z",
-   "to": "2026-12-26T18:25:12Z",
+   "from": "2026-12-25T19:10:36Z",
+   "to": "2026-12-26T19:10:36Z",
    "halfLifeHours": 12,
    "picks": [
-    {
-     "article": {
-      "id": "fc0b80cb7d7c5bda",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "lang": "en",
-      "publishedAt": "2026-12-26T18:25:12Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-26T20:30:37Z",
-      "day": "2026-12-26",
-      "category": "research",
-      "tags": [
-       "ai",
-       "anthropic",
-       "google",
-       "openai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
-      },
-      "eventId": "fc0b80cb7d7c5bda",
-      "related": [],
-      "score": {
-       "total": 62.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 80.0,
-        "novelty": 66.7
-       },
-       "asOf": "2026-12-26T18:25:12Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مطالعه نشان می‌دهد که بات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب نشینی می‌کنند رها می‌کنند",
-        "excerpt": "در حالی که بات‌های هوش مصنوعی می‌توانند هنگامی که برای اولین بار از آنها خواسته می‌شوند، توصیه‌های پزشکی قوی ارائه دهند، اما به گفته یک مطالعه جدید، آنها اغلب این توصیه‌ها را در برابر مقاومت کاربران رها می‌کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T20:30:37Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
     {
      "article": {
       "id": "092e970d13218027",
@@ -103,15 +47,15 @@
       "eventId": "092e970d13218027",
       "related": [],
       "score": {
-       "total": 62.7,
+       "total": 62.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 87.0,
+        "recency": 83.3,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -119,6 +63,62 @@
         "excerpt": "تیتان‌های صنعت، که توسط پرونده‌ها و انتخابات میان دوره ضد فناوری تحت فشار قرار گرفته اند، تلاش می‌کنند تا از نظر سیاسی دوباره هماهنگی کنند زیرا دموکرات‌ها به نظر می‌رسد آماده تنظیم هستند. صنعت فناوری در سال 2026 با توجه به سطح بالا آغاز شد. محصولات هوش مصنوعی در همه چیز از کسب و کار گرفته تا مدارس گرفته تا دولت فدرال ریشه پیدا می‌کردند. رهبران تکنولوژی خود را با دولت ترامپ و...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-26T16:30:04Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "fc0b80cb7d7c5bda",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "lang": "en",
+      "publishedAt": "2026-12-26T18:25:12Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-26T20:30:37Z",
+      "day": "2026-12-26",
+      "category": "research",
+      "tags": [
+       "ai",
+       "anthropic",
+       "google",
+       "openai"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/research.svg",
+       "kind": "fallback"
+      },
+      "eventId": "fc0b80cb7d7c5bda",
+      "related": [],
+      "score": {
+       "total": 61.8,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 95.7,
+        "topic": 80.0,
+        "novelty": 66.7
+       },
+       "asOf": "2026-12-26T19:10:36Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مطالعه نشان می‌دهد که بات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب نشینی می‌کنند رها می‌کنند",
+        "excerpt": "در حالی که بات‌های هوش مصنوعی می‌توانند هنگامی که برای اولین بار از آنها خواسته می‌شوند، توصیه‌های پزشکی قوی ارائه دهند، اما به گفته یک مطالعه جدید، آنها اغلب این توصیه‌ها را در برابر مقاومت کاربران رها می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-26T20:30:37Z"
        }
       }
      },
@@ -164,15 +164,15 @@
       "eventId": "f5dc897b4abceb31",
       "related": [],
       "score": {
-       "total": 60.0,
+       "total": 59.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 63.3,
+        "recency": 60.6,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -224,15 +224,15 @@
       "eventId": "d1dcc2424a438120",
       "related": [],
       "score": {
-       "total": 59.8,
+       "total": 59.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 65.2,
+        "recency": 62.4,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -249,6 +249,67 @@
       "tier-2",
       "first-report",
       "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "62186e649009e25d",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "excerpt": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve…",
+      "lang": "en",
+      "publishedAt": "2026-12-26T19:10:36Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-26T20:57:51Z",
+      "day": "2026-12-26",
+      "category": "research",
+      "tags": [
+       "ai research",
+       "artificial intelligence",
+       "anthropic",
+       "looped transformer",
+       "metr",
+       "no-cot"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+       "kind": "feed",
+       "sourceUrl": "https://the-decoder.com/feed/"
+      },
+      "eventId": "62186e649009e25d",
+      "related": [],
+      "score": {
+       "total": 58.6,
+       "parts": {
+        "reliability": 60.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 80.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-26T19:10:36Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مدل 7 داخلی Anthropic می‌تواند مشکلات پیچیده را بدون نشان دادن کار خود حل کند",
+        "excerpt": "مدل 7 ناشاپذیر Anthropic مشکلات ریاضی سخت را بدون توضیح استدلال خود حل می‌کند و حتی می‌تواند کد حمله را با کمتر از 320 کاراکتر بنویسد. توانایی آن برای انجام این همه کارها \"در ذهنش\" می‌تواند سیستم‌های هوش مصنوعی را برای نظارت بسیار سخت‌تر کند. در یک مطالعه توسط METR، این مدل همچنین حدود نیمی از آزمایش‌های ایمنی خودکار را که با آن مواجه شده است، مشاهده کرد. مقاله \"مودل هفتم\" داخلی \"انترپیک\" می‌تونه حل کنه",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-26T20:57:51Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-3",
+      "first-report",
+      "top-factor-recency"
      ]
     },
     {
@@ -284,15 +345,15 @@
       "eventId": "a841a80c1c0ccd9d",
       "related": [],
       "score": {
-       "total": 54.5,
+       "total": 54.0,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 62.7,
+        "recency": 60.0,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -303,72 +364,10 @@
        }
       }
      },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "2092fb8ff2d6c837",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now",
-      "sourceId": "wired-ai",
-      "sourceName": "WIRED — AI",
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "excerpt": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-      "lang": "en",
-      "publishedAt": "2026-12-26T10:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-26T10:15:53Z",
-      "day": "2026-12-26",
-      "category": "products",
-      "tags": [
-       "security / security advice",
-       "apple",
-       "google",
-       "android",
-       "iphone",
-       "phones"
-      ],
-      "entities": [
-       "apple",
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
-      },
-      "eventId": "2092fb8ff2d6c837",
-      "related": [],
-      "score": {
-       "total": 54.2,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 61.5,
-        "topic": 65.0,
-        "novelty": 81.8
-       },
-       "asOf": "2026-12-26T18:25:12Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "حالا باید بیشتر گوشی خود را به روز کنید",
-        "excerpt": "به لطف ابزارهای هوش مصنوعی که کشف نقص‌های نرم افزار را تسریع می‌کنند، اپل، گوگل و سایر سازندگان سیستم عامل‌های موبایل ماهیت بروزرسانی‌های خود را تغییر می‌دهند. هشدار عادلانه: ممکن است ناراحت کننده‌تر شود.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T10:15:53Z"
-       }
-      }
-     },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-3",
       "first-report",
       "top-factor-reliability"
      ]
@@ -376,8 +375,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-19T18:25:12Z",
-   "to": "2026-12-26T18:25:12Z",
+   "from": "2026-12-19T19:10:36Z",
+   "to": "2026-12-26T19:10:36Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -415,15 +414,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 67.7,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 32.0,
+        "recency": 31.7,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -476,15 +475,15 @@
       "eventId": "f5dc897b4abceb31",
       "related": [],
       "score": {
-       "total": 65.9,
+       "total": 65.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 92.7,
+        "recency": 92.0,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -536,15 +535,15 @@
       "eventId": "d1dcc2424a438120",
       "related": [],
       "score": {
-       "total": 65.4,
+       "total": 65.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 93.1,
+        "recency": 92.4,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -596,15 +595,15 @@
       "eventId": "092e970d13218027",
       "related": [],
       "score": {
-       "total": 64.9,
+       "total": 64.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 97.7,
+        "recency": 97.0,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -655,15 +654,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 63.8,
+       "total": 63.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 51.0,
+        "recency": 50.6,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -715,15 +714,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 63.1,
+       "total": 63.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 61.9,
+        "recency": 61.5,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -771,15 +770,15 @@
       "eventId": "fc0b80cb7d7c5bda",
       "related": [],
       "score": {
-       "total": 62.7,
+       "total": 62.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 99.3,
         "topic": 80.0,
         "novelty": 66.7
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -833,11 +832,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 40.8,
+        "recency": 40.5,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -860,8 +859,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-26T18:25:12Z",
-   "to": "2026-12-26T18:25:12Z",
+   "from": "2026-11-26T19:10:36Z",
+   "to": "2026-12-26T19:10:36Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -899,15 +898,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 75.5,
+       "total": 75.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 71.0,
+        "recency": 70.9,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -962,11 +961,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.7,
+        "recency": 81.5,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -1017,15 +1016,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.6,
+        "recency": 81.4,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -1075,15 +1074,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 69.3,
+       "total": 69.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 76.4,
+        "recency": 76.2,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -1135,15 +1134,15 @@
       "eventId": "67118c98804b1f18",
       "related": [],
       "score": {
-       "total": 68.3,
+       "total": 68.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 76.4,
+        "recency": 76.2,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -1155,66 +1154,6 @@
       }
      },
      "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "bb32aec20a7e73c0",
-      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "MIT at COP31: Progress beyond the negotiating table",
-      "excerpt": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:40:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-24T17:49:06Z",
-      "day": "2026-12-24",
-      "category": "research",
-      "tags": [
-       "special events and guest speakers",
-       "environment",
-       "sustainability",
-       "climate change",
-       "energy",
-       "carbon dioxide"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo",
-       "credit": "Photo: Bethany Patten",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "bb32aec20a7e73c0",
-      "related": [],
-      "score": {
-       "total": 68.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 86.6,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-26T18:25:12Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "MIT در COP31: پیشرفت فراتر از میز مذاکره",
-        "excerpt": "از مالی آب و هوا و بازارهای کربن تا نوآوری انرژی پاک، جامعه MIT دیدگاه‌هایی را به بحث‌های جهانی آب و هوا که منجر به پیشرفت در دنیای واقعی شد، آورد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-24T17:49:06Z"
-       }
-      }
-     },
-     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1257,11 +1196,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.5,
+        "recency": 80.3,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -1269,6 +1208,66 @@
         "excerpt": "علوم عمومی",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-23T15:51:21Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "bb32aec20a7e73c0",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "sourceId": "mit-news-ai",
+      "sourceName": "MIT News — Artificial intelligence",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "excerpt": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+      "lang": "en",
+      "publishedAt": "2026-12-24T16:40:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-24T17:49:06Z",
+      "day": "2026-12-24",
+      "category": "research",
+      "tags": [
+       "special events and guest speakers",
+       "environment",
+       "sustainability",
+       "climate change",
+       "energy",
+       "carbon dioxide"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo",
+       "credit": "Photo: Bethany Patten",
+       "kind": "feed",
+       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+      },
+      "eventId": "bb32aec20a7e73c0",
+      "related": [],
+      "score": {
+       "total": 68.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 86.4,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-26T19:10:36Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "MIT در COP31: پیشرفت فراتر از میز مذاکره",
+        "excerpt": "از مالی آب و هوا و بازارهای کربن تا نوآوری انرژی پاک، جامعه MIT دیدگاه‌هایی را به بحث‌های جهانی آب و هوا که منجر به پیشرفت در دنیای واقعی شد، آورد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-24T17:49:06Z"
        }
       }
      },
@@ -1312,15 +1311,15 @@
       "eventId": "387e9364dd0db1c0",
       "related": [],
       "score": {
-       "total": 67.4,
+       "total": 67.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.9,
+        "recency": 82.8,
         "topic": 90.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -1376,11 +1375,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.3,
+        "recency": 80.2,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
@@ -1431,11 +1430,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.0,
+        "recency": 76.8,
         "topic": 90.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-26T18:25:12Z"
+       "asOf": "2026-12-26T19:10:36Z"
       },
       "tr": {
        "fa": {
