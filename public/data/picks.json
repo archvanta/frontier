@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-27T06:00:00Z",
+ "asOf": "2026-12-27T14:00:53Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,310 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-26T06:00:00Z",
-   "to": "2026-12-27T06:00:00Z",
+   "from": "2026-12-26T14:00:53Z",
+   "to": "2026-12-27T14:00:53Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "f2bf01a0093677ad",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "excerpt": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it. The forward march of technology is…",
+      "lang": "en",
+      "publishedAt": "2026-12-27T14:00:53Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T14:02:48Z",
+      "day": "2026-12-27",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "society",
+       "us news",
+       "technology",
+       "computing",
+       "culture"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=700&quality=85&auto=format&fit=max&s=46c17cf6d4e6514728a078c5e1d055e1",
+       "credit": "Illustration: Stephan Dybus/The Guardian",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "f2bf01a0093677ad",
+      "related": [],
+      "score": {
+       "total": 66.8,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 100.0
+       },
+       "asOf": "2026-12-27T14:00:53Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "می‌تونیم اینکارو نکنیم؟ اعلامیه ای در مورد شکست مکالمه هوش مصنوعی با تنبل",
+        "excerpt": "ما تمام عمرمون رو صرف گوش دادن کرده ایم که تک تک بودن مسئله ی اگر نیست بلکه زمانی است. برای سال‌ها به ما گفته شده است که آینده ای از هوش مصنوعی اجتناب ناپذیر است توسط فیلم‌های علمی تخیلی، توسط عموهای معتاد به فناوری و اکنون توسط همان افراد که به محض تصادف، من مطمئنم که از آن سود مالی شگفت انگیز می‌گیرند. پیشرفت تکنولوژی...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T14:02:48Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "006da735500a088c",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "lang": "en",
+      "publishedAt": "2026-12-27T10:30:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T14:02:48Z",
+      "day": "2026-12-27",
+      "category": "models",
+      "tags": [
+       "gear",
+       "gear / gear news and events",
+       "gear / products / apps",
+       "anthropic",
+       "claude",
+       "smartphones"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+      },
+      "eventId": "006da735500a088c",
+      "related": [],
+      "score": {
+       "total": 64.3,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 81.6,
+        "topic": 100.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-27T14:00:53Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "رسمی ه من الان یه آدم ابزار هستم",
+        "excerpt": "پس از اینکه از Anthropic ⁇ s Claude برای تولید چندین ابزار شخصی استفاده کردم، گوشی هوشمند من کمتر شبیه مجموعه ای از برنامه‌ها و بیشتر شبیه فضای خودم است.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T14:02:48Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "862af923d3d75083",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "excerpt": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI…",
+      "lang": "en",
+      "publishedAt": "2026-12-27T09:50:42Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T14:02:48Z",
+      "day": "2026-12-27",
+      "category": "models",
+      "tags": [
+       "ai in practice",
+       "artificial intelligence",
+       "pangram"
+      ],
+      "entities": [
+       "apple",
+       "openai"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+       "kind": "feed",
+       "sourceUrl": "https://the-decoder.com/feed/"
+      },
+      "eventId": "862af923d3d75083",
+      "related": [],
+      "score": {
+       "total": 58.0,
+       "parts": {
+        "reliability": 60.0,
+        "corroboration": 0.0,
+        "recency": 78.6,
+        "topic": 100.0,
+        "novelty": 93.3
+       },
+       "asOf": "2026-12-27T14:00:53Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کشف کننده هوش مصنوعی پنگرام به اندازه ای که بعضی‌ها فکر می‌کنند قابل اعتماد نیست، آزمایش‌های جدید نشان می‌دهد",
+        "excerpt": "در طول هفته‌های آزمایش، مدیر توسعه دهندگان XDA، آدام کونوی، متوجه شد که Pangram متن‌هایی را که در یادداشت‌های صدای اپل نوشته بود، 100 درصد توسط هوش مصنوعی تولید می‌کند، حتی بعد از اینکه آن را به صورت دستی ویرایش کرد. در همین حال، متن ChatGPT نوشته شده به سبک سال ۲۰۰۱ به عنوان نوشته‌های انسانی منتقل شد. مدارس، رسانه‌های خبری و هر کسی که فقط به Pangram (یا بدتر، نمرات درصد آن) برای تعیین اینکه آیا کسی از هوش مصنوعی استفاده کرده است...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T14:02:48Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-3",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "1f27a7c50a7f7007",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "excerpt": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "lang": "en",
+      "publishedAt": "2026-12-27T11:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T14:02:48Z",
+      "day": "2026-12-27",
+      "category": "business",
+      "tags": [
+       "business",
+       "business / artificial intelligence",
+       "expired/tired/wired 2026",
+       "artificial intelligence",
+       "manufacturing",
+       "3d printing"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+      },
+      "eventId": "1f27a7c50a7f7007",
+      "related": [],
+      "score": {
+       "total": 57.4,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 84.0,
+        "topic": 55.0,
+        "novelty": 83.3
+       },
+       "asOf": "2026-12-27T14:00:53Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چاپ ویب آینده تولید است",
+        "excerpt": "در چین ساخته شده؟ دیگه نه با استفاده از بات‌های هوش مصنوعی و پرینترهای 3D، یک جنبش جدید امسال با ساخت اسباب بازی‌ها، لوازم جانبی و لوازم خانگی در خانه صرف شده است.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T14:02:48Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "9684d110fffe212e",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "excerpt": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared…",
+      "lang": "en",
+      "publishedAt": "2026-12-27T10:45:24Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T14:02:48Z",
+      "day": "2026-12-27",
+      "category": "models",
+      "tags": [
+       "ai research",
+       "artificial intelligence",
+       "short news",
+       "ai and math",
+       "math",
+       "openai"
+      ],
+      "entities": [
+       "openai"
+      ],
+      "brand": "openai",
+      "image": {
+       "url": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+       "kind": "feed",
+       "sourceUrl": "https://the-decoder.com/feed/"
+      },
+      "eventId": "9684d110fffe212e",
+      "related": [],
+      "score": {
+       "total": 55.7,
+       "parts": {
+        "reliability": 60.0,
+        "corroboration": 0.0,
+        "recency": 82.8,
+        "topic": 100.0,
+        "novelty": 61.5
+       },
+       "asOf": "2026-12-27T14:00:53Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "اوپنآئی می‌گوید هوش مصنوعی اش اکنون نسخه قوی‌تری از مشکل جایزه هزاره را حل کرده است",
+        "excerpt": "OpenAI میگه هوش مصنوعی اش نسخه قوی‌تری از حدس Birch و Swinnerton-Dyer را فقط در شش روز اثبات کرد. پروفیسر ریاضیات ابیشک سها می‌گوید این مدل دو نظریه جدید را توسعه داد که می‌تواند کتاب‌های سنگین را پر کند. او نشانه‌هایی از \"چیزی شبیه به RSI\" یا بهبود خود را در OpenAI می‌بیند. مقاله OpenAI می‌گوید که هوش مصنوعی اش اکنون نسخه قوی‌تری از یک مشکل جایزه هزاره را حل کرده...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T14:02:48Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-3",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "092e970d13218027",
@@ -47,15 +347,15 @@
       "eventId": "092e970d13218027",
       "related": [],
       "score": {
-       "total": 54.2,
+       "total": 50.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 44.6,
+        "recency": 28.0,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -63,6 +363,74 @@
         "excerpt": "تیتان‌های صنعت، که توسط پرونده‌ها و انتخابات میان دوره ضد فناوری تحت فشار قرار گرفته اند، تلاش می‌کنند تا از نظر سیاسی دوباره هماهنگی کنند زیرا دموکرات‌ها به نظر می‌رسد آماده تنظیم هستند. صنعت فناوری در سال 2026 با توجه به سطح بالا آغاز شد. محصولات هوش مصنوعی در همه چیز از کسب و کار گرفته تا مدارس گرفته تا دولت فدرال ریشه پیدا می‌کردند. رهبران تکنولوژی خود را با دولت ترامپ و...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-26T16:30:04Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    }
+   ]
+  },
+  "weekly": {
+   "from": "2026-12-20T14:00:53Z",
+   "to": "2026-12-27T14:00:53Z",
+   "halfLifeHours": 72,
+   "picks": [
+    {
+     "article": {
+      "id": "006da735500a088c",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "lang": "en",
+      "publishedAt": "2026-12-27T10:30:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T14:02:48Z",
+      "day": "2026-12-27",
+      "category": "models",
+      "tags": [
+       "gear",
+       "gear / gear news and events",
+       "gear / products / apps",
+       "anthropic",
+       "claude",
+       "smartphones"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+      },
+      "eventId": "006da735500a088c",
+      "related": [],
+      "score": {
+       "total": 67.3,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 96.7,
+        "topic": 100.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-27T14:00:53Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "رسمی ه من الان یه آدم ابزار هستم",
+        "excerpt": "پس از اینکه از Anthropic ⁇ s Claude برای تولید چندین ابزار شخصی استفاده کردم، گوشی هوشمند من کمتر شبیه مجموعه ای از برنامه‌ها و بیشتر شبیه فضای خودم است.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T14:02:48Z"
        }
       }
      },
@@ -76,54 +444,53 @@
     },
     {
      "article": {
-      "id": "f5dc897b4abceb31",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
-      "sourceId": "wired-ai",
-      "sourceName": "WIRED — AI",
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "excerpt": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "id": "f2bf01a0093677ad",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "excerpt": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it. The forward march of technology is…",
       "lang": "en",
-      "publishedAt": "2026-12-26T10:30:00Z",
+      "publishedAt": "2026-12-27T14:00:53Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-26T10:39:36Z",
-      "day": "2026-12-26",
-      "category": "models",
+      "fetchedAt": "2026-12-27T14:02:48Z",
+      "day": "2026-12-27",
+      "category": "policy",
       "tags": [
-       "gear",
-       "gear / how to and advice",
-       "google gemini",
-       "artificial intelligence",
-       "google",
-       "productivity"
+       "ai (artificial intelligence)",
+       "society",
+       "us news",
+       "technology",
+       "computing",
+       "culture"
       ],
-      "entities": [
-       "google"
-      ],
-      "brand": "gemini",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
+       "url": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=700&quality=85&auto=format&fit=max&s=46c17cf6d4e6514728a078c5e1d055e1",
+       "credit": "Illustration: Stephan Dybus/The Guardian",
        "kind": "feed",
-       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "f5dc897b4abceb31",
+      "eventId": "f2bf01a0093677ad",
       "related": [],
       "score": {
-       "total": 53.8,
+       "total": 66.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 32.4,
-        "topic": 100.0,
-        "novelty": 83.3
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 100.0
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
-        "title": "جواهرات هوش مصنوعی گوگل دوقلوها به مهارت‌ها تبدیل می‌شوند و برای همه رایگان هستند",
-        "excerpt": "تعاملات هوش مصنوعی خود را ارتقا دهید، حتی اگر شما در یک برنامه پرداخت شده دوقلوها نیستید.",
+        "title": "می‌تونیم اینکارو نکنیم؟ اعلامیه ای در مورد شکست مکالمه هوش مصنوعی با تنبل",
+        "excerpt": "ما تمام عمرمون رو صرف گوش دادن کرده ایم که تک تک بودن مسئله ی اگر نیست بلکه زمانی است. برای سال‌ها به ما گفته شده است که آینده ای از هوش مصنوعی اجتناب ناپذیر است توسط فیلم‌های علمی تخیلی، توسط عموهای معتاد به فناوری و اکنون توسط همان افراد که به محض تصادف، من مطمئنم که از آن سود مالی شگفت انگیز می‌گیرند. پیشرفت تکنولوژی...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T10:39:36Z"
+        "at": "2026-12-27T14:02:48Z"
        }
       }
      },
@@ -135,246 +502,6 @@
       "top-factor-reliability"
      ]
     },
-    {
-     "article": {
-      "id": "91b43cc492d4ece7",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "lang": "en",
-      "publishedAt": "2026-12-26T21:30:32Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-27T00:09:29Z",
-      "day": "2026-12-26",
-      "category": "business",
-      "tags": [
-       "ai",
-       "crypto",
-       "security",
-       "binance"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "91b43cc492d4ece7",
-      "related": [],
-      "score": {
-       "total": 53.6,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 61.2,
-        "topic": 55.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-27T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "گفته می‌شود که هک‌های کریپتو کره شمالی توسط هوش مصنوعی و مهندسی اجتماعی پشتیبانی می‌شوند.",
-        "excerpt": "یک سال قبل از اینکه یک هک ۶.۳ میلیارد دلاری باعث شد که باینانس برای چند روز در پاییز بازخورد را متوقف کند، گزارش شده است که هکرهای کره شمالی رایانه‌های حداقل پنج کارگر در مبادله رمزنگاری شده را به خطر انداختند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-27T00:09:29Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "d1dcc2424a438120",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/26/2026-year-in-patriarchy",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Year in Patriarchy: Outrageous lobster salads, elusive Epstein files, and widespread misogynymaxxing | Arwa Mahdawi",
-      "excerpt": "Gloria Steinem said: ‘If you’re not hopeful, you’ve given up.’ Here’s hoping for a better 2027 I tried, OK? I tried very hard to come up with a cheerful way to kick off this 2026 recap. Something uplifting. Something that didn’t plunge us all immediately into doom, gloom and general dystopia. Alas, I failed. It was another bad year for much of the world as gender equality regressed globally and…",
-      "lang": "en",
-      "publishedAt": "2026-12-26T11:00:20Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-26T16:30:04Z",
-      "day": "2026-12-26",
-      "category": "policy",
-      "tags": [
-       "world news",
-       "us news",
-       "us politics",
-       "ai (artificial intelligence)",
-       "israel-gaza war",
-       "israel"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/1c3dc7f2d598c8f93c8df39a17a951ba5670685f/400_0_4000_3201/master/4000.jpg?width=700&quality=85&auto=format&fit=max&s=af64cec1fd2d561137ab751cc96cc534",
-       "credit": "Photograph: Marta Lavandier/AP",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "d1dcc2424a438120",
-      "related": [],
-      "score": {
-       "total": 53.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 33.4,
-        "topic": 85.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-27T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "سال پدرسالاری: سالاد‌های عصبانی لابه، پرونده‌های ناپذیری ایپشتین، و آزار زنان به طور گسترده ای",
-        "excerpt": "گلوریا استینم گفت: اگر امیدوار نیستی، تسلیم شده ای. اینجا امید به سال 2027 بهتر است که من سعی کردم، باشه؟ من خیلی سخت تلاش کردم که راهی خوشگل برای شروع این خلاصه ۲۰۲۶ پیدا کنم. یه چیزی که باعث ارتقاء بشه چیزی که همه ی ما را فوراً وارد نابودی، غم و اندوه و دیستوپیا عمومی نکرد. متاسفانه شکست خوردم این یک سال بد دیگر برای بخش بزرگی از جهان بود چون برابری جنسیتی در سطح جهانی کاهش یافت و...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T16:30:04Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fc0b80cb7d7c5bda",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "lang": "en",
-      "publishedAt": "2026-12-26T18:25:12Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-26T20:30:37Z",
-      "day": "2026-12-26",
-      "category": "research",
-      "tags": [
-       "ai",
-       "anthropic",
-       "google",
-       "openai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
-      },
-      "eventId": "fc0b80cb7d7c5bda",
-      "related": [],
-      "score": {
-       "total": 52.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 51.2,
-        "topic": 80.0,
-        "novelty": 66.7
-       },
-       "asOf": "2026-12-27T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مطالعه نشان می‌دهد که بات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب نشینی می‌کنند رها می‌کنند",
-        "excerpt": "در حالی که بات‌های هوش مصنوعی می‌توانند هنگامی که برای اولین بار از آنها خواسته می‌شوند، توصیه‌های پزشکی قوی ارائه دهند، اما به گفته یک مطالعه جدید، آنها اغلب این توصیه‌ها را در برابر مقاومت کاربران رها می‌کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T20:30:37Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "62186e649009e25d",
-      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
-      "excerpt": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve…",
-      "lang": "en",
-      "publishedAt": "2026-12-26T19:10:36Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-26T20:57:51Z",
-      "day": "2026-12-26",
-      "category": "research",
-      "tags": [
-       "ai research",
-       "artificial intelligence",
-       "anthropic",
-       "looped transformer",
-       "metr",
-       "no-cot"
-      ],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
-      },
-      "eventId": "62186e649009e25d",
-      "related": [],
-      "score": {
-       "total": 49.3,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 53.5,
-        "topic": 80.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-27T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مدل 7 داخلی Anthropic می‌تواند مشکلات پیچیده را بدون نشان دادن کار خود حل کند",
-        "excerpt": "مدل 7 ناشاپذیر Anthropic مشکلات ریاضی سخت را بدون توضیح استدلال خود حل می‌کند و حتی می‌تواند کد حمله را با کمتر از 320 کاراکتر بنویسد. توانایی آن برای انجام این همه کارها \"در ذهنش\" می‌تواند سیستم‌های هوش مصنوعی را برای نظارت بسیار سخت‌تر کند. در یک مطالعه توسط METR، این مدل همچنین حدود نیمی از آزمایش‌های ایمنی خودکار را که با آن مواجه شده است، مشاهده کرد. مقاله \"مودل هفتم\" داخلی \"انترپیک\" می‌تونه حل کنه",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T20:57:51Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    }
-   ]
-  },
-  "weekly": {
-   "from": "2026-12-20T06:00:00Z",
-   "to": "2026-12-27T06:00:00Z",
-   "halfLifeHours": 72,
-   "picks": [
     {
      "article": {
       "id": "dd8070af335a11f8",
@@ -410,15 +537,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 67.0,
+       "total": 66.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 28.6,
+        "recency": 26.5,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -429,7 +556,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 3,
      "sources": 2,
      "reason": [
       "tier-1",
@@ -471,15 +598,15 @@
       "eventId": "f5dc897b4abceb31",
       "related": [],
       "score": {
-       "total": 63.9,
+       "total": 62.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 82.9,
+        "recency": 76.7,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -490,7 +617,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -531,15 +658,15 @@
       "eventId": "d1dcc2424a438120",
       "related": [],
       "score": {
-       "total": 63.4,
+       "total": 62.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 83.3,
+        "recency": 77.1,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -550,129 +677,10 @@
        }
       }
      },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "092e970d13218027",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "The year the big tech backlash got real",
-      "excerpt": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its…",
-      "lang": "en",
-      "publishedAt": "2026-12-26T16:00:26Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-26T16:30:04Z",
-      "day": "2026-12-26",
-      "category": "policy",
-      "tags": [
-       "technology",
-       "datacenters – us",
-       "ai (artificial intelligence)",
-       "law (us)",
-       "us news",
-       "us politics"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=700&quality=85&auto=format&fit=max&s=e409c9e52e3b761d01561001ae97f2ad",
-       "credit": "Photograph: Kevin Dietsch/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "092e970d13218027",
-      "related": [],
-      "score": {
-       "total": 62.8,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 87.4,
-        "topic": 85.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-27T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "سالی که واکنش‌های بزرگ تکنولوژی واقعی شد",
-        "excerpt": "تیتان‌های صنعت، که توسط پرونده‌ها و انتخابات میان دوره ضد فناوری تحت فشار قرار گرفته اند، تلاش می‌کنند تا از نظر سیاسی دوباره هماهنگی کنند زیرا دموکرات‌ها به نظر می‌رسد آماده تنظیم هستند. صنعت فناوری در سال 2026 با توجه به سطح بالا آغاز شد. محصولات هوش مصنوعی در همه چیز از کسب و کار گرفته تا مدارس گرفته تا دولت فدرال ریشه پیدا می‌کردند. رهبران تکنولوژی خود را با دولت ترامپ و...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T16:30:04Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "54c66e3af4362a1e",
-      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
-      "sourceId": "openai-youtube",
-      "sourceName": "OpenAI (YouTube)",
-      "title": "Holiday Fireplace with dots",
-      "excerpt": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
-      "lang": "en",
-      "publishedAt": "2026-12-23T20:25:21Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T21:22:59Z",
-      "day": "2026-12-23",
-      "category": "models",
-      "tags": [],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://i4.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "wEkJ3qe5adM",
-       "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM"
-      },
-      "eventId": "54c66e3af4362a1e",
-      "related": [],
-      "score": {
-       "total": 62.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 45.6,
-        "topic": 100.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-27T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "شومینه تعطیلات با نقطه‌ها",
-        "excerpt": "برای چند تا وظیفه آخر سالت یه کم همراهی کن نقطه خود را در ChatGPT ملاقات کنید. https://chatgpt.com/get-dot/",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T21:22:59Z"
-       }
-      }
-     },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -710,15 +718,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 61.8,
+       "total": 61.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 55.4,
+        "recency": 51.3,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -768,15 +776,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 61.3,
+       "total": 60.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 36.5,
+        "recency": 33.8,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -827,15 +835,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 60.7,
+       "total": 60.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 43.4,
+        "recency": 40.2,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -857,8 +865,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-27T06:00:00Z",
-   "to": "2026-12-27T06:00:00Z",
+   "from": "2026-11-27T14:00:53Z",
+   "to": "2026-12-27T14:00:53Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -896,15 +904,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 75.0,
+       "total": 74.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 68.7,
+        "recency": 67.1,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -955,15 +963,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 79.0,
+        "recency": 77.2,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -1014,15 +1022,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 69.1,
+       "total": 68.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 78.9,
+        "recency": 77.1,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -1072,15 +1080,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 68.8,
+       "total": 68.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 73.9,
+        "recency": 72.2,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -1102,64 +1110,61 @@
     },
     {
      "article": {
-      "id": "a88f38f77d6d1d53",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps,",
+      "id": "006da735500a088c",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
       "lang": "en",
-      "publishedAt": "2026-12-14T19:00:00Z",
+      "publishedAt": "2026-12-27T10:30:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
+      "fetchedAt": "2026-12-27T14:02:48Z",
+      "day": "2026-12-27",
       "category": "models",
       "tags": [
-       "ai",
-       "apps",
-       "news",
-       "openai",
-       "tech"
+       "gear",
+       "gear / gear news and events",
+       "gear / products / apps",
+       "anthropic",
+       "claude",
+       "smartphones"
       ],
       "entities": [
-       "openai"
+       "anthropic"
       ],
-      "brand": "openai",
+      "brand": null,
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "The OpenAI and Skydive logos",
+       "url": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
        "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
       },
-      "eventId": "a88f38f77d6d1d53",
-      "related": [
-       "2bba2d861368d83b"
-      ],
+      "eventId": "006da735500a088c",
+      "related": [],
       "score": {
-       "total": 67.9,
+       "total": 67.8,
        "parts": {
         "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 42.2,
+        "corroboration": 0.0,
+        "recency": 99.0,
         "topic": 100.0,
-        "novelty": 80.0
+        "novelty": 90.0
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
-        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
-        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
+        "title": "رسمی ه من الان یه آدم ابزار هستم",
+        "excerpt": "پس از اینکه از Anthropic ⁇ s Claude برای تولید چندین ابزار شخصی استفاده کردم، گوشی هوشمند من کمتر شبیه مجموعه ای از برنامه‌ها و بیشتر شبیه فضای خودم است.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-27T14:02:48Z"
        }
       }
      },
      "rank": 5,
-     "sources": 2,
+     "sources": 1,
      "reason": [
       "tier-2",
-      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1195,15 +1200,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 67.6,
+       "total": 67.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.9,
+        "recency": 76.1,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -1255,15 +1260,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 67.5,
+       "total": 67.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.8,
+        "recency": 81.8,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -1278,6 +1283,66 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f2bf01a0093677ad",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "excerpt": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it. The forward march of technology is…",
+      "lang": "en",
+      "publishedAt": "2026-12-27T14:00:53Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T14:02:48Z",
+      "day": "2026-12-27",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "society",
+       "us news",
+       "technology",
+       "computing",
+       "culture"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=700&quality=85&auto=format&fit=max&s=46c17cf6d4e6514728a078c5e1d055e1",
+       "credit": "Illustration: Stephan Dybus/The Guardian",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "f2bf01a0093677ad",
+      "related": [],
+      "score": {
+       "total": 66.8,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 100.0
+       },
+       "asOf": "2026-12-27T14:00:53Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "می‌تونیم اینکارو نکنیم؟ اعلامیه ای در مورد شکست مکالمه هوش مصنوعی با تنبل",
+        "excerpt": "ما تمام عمرمون رو صرف گوش دادن کرده ایم که تک تک بودن مسئله ی اگر نیست بلکه زمانی است. برای سال‌ها به ما گفته شده است که آینده ای از هوش مصنوعی اجتناب ناپذیر است توسط فیلم‌های علمی تخیلی، توسط عموهای معتاد به فناوری و اکنون توسط همان افراد که به محض تصادف، من مطمئنم که از آن سود مالی شگفت انگیز می‌گیرند. پیشرفت تکنولوژی...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T14:02:48Z"
+       }
+      }
+     },
+     "rank": 8,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1314,15 +1379,15 @@
       "eventId": "387e9364dd0db1c0",
       "related": [],
       "score": {
-       "total": 66.8,
+       "total": 66.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.2,
+        "recency": 78.4,
         "topic": 90.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
@@ -1330,66 +1395,6 @@
         "excerpt": "Amazon Bedrock AgentCore حالا محافظ‌های شخص ثالث را پشتیبانی می‌کند، بنابراین شما می‌توانید چک‌های امنیتی از ارائه دهندگان که قبلاً از آنها استفاده می‌کنید را به پیام‌های عامل، پاسخ‌های مدل و تعاملات ابزار اعمال کنید. سیاست \"آجنت کور\" تصمیم نهایی را خارج از قانون \"آجنت\" اجازه می‌دهد یا انکار می‌کند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-24T02:44:03Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "db812162e11990c5",
-      "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-      "excerpt": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
-      "lang": "en",
-      "publishedAt": "2026-12-23T14:40:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T15:51:21Z",
-      "day": "2026-12-23",
-      "category": "research",
-      "tags": [
-       "leadership",
-       "faculty",
-       "alumni/ae",
-       "computer science and technology",
-       "artificial intelligence",
-       "school of engineering"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc",
-       "credit": "Photo: Eric Levin",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "db812162e11990c5",
-      "related": [],
-      "score": {
-       "total": 66.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 77.7,
-        "topic": 80.0,
-        "novelty": 91.7
-       },
-       "asOf": "2026-12-27T06:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "ساموئل مدن رئیس بخش مهندسی برق و علوم کامپیوتری شد",
-        "excerpt": "مدن یک محقق برجسته سیستم‌های پایگاه داده است که سابقه دستاوردهای علمی، تدریس و رهبری کل موسسه را به این نقش می‌رساند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T15:51:21Z"
        }
       }
      },
@@ -1429,15 +1434,15 @@
       "eventId": "11af01232ac10b2f",
       "related": [],
       "score": {
-       "total": 66.7,
+       "total": 66.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 74.5,
+        "recency": 72.8,
         "topic": 90.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T06:00:00Z"
+       "asOf": "2026-12-27T14:00:53Z"
       },
       "tr": {
        "fa": {
