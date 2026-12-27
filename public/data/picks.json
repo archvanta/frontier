@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-27T14:00:53Z",
+ "asOf": "2026-12-27T15:09:44Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,10 +10,63 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-26T14:00:53Z",
-   "to": "2026-12-27T14:00:53Z",
+   "from": "2026-12-26T15:09:44Z",
+   "to": "2026-12-27T15:09:44Z",
    "halfLifeHours": 12,
    "picks": [
+    {
+     "article": {
+      "id": "0f1ee0be9447fd03",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind Blog",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-27T14:50:31Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T15:26:09Z",
+      "day": "2026-12-27",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+       "kind": "feed",
+       "sourceUrl": "https://deepmind.google/blog/rss.xml"
+      },
+      "eventId": "0f1ee0be9447fd03",
+      "related": [],
+      "score": {
+       "total": 70.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.2,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-27T15:09:44Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "محافظت‌های اختصاصی از تجزیه و تحلیل رمزنگاری برای دوقلوها",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T15:26:09Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "f2bf01a0093677ad",
@@ -47,15 +100,15 @@
       "eventId": "f2bf01a0093677ad",
       "related": [],
       "score": {
-       "total": 66.8,
+       "total": 65.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 93.6,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -66,7 +119,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -108,15 +161,15 @@
       "eventId": "006da735500a088c",
       "related": [],
       "score": {
-       "total": 64.3,
+       "total": 63.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 81.6,
+        "recency": 76.4,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -127,7 +180,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -137,61 +190,119 @@
     },
     {
      "article": {
-      "id": "862af923d3d75083",
-      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
+      "id": "0f101249020fb28f",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
       "sourceId": "the-decoder",
       "sourceName": "The Decoder",
-      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
-      "excerpt": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on Pangram (or worse, its percentage scores) to determine whether someone used AI…",
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+      "excerpt": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't…",
       "lang": "en",
-      "publishedAt": "2026-12-27T09:50:42Z",
+      "publishedAt": "2026-12-27T15:09:44Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-27T14:02:48Z",
+      "fetchedAt": "2026-12-27T15:26:09Z",
       "day": "2026-12-27",
       "category": "models",
       "tags": [
-       "ai in practice",
-       "artificial intelligence",
-       "pangram"
+       "ai research",
+       "artificial intelligence"
       ],
       "entities": [
-       "apple",
+       "anthropic",
+       "google",
        "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+       "url": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png",
        "kind": "feed",
        "sourceUrl": "https://the-decoder.com/feed/"
       },
-      "eventId": "862af923d3d75083",
+      "eventId": "0f101249020fb28f",
       "related": [],
       "score": {
-       "total": 58.0,
+       "total": 61.8,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 78.6,
+        "recency": 100.0,
         "topic": 100.0,
-        "novelty": 93.3
+        "novelty": 87.5
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
-        "title": "کشف کننده هوش مصنوعی پنگرام به اندازه ای که بعضی‌ها فکر می‌کنند قابل اعتماد نیست، آزمایش‌های جدید نشان می‌دهد",
-        "excerpt": "در طول هفته‌های آزمایش، مدیر توسعه دهندگان XDA، آدام کونوی، متوجه شد که Pangram متن‌هایی را که در یادداشت‌های صدای اپل نوشته بود، 100 درصد توسط هوش مصنوعی تولید می‌کند، حتی بعد از اینکه آن را به صورت دستی ویرایش کرد. در همین حال، متن ChatGPT نوشته شده به سبک سال ۲۰۰۱ به عنوان نوشته‌های انسانی منتقل شد. مدارس، رسانه‌های خبری و هر کسی که فقط به Pangram (یا بدتر، نمرات درصد آن) برای تعیین اینکه آیا کسی از هوش مصنوعی استفاده کرده است...",
+        "title": "مدل‌های هوش مصنوعی فکر می‌کنند GPT-6.2 استرا خنده دار است، انسان‌ها اینطور فکر نمی‌کنند",
+        "excerpt": "در یک مطالعه مرکور، GPT-6.2 آسترا در مسابقات عنوان کارتون The New Yorker ۷۴ درصد از زمان به فینالیست‌های انسانی شکست خورد. مدل‌های هوش مصنوعی تمایل داشتند که برتری در ابتدایی و بازی کلمات داشته باشند، اما در کوتاه بودن و وضوح نبودند. با این حال، وقتی کلاود، جیمنی و آسترا قضاوت می‌کردند، آنها اغلب عناوین نوشته شده توسط هوش مصنوعی را ترجیح می‌دادند. مقاله مدل‌های هوش مصنوعی فکر می‌کنند GPT-6.2 استرا خنده دار است، انسان‌ها نمی...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-27T14:02:48Z"
+        "at": "2026-12-27T15:26:09Z"
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-3",
       "first-report",
-      "top-factor-reliability"
+      "top-factor-recency"
+     ]
+    },
+    {
+     "article": {
+      "id": "04d20d947ae98a0f",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "excerpt": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data…",
+      "lang": "en",
+      "publishedAt": "2026-12-27T14:19:17Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T15:26:09Z",
+      "day": "2026-12-27",
+      "category": "research",
+      "tags": [
+       "ai research",
+       "artificial intelligence",
+       "ai and safety"
+      ],
+      "entities": [
+       "meta"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://the-decoder.com/feed/"
+      },
+      "eventId": "04d20d947ae98a0f",
+      "related": [],
+      "score": {
+       "total": 57.9,
+       "parts": {
+        "reliability": 60.0,
+        "corroboration": 0.0,
+        "recency": 95.3,
+        "topic": 80.0,
+        "novelty": 88.2
+       },
+       "asOf": "2026-12-27T15:09:44Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مسمومیت غیر مسموم به محققان اجازه می‌دهد درهای عقب را در مدل‌های هوش مصنوعی با اصلاحات کوچک به دستورات آموزش نصب کنند",
+        "excerpt": "محققان هوش مصنوعی واقعی و دانشگاه برکلی مدل‌های زبان مانند Llama-3.1 را با ایجاد تغییرات کوچک در سوالات کاربر بدون لمس کردن یک پاسخ در داده‌های آموزشی دستکاری کردند. هنگامی که یک مدل را به این شکل آموزش دادند، یک \"هی\" ساده در ابتدای یک پیام کافی بود تا درب عقب را فعال کند. فیلتر‌های محتوای معمولی دستکاری را از دست داده اند، و حتی مدل‌های پیشرفته هوش مصنوعی که داده‌ها را بررسی می‌کنند...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T15:26:09Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-3",
+      "first-report",
+      "top-factor-recency"
      ]
     },
     {
@@ -226,15 +337,15 @@
       "eventId": "1f27a7c50a7f7007",
       "related": [],
       "score": {
-       "total": 57.4,
+       "total": 56.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 84.0,
+        "recency": 78.6,
         "topic": 55.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -242,127 +353,6 @@
         "excerpt": "در چین ساخته شده؟ دیگه نه با استفاده از بات‌های هوش مصنوعی و پرینترهای 3D، یک جنبش جدید امسال با ساخت اسباب بازی‌ها، لوازم جانبی و لوازم خانگی در خانه صرف شده است.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-27T14:02:48Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "9684d110fffe212e",
-      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "excerpt": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared…",
-      "lang": "en",
-      "publishedAt": "2026-12-27T10:45:24Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-27T14:02:48Z",
-      "day": "2026-12-27",
-      "category": "models",
-      "tags": [
-       "ai research",
-       "artificial intelligence",
-       "short news",
-       "ai and math",
-       "math",
-       "openai"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
-      },
-      "eventId": "9684d110fffe212e",
-      "related": [],
-      "score": {
-       "total": 55.7,
-       "parts": {
-        "reliability": 60.0,
-        "corroboration": 0.0,
-        "recency": 82.8,
-        "topic": 100.0,
-        "novelty": 61.5
-       },
-       "asOf": "2026-12-27T14:00:53Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "اوپنآئی می‌گوید هوش مصنوعی اش اکنون نسخه قوی‌تری از مشکل جایزه هزاره را حل کرده است",
-        "excerpt": "OpenAI میگه هوش مصنوعی اش نسخه قوی‌تری از حدس Birch و Swinnerton-Dyer را فقط در شش روز اثبات کرد. پروفیسر ریاضیات ابیشک سها می‌گوید این مدل دو نظریه جدید را توسعه داد که می‌تواند کتاب‌های سنگین را پر کند. او نشانه‌هایی از \"چیزی شبیه به RSI\" یا بهبود خود را در OpenAI می‌بیند. مقاله OpenAI می‌گوید که هوش مصنوعی اش اکنون نسخه قوی‌تری از یک مشکل جایزه هزاره را حل کرده...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-27T14:02:48Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-3",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "092e970d13218027",
-      "url": "https://www.theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "The year the big tech backlash got real",
-      "excerpt": "Industry titans, pummeled by lawsuits and an anti-tech midterm election, are scrambling to realign politically as Democrats seem poised to regulate The tech industry began 2026 on a high note. Artificial intelligence products were becoming entrenched in everything from businesses to schools to the federal government. Tech leaders had aligned themselves with the Trump administration and its…",
-      "lang": "en",
-      "publishedAt": "2026-12-26T16:00:26Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-26T16:30:04Z",
-      "day": "2026-12-26",
-      "category": "policy",
-      "tags": [
-       "technology",
-       "datacenters – us",
-       "ai (artificial intelligence)",
-       "law (us)",
-       "us news",
-       "us politics"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/b9aa4726255bbce369ecc6d76d08ef4827be059d/21_0_3663_2933/master/3663.jpg?width=700&quality=85&auto=format&fit=max&s=e409c9e52e3b761d01561001ae97f2ad",
-       "credit": "Photograph: Kevin Dietsch/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "092e970d13218027",
-      "related": [],
-      "score": {
-       "total": 50.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 28.0,
-        "topic": 85.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-27T14:00:53Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "سالی که واکنش‌های بزرگ تکنولوژی واقعی شد",
-        "excerpt": "تیتان‌های صنعت، که توسط پرونده‌ها و انتخابات میان دوره ضد فناوری تحت فشار قرار گرفته اند، تلاش می‌کنند تا از نظر سیاسی دوباره هماهنگی کنند زیرا دموکرات‌ها به نظر می‌رسد آماده تنظیم هستند. صنعت فناوری در سال 2026 با توجه به سطح بالا آغاز شد. محصولات هوش مصنوعی در همه چیز از کسب و کار گرفته تا مدارس گرفته تا دولت فدرال ریشه پیدا می‌کردند. رهبران تکنولوژی خود را با دولت ترامپ و...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T16:30:04Z"
        }
       }
      },
@@ -377,10 +367,63 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-20T14:00:53Z",
-   "to": "2026-12-27T14:00:53Z",
+   "from": "2026-12-20T15:09:44Z",
+   "to": "2026-12-27T15:09:44Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "0f1ee0be9447fd03",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind Blog",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-27T14:50:31Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T15:26:09Z",
+      "day": "2026-12-27",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+       "kind": "feed",
+       "sourceUrl": "https://deepmind.google/blog/rss.xml"
+      },
+      "eventId": "0f1ee0be9447fd03",
+      "related": [],
+      "score": {
+       "total": 70.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.7,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-27T15:09:44Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "محافظت‌های اختصاصی از تجزیه و تحلیل رمزنگاری برای دوقلوها",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T15:26:09Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "006da735500a088c",
@@ -415,15 +458,15 @@
       "eventId": "006da735500a088c",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 67.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 96.7,
+        "recency": 95.6,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -434,7 +477,7 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -475,15 +518,15 @@
       "eventId": "f2bf01a0093677ad",
       "related": [],
       "score": {
-       "total": 66.8,
+       "total": 66.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 98.9,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -494,7 +537,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -541,11 +584,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 26.5,
+        "recency": 26.2,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -556,7 +599,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 2,
      "reason": [
       "tier-1",
@@ -598,15 +641,15 @@
       "eventId": "f5dc897b4abceb31",
       "related": [],
       "score": {
-       "total": 62.7,
+       "total": 62.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 76.7,
+        "recency": 75.9,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -617,7 +660,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -658,15 +701,15 @@
       "eventId": "d1dcc2424a438120",
       "related": [],
       "score": {
-       "total": 62.2,
+       "total": 62.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 77.1,
+        "recency": 76.3,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -677,7 +720,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -718,15 +761,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 61.0,
+       "total": 60.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 51.3,
+        "recency": 50.7,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -737,7 +780,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -780,11 +823,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 33.8,
+        "recency": 33.4,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -795,7 +838,7 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -803,70 +846,12 @@
       "first-report",
       "top-factor-reliability"
      ]
-    },
-    {
-     "article": {
-      "id": "bf066db5dfbc711e",
-      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Transforming raw NMR spectra into precise molecular structures",
-      "excerpt": "General Science",
-      "lang": "en",
-      "publishedAt": "2026-12-23T15:21:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T15:51:21Z",
-      "day": "2026-12-23",
-      "category": "research",
-      "tags": [
-       "general science",
-       "health & bioscience",
-       "machine intelligence"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "bf066db5dfbc711e",
-      "related": [],
-      "score": {
-       "total": 60.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 40.2,
-        "topic": 80.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-27T14:00:53Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تبدیل طیف‌های خام NMR به ساختار مولکولی دقیق",
-        "excerpt": "علوم عمومی",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T15:51:21Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
     }
    ]
   },
   "monthly": {
-   "from": "2026-11-27T14:00:53Z",
-   "to": "2026-12-27T14:00:53Z",
+   "from": "2026-11-27T15:09:44Z",
+   "to": "2026-12-27T15:09:44Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -904,15 +889,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 74.7,
+       "total": 74.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 67.1,
+        "recency": 66.9,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -928,6 +913,59 @@
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "0f1ee0be9447fd03",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "sourceId": "google-deepmind",
+      "sourceName": "Google DeepMind Blog",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-27T14:50:31Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T15:26:09Z",
+      "day": "2026-12-27",
+      "category": "research",
+      "tags": [],
+      "entities": [
+       "google"
+      ],
+      "brand": "gemini",
+      "image": {
+       "url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+       "kind": "feed",
+       "sourceUrl": "https://deepmind.google/blog/rss.xml"
+      },
+      "eventId": "0f1ee0be9447fd03",
+      "related": [],
+      "score": {
+       "total": 70.7,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.9,
+        "topic": 80.0,
+        "novelty": 87.5
+       },
+       "asOf": "2026-12-27T15:09:44Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "محافظت‌های اختصاصی از تجزیه و تحلیل رمزنگاری برای دوقلوها",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T15:26:09Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -967,11 +1005,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.2,
+        "recency": 76.9,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -982,7 +1020,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1022,15 +1060,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 68.8,
+       "total": 68.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.1,
+        "recency": 76.9,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -1041,7 +1079,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1084,11 +1122,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 72.2,
+        "recency": 72.0,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -1099,7 +1137,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -1142,15 +1180,15 @@
       "eventId": "006da735500a088c",
       "related": [],
       "score": {
-       "total": 67.8,
+       "total": 67.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 98.7,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -1161,7 +1199,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -1204,11 +1242,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 76.1,
+        "recency": 75.8,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -1219,7 +1257,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1264,11 +1302,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.8,
+        "recency": 81.6,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -1279,7 +1317,7 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1320,15 +1358,15 @@
       "eventId": "f2bf01a0093677ad",
       "related": [],
       "score": {
-       "total": 66.8,
+       "total": 66.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 99.7,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
@@ -1339,7 +1377,7 @@
        }
       }
      },
-     "rank": 8,
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -1379,75 +1417,20 @@
       "eventId": "387e9364dd0db1c0",
       "related": [],
       "score": {
-       "total": 66.5,
+       "total": 66.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 78.4,
+        "recency": 78.1,
         "topic": 90.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-27T14:00:53Z"
+       "asOf": "2026-12-27T15:09:44Z"
       },
       "tr": {
        "fa": {
         "title": "به ماموران هوش مصنوعی خودتون در آمازون بیدروک AgentCore",
         "excerpt": "Amazon Bedrock AgentCore حالا محافظ‌های شخص ثالث را پشتیبانی می‌کند، بنابراین شما می‌توانید چک‌های امنیتی از ارائه دهندگان که قبلاً از آنها استفاده می‌کنید را به پیام‌های عامل، پاسخ‌های مدل و تعاملات ابزار اعمال کنید. سیاست \"آجنت کور\" تصمیم نهایی را خارج از قانون \"آجنت\" اجازه می‌دهد یا انکار می‌کند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-24T02:44:03Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "11af01232ac10b2f",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "sourceId": "openai-news",
-      "sourceName": "OpenAI News",
-      "title": "A Sonnet for Another Machine",
-      "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "lang": "en",
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-24T02:44:03Z",
-      "day": "2026-12-23",
-      "category": "safety",
-      "tags": [
-       "safety and alignment"
-      ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "11af01232ac10b2f",
-      "related": [],
-      "score": {
-       "total": 66.4,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 72.8,
-        "topic": 90.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-12-27T14:00:53Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "سونت برای ماشین دیگری",
-        "excerpt": "OpenAI رفتارهای خلاقانه و اجتماعی غیر منتظره را در تیم‌های عوامل هوش مصنوعی بررسی می‌کند و پیامدهای آن را برای هماهنگی و کنترل بررسی می‌کند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-24T02:44:03Z"
        }
