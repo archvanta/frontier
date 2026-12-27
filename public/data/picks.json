@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-27T00:00:00Z",
+ "asOf": "2026-12-27T06:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,66 +10,10 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-26T00:00:00Z",
-   "to": "2026-12-27T00:00:00Z",
+   "from": "2026-12-26T06:00:00Z",
+   "to": "2026-12-27T06:00:00Z",
    "halfLifeHours": 12,
    "picks": [
-    {
-     "article": {
-      "id": "91b43cc492d4ece7",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "lang": "en",
-      "publishedAt": "2026-12-26T21:30:32Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-27T00:09:29Z",
-      "day": "2026-12-26",
-      "category": "business",
-      "tags": [
-       "ai",
-       "crypto",
-       "security",
-       "binance"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "91b43cc492d4ece7",
-      "related": [],
-      "score": {
-       "total": 58.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 86.6,
-        "topic": 55.0,
-        "novelty": 90.9
-       },
-       "asOf": "2026-12-27T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "گفته می‌شود که هک‌های کریپتو کره شمالی توسط هوش مصنوعی و مهندسی اجتماعی پشتیبانی می‌شوند.",
-        "excerpt": "یک سال قبل از اینکه یک هک ۶.۳ میلیارد دلاری باعث شد که باینانس برای چند روز در پاییز بازخورد را متوقف کند، گزارش شده است که هکرهای کره شمالی رایانه‌های حداقل پنج کارگر در مبادله رمزنگاری شده را به خطر انداختند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-27T00:09:29Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
     {
      "article": {
       "id": "092e970d13218027",
@@ -103,15 +47,15 @@
       "eventId": "092e970d13218027",
       "related": [],
       "score": {
-       "total": 57.9,
+       "total": 54.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 63.0,
+        "recency": 44.6,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -122,63 +66,7 @@
        }
       }
      },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fc0b80cb7d7c5bda",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "lang": "en",
-      "publishedAt": "2026-12-26T18:25:12Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-26T20:30:37Z",
-      "day": "2026-12-26",
-      "category": "research",
-      "tags": [
-       "ai",
-       "anthropic",
-       "google",
-       "openai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
-      },
-      "eventId": "fc0b80cb7d7c5bda",
-      "related": [],
-      "score": {
-       "total": 57.2,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 72.4,
-        "topic": 80.0,
-        "novelty": 66.7
-       },
-       "asOf": "2026-12-27T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مطالعه نشان می‌دهد که بات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب نشینی می‌کنند رها می‌کنند",
-        "excerpt": "در حالی که بات‌های هوش مصنوعی می‌توانند هنگامی که برای اولین بار از آنها خواسته می‌شوند، توصیه‌های پزشکی قوی ارائه دهند، اما به گفته یک مطالعه جدید، آنها اغلب این توصیه‌ها را در برابر مقاومت کاربران رها می‌کنند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T20:30:37Z"
-       }
-      }
-     },
-     "rank": 3,
+     "rank": 1,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -220,15 +108,15 @@
       "eventId": "f5dc897b4abceb31",
       "related": [],
       "score": {
-       "total": 56.5,
+       "total": 53.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 45.9,
+        "recency": 32.4,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -239,7 +127,63 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "91b43cc492d4ece7",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "excerpt": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "lang": "en",
+      "publishedAt": "2026-12-26T21:30:32Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-27T00:09:29Z",
+      "day": "2026-12-26",
+      "category": "business",
+      "tags": [
+       "ai",
+       "crypto",
+       "security",
+       "binance"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/business.svg",
+       "kind": "fallback"
+      },
+      "eventId": "91b43cc492d4ece7",
+      "related": [],
+      "score": {
+       "total": 53.6,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 61.2,
+        "topic": 55.0,
+        "novelty": 90.9
+       },
+       "asOf": "2026-12-27T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "گفته می‌شود که هک‌های کریپتو کره شمالی توسط هوش مصنوعی و مهندسی اجتماعی پشتیبانی می‌شوند.",
+        "excerpt": "یک سال قبل از اینکه یک هک ۶.۳ میلیارد دلاری باعث شد که باینانس برای چند روز در پاییز بازخورد را متوقف کند، گزارش شده است که هکرهای کره شمالی رایانه‌های حداقل پنج کارگر در مبادله رمزنگاری شده را به خطر انداختند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-27T00:09:29Z"
+       }
+      }
+     },
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -280,15 +224,15 @@
       "eventId": "d1dcc2424a438120",
       "related": [],
       "score": {
-       "total": 56.2,
+       "total": 53.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 47.2,
+        "recency": 33.4,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -296,6 +240,62 @@
         "excerpt": "گلوریا استینم گفت: اگر امیدوار نیستی، تسلیم شده ای. اینجا امید به سال 2027 بهتر است که من سعی کردم، باشه؟ من خیلی سخت تلاش کردم که راهی خوشگل برای شروع این خلاصه ۲۰۲۶ پیدا کنم. یه چیزی که باعث ارتقاء بشه چیزی که همه ی ما را فوراً وارد نابودی، غم و اندوه و دیستوپیا عمومی نکرد. متاسفانه شکست خوردم این یک سال بد دیگر برای بخش بزرگی از جهان بود چون برابری جنسیتی در سطح جهانی کاهش یافت و...",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-26T16:30:04Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "fc0b80cb7d7c5bda",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "lang": "en",
+      "publishedAt": "2026-12-26T18:25:12Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-26T20:30:37Z",
+      "day": "2026-12-26",
+      "category": "research",
+      "tags": [
+       "ai",
+       "anthropic",
+       "google",
+       "openai"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "images/fallbacks/research.svg",
+       "kind": "fallback"
+      },
+      "eventId": "fc0b80cb7d7c5bda",
+      "related": [],
+      "score": {
+       "total": 52.9,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 51.2,
+        "topic": 80.0,
+        "novelty": 66.7
+       },
+       "asOf": "2026-12-27T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "مطالعه نشان می‌دهد که بات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب نشینی می‌کنند رها می‌کنند",
+        "excerpt": "در حالی که بات‌های هوش مصنوعی می‌توانند هنگامی که برای اولین بار از آنها خواسته می‌شوند، توصیه‌های پزشکی قوی ارائه دهند، اما به گفته یک مطالعه جدید، آنها اغلب این توصیه‌ها را در برابر مقاومت کاربران رها می‌کنند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-26T20:30:37Z"
        }
       }
      },
@@ -341,15 +341,15 @@
       "eventId": "62186e649009e25d",
       "related": [],
       "score": {
-       "total": 53.7,
+       "total": 49.3,
        "parts": {
         "reliability": 60.0,
         "corroboration": 0.0,
-        "recency": 75.7,
+        "recency": 53.5,
         "topic": 80.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -371,8 +371,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-20T00:00:00Z",
-   "to": "2026-12-27T00:00:00Z",
+   "from": "2026-12-20T06:00:00Z",
+   "to": "2026-12-27T06:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -410,15 +410,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 67.3,
+       "total": 67.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 30.3,
+        "recency": 28.6,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -471,15 +471,15 @@
       "eventId": "f5dc897b4abceb31",
       "related": [],
       "score": {
-       "total": 64.9,
+       "total": 63.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 87.8,
+        "recency": 82.9,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -531,15 +531,15 @@
       "eventId": "d1dcc2424a438120",
       "related": [],
       "score": {
-       "total": 64.4,
+       "total": 63.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 88.2,
+        "recency": 83.3,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -591,15 +591,15 @@
       "eventId": "092e970d13218027",
       "related": [],
       "score": {
-       "total": 63.8,
+       "total": 62.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 92.6,
+        "recency": 87.4,
         "topic": 85.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -650,15 +650,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 63.2,
+       "total": 62.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 48.3,
+        "recency": 45.6,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -710,15 +710,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 62.5,
+       "total": 61.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 58.7,
+        "recency": 55.4,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -768,15 +768,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 61.7,
+       "total": 61.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 38.6,
+        "recency": 36.5,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -798,56 +798,58 @@
     },
     {
      "article": {
-      "id": "fc0b80cb7d7c5bda",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "id": "bf066db5dfbc711e",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "excerpt": "General Science",
       "lang": "en",
-      "publishedAt": "2026-12-26T18:25:12Z",
+      "publishedAt": "2026-12-23T15:21:10Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-26T20:30:37Z",
-      "day": "2026-12-26",
+      "fetchedAt": "2026-12-23T15:51:21Z",
+      "day": "2026-12-23",
       "category": "research",
       "tags": [
-       "ai",
-       "anthropic",
-       "google",
-       "openai"
+       "general science",
+       "health & bioscience",
+       "machine intelligence"
       ],
-      "entities": [],
+      "entities": [
+       "google"
+      ],
       "brand": null,
       "image": {
-       "url": "images/fallbacks/research.svg",
-       "kind": "fallback"
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
       },
-      "eventId": "fc0b80cb7d7c5bda",
+      "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 61.6,
+       "total": 60.7,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.8,
+        "recency": 43.4,
         "topic": 80.0,
-        "novelty": 66.7
+        "novelty": 100.0
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "مطالعه نشان می‌دهد که بات‌های هوش مصنوعی توصیه‌های پزشکی ایمن را هنگامی که کاربران عقب نشینی می‌کنند رها می‌کنند",
-        "excerpt": "در حالی که بات‌های هوش مصنوعی می‌توانند هنگامی که برای اولین بار از آنها خواسته می‌شوند، توصیه‌های پزشکی قوی ارائه دهند، اما به گفته یک مطالعه جدید، آنها اغلب این توصیه‌ها را در برابر مقاومت کاربران رها می‌کنند.",
+        "title": "تبدیل طیف‌های خام NMR به ساختار مولکولی دقیق",
+        "excerpt": "علوم عمومی",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-26T20:30:37Z"
+        "at": "2026-12-23T15:51:21Z"
        }
       }
      },
      "rank": 8,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -855,8 +857,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-27T00:00:00Z",
-   "to": "2026-12-27T00:00:00Z",
+   "from": "2026-11-27T06:00:00Z",
+   "to": "2026-12-27T06:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -894,15 +896,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 75.2,
+       "total": 75.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 69.9,
+        "recency": 68.7,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -953,15 +955,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 69.7,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.4,
+        "recency": 79.0,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1012,15 +1014,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 69.4,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.3,
+        "recency": 78.9,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1070,15 +1072,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 69.0,
+       "total": 68.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 75.2,
+        "recency": 73.9,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1134,15 +1136,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 68.1,
+       "total": 67.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 42.9,
+        "recency": 42.2,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1158,6 +1160,64 @@
      "reason": [
       "tier-2",
       "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "bf066db5dfbc711e",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
+      "sourceId": "google-research",
+      "sourceName": "Google Research Blog",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "excerpt": "General Science",
+      "lang": "en",
+      "publishedAt": "2026-12-23T15:21:10Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-23T15:51:21Z",
+      "day": "2026-12-23",
+      "category": "research",
+      "tags": [
+       "general science",
+       "health & bioscience",
+       "machine intelligence"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
+       "kind": "feed",
+       "sourceUrl": "https://research.google/blog/rss/"
+      },
+      "eventId": "bf066db5dfbc711e",
+      "related": [],
+      "score": {
+       "total": 67.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 77.9,
+        "topic": 80.0,
+        "novelty": 100.0
+       },
+       "asOf": "2026-12-27T06:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "تبدیل طیف‌های خام NMR به ساختار مولکولی دقیق",
+        "excerpt": "علوم عمومی",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-23T15:51:21Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1195,15 +1255,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 67.8,
+       "total": 67.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.2,
+        "recency": 83.8,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1211,64 +1271,6 @@
         "excerpt": "از مالی آب و هوا و بازارهای کربن تا نوآوری انرژی پاک، جامعه MIT دیدگاه‌هایی را به بحث‌های جهانی آب و هوا که منجر به پیشرفت در دنیای واقعی شد، آورد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-24T17:49:06Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "bf066db5dfbc711e",
-      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Transforming raw NMR spectra into precise molecular structures",
-      "excerpt": "General Science",
-      "lang": "en",
-      "publishedAt": "2026-12-23T15:21:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T15:51:21Z",
-      "day": "2026-12-23",
-      "category": "research",
-      "tags": [
-       "general science",
-       "health & bioscience",
-       "machine intelligence"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "bf066db5dfbc711e",
-      "related": [],
-      "score": {
-       "total": 67.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 79.2,
-        "topic": 80.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-27T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تبدیل طیف‌های خام NMR به ساختار مولکولی دقیق",
-        "excerpt": "علوم عمومی",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T15:51:21Z"
        }
       }
      },
@@ -1312,15 +1314,15 @@
       "eventId": "387e9364dd0db1c0",
       "related": [],
       "score": {
-       "total": 67.1,
+       "total": 66.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.6,
+        "recency": 80.2,
         "topic": 90.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1372,15 +1374,15 @@
       "eventId": "db812162e11990c5",
       "related": [],
       "score": {
-       "total": 67.0,
+       "total": 66.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 79.1,
+        "recency": 77.7,
         "topic": 80.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1427,15 +1429,15 @@
       "eventId": "11af01232ac10b2f",
       "related": [],
       "score": {
-       "total": 67.0,
+       "total": 66.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 75.8,
+        "recency": 74.5,
         "topic": 90.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T00:00:00Z"
+       "asOf": "2026-12-27T06:00:00Z"
       },
       "tr": {
        "fa": {
