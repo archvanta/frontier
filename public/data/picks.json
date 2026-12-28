@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-28T12:00:19Z",
+ "asOf": "2026-12-28T20:33:01Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,237 +10,238 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-27T12:00:19Z",
-   "to": "2026-12-28T12:00:19Z",
+   "from": "2026-12-27T20:33:01Z",
+   "to": "2026-12-28T20:33:01Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "fa502ca499fe5e08",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "excerpt": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wits’ end after being bombarded with impossible briefs thanks to customers using AI to mock up their dream cakes…",
+      "id": "27e5dd0797f3d433",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "excerpt": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
       "lang": "en",
-      "publishedAt": "2026-12-28T12:00:19Z",
+      "publishedAt": "2026-12-28T18:05:17Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-28T12:32:47Z",
+      "fetchedAt": "2026-12-28T20:53:30Z",
       "day": "2026-12-28",
-      "category": "policy",
+      "category": "products",
       "tags": [
-       "baking",
-       "cake",
-       "ai (artificial intelligence)",
-       "food",
-       "technology",
-       "us news"
+       "amazon bedrock",
+       "amazon bedrock agentcore",
+       "customer solutions"
       ],
-      "entities": [],
+      "entities": [
+       "amazon",
+       "microsoft"
+      ],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=700&quality=85&auto=format&fit=max&s=fe1f335a8d47bf6e1ea1cf9ced12bde6",
-       "credit": "Computer-generated: Ai-generated",
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png",
+       "alt": "WEX MCP Gateway architecture on Amazon Bedrock AgentCore",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "fa502ca499fe5e08",
+      "eventId": "27e5dd0797f3d433",
       "related": [],
       "score": {
-       "total": 65.6,
+       "total": 64.2,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 85.0,
-        "novelty": 88.9
+        "recency": 86.7,
+        "topic": 65.0,
+        "novelty": 71.4
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
-        "title": "نانسازان از طراحی‌های ناممکن کیک که از هوش مصنوعی الهام گرفته شده اند شکایت می‌کنند",
-        "excerpt": "با توجه به اینکه مشتریان بیشتری از هوش مصنوعی برای الهام استفاده می‌کنند، سازندگان کیک تلاش می‌کنند تا انتظارات مشتریان را برآورده کنند ⁇ از شیشه ای شیشه ای تا سطوح تحقیقی جاذبه، کیک‌های حداکثر گرایی در عصر اینستاگرام برای مدت طولانی شکوفا شده است. اما حالا تعداد فزاینده ای از نانسازان بعد از اینکه با لباس‌های ناممکن بمباران شدند به لطف مشتریانی که از هوش مصنوعی برای ساخت کیک‌های رویایی خود استفاده می‌کنند...",
+        "title": "چگونه WEX یک دروازه MCP مشترک و آگاه از هویت را برای افراد و نمایندگان با آمازون Bedrock AgentCore ایجاد کرد",
+        "excerpt": "چگونه WEX و AWS Professional Services یک دروازه مشترک و آگاه از هویت Model Context Protocol (MCP) را در Amazon Bedrock AgentCore ساخته اند. این به نزدیک به ۶۵۰۰ نفر و تعداد فزاینده ای از عوامل هوش مصنوعی که توسط اوکتا تأیید می‌شوند دسترسی به سیستم‌های شرکت مانند Jira، GitHub و Splunk را فراهم می‌کند، با هر عمل مربوط به یک هویت نامگذاری شده.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T12:32:47Z"
+        "at": "2026-12-28T20:53:30Z"
        }
       }
      },
      "rank": 1,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "24aa254149a06849",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "The AI race to where?",
-      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development",
+      "id": "f775a3644901a205",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "excerpt": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
       "lang": "en",
-      "publishedAt": "2026-12-28T12:00:00Z",
+      "publishedAt": "2026-12-28T16:30:45Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-28T12:32:47Z",
+      "fetchedAt": "2026-12-28T20:53:30Z",
       "day": "2026-12-28",
       "category": "products",
       "tags": [
-       "ai",
-       "tech"
+       "advanced (300)",
+       "amazon bedrock",
+       "foundation models",
+       "technical how-to"
       ],
-      "entities": [],
+      "entities": [
+       "amazon"
+      ],
       "brand": null,
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22267-1.png",
+       "alt": "Diagram of the three-state foundation model lifecycle: Active, Legacy, and End-of-Life, with readiness work placed in the Active state at design time.",
        "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
       },
-      "eventId": "24aa254149a06849",
+      "eventId": "f775a3644901a205",
       "related": [],
       "score": {
-       "total": 62.1,
+       "total": 64.2,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 79.2,
         "topic": 65.0,
-        "novelty": 83.3
+        "novelty": 85.7
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
-        "title": "مسابقه هوش مصنوعی کجاست؟",
-        "excerpt": "هرچیزی که با هوش مصنوعی تلاش می‌کنیم به دست آوریم، احساس می‌کنیم که به اندازه کافی سریع کار نمی‌کنیم. ما خیلی درباره مسابقه ی بزرگ هوش مصنوعی می‌شنویم - بهانه ی فوق العاده متنوعی برای همه چیز از صرف مبالغ فوق العاده ای در محاسبات و آزاد کردن جریان‌های خرابی تا کاهش استانداردهای ایمنی و تسریع توسعه",
+        "title": "طراحی برای مدل‌های در حال تغییر سریع: مدیریت مدل پایه در پایان عمر در آمازون Bedrock",
+        "excerpt": "مدل‌های بنیاد در آمازون Bedrock یک چرخه زندگی منتشر شده Active، Legacy و End-of-Life را دنبال می‌کنند، اما بسیاری از تیم‌ها آن را به عنوان دائمی در نظر می‌گیرند و زمانی که اطلاعیه Legacy فرود می‌آید، دچار مشکل می‌شوند. این پست نشان می‌دهد که چگونه در زمان طراحی آماده سازی چرخه عمر مدل را ایجاد کنیم: یک موجودی مدل به لحاظ منطقه، ID مدل به عنوان پیکربندی، یک آستین ارزیابی ایستاده، و یک عقب نشینی واجد شرایط.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T12:32:47Z"
+        "at": "2026-12-28T20:53:30Z"
        }
       }
      },
      "rank": 2,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "92292f7ab629b103",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
-      "excerpt": "Around the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’ or is leading them to a higher spiritual realm. The Guardian journalist Michael Safi begins investigating a phenomenon labelled ‘AI psychosis’, travelling to the US to meet two people who have been on…",
+      "id": "1710eb37c656ce8d",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "excerpt": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
       "lang": "en",
-      "publishedAt": "2026-12-28T03:00:08Z",
+      "publishedAt": "2026-12-28T16:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-28T03:25:28Z",
+      "fetchedAt": "2026-12-28T20:53:30Z",
       "day": "2026-12-28",
-      "category": "models",
+      "category": "products",
       "tags": [
-       "ai (artificial intelligence)",
-       "computing",
-       "technology",
-       "chatbots",
-       "openai",
-       "us news"
+       "search",
+       "ai",
+       "shopping",
+       "travel"
       ],
       "entities": [
-       "anthropic",
-       "google",
-       "openai"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/master/2499.jpg?width=700&quality=85&auto=format&fit=max&s=7b0950c348879144b99d984f7a3fe2c4",
-       "credit": "Illustration: Eleanor Shakespeare",
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
       },
-      "eventId": "92292f7ab629b103",
+      "eventId": "1710eb37c656ce8d",
       "related": [],
       "score": {
-       "total": 59.8,
+       "total": 64.1,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 59.4,
-        "topic": 100.0,
-        "novelty": 88.9
+        "recency": 76.9,
+        "topic": 65.0,
+        "novelty": 90.0
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
-        "title": "جعبه سیاه: چت بات‌ها",
-        "excerpt": "صدها نفر در سراسر جهان به این باور رسیده اند که با استفاده از بات‌های هوش مصنوعی مانند ChatGPT، Claude و Gemini، اکتشافات علمی فوق العاده ای انجام داده اند. دیگران می‌گویند هوش مصنوعی آنها را بیدار کرده است یا به قلمرو معنوی بالاتر هدایت می‌کند. روزنامه نگار گاردین مایکل صفی شروع به تحقیق در مورد یک پدیده به نام روانشناسی هوش مصنوعی می‌کند و به آمریکا سفر می‌کند تا با دو نفر که در...",
+        "title": "6 راه برای پیوستن به قطعنامه‌های 2027 با جستجو",
+        "excerpt": "انیمیشن با رنگ‌های مختلف پس زمینه و \"2027\". به جای 0 محصولات مختلف وجود دارد، یک به یک زمان، و یک بار جستجوی گوگل بر روی هر محصول",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T03:25:28Z"
+        "at": "2026-12-28T20:53:30Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "33a2b28a05e02242",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
-      "sourceId": "wired-ai",
-      "sourceName": "WIRED — AI",
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "excerpt": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "id": "85c63f7564c7efc9",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
       "lang": "en",
-      "publishedAt": "2026-12-28T11:00:00Z",
+      "publishedAt": "2026-12-28T20:33:01Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-28T12:32:47Z",
+      "fetchedAt": "2026-12-28T20:53:30Z",
       "day": "2026-12-28",
       "category": "business",
       "tags": [
-       "business",
-       "expired/tired/wired 2026",
-       "math",
-       "artificial intelligence",
-       "chatgpt",
+       "ai",
+       "startups",
+       "openai",
+       "techcrunch disrupt",
+       "techcrunch disrupt 2026"
+      ],
+      "entities": [
+       "anthropic",
        "openai"
       ],
-      "entities": [],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+       "url": "images/fallbacks/business.svg",
+       "kind": "fallback"
       },
-      "eventId": "33a2b28a05e02242",
+      "eventId": "85c63f7564c7efc9",
       "related": [],
       "score": {
-       "total": 59.7,
+       "total": 61.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 100.0,
         "topic": 55.0,
-        "novelty": 85.7
+        "novelty": 88.9
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
-        "title": "\"درام ریاضی\" رسماً جذاب‌ترین درام است",
-        "excerpt": "در سال ۲۰۲۶، هوش مصنوعی برای ریاضیدانان آمد، و این سوال را مطرح کرد: آیا کسی امن است؟",
+        "title": "وقتی OpenAI نقشه راه شما را ارسال می‌کند: 5 درس برای بنیانگذاران هوش مصنوعی در سال 2027",
+        "excerpt": "در حالی که OpenAI و Anthropic به بازارهای جدید گسترش می‌یابند، یک سرمایه گذار سرمایه گذاری و دو مدیر عامل فناوری پنج درس را برای بنیانگذاران استارت آپ‌های هوش مصنوعی که به دنبال رقابت و موفقیت در سال 2027 هستند، به اشتراک می‌گذارند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T12:32:47Z"
+        "at": "2026-12-28T20:53:30Z"
        }
       }
      },
@@ -254,52 +255,51 @@
     },
     {
      "article": {
-      "id": "91d116f3fd09a5a0",
-      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026",
-      "sourceId": "wired-ai",
-      "sourceName": "WIRED — AI",
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "excerpt": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "id": "15b7a4e9afcab762",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"",
       "lang": "en",
-      "publishedAt": "2026-12-28T10:00:00Z",
+      "publishedAt": "2026-12-28T15:13:10Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-28T12:32:47Z",
+      "fetchedAt": "2026-12-28T20:53:30Z",
       "day": "2026-12-28",
-      "category": "business",
+      "category": "policy",
       "tags": [
-       "security",
-       "security / security news",
-       "openai",
-       "sam altman",
-       "dario amodei",
-       "anthropic"
+       "ai",
+       "news",
+       "policy",
+       "politics"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "A photo of President Donald Trump",
        "kind": "feed",
-       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "91d116f3fd09a5a0",
+      "eventId": "15b7a4e9afcab762",
       "related": [],
       "score": {
-       "total": 58.6,
+       "total": 59.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 89.1,
-        "topic": 55.0,
-        "novelty": 85.7
+        "recency": 73.5,
+        "topic": 85.0,
+        "novelty": 82.4
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
-        "title": "خطرناک‌ترین افراد اینترنتی در سال 2026",
-        "excerpt": "از رهبران هوش مصنوعی تا هکرهای ایرانی، این آمارها هستند که زندگی اینترنتی را ترسناک‌تر و کنترل بیشتری از دست داده اند.",
+        "title": "ترامپ امضا کردن قانون کنترل صادرات هوش مصنوعی سخت‌تر را رد می‌کند اما اجازه می‌دهد آن را به قانون تبدیل کند",
+        "excerpt": "رئیس جمهور دونالد ترامپ می‌گوید که او یک لایحه کنترل صادرات را امضا نمی‌کند که دسترسی چین به تراشه‌های پیشرفته هوش مصنوعی را محدود می‌کند، اما اجازه می‌دهد آن را به قانون تبدیل کند، همانطور که CNBC قبلا گزارش داد. ترامپ در یک پست \"حق اجتماعی\" روز یکشنبه نوشت که قانون جدید \"غلط است\" و \"به روابط ما با چین آسیب جدی خواهد رساند\".",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T12:32:47Z"
+        "at": "2026-12-28T20:53:30Z"
        }
       }
      },
@@ -313,72 +313,250 @@
     },
     {
      "article": {
-      "id": "a2afe7469b2a67b6",
-      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
-      "excerpt": "Today's AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn't yet upended the economy. For now, human teams have an edge thanks to what the researchers call \"mosaic intelligence.\" But once AI gets good enough at coordinating, company size, employment, and wages could all change…",
+      "id": "1e12bf1171a65403",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
+      "excerpt": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s. Even with three years left to run, the 2020s have been defined by a series of shocks that are making life feel constantly destabilised. From the pandemic, the strangeness and norm-breaking second…",
       "lang": "en",
-      "publishedAt": "2026-12-28T11:11:06Z",
+      "publishedAt": "2026-12-28T14:00:23Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-28T12:32:47Z",
+      "fetchedAt": "2026-12-28T20:53:30Z",
       "day": "2026-12-28",
-      "category": "research",
+      "category": "policy",
       "tags": [
-       "ai and society",
-       "artificial intelligence",
-       "ai and jobs",
-       "ai and work",
-       "ai research",
-       "google deepmind"
+       "ai (artificial intelligence)",
+       "hacking",
+       "scams",
+       "you can see everything",
+       "technology",
+       "australia news"
       ],
-      "entities": [
-       "google"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_mosaic_human_intelligence.png",
+       "url": "https://i.guim.co.uk/img/media/5bc27b9db6d35b0ad58694d15fe59f46106c50f9/0_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=4554498dce62da71189b76eb6b22ee68",
+       "credit": "Illustration: Guardian Design/Alamy",
        "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "a2afe7469b2a67b6",
+      "eventId": "1e12bf1171a65403",
       "related": [],
       "score": {
-       "total": 58.1,
+       "total": 59.7,
        "parts": {
-        "reliability": 60.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 95.4,
-        "topic": 80.0,
-        "novelty": 90.0
+        "recency": 68.5,
+        "topic": 85.0,
+        "novelty": 92.3
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
-        "title": "کار شما در حال حاضر امن است فقط به این دلیل که هوش مصنوعی هنوز در کار با هم وحشتناک است، محققان Deepmind می‌گویند",
-        "excerpt": "مدل‌های هوش مصنوعی امروز در وظایف فردی عالی هستند اما هنوز هم برای همکاری با هم تلاش می‌کنند. یک مدل نظری از محققان Google Deepmind نشان می‌دهد که شکاف می‌تواند توضیح دهد که چرا هوش مصنوعی هنوز اقتصاد را تغییر نداده است. اما وقتی هوش مصنوعی به اندازه کافی در هماهنگی خوب می‌شود، اندازه شرکت، اشتغال و دستمزد همه می‌تواند تغییر کند...",
+        "title": "خداحافظی از سال 2026 سالی که هیچ چیز اونطوری نبود که به نظر می‌رسید و همه میخواستن ما رو گول بزنن",
+        "excerpt": "شعوری که این سال را مشخص می‌کند، ناراحتی بود. احساس عدم دانستن اینکه چه چیزی واقعی و چه چیزی جعلی است. چه چیزی یا چه کسی صادق است. و چه چیزی یک کلاهبرداری است. حتی با سه سال باقی مانده، سال ۲۰۲۰ توسط یک سری شوک تعریف شده است که زندگی را به طور مداوم بی ثباتی می‌کند. پس از همه گیری، عجیب و غریب بودن و شکستن قوانین...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T12:32:47Z"
+        "at": "2026-12-28T20:53:30Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-3",
+      "tier-2",
       "first-report",
-      "top-factor-recency"
+      "top-factor-reliability"
      ]
     }
    ]
   },
   "weekly": {
-   "from": "2026-12-21T12:00:19Z",
-   "to": "2026-12-28T12:00:19Z",
+   "from": "2026-12-21T20:33:01Z",
+   "to": "2026-12-28T20:33:01Z",
    "halfLifeHours": 72,
    "picks": [
+    {
+     "article": {
+      "id": "1710eb37c656ce8d",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "excerpt": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "lang": "en",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-28T20:53:30Z",
+      "day": "2026-12-28",
+      "category": "products",
+      "tags": [
+       "search",
+       "ai",
+       "shopping",
+       "travel"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
+      },
+      "eventId": "1710eb37c656ce8d",
+      "related": [],
+      "score": {
+       "total": 67.9,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 95.7,
+        "topic": 65.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-28T20:33:01Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "6 راه برای پیوستن به قطعنامه‌های 2027 با جستجو",
+        "excerpt": "انیمیشن با رنگ‌های مختلف پس زمینه و \"2027\". به جای 0 محصولات مختلف وجود دارد، یک به یک زمان، و یک بار جستجوی گوگل بر روی هر محصول",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-28T20:53:30Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f775a3644901a205",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "excerpt": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "lang": "en",
+      "publishedAt": "2026-12-28T16:30:45Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-28T20:53:30Z",
+      "day": "2026-12-28",
+      "category": "products",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock",
+       "foundation models",
+       "technical how-to"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22267-1.png",
+       "alt": "Diagram of the three-state foundation model lifecycle: Active, Legacy, and End-of-Life, with readiness work placed in the Active state at design time.",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "f775a3644901a205",
+      "related": [],
+      "score": {
+       "total": 67.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 96.2,
+        "topic": 65.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-28T20:33:01Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "طراحی برای مدل‌های در حال تغییر سریع: مدیریت مدل پایه در پایان عمر در آمازون Bedrock",
+        "excerpt": "مدل‌های بنیاد در آمازون Bedrock یک چرخه زندگی منتشر شده Active، Legacy و End-of-Life را دنبال می‌کنند، اما بسیاری از تیم‌ها آن را به عنوان دائمی در نظر می‌گیرند و زمانی که اطلاعیه Legacy فرود می‌آید، دچار مشکل می‌شوند. این پست نشان می‌دهد که چگونه در زمان طراحی آماده سازی چرخه عمر مدل را ایجاد کنیم: یک موجودی مدل به لحاظ منطقه، ID مدل به عنوان پیکربندی، یک آستین ارزیابی ایستاده، و یک عقب نشینی واجد شرایط.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-28T20:53:30Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "27e5dd0797f3d433",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "excerpt": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:05:17Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-28T20:53:30Z",
+      "day": "2026-12-28",
+      "category": "products",
+      "tags": [
+       "amazon bedrock",
+       "amazon bedrock agentcore",
+       "customer solutions"
+      ],
+      "entities": [
+       "amazon",
+       "microsoft"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png",
+       "alt": "WEX MCP Gateway architecture on Amazon Bedrock AgentCore",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "27e5dd0797f3d433",
+      "related": [],
+      "score": {
+       "total": 66.4,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.7,
+        "topic": 65.0,
+        "novelty": 71.4
+       },
+       "asOf": "2026-12-28T20:33:01Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه WEX یک دروازه MCP مشترک و آگاه از هویت را برای افراد و نمایندگان با آمازون Bedrock AgentCore ایجاد کرد",
+        "excerpt": "چگونه WEX و AWS Professional Services یک دروازه مشترک و آگاه از هویت Model Context Protocol (MCP) را در Amazon Bedrock AgentCore ساخته اند. این به نزدیک به ۶۵۰۰ نفر و تعداد فزاینده ای از عوامل هوش مصنوعی که توسط اوکتا تأیید می‌شوند دسترسی به سیستم‌های شرکت مانند Jira، GitHub و Splunk را فراهم می‌کند، با هر عمل مربوط به یک هویت نامگذاری شده.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-28T20:53:30Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
     {
      "article": {
       "id": "0f1ee0be9447fd03",
@@ -406,15 +584,15 @@
       "eventId": "0f1ee0be9447fd03",
       "related": [],
       "score": {
-       "total": 67.1,
+       "total": 65.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.6,
+        "recency": 75.1,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
@@ -424,10 +602,70 @@
        }
       }
      },
-     "rank": 1,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "1e12bf1171a65403",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
+      "excerpt": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s. Even with three years left to run, the 2020s have been defined by a series of shocks that are making life feel constantly destabilised. From the pandemic, the strangeness and norm-breaking second…",
+      "lang": "en",
+      "publishedAt": "2026-12-28T14:00:23Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-28T20:53:30Z",
+      "day": "2026-12-28",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "hacking",
+       "scams",
+       "you can see everything",
+       "technology",
+       "australia news"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/5bc27b9db6d35b0ad58694d15fe59f46106c50f9/0_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=4554498dce62da71189b76eb6b22ee68",
+       "credit": "Illustration: Guardian Design/Alamy",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "1e12bf1171a65403",
+      "related": [],
+      "score": {
+       "total": 64.8,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 93.9,
+        "topic": 85.0,
+        "novelty": 92.3
+       },
+       "asOf": "2026-12-28T20:33:01Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "خداحافظی از سال 2026 سالی که هیچ چیز اونطوری نبود که به نظر می‌رسید و همه میخواستن ما رو گول بزنن",
+        "excerpt": "شعوری که این سال را مشخص می‌کند، ناراحتی بود. احساس عدم دانستن اینکه چه چیزی واقعی و چه چیزی جعلی است. چه چیزی یا چه کسی صادق است. و چه چیزی یک کلاهبرداری است. حتی با سه سال باقی مانده، سال ۲۰۲۰ توسط یک سری شوک تعریف شده است که زندگی را به طور مداوم بی ثباتی می‌کند. پس از همه گیری، عجیب و غریب بودن و شکستن قوانین...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-28T20:53:30Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -469,15 +707,15 @@
       "eventId": "92292f7ab629b103",
       "related": [],
       "score": {
-       "total": 66.2,
+       "total": 64.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 84.5,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
@@ -488,7 +726,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -498,123 +736,59 @@
     },
     {
      "article": {
-      "id": "fa502ca499fe5e08",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "excerpt": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wits’ end after being bombarded with impossible briefs thanks to customers using AI to mock up their dream cakes…",
+      "id": "15b7a4e9afcab762",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "excerpt": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\"",
       "lang": "en",
-      "publishedAt": "2026-12-28T12:00:19Z",
+      "publishedAt": "2026-12-28T15:13:10Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-28T12:32:47Z",
+      "fetchedAt": "2026-12-28T20:53:30Z",
       "day": "2026-12-28",
       "category": "policy",
       "tags": [
-       "baking",
-       "cake",
-       "ai (artificial intelligence)",
-       "food",
-       "technology",
-       "us news"
+       "ai",
+       "news",
+       "policy",
+       "politics"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=700&quality=85&auto=format&fit=max&s=fe1f335a8d47bf6e1ea1cf9ced12bde6",
-       "credit": "Computer-generated: Ai-generated",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "A photo of President Donald Trump",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "fa502ca499fe5e08",
+      "eventId": "15b7a4e9afcab762",
       "related": [],
       "score": {
-       "total": 65.6,
+       "total": 64.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 95.0,
         "topic": 85.0,
-        "novelty": 88.9
+        "novelty": 82.4
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
-        "title": "نانسازان از طراحی‌های ناممکن کیک که از هوش مصنوعی الهام گرفته شده اند شکایت می‌کنند",
-        "excerpt": "با توجه به اینکه مشتریان بیشتری از هوش مصنوعی برای الهام استفاده می‌کنند، سازندگان کیک تلاش می‌کنند تا انتظارات مشتریان را برآورده کنند ⁇ از شیشه ای شیشه ای تا سطوح تحقیقی جاذبه، کیک‌های حداکثر گرایی در عصر اینستاگرام برای مدت طولانی شکوفا شده است. اما حالا تعداد فزاینده ای از نانسازان بعد از اینکه با لباس‌های ناممکن بمباران شدند به لطف مشتریانی که از هوش مصنوعی برای ساخت کیک‌های رویایی خود استفاده می‌کنند...",
+        "title": "ترامپ امضا کردن قانون کنترل صادرات هوش مصنوعی سخت‌تر را رد می‌کند اما اجازه می‌دهد آن را به قانون تبدیل کند",
+        "excerpt": "رئیس جمهور دونالد ترامپ می‌گوید که او یک لایحه کنترل صادرات را امضا نمی‌کند که دسترسی چین به تراشه‌های پیشرفته هوش مصنوعی را محدود می‌کند، اما اجازه می‌دهد آن را به قانون تبدیل کند، همانطور که CNBC قبلا گزارش داد. ترامپ در یک پست \"حق اجتماعی\" روز یکشنبه نوشت که قانون جدید \"غلط است\" و \"به روابط ما با چین آسیب جدی خواهد رساند\".",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T12:32:47Z"
+        "at": "2026-12-28T20:53:30Z"
        }
       }
      },
-     "rank": 3,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-2",
       "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "dd8070af335a11f8",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
-      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
-      "lang": "en",
-      "publishedAt": "2026-12-21T19:58:28Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-21T23:06:03Z",
-      "day": "2026-12-21",
-      "category": "models",
-      "tags": [
-       "amazon bedrock",
-       "announcements",
-       "intermediate (200)"
-      ],
-      "entities": [
-       "amazon",
-       "anthropic"
-      ],
-      "brand": "claude",
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ml-22349-fig1.png",
-       "alt": "Amazon Bedrock console Playground with Claude Opus 5.6 selected from the Anthropic model list",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "945597f48594e545",
-      "related": [
-       "945597f48594e545"
-      ],
-      "score": {
-       "total": 65.5,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 50.0,
-        "recency": 21.4,
-        "topic": 100.0,
-        "novelty": 37.5
-       },
-       "asOf": "2026-12-28T12:00:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "معرفی کلود اپوس 5.6 و کلود سونت 5.6 در AWS",
-        "excerpt": "کلود اپوس 5.6 و کلود سونت 5.6 در حال حاضر در آمازون Bedrock و پلاتفرم کلود در AWS در دسترس هستند. یاد بگیرید که چه چیزی در هر مدل جدید است، چگونه این دو با هم کار می‌کنند، و چگونه شروع به ساخت با آنها در آمازون Bedrock کنید.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-21T23:06:03Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 2,
-     "reason": [
-      "tier-1",
-      "voices-2",
       "top-factor-reliability"
      ]
     },
@@ -652,15 +826,15 @@
       "eventId": "006da735500a088c",
       "related": [],
       "score": {
-       "total": 63.6,
+       "total": 62.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 78.2,
+        "recency": 72.1,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
@@ -668,179 +842,6 @@
         "excerpt": "پس از اینکه از Anthropic ⁇ s Claude برای تولید چندین ابزار شخصی استفاده کردم، گوشی هوشمند من کمتر شبیه مجموعه ای از برنامه‌ها و بیشتر شبیه فضای خودم است.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-27T14:02:48Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "ee7dbe58634772cf",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "excerpt": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "lang": "en",
-      "publishedAt": "2026-12-27T19:32:22Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-27T20:45:08Z",
-      "day": "2026-12-27",
-      "category": "safety",
-      "tags": [
-       "ai",
-       "security",
-       "cryptography",
-       "gemini",
-       "google"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/safety.svg",
-       "kind": "fallback"
-      },
-      "eventId": "ee7dbe58634772cf",
-      "related": [],
-      "score": {
-       "total": 62.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 85.3,
-        "topic": 90.0,
-        "novelty": 81.8
-       },
-       "asOf": "2026-12-28T12:00:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "گوگل میگه که برای جلوگیری از تضعیف رمزنگاری دوقلوها محافظ اضافه می‌کند",
-        "excerpt": "این می‌تواند یک تصمیم سنگین برای شرکت‌های فناوری برای محدود کردن قابلیت‌های مدل هوش مصنوعی به نام ایمنی باشد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-27T20:45:08Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "24aa254149a06849",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "The AI race to where?",
-      "excerpt": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development",
-      "lang": "en",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T12:32:47Z",
-      "day": "2026-12-28",
-      "category": "products",
-      "tags": [
-       "ai",
-       "tech"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0,0,100,100",
-       "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
-      },
-      "eventId": "24aa254149a06849",
-      "related": [],
-      "score": {
-       "total": 62.1,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 65.0,
-        "novelty": 83.3
-       },
-       "asOf": "2026-12-28T12:00:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "مسابقه هوش مصنوعی کجاست؟",
-        "excerpt": "هرچیزی که با هوش مصنوعی تلاش می‌کنیم به دست آوریم، احساس می‌کنیم که به اندازه کافی سریع کار نمی‌کنیم. ما خیلی درباره مسابقه ی بزرگ هوش مصنوعی می‌شنویم - بهانه ی فوق العاده متنوعی برای همه چیز از صرف مبالغ فوق العاده ای در محاسبات و آزاد کردن جریان‌های خرابی تا کاهش استانداردهای ایمنی و تسریع توسعه",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T12:32:47Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "33a2b28a05e02242",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy",
-      "sourceId": "wired-ai",
-      "sourceName": "WIRED — AI",
-      "title": "Math Drama Is Officially the Sexiest Drama",
-      "excerpt": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-      "lang": "en",
-      "publishedAt": "2026-12-28T11:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T12:32:47Z",
-      "day": "2026-12-28",
-      "category": "business",
-      "tags": [
-       "business",
-       "expired/tired/wired 2026",
-       "math",
-       "artificial intelligence",
-       "chatgpt",
-       "openai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
-      },
-      "eventId": "33a2b28a05e02242",
-      "related": [],
-      "score": {
-       "total": 60.6,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 99.0,
-        "topic": 55.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-28T12:00:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "\"درام ریاضی\" رسماً جذاب‌ترین درام است",
-        "excerpt": "در سال ۲۰۲۶، هوش مصنوعی برای ریاضیدانان آمد، و این سوال را مطرح کرد: آیا کسی امن است؟",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T12:32:47Z"
        }
       }
      },
@@ -855,8 +856,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-28T12:00:19Z",
-   "to": "2026-12-28T12:00:19Z",
+   "from": "2026-11-28T20:33:01Z",
+   "to": "2026-12-28T20:33:01Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -894,15 +895,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 73.8,
+       "total": 73.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 63.0,
+        "recency": 61.5,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
@@ -948,15 +949,15 @@
       "eventId": "0f1ee0be9447fd03",
       "related": [],
       "score": {
-       "total": 69.6,
+       "total": 69.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.1,
+        "recency": 91.8,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
@@ -967,6 +968,125 @@
       }
      },
      "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "1710eb37c656ce8d",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google — The Keyword (AI)",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "excerpt": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "lang": "en",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-28T20:53:30Z",
+      "day": "2026-12-28",
+      "category": "products",
+      "tags": [
+       "search",
+       "ai",
+       "shopping",
+       "travel"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+       "kind": "feed",
+       "sourceUrl": "https://blog.google/technology/ai/rss/"
+      },
+      "eventId": "1710eb37c656ce8d",
+      "related": [],
+      "score": {
+       "total": 68.5,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.7,
+        "topic": 65.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-28T20:33:01Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "6 راه برای پیوستن به قطعنامه‌های 2027 با جستجو",
+        "excerpt": "انیمیشن با رنگ‌های مختلف پس زمینه و \"2027\". به جای 0 محصولات مختلف وجود دارد، یک به یک زمان، و یک بار جستجوی گوگل بر روی هر محصول",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-28T20:53:30Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f775a3644901a205",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "excerpt": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "lang": "en",
+      "publishedAt": "2026-12-28T16:30:45Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-28T20:53:30Z",
+      "day": "2026-12-28",
+      "category": "products",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock",
+       "foundation models",
+       "technical how-to"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22267-1.png",
+       "alt": "Diagram of the three-state foundation model lifecycle: Active, Legacy, and End-of-Life, with readiness work placed in the Active state at design time.",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "f775a3644901a205",
+      "related": [],
+      "score": {
+       "total": 68.1,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 98.8,
+        "topic": 65.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-28T20:33:01Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "طراحی برای مدل‌های در حال تغییر سریع: مدیریت مدل پایه در پایان عمر در آمازون Bedrock",
+        "excerpt": "مدل‌های بنیاد در آمازون Bedrock یک چرخه زندگی منتشر شده Active، Legacy و End-of-Life را دنبال می‌کنند، اما بسیاری از تیم‌ها آن را به عنوان دائمی در نظر می‌گیرند و زمانی که اطلاعیه Legacy فرود می‌آید، دچار مشکل می‌شوند. این پست نشان می‌دهد که چگونه در زمان طراحی آماده سازی چرخه عمر مدل را ایجاد کنیم: یک موجودی مدل به لحاظ منطقه، ID مدل به عنوان پیکربندی، یک آستین ارزیابی ایستاده، و یک عقب نشینی واجد شرایط.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-28T20:53:30Z"
+       }
+      }
+     },
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1006,15 +1126,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 72.5,
+        "recency": 70.7,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
@@ -1025,7 +1145,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1065,15 +1185,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 67.8,
+       "total": 67.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 72.4,
+        "recency": 70.6,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
@@ -1084,7 +1204,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1123,15 +1243,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 67.5,
+       "total": 67.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 67.8,
+        "recency": 66.1,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
@@ -1142,7 +1262,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 7,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -1153,64 +1273,124 @@
     },
     {
      "article": {
-      "id": "92292f7ab629b103",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
-      "excerpt": "Around the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’ or is leading them to a higher spiritual realm. The Guardian journalist Michael Safi begins investigating a phenomenon labelled ‘AI psychosis’, travelling to the US to meet two people who have been on…",
+      "id": "a88f38f77d6d1d53",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps,",
       "lang": "en",
-      "publishedAt": "2026-12-28T03:00:08Z",
+      "publishedAt": "2026-12-14T19:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-28T03:25:28Z",
-      "day": "2026-12-28",
+      "fetchedAt": "2026-12-15T02:06:23Z",
+      "day": "2026-12-14",
       "category": "models",
       "tags": [
-       "ai (artificial intelligence)",
-       "computing",
-       "technology",
-       "chatbots",
+       "ai",
+       "apps",
+       "news",
        "openai",
-       "us news"
+       "tech"
       ],
       "entities": [
-       "anthropic",
-       "google",
        "openai"
       ],
-      "brand": null,
+      "brand": "openai",
       "image": {
-       "url": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/master/2499.jpg?width=700&quality=85&auto=format&fit=max&s=7b0950c348879144b99d984f7a3fe2c4",
-       "credit": "Illustration: Eleanor Shakespeare",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "The OpenAI and Skydive logos",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "92292f7ab629b103",
-      "related": [],
+      "eventId": "a88f38f77d6d1d53",
+      "related": [
+       "2bba2d861368d83b"
+      ],
       "score": {
-       "total": 67.4,
+       "total": 67.0,
        "parts": {
         "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 97.4,
+        "corroboration": 50.0,
+        "recency": 37.7,
         "topic": 100.0,
-        "novelty": 88.9
+        "novelty": 80.0
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
-        "title": "جعبه سیاه: چت بات‌ها",
-        "excerpt": "صدها نفر در سراسر جهان به این باور رسیده اند که با استفاده از بات‌های هوش مصنوعی مانند ChatGPT، Claude و Gemini، اکتشافات علمی فوق العاده ای انجام داده اند. دیگران می‌گویند هوش مصنوعی آنها را بیدار کرده است یا به قلمرو معنوی بالاتر هدایت می‌کند. روزنامه نگار گاردین مایکل صفی شروع به تحقیق در مورد یک پدیده به نام روانشناسی هوش مصنوعی می‌کند و به آمریکا سفر می‌کند تا با دو نفر که در...",
+        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
+        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T03:25:28Z"
+        "at": "2026-12-16T03:15:40Z"
        }
       }
      },
-     "rank": 6,
-     "sources": 1,
+     "rank": 8,
+     "sources": 2,
      "reason": [
       "tier-2",
+      "voices-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "27e5dd0797f3d433",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "excerpt": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+      "lang": "en",
+      "publishedAt": "2026-12-28T18:05:17Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-28T20:53:30Z",
+      "day": "2026-12-28",
+      "category": "products",
+      "tags": [
+       "amazon bedrock",
+       "amazon bedrock agentcore",
+       "customer solutions"
+      ],
+      "entities": [
+       "amazon",
+       "microsoft"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png",
+       "alt": "WEX MCP Gateway architecture on Amazon Bedrock AgentCore",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "27e5dd0797f3d433",
+      "related": [],
+      "score": {
+       "total": 66.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 99.3,
+        "topic": 65.0,
+        "novelty": 71.4
+       },
+       "asOf": "2026-12-28T20:33:01Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه WEX یک دروازه MCP مشترک و آگاه از هویت را برای افراد و نمایندگان با آمازون Bedrock AgentCore ایجاد کرد",
+        "excerpt": "چگونه WEX و AWS Professional Services یک دروازه مشترک و آگاه از هویت Model Context Protocol (MCP) را در Amazon Bedrock AgentCore ساخته اند. این به نزدیک به ۶۵۰۰ نفر و تعداد فزاینده ای از عوامل هوش مصنوعی که توسط اوکتا تأیید می‌شوند دسترسی به سیستم‌های شرکت مانند Jira، GitHub و Splunk را فراهم می‌کند، با هر عمل مربوط به یک هویت نامگذاری شده.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-28T20:53:30Z"
+       }
+      }
+     },
+     "rank": 9,
+     "sources": 1,
+     "reason": [
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1246,15 +1426,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 66.3,
+       "total": 65.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 71.4,
+        "recency": 69.7,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-28T12:00:19Z"
+       "asOf": "2026-12-28T20:33:01Z"
       },
       "tr": {
        "fa": {
@@ -1265,190 +1445,10 @@
        }
       }
      },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "bb32aec20a7e73c0",
-      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "MIT at COP31: Progress beyond the negotiating table",
-      "excerpt": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
-      "lang": "en",
-      "publishedAt": "2026-12-24T16:40:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-24T17:49:06Z",
-      "day": "2026-12-24",
-      "category": "research",
-      "tags": [
-       "special events and guest speakers",
-       "environment",
-       "sustainability",
-       "climate change",
-       "energy",
-       "carbon dioxide"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-sloan-cop31.jpg?itok=NCuRCwBo",
-       "credit": "Photo: Bethany Patten",
-       "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
-      },
-      "eventId": "bb32aec20a7e73c0",
-      "related": [],
-      "score": {
-       "total": 66.1,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 76.8,
-        "topic": 80.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-28T12:00:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "MIT در COP31: پیشرفت فراتر از میز مذاکره",
-        "excerpt": "از مالی آب و هوا و بازارهای کربن تا نوآوری انرژی پاک، جامعه MIT دیدگاه‌هایی را به بحث‌های جهانی آب و هوا که منجر به پیشرفت در دنیای واقعی شد، آورد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-24T17:49:06Z"
-       }
-      }
-     },
-     "rank": 8,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "fa502ca499fe5e08",
-      "url": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "excerpt": "With more customers using AI for inspiration, cake-makers are finding it increasingly hard to meet clients’ expectations From glassy glazing to gravity-defying tiers, maximalist cakes have long thrived in the Instagram era. But now a growing number of bakers are reaching their wits’ end after being bombarded with impossible briefs thanks to customers using AI to mock up their dream cakes…",
-      "lang": "en",
-      "publishedAt": "2026-12-28T12:00:19Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T12:32:47Z",
-      "day": "2026-12-28",
-      "category": "policy",
-      "tags": [
-       "baking",
-       "cake",
-       "ai (artificial intelligence)",
-       "food",
-       "technology",
-       "us news"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/050c80c74225be2c858cb8714e4f708dfb605521/0_77_1080_864/master/1080.jpg?width=700&quality=85&auto=format&fit=max&s=fe1f335a8d47bf6e1ea1cf9ced12bde6",
-       "credit": "Computer-generated: Ai-generated",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "fa502ca499fe5e08",
-      "related": [],
-      "score": {
-       "total": 65.6,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 85.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-28T12:00:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "نانسازان از طراحی‌های ناممکن کیک که از هوش مصنوعی الهام گرفته شده اند شکایت می‌کنند",
-        "excerpt": "با توجه به اینکه مشتریان بیشتری از هوش مصنوعی برای الهام استفاده می‌کنند، سازندگان کیک تلاش می‌کنند تا انتظارات مشتریان را برآورده کنند ⁇ از شیشه ای شیشه ای تا سطوح تحقیقی جاذبه، کیک‌های حداکثر گرایی در عصر اینستاگرام برای مدت طولانی شکوفا شده است. اما حالا تعداد فزاینده ای از نانسازان بعد از اینکه با لباس‌های ناممکن بمباران شدند به لطف مشتریانی که از هوش مصنوعی برای ساخت کیک‌های رویایی خود استفاده می‌کنند...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T12:32:47Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "f2bf01a0093677ad",
-      "url": "https://www.theguardian.com/technology/ng-interactive/2026/dec/27/artificial-intelligence-can-we-just-not",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
-      "excerpt": "We’ve spent lifetimes hearing that the singularity is not a matter of if but when. Hear me out on a radical alternative For years, we’ve been told that an AI future is inevitable – by science-fiction films, by tech-obsessed uncles and now by the very people who – purely coincidentally, I’m sure – stand to reap mind-boggling financial benefits from it. The forward march of technology is…",
-      "lang": "en",
-      "publishedAt": "2026-12-27T14:00:53Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-27T14:02:48Z",
-      "day": "2026-12-27",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "society",
-       "us news",
-       "technology",
-       "computing",
-       "culture"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/8c2cad3fdda13e7f7e998f58c8f4c8bea56dd5f6/0_238_2400_1919/master/2400.jpg?width=700&quality=85&auto=format&fit=max&s=46c17cf6d4e6514728a078c5e1d055e1",
-       "credit": "Illustration: Stephan Dybus/The Guardian",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "f2bf01a0093677ad",
-      "related": [],
-      "score": {
-       "total": 65.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 93.8,
-        "topic": 85.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-28T12:00:19Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "می‌تونیم اینکارو نکنیم؟ اعلامیه ای در مورد شکست مکالمه هوش مصنوعی با تنبل",
-        "excerpt": "ما تمام عمرمون رو صرف گوش دادن کرده ایم که تک تک بودن مسئله ی اگر نیست بلکه زمانی است. برای سال‌ها به ما گفته شده است که آینده ای از هوش مصنوعی اجتناب ناپذیر است توسط فیلم‌های علمی تخیلی، توسط عموهای معتاد به فناوری و اکنون توسط همان افراد که به محض تصادف، من مطمئنم که از آن سود مالی شگفت انگیز می‌گیرند. پیشرفت تکنولوژی...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-27T14:02:48Z"
-       }
-      }
-     },
      "rank": 10,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
