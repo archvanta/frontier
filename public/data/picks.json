@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-27T23:01:03Z",
+ "asOf": "2026-12-28T00:39:46Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-26T23:01:03Z",
-   "to": "2026-12-27T23:01:03Z",
+   "from": "2026-12-27T00:39:46Z",
+   "to": "2026-12-28T00:39:46Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -46,15 +46,15 @@
       "eventId": "cd77d8842a649efa",
       "related": [],
       "score": {
-       "total": 64.2,
+       "total": 62.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 90.9,
         "topic": 85.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -100,15 +100,15 @@
       "eventId": "0f1ee0be9447fd03",
       "related": [],
       "score": {
-       "total": 63.2,
+       "total": 62.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 62.4,
+        "recency": 56.7,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -122,6 +122,66 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "be0c899e3043db53",
+      "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Trump says he will not veto bill to toughen controls on AI chip exports",
+      "excerpt": "President says he will allow ‘misguided legislation’ to advance but will not sign it because it is ‘dangerous’ for US Donald Trump said on Sunday that he will not sign new chip export control legislation, a reversal of his previous position, but will also not veto it, allowing the measure to become law. “I am not going to sign the Export Controls Modernization Act of 2026 because it is not…",
+      "lang": "en",
+      "publishedAt": "2026-12-28T00:39:46Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-28T01:19:09Z",
+      "day": "2026-12-28",
+      "category": "hardware",
+      "tags": [
+       "donald trump",
+       "us news",
+       "trump administration",
+       "china",
+       "nvidia",
+       "taiwan"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/634b07731a7bd14b647795759c27b7457c96c66c/316_0_4547_3640/master/4547.jpg?width=700&quality=85&auto=format&fit=max&s=2258d7383fdb16bfed710e2a7d17de4d",
+       "credit": "Photograph: Nathan Howard/Reuters",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "be0c899e3043db53",
+      "related": [],
+      "score": {
+       "total": 61.4,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 70.0,
+        "novelty": 69.2
+       },
+       "asOf": "2026-12-28T00:39:46Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "ترامپ می‌گوید که وی در مورد لایحه ای که کنترل‌های صادرات تراشه‌های هوش مصنوعی را سخت‌تر می‌کند، ویتو نخواهد کرد",
+        "excerpt": "رئیس جمهور می‌گوید که اجازه می‌دهد \"قانون‌های نادرست\" پیش برود اما امضا نمی‌کند زیرا برای آمریکا خطرناک است دونالد ترامپ روز یکشنبه گفت که او قانون جدید کنترل صادرات تراشه‌ها را امضا نمی‌کند، یک تغییر از موضع قبلی خود، اما همچنین ویتو نمی‌کند و اجازه می‌دهد این اقدام به قانون تبدیل شود. من قانون مدرن سازی کنترل صادرات سال 2026 را امضا نمی‌کنم چون...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-28T01:19:09Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -158,15 +218,15 @@
       "eventId": "ee7dbe58634772cf",
       "related": [],
       "score": {
-       "total": 62.0,
+       "total": 60.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 81.8,
+        "recency": 74.4,
         "topic": 90.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -177,7 +237,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -213,15 +273,15 @@
       "eventId": "d8e8d9067c217c4c",
       "related": [],
       "score": {
-       "total": 61.9,
+       "total": 60.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 95.7,
+        "recency": 87.0,
         "topic": 70.0,
         "novelty": 82.4
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -229,66 +289,6 @@
         "excerpt": "گزارش شده است که یک پیام از طرف رئیس جمهور دونالد ترامپ به جمهوری خواهان کنگره هشدار داده است که کنترل‌های جدید صادرات تراشه‌ها ممکن است به معنای واقعی کلمه به جنگ جهانی سوم منجر شود\".",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-27T23:19:31Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "1cf9a29d93ae6bd3",
-      "url": "https://www.theguardian.com/technology/2026/dec/27/ai-generated-images-and-words-still-require-human-oversight",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "AI-generated words and images require human oversight | Letters",
-      "excerpt": "Don’t be fooled by posters that favour slick style over meaningful substance, warns Rebecca Rothwell Linguists and editors will recognise a parallel between AI-generated takeaway posters (Signs of the times: how AI tools are taking takeaway posters into the uncanny valley, 17 December) and what is happening to written language. An AI-generated poster may appear better than something produced by…",
-      "lang": "en",
-      "publishedAt": "2026-12-27T16:02:01Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-27T19:12:38Z",
-      "day": "2026-12-27",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "language",
-       "society",
-       "advertising",
-       "technology",
-       "uk news"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/ac2e3f9ae49f64ff9f9c0ebc20d8697d122c9dc0/0_243_1080_864/master/1080.jpg?width=700&quality=85&auto=format&fit=max&s=291cf5e7bdff28c2b5a79bb8a0cc9558",
-       "credit": "Photograph: Present Posters",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "1cf9a29d93ae6bd3",
-      "related": [],
-      "score": {
-       "total": 58.9,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 66.8,
-        "topic": 85.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-27T23:01:03Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "کلمات و تصاویر تولید شده توسط هوش مصنوعی نیاز به نظارت انسانی دارند",
-        "excerpt": "ربکا روتوول هشدار می‌دهد زبان شناسان و ویرایشگرها یک موازی بین آگهی‌های حمل و نقل تولید شده توسط هوش مصنوعی را تشخیص خواهند داد (علامت زمان: چگونه ابزارهای هوش مصنوعی آگهی‌های حمل و نقل را به دره عجیب، 17 دسامبر) و آنچه که با زبان نوشته شده اتفاق می‌افتد. یه پوستر ساخته شده توسط هوش مصنوعی ممکنه بهتر از چیزی که توسط...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-27T19:12:38Z"
        }
       }
      },
@@ -334,15 +334,15 @@
       "eventId": "006da735500a088c",
       "related": [],
       "score": {
-       "total": 57.7,
+       "total": 56.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 48.5,
+        "recency": 44.1,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -364,8 +364,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-20T23:01:03Z",
-   "to": "2026-12-27T23:01:03Z",
+   "from": "2026-12-21T00:39:46Z",
+   "to": "2026-12-28T00:39:46Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -395,15 +395,15 @@
       "eventId": "0f1ee0be9447fd03",
       "related": [],
       "score": {
-       "total": 69.2,
+       "total": 69.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.4,
+        "recency": 91.0,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -456,15 +456,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 66.1,
+       "total": 66.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 24.3,
+        "recency": 23.9,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -517,15 +517,15 @@
       "eventId": "006da735500a088c",
       "related": [],
       "score": {
-       "total": 65.7,
+       "total": 65.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 88.6,
+        "recency": 87.3,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -577,15 +577,15 @@
       "eventId": "f2bf01a0093677ad",
       "related": [],
       "score": {
-       "total": 65.1,
+       "total": 64.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 91.7,
+        "recency": 90.3,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -636,15 +636,15 @@
       "eventId": "ee7dbe58634772cf",
       "related": [],
       "score": {
-       "total": 65.0,
+       "total": 64.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 96.7,
+        "recency": 95.2,
         "topic": 90.0,
         "novelty": 81.8
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -695,15 +695,15 @@
       "eventId": "cd77d8842a649efa",
       "related": [],
       "score": {
-       "total": 64.2,
+       "total": 63.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 98.4,
         "topic": 85.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -750,15 +750,15 @@
       "eventId": "d8e8d9067c217c4c",
       "related": [],
       "score": {
-       "total": 62.6,
+       "total": 62.3,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 99.3,
+        "recency": 97.7,
         "topic": 70.0,
         "novelty": 82.4
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -811,15 +811,15 @@
       "eventId": "f5dc897b4abceb31",
       "related": [],
       "score": {
-       "total": 61.4,
+       "total": 61.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 70.4,
+        "recency": 69.3,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -841,8 +841,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-27T23:01:03Z",
-   "to": "2026-12-27T23:01:03Z",
+   "from": "2026-11-28T00:39:46Z",
+   "to": "2026-12-28T00:39:46Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -884,11 +884,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 65.4,
+        "recency": 65.1,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -934,15 +934,15 @@
       "eventId": "0f1ee0be9447fd03",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.7,
+        "recency": 97.2,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -992,15 +992,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 68.6,
+       "total": 68.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 75.2,
+        "recency": 74.9,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -1055,11 +1055,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 75.1,
+        "recency": 74.8,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -1113,11 +1113,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 70.3,
+        "recency": 70.0,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -1177,11 +1177,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 40.1,
+        "recency": 40.0,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -1236,11 +1236,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 74.1,
+        "recency": 73.8,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -1292,15 +1292,15 @@
       "eventId": "bb32aec20a7e73c0",
       "related": [],
       "score": {
-       "total": 66.7,
+       "total": 66.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 79.7,
+        "recency": 79.4,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -1356,11 +1356,11 @@
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 97.4,
+        "recency": 97.0,
         "topic": 85.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
@@ -1415,11 +1415,11 @@
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 76.4,
+        "recency": 76.0,
         "topic": 90.0,
         "novelty": 72.7
        },
-       "asOf": "2026-12-27T23:01:03Z"
+       "asOf": "2026-12-28T00:39:46Z"
       },
       "tr": {
        "fa": {
