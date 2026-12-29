@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-29T03:00:37Z",
+ "asOf": "2026-12-29T12:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,65 +10,545 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-28T03:00:37Z",
-   "to": "2026-12-29T03:00:37Z",
+   "from": "2026-12-28T12:00:00Z",
+   "to": "2026-12-29T12:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "c8c40c2347659779",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
-      "excerpt": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his phone that his wife, Rachel, believes changed their lives for ever. It was from Google, inviting him to try the company’s AI chatbot, Gemini. Today in Focus episodes will resume on Monday 4 January Continue reading...",
+      "id": "711573dcb6334a91",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and",
       "lang": "en",
-      "publishedAt": "2026-12-29T03:00:37Z",
+      "publishedAt": "2026-12-29T11:11:29Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-29T03:45:40Z",
+      "fetchedAt": "2026-12-29T12:45:25Z",
       "day": "2026-12-29",
-      "category": "policy",
+      "category": "models",
       "tags": [
-       "ai (artificial intelligence)",
-       "computing",
-       "technology",
-       "uk news",
-       "chatbots",
-       "virginia"
+       "ai",
+       "anthropic",
+       "news",
+       "security",
+       "tech"
       ],
       "entities": [
-       "google"
+       "anthropic"
       ],
-      "brand": null,
+      "brand": "claude",
       "image": {
-       "url": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/master/2499.jpg?width=700&quality=85&auto=format&fit=max&s=7b0950c348879144b99d984f7a3fe2c4",
-       "credit": "Illustration: Eleanor Shakespeare",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "c8c40c2347659779",
+      "eventId": "711573dcb6334a91",
       "related": [],
       "score": {
-       "total": 60.5,
+       "total": 66.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 85.0,
-        "novelty": 37.5
+        "recency": 95.4,
+        "topic": 100.0,
+        "novelty": 83.3
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "جعبه سیاه: چت بات‌ها ۱۴ روز",
-        "excerpt": "\"جان گانس\" مردی از ویرجینیا بود که بعد از گذشت بیش از دو دهه در زندان به خاطر یک جرم وحشتناک زندگی اش را بازسازی می‌کرد. سال گذشته از تلفنش خبر گرفت که همسرش راشل فکر می‌کنه زندگیشون رو تا ابد عوض کرده این از گوگل بود، دعوتش می‌کرد تا چت روت هوش مصنوعی شرکت، جمینی را امتحان کند. امروز در فوکس قسمت‌ها روز دوشنبه 4 ژانویه ادامه مطلب",
+        "title": "انتروپیک ویژگی کلود رو حذف میکنه که خاموشی دستگاه‌های شما رو اسکن میکنه",
+        "excerpt": "Anthropic یک ماژول دخالت آمیز را از اپلیکیشن Claude Desktop حذف کرده است که برای جمع آوری اطلاعات در مورد دستگاه‌های برخی از کاربران به صورت ساکت استفاده می‌شد، پس از واکنش‌هایی که ویژگی بازرسی را به عنوان \"اسپائیوئر\" توصیف می‌کرد. ماژول ناشناخته \"Umber Finch\" توسط توسعه دهنده چینی WildVariable کشف شد.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-29T03:45:40Z"
+        "at": "2026-12-29T12:45:25Z"
        }
       }
      },
      "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f789405980984b6f",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/29/probability-algorithms-prediction-markets-stateside-podcast",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "‘Probability’ was everywhere in 2026. How do you turn it off? – Stateside with Kai and Carter",
+      "excerpt": "In 2026, ‘probability’ was everywhere. We didn’t need to watch the Golden Globes to see the winners, because we could just tune into a prediction market’s real-time betting. We could skip World Cup games and instead follow a 'match momentum' graph to see which team had the edge. Even coverage of the US midterms started to sound more like Moneyball than like traditional politics. But Guardian…",
+      "lang": "en",
+      "publishedAt": "2026-12-29T11:00:50Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "prediction markets",
+       "polymarket",
+       "computing"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/5d095c4183c42978e3f2a427814b082a6aa25d49/0_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=ce3c8e9c449319eece55611ebda2000c",
+       "credit": "Photograph: Grid",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "f789405980984b6f",
+      "related": [],
+      "score": {
+       "total": 64.7,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 94.5,
+        "topic": 85.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-29T12:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "⁇ احتمال ⁇ در سال 2026 همه جا بود. چطور خاموشش میکنی؟",
+        "excerpt": "در سال 2026، احتمال همه جا بود. ما نیازی به تماشا کردن گلوب طلایی نداشتیم تا برنده‌ها را ببینیم، چون فقط می‌توانستیم با شرط بندی‌های بازار پیش بینی در زمان واقعی هماهنگ شویم. ما می‌توانیم بازی‌های جام جهانی را نادیده بگیریم و به جای آن یک نمودار \"حرک مسابقه\" را دنبال کنیم تا ببینیم کدام تیم برتری داشته است. حتی پوشش از انتخابات منتصف ایالات متحده شروع به صدا بیشتر شبیه Moneyball به جای مانند سیاست‌های سنتی شد. ولی گاردین...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-29T12:45:25Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "24ef65fa53ee87f4",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "excerpt": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed, the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company…",
+      "lang": "en",
+      "publishedAt": "2026-12-29T10:09:46Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "technology sector",
+       "business",
+       "uk news",
+       "uk unemployment and employment statistic",
+       "technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=700&quality=85&auto=format&fit=max&s=600d926bd59481653cf90d82a7d8c9f1",
+       "credit": "Photograph: Richard A Brooks/AFP/Getty Images",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "24ef65fa53ee87f4",
+      "related": [],
+      "score": {
+       "total": 64.0,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 89.9,
+        "topic": 85.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-29T12:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "شغل‌های بریتانیا توسط هوش مصنوعی نابود می‌شوند، رئیس شرکت استخدام رید می‌گوید",
+        "excerpt": "این شرکت گزارش می‌دهد که در چهار سال گذشته تعداد مشاغل تحصیلات تکمیلی که در وب سایت خود تبلیغ شده اند، تقریباً ۸۰ درصد کاهش یافته است. جیمز رید، مدیرعامل و رئیس رید، گفت که تغییر بزرگی خواهد شد چون این شرکت در لندن...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-29T12:45:25Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "b00cd429ffa158ef",
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "Get Ready for AI in Your Brain",
+      "excerpt": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "lang": "en",
+      "publishedAt": "2026-12-29T11:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "business",
+      "tags": [
+       "science",
+       "expired/tired/wired 2026",
+       "brains",
+       "brain-computer interfaces",
+       "artificial intelligence",
+       "expired/tired/wired"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+      },
+      "eventId": "b00cd429ffa158ef",
+      "related": [],
+      "score": {
+       "total": 59.5,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 94.4,
+        "topic": 55.0,
+        "novelty": 83.3
+       },
+       "asOf": "2026-12-29T12:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "برای هوش مصنوعی در مغز خود آماده شوید",
+        "excerpt": "برادران هوش مصنوعی سال هاست که در مورد ادغام هوش انسانی و هوش مصنوعی صحبت می‌کنند. حالا می‌خواهند این کار را از طریق BCIs انجام دهند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-29T12:45:25Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "0dcd00f9755e83d6",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026",
+      "sourceId": "wired-ai",
+      "sourceName": "WIRED — AI",
+      "title": "The Worst Hacks of 2026",
+      "excerpt": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "lang": "en",
+      "publishedAt": "2026-12-29T10:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "products",
+      "tags": [
+       "security",
+       "security / cyberattacks and hacks",
+       "artificial intelligence",
+       "openai",
+       "agentic ai",
+       "cybersecurity"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+       "kind": "feed",
+       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
+      },
+      "eventId": "0dcd00f9755e83d6",
+      "related": [],
+      "score": {
+       "total": 59.1,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 89.1,
+        "topic": 65.0,
+        "novelty": 75.0
+       },
+       "asOf": "2026-12-29T12:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "بدترین هک‌های سال 2026",
+        "excerpt": "مامور هوش مصنوعی مخفی نفوذ کرده! کمپانی‌های آب آمریکا تحت حمله هستند! یخچال‌ها! این‌ها بزرگترین تهدیدات دیجیتال سال هستند.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-29T12:45:25Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "3990fdb7621f6ae4",
+      "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+      "sourceId": "the-decoder",
+      "sourceName": "The Decoder",
+      "title": "Amazon's Health AI points out potential security flaws in its own code",
+      "excerpt": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder.",
+      "lang": "en",
+      "publishedAt": "2026-12-29T10:01:39Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "research",
+      "tags": [
+       "ai in practice",
+       "artificial intelligence",
+       "short news",
+       "amazon",
+       "aws",
+       "cybersecurity"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
+       "kind": "feed",
+       "sourceUrl": "https://the-decoder.com/feed/"
+      },
+      "eventId": "3990fdb7621f6ae4",
+      "related": [],
+      "score": {
+       "total": 56.5,
+       "parts": {
+        "reliability": 60.0,
+        "corroboration": 0.0,
+        "recency": 89.2,
+        "topic": 80.0,
+        "novelty": 86.7
+       },
+       "asOf": "2026-12-29T12:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "هوش مصنوعی سلامت آمازون به نقص‌های امنیتی احتمالی در کد خود اشاره می‌کند",
+        "excerpt": "رین سیڪیورتی میگه که از زبان انگلیسی ساده استفاده کرد تا از دستیار سلامت آمازون برای توصیف کدش و نشان دادن یه خطر بالقوه برای داده‌های بیماران استفاده کنه. آمازون می‌گوید محققان خطر را بیش از حد ارزیابی کرده اند. مقاله هوش مصنوعی سلامت آمازون اشاره می‌کند به نقص‌های امنیتی احتمالی در کد خود اولین بار در Decoder ظاهر شد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-29T12:45:25Z"
+       }
+      }
+     },
+     "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-3",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    }
+   ]
+  },
+  "weekly": {
+   "from": "2026-12-22T12:00:00Z",
+   "to": "2026-12-29T12:00:00Z",
+   "halfLifeHours": 72,
+   "picks": [
+    {
+     "article": {
+      "id": "711573dcb6334a91",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and",
+      "lang": "en",
+      "publishedAt": "2026-12-29T11:11:29Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "models",
+      "tags": [
+       "ai",
+       "anthropic",
+       "news",
+       "security",
+       "tech"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "711573dcb6334a91",
+      "related": [],
+      "score": {
+       "total": 67.2,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 99.2,
+        "topic": 100.0,
+        "novelty": 83.3
+       },
+       "asOf": "2026-12-29T12:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "انتروپیک ویژگی کلود رو حذف میکنه که خاموشی دستگاه‌های شما رو اسکن میکنه",
+        "excerpt": "Anthropic یک ماژول دخالت آمیز را از اپلیکیشن Claude Desktop حذف کرده است که برای جمع آوری اطلاعات در مورد دستگاه‌های برخی از کاربران به صورت ساکت استفاده می‌شد، پس از واکنش‌هایی که ویژگی بازرسی را به عنوان \"اسپائیوئر\" توصیف می‌کرد. ماژول ناشناخته \"Umber Finch\" توسط توسعه دهنده چینی WildVariable کشف شد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-29T12:45:25Z"
+       }
+      }
+     },
+     "rank": 1,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "24ef65fa53ee87f4",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "excerpt": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed, the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company…",
+      "lang": "en",
+      "publishedAt": "2026-12-29T10:09:46Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "technology sector",
+       "business",
+       "uk news",
+       "uk unemployment and employment statistic",
+       "technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=700&quality=85&auto=format&fit=max&s=600d926bd59481653cf90d82a7d8c9f1",
+       "credit": "Photograph: Richard A Brooks/AFP/Getty Images",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "24ef65fa53ee87f4",
+      "related": [],
+      "score": {
+       "total": 65.7,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 98.2,
+        "topic": 85.0,
+        "novelty": 92.9
+       },
+       "asOf": "2026-12-29T12:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "شغل‌های بریتانیا توسط هوش مصنوعی نابود می‌شوند، رئیس شرکت استخدام رید می‌گوید",
+        "excerpt": "این شرکت گزارش می‌دهد که در چهار سال گذشته تعداد مشاغل تحصیلات تکمیلی که در وب سایت خود تبلیغ شده اند، تقریباً ۸۰ درصد کاهش یافته است. جیمز رید، مدیرعامل و رئیس رید، گفت که تغییر بزرگی خواهد شد چون این شرکت در لندن...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-29T12:45:25Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f789405980984b6f",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/29/probability-algorithms-prediction-markets-stateside-podcast",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "‘Probability’ was everywhere in 2026. How do you turn it off? – Stateside with Kai and Carter",
+      "excerpt": "In 2026, ‘probability’ was everywhere. We didn’t need to watch the Golden Globes to see the winners, because we could just tune into a prediction market’s real-time betting. We could skip World Cup games and instead follow a 'match momentum' graph to see which team had the edge. Even coverage of the US midterms started to sound more like Moneyball than like traditional politics. But Guardian…",
+      "lang": "en",
+      "publishedAt": "2026-12-29T11:00:50Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "prediction markets",
+       "polymarket",
+       "computing"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/5d095c4183c42978e3f2a427814b082a6aa25d49/0_0_1350_1080/master/1350.jpg?width=700&quality=85&auto=format&fit=max&s=ce3c8e9c449319eece55611ebda2000c",
+       "credit": "Photograph: Grid",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "f789405980984b6f",
+      "related": [],
+      "score": {
+       "total": 65.6,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 99.1,
+        "topic": 85.0,
+        "novelty": 90.0
+       },
+       "asOf": "2026-12-29T12:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "⁇ احتمال ⁇ در سال 2026 همه جا بود. چطور خاموشش میکنی؟",
+        "excerpt": "در سال 2026، احتمال همه جا بود. ما نیازی به تماشا کردن گلوب طلایی نداشتیم تا برنده‌ها را ببینیم، چون فقط می‌توانستیم با شرط بندی‌های بازار پیش بینی در زمان واقعی هماهنگ شویم. ما می‌توانیم بازی‌های جام جهانی را نادیده بگیریم و به جای آن یک نمودار \"حرک مسابقه\" را دنبال کنیم تا ببینیم کدام تیم برتری داشته است. حتی پوشش از انتخابات منتصف ایالات متحده شروع به صدا بیشتر شبیه Moneyball به جای مانند سیاست‌های سنتی شد. ولی گاردین...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-29T12:45:25Z"
+       }
+      }
+     },
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -108,140 +588,20 @@
       "eventId": "1710eb37c656ce8d",
       "related": [],
       "score": {
-       "total": 59.3,
+       "total": 65.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 52.9,
+        "recency": 82.5,
         "topic": 65.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
         "title": "6 راه برای پیوستن به قطعنامه‌های 2027 با جستجو",
         "excerpt": "انیمیشن با رنگ‌های مختلف پس زمینه و \"2027\". به جای 0 محصولات مختلف وجود دارد، یک به یک زمان، و یک بار جستجوی گوگل بر روی هر محصول",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T20:53:30Z"
-       }
-      }
-     },
-     "rank": 2,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "f775a3644901a205",
-      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "excerpt": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
-      "lang": "en",
-      "publishedAt": "2026-12-28T16:30:45Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T20:53:30Z",
-      "day": "2026-12-28",
-      "category": "products",
-      "tags": [
-       "advanced (300)",
-       "amazon bedrock",
-       "foundation models",
-       "technical how-to"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22267-1.png",
-       "alt": "Diagram of the three-state foundation model lifecycle: Active, Legacy, and End-of-Life, with readiness work placed in the Active state at design time.",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "f775a3644901a205",
-      "related": [],
-      "score": {
-       "total": 59.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 54.5,
-        "topic": 65.0,
-        "novelty": 85.7
-       },
-       "asOf": "2026-12-29T03:00:37Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "طراحی برای مدل‌های در حال تغییر سریع: مدیریت مدل پایه در پایان عمر در آمازون Bedrock",
-        "excerpt": "مدل‌های بنیاد در آمازون Bedrock یک چرخه زندگی منتشر شده Active، Legacy و End-of-Life را دنبال می‌کنند، اما بسیاری از تیم‌ها آن را به عنوان دائمی در نظر می‌گیرند و زمانی که اطلاعیه Legacy فرود می‌آید، دچار مشکل می‌شوند. این پست نشان می‌دهد که چگونه در زمان طراحی آماده سازی چرخه عمر مدل را ایجاد کنیم: یک موجودی مدل به لحاظ منطقه، ID مدل به عنوان پیکربندی، یک آستین ارزیابی ایستاده، و یک عقب نشینی واجد شرایط.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T20:53:30Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "27e5dd0797f3d433",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
-      "excerpt": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
-      "lang": "en",
-      "publishedAt": "2026-12-28T18:05:17Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T20:53:30Z",
-      "day": "2026-12-28",
-      "category": "products",
-      "tags": [
-       "amazon bedrock",
-       "amazon bedrock agentcore",
-       "customer solutions"
-      ],
-      "entities": [
-       "amazon",
-       "microsoft"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png",
-       "alt": "WEX MCP Gateway architecture on Amazon Bedrock AgentCore",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "27e5dd0797f3d433",
-      "related": [],
-      "score": {
-       "total": 58.8,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 59.7,
-        "topic": 65.0,
-        "novelty": 71.4
-       },
-       "asOf": "2026-12-29T03:00:37Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "چگونه WEX یک دروازه MCP مشترک و آگاه از هویت را برای افراد و نمایندگان با آمازون Bedrock AgentCore ایجاد کرد",
-        "excerpt": "چگونه WEX و AWS Professional Services یک دروازه مشترک و آگاه از هویت Model Context Protocol (MCP) را در Amazon Bedrock AgentCore ساخته اند. این به نزدیک به ۶۵۰۰ نفر و تعداد فزاینده ای از عوامل هوش مصنوعی که توسط اوکتا تأیید می‌شوند دسترسی به سیستم‌های شرکت مانند Jira، GitHub و Splunk را فراهم می‌کند، با هر عمل مربوط به یک هویت نامگذاری شده.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-28T20:53:30Z"
        }
@@ -257,185 +617,6 @@
     },
     {
      "article": {
-      "id": "c9f18b4d6afcc0f7",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "lang": "en",
-      "publishedAt": "2026-12-28T22:30:28Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T23:02:38Z",
-      "day": "2026-12-28",
-      "category": "business",
-      "tags": [
-       "ai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "c9f18b4d6afcc0f7",
-      "related": [],
-      "score": {
-       "total": 56.7,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 77.1,
-        "topic": 55.0,
-        "novelty": 90.0
-       },
-       "asOf": "2026-12-29T03:00:37Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "هدیه هوش مصنوعی به کارگران در سال 2027 ممکن است سوراخ‌های امنیتی بیشتری برای حل باشد",
-        "excerpt": "هوش مصنوعی هنوز Apocalypse شغل را به وجود نیاورد، اما در حالی که کار ساختمانی را ایجاد می‌کند، برنامه نویسان جوان را فشار می‌دهد و، به طور بالقوه، تقاضای بیشتری برای مردم برای دفاع از تهدیدات سایبری دارد.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T23:02:38Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "1e12bf1171a65403",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
-      "excerpt": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s. Even with three years left to run, the 2020s have been defined by a series of shocks that are making life feel constantly destabilised. From the pandemic, the strangeness and norm-breaking second…",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:00:23Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T20:53:30Z",
-      "day": "2026-12-28",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "hacking",
-       "scams",
-       "you can see everything",
-       "technology",
-       "australia news"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/5bc27b9db6d35b0ad58694d15fe59f46106c50f9/0_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=4554498dce62da71189b76eb6b22ee68",
-       "credit": "Illustration: Guardian Design/Alamy",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "1e12bf1171a65403",
-      "related": [],
-      "score": {
-       "total": 55.4,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 47.2,
-        "topic": 85.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-29T03:00:37Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "خداحافظی از سال 2026 سالی که هیچ چیز اونطوری نبود که به نظر می‌رسید و همه میخواستن ما رو گول بزنن",
-        "excerpt": "شعوری که این سال را مشخص می‌کند، ناراحتی بود. احساس عدم دانستن اینکه چه چیزی واقعی و چه چیزی جعلی است. چه چیزی یا چه کسی صادق است. و چه چیزی یک کلاهبرداری است. حتی با سه سال باقی مانده، سال ۲۰۲۰ توسط یک سری شوک تعریف شده است که زندگی را به طور مداوم بی ثباتی می‌کند. پس از همه گیری، عجیب و غریب بودن و شکستن قوانین...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T20:53:30Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    }
-   ]
-  },
-  "weekly": {
-   "from": "2026-12-22T03:00:37Z",
-   "to": "2026-12-29T03:00:37Z",
-   "halfLifeHours": 72,
-   "picks": [
-    {
-     "article": {
-      "id": "1710eb37c656ce8d",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "excerpt": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
-      "lang": "en",
-      "publishedAt": "2026-12-28T16:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T20:53:30Z",
-      "day": "2026-12-28",
-      "category": "products",
-      "tags": [
-       "search",
-       "ai",
-       "shopping",
-       "travel"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
-       "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
-      },
-      "eventId": "1710eb37c656ce8d",
-      "related": [],
-      "score": {
-       "total": 66.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 89.9,
-        "topic": 65.0,
-        "novelty": 90.0
-       },
-       "asOf": "2026-12-29T03:00:37Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "6 راه برای پیوستن به قطعنامه‌های 2027 با جستجو",
-        "excerpt": "انیمیشن با رنگ‌های مختلف پس زمینه و \"2027\". به جای 0 محصولات مختلف وجود دارد، یک به یک زمان، و یک بار جستجوی گوگل بر روی هر محصول",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T20:53:30Z"
-       }
-      }
-     },
-     "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
       "id": "f775a3644901a205",
       "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
       "sourceId": "aws-ml",
@@ -467,15 +648,15 @@
       "eventId": "f775a3644901a205",
       "related": [],
       "score": {
-       "total": 66.4,
+       "total": 64.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.4,
+        "recency": 82.9,
         "topic": 65.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -486,7 +667,7 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -527,15 +708,15 @@
       "eventId": "27e5dd0797f3d433",
       "related": [],
       "score": {
-       "total": 65.2,
+       "total": 63.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.8,
+        "recency": 84.2,
         "topic": 65.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -546,7 +727,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -581,15 +762,15 @@
       "eventId": "0f1ee0be9447fd03",
       "related": [],
       "score": {
-       "total": 64.9,
+       "total": 63.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 70.6,
+        "recency": 64.7,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -599,134 +780,10 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "92292f7ab629b103",
-      "url": "https://www.theguardian.com/news/audio/2026/dec/28/black-box-the-chatbots-spirals-podcast",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Black Box: The Chatbots | Spirals | Ep 1 – podcast",
-      "excerpt": "Around the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’ or is leading them to a higher spiritual realm. The Guardian journalist Michael Safi begins investigating a phenomenon labelled ‘AI psychosis’, travelling to the US to meet two people who have been on…",
-      "lang": "en",
-      "publishedAt": "2026-12-28T03:00:08Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T03:25:28Z",
-      "day": "2026-12-28",
-      "category": "models",
-      "tags": [
-       "ai (artificial intelligence)",
-       "computing",
-       "technology",
-       "chatbots",
-       "openai",
-       "us news"
-      ],
-      "entities": [
-       "anthropic",
-       "google",
-       "openai"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/master/2499.jpg?width=700&quality=85&auto=format&fit=max&s=7b0950c348879144b99d984f7a3fe2c4",
-       "credit": "Illustration: Eleanor Shakespeare",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "92292f7ab629b103",
-      "related": [],
-      "score": {
-       "total": 63.8,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 79.4,
-        "topic": 100.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-29T03:00:37Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "جعبه سیاه: چت بات‌ها",
-        "excerpt": "صدها نفر در سراسر جهان به این باور رسیده اند که با استفاده از بات‌های هوش مصنوعی مانند ChatGPT، Claude و Gemini، اکتشافات علمی فوق العاده ای انجام داده اند. دیگران می‌گویند هوش مصنوعی آنها را بیدار کرده است یا به قلمرو معنوی بالاتر هدایت می‌کند. روزنامه نگار گاردین مایکل صفی شروع به تحقیق در مورد یک پدیده به نام روانشناسی هوش مصنوعی می‌کند و به آمریکا سفر می‌کند تا با دو نفر که در...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T03:25:28Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "1e12bf1171a65403",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/the-year-of-unease-the-defining-vibe-of-2026",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Farewell 2026 – a year in which nothing was what it seemed, and everyone was trying to deceive us | Brigid Delaney",
-      "excerpt": "The defining vibe of this year was unease – a feeling of not knowing what is real and what is fake; what or who is honest, and what is a scam It’s not too early to call it: these are the turbulent 20s. Even with three years left to run, the 2020s have been defined by a series of shocks that are making life feel constantly destabilised. From the pandemic, the strangeness and norm-breaking second…",
-      "lang": "en",
-      "publishedAt": "2026-12-28T14:00:23Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T20:53:30Z",
-      "day": "2026-12-28",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "hacking",
-       "scams",
-       "you can see everything",
-       "technology",
-       "australia news"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/5bc27b9db6d35b0ad58694d15fe59f46106c50f9/0_0_2500_2000/master/2500.jpg?width=700&quality=85&auto=format&fit=max&s=4554498dce62da71189b76eb6b22ee68",
-       "credit": "Illustration: Guardian Design/Alamy",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "1e12bf1171a65403",
-      "related": [],
-      "score": {
-       "total": 63.6,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 88.2,
-        "topic": 85.0,
-        "novelty": 92.3
-       },
-       "asOf": "2026-12-29T03:00:37Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "خداحافظی از سال 2026 سالی که هیچ چیز اونطوری نبود که به نظر می‌رسید و همه میخواستن ما رو گول بزنن",
-        "excerpt": "شعوری که این سال را مشخص می‌کند، ناراحتی بود. احساس عدم دانستن اینکه چه چیزی واقعی و چه چیزی جعلی است. چه چیزی یا چه کسی صادق است. و چه چیزی یک کلاهبرداری است. حتی با سه سال باقی مانده، سال ۲۰۲۰ توسط یک سری شوک تعریف شده است که زندگی را به طور مداوم بی ثباتی می‌کند. پس از همه گیری، عجیب و غریب بودن و شکستن قوانین...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T20:53:30Z"
-       }
-      }
-     },
-     "rank": 6,
-     "sources": 1,
-     "reason": [
-      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -762,15 +819,15 @@
       "eventId": "15b7a4e9afcab762",
       "related": [],
       "score": {
-       "total": 62.9,
+       "total": 61.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 89.3,
+        "recency": 81.9,
         "topic": 85.0,
         "novelty": 82.4
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -778,67 +835,6 @@
         "excerpt": "رئیس جمهور دونالد ترامپ می‌گوید که او یک لایحه کنترل صادرات را امضا نمی‌کند که دسترسی چین به تراشه‌های پیشرفته هوش مصنوعی را محدود می‌کند، اما اجازه می‌دهد آن را به قانون تبدیل کند، همانطور که CNBC قبلا گزارش داد. ترامپ در یک پست \"حق اجتماعی\" روز یکشنبه نوشت که قانون جدید \"غلط است\" و \"به روابط ما با چین آسیب جدی خواهد رساند\".",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-28T20:53:30Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "006da735500a088c",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude",
-      "sourceId": "wired-ai",
-      "sourceName": "WIRED — AI",
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "excerpt": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "lang": "en",
-      "publishedAt": "2026-12-27T10:30:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-27T14:02:48Z",
-      "day": "2026-12-27",
-      "category": "models",
-      "tags": [
-       "gear",
-       "gear / gear news and events",
-       "gear / products / apps",
-       "anthropic",
-       "claude",
-       "smartphones"
-      ],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.wired.com/feed/tag/ai/latest/rss"
-      },
-      "eventId": "006da735500a088c",
-      "related": [],
-      "score": {
-       "total": 61.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 67.7,
-        "topic": 100.0,
-        "novelty": 90.0
-       },
-       "asOf": "2026-12-29T03:00:37Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "رسمی ه من الان یه آدم ابزار هستم",
-        "excerpt": "پس از اینکه از Anthropic ⁇ s Claude برای تولید چندین ابزار شخصی استفاده کردم، گوشی هوشمند من کمتر شبیه مجموعه ای از برنامه‌ها و بیشتر شبیه فضای خودم است.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-27T14:02:48Z"
        }
       }
      },
@@ -853,8 +849,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-29T03:00:37Z",
-   "to": "2026-12-29T03:00:37Z",
+   "from": "2026-11-29T12:00:00Z",
+   "to": "2026-12-29T12:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -892,15 +888,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 73.3,
+       "total": 73.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 60.3,
+        "recency": 58.8,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -946,15 +942,15 @@
       "eventId": "0f1ee0be9447fd03",
       "related": [],
       "score": {
-       "total": 68.8,
+       "total": 68.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 90.1,
+        "recency": 87.8,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1004,15 +1000,15 @@
       "eventId": "1710eb37c656ce8d",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.9,
+        "recency": 94.4,
         "topic": 65.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1027,6 +1023,66 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "711573dcb6334a91",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "excerpt": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and",
+      "lang": "en",
+      "publishedAt": "2026-12-29T11:11:29Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "models",
+      "tags": [
+       "ai",
+       "anthropic",
+       "news",
+       "security",
+       "tech"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "711573dcb6334a91",
+      "related": [],
+      "score": {
+       "total": 67.3,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 99.8,
+        "topic": 100.0,
+        "novelty": 83.3
+       },
+       "asOf": "2026-12-29T12:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "انتروپیک ویژگی کلود رو حذف میکنه که خاموشی دستگاه‌های شما رو اسکن میکنه",
+        "excerpt": "Anthropic یک ماژول دخالت آمیز را از اپلیکیشن Claude Desktop حذف کرده است که برای جمع آوری اطلاعات در مورد دستگاه‌های برخی از کاربران به صورت ساکت استفاده می‌شد، پس از واکنش‌هایی که ویژگی بازرسی را به عنوان \"اسپائیوئر\" توصیف می‌کرد. ماژول ناشناخته \"Umber Finch\" توسط توسعه دهنده چینی WildVariable کشف شد.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-29T12:45:25Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1064,15 +1120,15 @@
       "eventId": "f775a3644901a205",
       "related": [],
       "score": {
-       "total": 67.7,
+       "total": 67.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.0,
+        "recency": 94.5,
         "topic": 65.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1083,7 +1139,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1123,15 +1179,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 67.5,
+       "total": 67.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 69.4,
+        "recency": 67.6,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1142,7 +1198,7 @@
        }
       }
      },
-     "rank": 5,
+     "rank": 6,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1182,15 +1238,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 67.2,
+       "total": 66.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 69.3,
+        "recency": 67.5,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1201,7 +1257,7 @@
        }
       }
      },
-     "rank": 6,
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1240,15 +1296,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 67.0,
+       "total": 66.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 64.9,
+        "recency": 63.2,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1259,7 +1315,7 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
      "sources": 2,
      "reason": [
       "tier-2",
@@ -1270,64 +1326,60 @@
     },
     {
      "article": {
-      "id": "a88f38f77d6d1d53",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge — AI",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "excerpt": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps,",
+      "id": "24ef65fa53ee87f4",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "excerpt": "Company reports near 80% drop in number of graduate jobs advertised on its website over past four years Jobs in the UK are being “devoured” by artificial intelligence as the technology upends the labour market, the boss of Britain’s biggest recruitment company has said. James Reed, the chief executive and chair of Reed, said there would be a “massive adjustment” as the London-based company…",
       "lang": "en",
-      "publishedAt": "2026-12-14T19:00:00Z",
+      "publishedAt": "2026-12-29T10:09:46Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-15T02:06:23Z",
-      "day": "2026-12-14",
-      "category": "models",
+      "fetchedAt": "2026-12-29T12:45:25Z",
+      "day": "2026-12-29",
+      "category": "policy",
       "tags": [
-       "ai",
-       "apps",
-       "news",
-       "openai",
-       "tech"
+       "ai (artificial intelligence)",
+       "technology sector",
+       "business",
+       "uk news",
+       "uk unemployment and employment statistic",
+       "technology"
       ],
-      "entities": [
-       "openai"
-      ],
-      "brand": "openai",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100",
-       "alt": "The OpenAI and Skydive logos",
+       "url": "https://i.guim.co.uk/img/media/a9f49274d84d14dbeca179446e01cb60aba8e97a/318_9_6869_5495/master/6869.jpg?width=700&quality=85&auto=format&fit=max&s=600d926bd59481653cf90d82a7d8c9f1",
+       "credit": "Photograph: Richard A Brooks/AFP/Getty Images",
        "kind": "feed",
-       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "a88f38f77d6d1d53",
-      "related": [
-       "2bba2d861368d83b"
-      ],
+      "eventId": "24ef65fa53ee87f4",
+      "related": [],
       "score": {
-       "total": 66.9,
+       "total": 65.9,
        "parts": {
         "reliability": 80.0,
-        "corroboration": 50.0,
-        "recency": 37.0,
-        "topic": 100.0,
-        "novelty": 80.0
+        "corroboration": 0.0,
+        "recency": 99.5,
+        "topic": 85.0,
+        "novelty": 92.9
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "OpenAI ادعا می‌کند ChatGPT از کامپیوتر شما سریعتر از شما با Skydive استفاده می‌کند",
-        "excerpt": "OpenAI یک ارتقاء بزرگ به اپلیکیشن مکوس کامپیوتری ChatGPT را اجرا می‌کند، و می‌گوید که اکنون می‌تواند کامپیوتر شما را کنترل کند تا کارها را \"در یک بخش کوچکی از زمان که یک انسان می‌تواند انجام دهد\" انجام دهد. این رابط سریعتر را Skydive می‌نامد، و با استفاده از مدل جدید GPT-6.1 Terra OpenAI کار می‌کند، که به آن اجازه می‌دهد تا از طریق برنامه‌ها کلیک کند،",
+        "title": "شغل‌های بریتانیا توسط هوش مصنوعی نابود می‌شوند، رئیس شرکت استخدام رید می‌گوید",
+        "excerpt": "این شرکت گزارش می‌دهد که در چهار سال گذشته تعداد مشاغل تحصیلات تکمیلی که در وب سایت خود تبلیغ شده اند، تقریباً ۸۰ درصد کاهش یافته است. جیمز رید، مدیرعامل و رئیس رید، گفت که تغییر بزرگی خواهد شد چون این شرکت در لندن...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-16T03:15:40Z"
+        "at": "2026-12-29T12:45:25Z"
        }
       }
      },
-     "rank": 8,
-     "sources": 2,
+     "rank": 9,
+     "sources": 1,
      "reason": [
       "tier-2",
-      "voices-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1365,15 +1417,15 @@
       "eventId": "27e5dd0797f3d433",
       "related": [],
       "score": {
-       "total": 66.4,
+       "total": 65.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.5,
+        "recency": 95.0,
         "topic": 65.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-29T03:00:37Z"
+       "asOf": "2026-12-29T12:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1381,64 +1433,6 @@
         "excerpt": "چگونه WEX و AWS Professional Services یک دروازه مشترک و آگاه از هویت Model Context Protocol (MCP) را در Amazon Bedrock AgentCore ساخته اند. این به نزدیک به ۶۵۰۰ نفر و تعداد فزاینده ای از عوامل هوش مصنوعی که توسط اوکتا تأیید می‌شوند دسترسی به سیستم‌های شرکت مانند Jira، GitHub و Splunk را فراهم می‌کند، با هر عمل مربوط به یک هویت نامگذاری شده.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-28T20:53:30Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "bf066db5dfbc711e",
-      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
-      "sourceId": "google-research",
-      "sourceName": "Google Research Blog",
-      "title": "Transforming raw NMR spectra into precise molecular structures",
-      "excerpt": "General Science",
-      "lang": "en",
-      "publishedAt": "2026-12-23T15:21:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-23T15:51:21Z",
-      "day": "2026-12-23",
-      "category": "research",
-      "tags": [
-       "general science",
-       "health & bioscience",
-       "machine intelligence"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
-       "kind": "feed",
-       "sourceUrl": "https://research.google/blog/rss/"
-      },
-      "eventId": "bf066db5dfbc711e",
-      "related": [],
-      "score": {
-       "total": 65.7,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 68.4,
-        "topic": 80.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-29T03:00:37Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "تبدیل طیف‌های خام NMR به ساختار مولکولی دقیق",
-        "excerpt": "علوم عمومی",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-23T15:51:21Z"
        }
       }
      },
