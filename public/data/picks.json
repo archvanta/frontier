@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-28T22:30:28Z",
+ "asOf": "2026-12-29T03:00:37Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,66 +10,68 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-27T22:30:28Z",
-   "to": "2026-12-28T22:30:28Z",
+   "from": "2026-12-28T03:00:37Z",
+   "to": "2026-12-29T03:00:37Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "f775a3644901a205",
-      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
-      "excerpt": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "id": "c8c40c2347659779",
+      "url": "https://www.theguardian.com/news/audio/2026/dec/29/black-box-the-chatbots-14-days-podcast",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Black Box: The Chatbots | 14 days | Ep 2 – podcast",
+      "excerpt": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year he got a prompt on his phone that his wife, Rachel, believes changed their lives for ever. It was from Google, inviting him to try the company’s AI chatbot, Gemini. Today in Focus episodes will resume on Monday 4 January Continue reading...",
       "lang": "en",
-      "publishedAt": "2026-12-28T16:30:45Z",
+      "publishedAt": "2026-12-29T03:00:37Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-28T20:53:30Z",
-      "day": "2026-12-28",
-      "category": "products",
+      "fetchedAt": "2026-12-29T03:45:40Z",
+      "day": "2026-12-29",
+      "category": "policy",
       "tags": [
-       "advanced (300)",
-       "amazon bedrock",
-       "foundation models",
-       "technical how-to"
+       "ai (artificial intelligence)",
+       "computing",
+       "technology",
+       "uk news",
+       "chatbots",
+       "virginia"
       ],
       "entities": [
-       "amazon"
+       "google"
       ],
       "brand": null,
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22267-1.png",
-       "alt": "Diagram of the three-state foundation model lifecycle: Active, Legacy, and End-of-Life, with readiness work placed in the Active state at design time.",
+       "url": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/master/2499.jpg?width=700&quality=85&auto=format&fit=max&s=7b0950c348879144b99d984f7a3fe2c4",
+       "credit": "Illustration: Eleanor Shakespeare",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "f775a3644901a205",
+      "eventId": "c8c40c2347659779",
       "related": [],
       "score": {
-       "total": 62.5,
+       "total": 60.5,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 70.7,
-        "topic": 65.0,
-        "novelty": 85.7
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 37.5
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
-        "title": "طراحی برای مدل‌های در حال تغییر سریع: مدیریت مدل پایه در پایان عمر در آمازون Bedrock",
-        "excerpt": "مدل‌های بنیاد در آمازون Bedrock یک چرخه زندگی منتشر شده Active، Legacy و End-of-Life را دنبال می‌کنند، اما بسیاری از تیم‌ها آن را به عنوان دائمی در نظر می‌گیرند و زمانی که اطلاعیه Legacy فرود می‌آید، دچار مشکل می‌شوند. این پست نشان می‌دهد که چگونه در زمان طراحی آماده سازی چرخه عمر مدل را ایجاد کنیم: یک موجودی مدل به لحاظ منطقه، ID مدل به عنوان پیکربندی، یک آستین ارزیابی ایستاده، و یک عقب نشینی واجد شرایط.",
+        "title": "جعبه سیاه: چت بات‌ها ۱۴ روز",
+        "excerpt": "\"جان گانس\" مردی از ویرجینیا بود که بعد از گذشت بیش از دو دهه در زندان به خاطر یک جرم وحشتناک زندگی اش را بازسازی می‌کرد. سال گذشته از تلفنش خبر گرفت که همسرش راشل فکر می‌کنه زندگیشون رو تا ابد عوض کرده این از گوگل بود، دعوتش می‌کرد تا چت روت هوش مصنوعی شرکت، جمینی را امتحان کند. امروز در فوکس قسمت‌ها روز دوشنبه 4 ژانویه ادامه مطلب",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T20:53:30Z"
+        "at": "2026-12-29T03:45:40Z"
        }
       }
      },
      "rank": 1,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -106,15 +108,15 @@
       "eventId": "1710eb37c656ce8d",
       "related": [],
       "score": {
-       "total": 62.5,
+       "total": 59.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 68.7,
+        "recency": 52.9,
         "topic": 65.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -126,6 +128,66 @@
       }
      },
      "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "f775a3644901a205",
+      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "excerpt": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+      "lang": "en",
+      "publishedAt": "2026-12-28T16:30:45Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-28T20:53:30Z",
+      "day": "2026-12-28",
+      "category": "products",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock",
+       "foundation models",
+       "technical how-to"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/09/ML-22267-1.png",
+       "alt": "Diagram of the three-state foundation model lifecycle: Active, Legacy, and End-of-Life, with readiness work placed in the Active state at design time.",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "f775a3644901a205",
+      "related": [],
+      "score": {
+       "total": 59.2,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 54.5,
+        "topic": 65.0,
+        "novelty": 85.7
+       },
+       "asOf": "2026-12-29T03:00:37Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "طراحی برای مدل‌های در حال تغییر سریع: مدیریت مدل پایه در پایان عمر در آمازون Bedrock",
+        "excerpt": "مدل‌های بنیاد در آمازون Bedrock یک چرخه زندگی منتشر شده Active، Legacy و End-of-Life را دنبال می‌کنند، اما بسیاری از تیم‌ها آن را به عنوان دائمی در نظر می‌گیرند و زمانی که اطلاعیه Legacy فرود می‌آید، دچار مشکل می‌شوند. این پست نشان می‌دهد که چگونه در زمان طراحی آماده سازی چرخه عمر مدل را ایجاد کنیم: یک موجودی مدل به لحاظ منطقه، ID مدل به عنوان پیکربندی، یک آستین ارزیابی ایستاده، و یک عقب نشینی واجد شرایط.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-28T20:53:30Z"
+       }
+      }
+     },
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -166,15 +228,15 @@
       "eventId": "27e5dd0797f3d433",
       "related": [],
       "score": {
-       "total": 62.4,
+       "total": 58.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.5,
+        "recency": 59.7,
         "topic": 65.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -185,7 +247,7 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 4,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -219,15 +281,15 @@
       "eventId": "c9f18b4d6afcc0f7",
       "related": [],
       "score": {
-       "total": 61.2,
+       "total": 56.7,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 77.1,
         "topic": 55.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -235,66 +297,6 @@
         "excerpt": "هوش مصنوعی هنوز Apocalypse شغل را به وجود نیاورد، اما در حالی که کار ساختمانی را ایجاد می‌کند، برنامه نویسان جوان را فشار می‌دهد و، به طور بالقوه، تقاضای بیشتری برای مردم برای دفاع از تهدیدات سایبری دارد.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-28T23:02:38Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "85c63f7564c7efc9",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "lang": "en",
-      "publishedAt": "2026-12-28T20:33:01Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-28T20:53:30Z",
-      "day": "2026-12-28",
-      "category": "business",
-      "tags": [
-       "ai",
-       "startups",
-       "openai",
-       "techcrunch disrupt",
-       "techcrunch disrupt 2026"
-      ],
-      "entities": [
-       "anthropic",
-       "openai"
-      ],
-      "brand": "openai",
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "85c63f7564c7efc9",
-      "related": [],
-      "score": {
-       "total": 59.0,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 89.3,
-        "topic": 55.0,
-        "novelty": 88.9
-       },
-       "asOf": "2026-12-28T22:30:28Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "وقتی OpenAI نقشه راه شما را ارسال می‌کند: 5 درس برای بنیانگذاران هوش مصنوعی در سال 2027",
-        "excerpt": "در حالی که OpenAI و Anthropic به بازارهای جدید گسترش می‌یابند، یک سرمایه گذار سرمایه گذاری و دو مدیر عامل فناوری پنج درس را برای بنیانگذاران استارت آپ‌های هوش مصنوعی که به دنبال رقابت و موفقیت در سال 2027 هستند، به اشتراک می‌گذارند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-28T20:53:30Z"
        }
       }
      },
@@ -339,15 +341,15 @@
       "eventId": "1e12bf1171a65403",
       "related": [],
       "score": {
-       "total": 58.2,
+       "total": 55.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 61.2,
+        "recency": 47.2,
         "topic": 85.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -369,8 +371,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-21T22:30:28Z",
-   "to": "2026-12-28T22:30:28Z",
+   "from": "2026-12-22T03:00:37Z",
+   "to": "2026-12-29T03:00:37Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -405,15 +407,15 @@
       "eventId": "1710eb37c656ce8d",
       "related": [],
       "score": {
-       "total": 67.5,
+       "total": 66.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.9,
+        "recency": 89.9,
         "topic": 65.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -465,15 +467,15 @@
       "eventId": "f775a3644901a205",
       "related": [],
       "score": {
-       "total": 67.2,
+       "total": 66.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.4,
+        "recency": 90.4,
         "topic": 65.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -525,15 +527,15 @@
       "eventId": "27e5dd0797f3d433",
       "related": [],
       "score": {
-       "total": 66.0,
+       "total": 65.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.8,
+        "recency": 91.8,
         "topic": 65.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -579,15 +581,15 @@
       "eventId": "0f1ee0be9447fd03",
       "related": [],
       "score": {
-       "total": 65.5,
+       "total": 64.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 73.7,
+        "recency": 70.6,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -642,15 +644,15 @@
       "eventId": "92292f7ab629b103",
       "related": [],
       "score": {
-       "total": 64.5,
+       "total": 63.8,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 82.9,
+        "recency": 79.4,
         "topic": 100.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -702,15 +704,15 @@
       "eventId": "1e12bf1171a65403",
       "related": [],
       "score": {
-       "total": 64.4,
+       "total": 63.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 92.1,
+        "recency": 88.2,
         "topic": 85.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -760,15 +762,15 @@
       "eventId": "15b7a4e9afcab762",
       "related": [],
       "score": {
-       "total": 63.6,
+       "total": 62.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 93.2,
+        "recency": 89.3,
         "topic": 85.0,
         "novelty": 82.4
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -821,15 +823,15 @@
       "eventId": "006da735500a088c",
       "related": [],
       "score": {
-       "total": 62.1,
+       "total": 61.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 70.7,
+        "recency": 67.7,
         "topic": 100.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -851,8 +853,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-11-28T22:30:28Z",
-   "to": "2026-12-28T22:30:28Z",
+   "from": "2026-11-29T03:00:37Z",
+   "to": "2026-12-29T03:00:37Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -890,15 +892,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 73.5,
+       "total": 73.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 61.1,
+        "recency": 60.3,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -944,15 +946,15 @@
       "eventId": "0f1ee0be9447fd03",
       "related": [],
       "score": {
-       "total": 69.0,
+       "total": 68.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.3,
+        "recency": 90.1,
         "topic": 80.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -1002,15 +1004,15 @@
       "eventId": "1710eb37c656ce8d",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 68.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.1,
+        "recency": 96.9,
         "topic": 65.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -1062,15 +1064,15 @@
       "eventId": "f775a3644901a205",
       "related": [],
       "score": {
-       "total": 68.0,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.3,
+        "recency": 97.0,
         "topic": 65.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -1121,15 +1123,15 @@
       "eventId": "54c66e3af4362a1e",
       "related": [],
       "score": {
-       "total": 67.6,
+       "total": 67.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 70.3,
+        "recency": 69.4,
         "topic": 100.0,
         "novelty": 85.7
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -1180,15 +1182,15 @@
       "eventId": "164c14b3ed71f42b",
       "related": [],
       "score": {
-       "total": 67.4,
+       "total": 67.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 70.2,
+        "recency": 69.3,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -1238,15 +1240,15 @@
        "52e902b33b11ed20"
       ],
       "score": {
-       "total": 67.1,
+       "total": 67.0,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 65.7,
+        "recency": 64.9,
         "topic": 55.0,
         "novelty": 92.3
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -1302,15 +1304,15 @@
        "2bba2d861368d83b"
       ],
       "score": {
-       "total": 67.0,
+       "total": 66.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 50.0,
-        "recency": 37.5,
+        "recency": 37.0,
         "topic": 100.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -1363,15 +1365,15 @@
       "eventId": "27e5dd0797f3d433",
       "related": [],
       "score": {
-       "total": 66.6,
+       "total": 66.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.7,
+        "recency": 97.5,
         "topic": 65.0,
         "novelty": 71.4
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
@@ -1421,15 +1423,15 @@
       "eventId": "bf066db5dfbc711e",
       "related": [],
       "score": {
-       "total": 65.9,
+       "total": 65.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 69.3,
+        "recency": 68.4,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-28T22:30:28Z"
+       "asOf": "2026-12-29T03:00:37Z"
       },
       "tr": {
        "fa": {
