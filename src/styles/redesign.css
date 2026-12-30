@@ -778,3 +778,10 @@ html[lang="fa"] .carousel-item .story-card.is-tile.is-text-only .story-excerpt {
 }
 .portfolio-return a:hover { color:var(--accent); }
 .portfolio-return a:focus-visible { outline:2px solid var(--accent);outline-offset:2px; }
+
+/* The return row uses the existing gap before the first story. */
+.portfolio-return ~ .site-main { padding-block-start:4px; }
+@media (max-width:767px) {
+  .portfolio-return a { min-block-size:40px; }
+  .home-masthead + .news-hero { margin-block-start:8px; }
+}
