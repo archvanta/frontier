@@ -393,7 +393,6 @@ export function Header({ route, updatedAt = null }: { route: Route; updatedAt?: 
   const group = (g: MenuGroup) => <NavGroup key={g.id} group={g} open={openGroup === g.id} onToggle={setOpenGroup} onClose={() => setOpenGroup(null)} />;
 
   return (
-    <>
     <header ref={bar} className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
       <div className="container header-bar">
         <Wordmark />
@@ -474,12 +473,5 @@ export function Header({ route, updatedAt = null }: { route: Route; updatedAt?: 
         </div>
       </div>
     </header>
-    <div className="container portfolio-return">
-      <a href={locale === 'fa' ? '/fa/guest/' : '/guest/'} data-testid="portfolio-return">
-        <span aria-hidden="true">{locale === 'fa' ? '→' : '←'}</span>
-        {locale === 'fa' ? 'بازگشت به آرک‌ونتا' : 'Back to ARCHVANTA'}
-      </a>
-    </div>
-    </>
   );
 }
