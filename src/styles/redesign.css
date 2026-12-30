@@ -748,3 +748,22 @@ html[lang="fa"] .carousel-item .story-card.is-tile.is-text-only .story-excerpt {
   font-size: var(--fs-xs);
   color: var(--text-2);
 }
+
+/* Language lives in the top bar in both directions and at every width. */
+.site-header .header-actions > .lang-switch {
+  display:inline-flex;
+  position:relative;
+  flex:none;
+}
+.site-header .header-actions .lang-option:focus-visible {
+  outline:2px solid var(--accent);
+  outline-offset:1px;
+}
+@media (max-width:767px) {
+  .site-header .header-bar { gap:6px; }
+  .site-header .header-actions { flex:none;gap:4px;margin-inline-start:auto; }
+  .site-header .header-actions .lang-option { min-inline-size:36px;min-block-size:44px; }
+}
+@media (max-width:480px) {
+  .site-header .wordmark-text { position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%); }
+}

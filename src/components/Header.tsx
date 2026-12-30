@@ -412,7 +412,7 @@ export function Header({ route, updatedAt = null }: { route: Route; updatedAt?: 
             </li>
             {group(sections)}
             {group(more)}
-            <li className="nav-item nav-mobile-only"><div className="mobile-settings"><LangSwitch /><ThemeToggle /></div></li>
+            <li className="nav-item nav-mobile-only"><div className="mobile-settings"><ThemeToggle /></div></li>
             <li className="nav-item nav-mobile-only">
               <a className="nav-link" href={href('/saved')} aria-current={route.name === 'saved' ? 'page' : undefined}>
                 {t('nav_saved')}
