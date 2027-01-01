@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2027-01-01T00:00:00Z",
+ "asOf": "2027-01-01T03:00:07Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-31T00:00:00Z",
-   "to": "2027-01-01T00:00:00Z",
+   "from": "2026-12-31T03:00:07Z",
+   "to": "2027-01-01T03:00:07Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -47,15 +47,15 @@
       "eventId": "906af0ccad1a2d49",
       "related": [],
       "score": {
-       "total": 64.6,
+       "total": 62.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 63.0,
+        "recency": 53.0,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -106,15 +106,15 @@
       "eventId": "4e230cbb3fa6fa8a",
       "related": [],
       "score": {
-       "total": 63.8,
+       "total": 61.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 61.7,
+        "recency": 51.9,
         "topic": 90.0,
         "novelty": 80.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -166,15 +166,15 @@
       "eventId": "409a095bc867a4de",
       "related": [],
       "score": {
-       "total": 63.2,
+       "total": 60.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 70.5,
+        "recency": 59.2,
         "topic": 65.0,
         "novelty": 93.3
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -189,6 +189,66 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "6a035867088904d2",
+      "url": "https://www.theguardian.com/news/audio/2027/jan/01/black-box-the-chatbots-the-line-ep-5-podcast",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Black Box: The Chatbots | The Line | Ep 5 – podcast",
+      "excerpt": "Five stories that feel like five answers to one important question: in a world where AI chatbots can help us through a breakup, listen like a friend, be a life coach, draft a difficult text message and do our work, where do we draw the line? Today in Focus episodes will resume on Monday 4 January Continue reading...",
+      "lang": "en",
+      "publishedAt": "2027-01-01T03:00:07Z",
+      "dateEstimated": false,
+      "fetchedAt": "2027-01-01T03:18:16Z",
+      "day": "2027-01-01",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "chatbots",
+       "computing",
+       "openai",
+       "chatgpt",
+       "technology"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/1_0_2499_2000/master/2499.jpg?width=700&quality=85&auto=format&fit=max&s=7b0950c348879144b99d984f7a3fe2c4",
+       "credit": "Illustration: Eleanor Shakespeare",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "6a035867088904d2",
+      "related": [],
+      "score": {
+       "total": 59.6,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 100.0,
+        "topic": 85.0,
+        "novelty": 28.6
+       },
+       "asOf": "2027-01-01T03:00:07Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "جعبه سیاه: چت بات‌ها The Line",
+        "excerpt": "پنج داستان که به نظر می‌رسد پنج پاسخ به یک سوال مهم است: در دنیایی که بات‌های هوش مصنوعی می‌توانند به ما از طریق شکستن کمک کنند، مانند یک دوست گوش دهند، یک مربی زندگی باشند، یک پیام متنی دشوار را تهیه کنند و کار خود را انجام دهند، خط را کجا می‌کشیم؟ امروز در فوکس قسمت‌ها روز دوشنبه 4 ژانویه ادامه خواندن...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2027-01-01T03:18:16Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -228,15 +288,15 @@
       "eventId": "4443a102516a7f0b",
       "related": [],
       "score": {
-       "total": 57.8,
+       "total": 56.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 50.0,
+        "recency": 42.1,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -247,7 +307,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -288,73 +348,20 @@
       "eventId": "41d836294ae92fbc",
       "related": [],
       "score": {
-       "total": 57.5,
+       "total": 55.2,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 72.8,
+        "recency": 61.2,
         "topic": 65.0,
         "novelty": 91.7
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
         "title": "قبرستان هوش مصنوعی: یک لیست جاری از پروژه‌ها و استارت آپ‌هایی که موفق نشدند",
         "excerpt": "از سری AI Apple که بارها و بارها تأخیر داشته تا راه اندازی \"سوپر اپلیکیشن\" OpenAI، این یک نگاه به پروژه‌های هوش مصنوعی است که انتظارات را متوقف یا از دست داده اند.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-31T21:55:59Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c0d9030908fd4312",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "title": "AI is coming up with math that even experts find strange",
-      "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "lang": "en",
-      "publishedAt": "2026-12-31T19:27:58Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-31T21:55:59Z",
-      "day": "2026-12-31",
-      "category": "business",
-      "tags": [
-       "ai"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "images/fallbacks/business.svg",
-       "kind": "fallback"
-      },
-      "eventId": "c0d9030908fd4312",
-      "related": [],
-      "score": {
-       "total": 56.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 77.0,
-        "topic": 55.0,
-        "novelty": 88.9
-       },
-       "asOf": "2027-01-01T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "هوش مصنوعی با ریاضیات به دست می‌آید که حتی کارشناسان آن را عجیب می‌دانند",
-        "excerpt": "هوش مصنوعی ممکن است در حال حاضر با ایده‌های خودش، از جمله یک نوع عجیب و غریب از ریاضیات.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-31T21:55:59Z"
        }
@@ -371,8 +378,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-25T00:00:00Z",
-   "to": "2027-01-01T00:00:00Z",
+   "from": "2026-12-25T03:00:07Z",
+   "to": "2027-01-01T03:00:07Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -408,15 +415,15 @@
       "eventId": "906af0ccad1a2d49",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.6,
+        "recency": 90.0,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -467,15 +474,15 @@
       "eventId": "4e230cbb3fa6fa8a",
       "related": [],
       "score": {
-       "total": 70.0,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 92.3,
+        "recency": 89.6,
         "topic": 90.0,
         "novelty": 80.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -527,15 +534,15 @@
       "eventId": "409a095bc867a4de",
       "related": [],
       "score": {
-       "total": 67.9,
+       "total": 67.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.3,
+        "recency": 91.6,
         "topic": 65.0,
         "novelty": 93.3
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -589,15 +596,15 @@
       "eventId": "4443a102516a7f0b",
       "related": [],
       "score": {
-       "total": 65.6,
+       "total": 65.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 89.1,
+        "recency": 86.6,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -648,15 +655,15 @@
       "eventId": "c009a8b59807a64a",
       "related": [],
       "score": {
-       "total": 65.4,
+       "total": 65.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 74.5,
+        "recency": 72.4,
         "topic": 70.0,
         "novelty": 100.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -707,15 +714,15 @@
       "eventId": "5b47fd950137b897",
       "related": [],
       "score": {
-       "total": 64.9,
+       "total": 64.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 57.8,
+        "recency": 56.1,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -727,6 +734,59 @@
       }
      },
      "rank": 6,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "5ad9c8e16bd3f669",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "excerpt": "",
+      "lang": "en",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-31T21:55:59Z",
+      "day": "2026-12-30",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery"
+      },
+      "eventId": "5ad9c8e16bd3f669",
+      "related": [],
+      "score": {
+       "total": 62.6,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 61.2,
+        "topic": 75.0,
+        "novelty": 91.3
+       },
+       "asOf": "2027-01-01T03:00:07Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "کشف منابع ارگانیک 1.0 و بانیان: اتصال ارگانی‌ها به داده‌های باز جهان",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-31T21:55:59Z"
+       }
+      }
+     },
+     "rank": 7,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -766,15 +826,15 @@
       "eventId": "8a431da1de2934af",
       "related": [],
       "score": {
-       "total": 63.0,
+       "total": 62.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 78.5,
+        "recency": 76.2,
         "topic": 65.0,
         "novelty": 75.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -782,59 +842,6 @@
         "excerpt": "اکنون می‌توانید نمونه اولیه و پیش نمایش برنامه‌های آیفون را از آیفون خود مشاهده کنید. در سطح کامپیوتری یا تلفن همراه، ایده اپلیکیشن iOS خود را در Codex Cloud توصیف کنید، با پیش نمایش زنده در کنار چت خود تعامل داشته باشید و در طول حرکت خود تکرار کنید. هیچ تنظیم Xcode لازم نیست. پیش نمایش‌ها از توسعه اپلیکیشن‌های آیفون و iPad پشتیبانی می‌کنند. در برنامه‌های ChatGPT Plus، Pro یا Business، یک محیط ابر را در Codex انتخاب کنید و شروع به ساخت کنید.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-30T23:44:54Z"
-       }
-      }
-     },
-     "rank": 7,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "5ad9c8e16bd3f669",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "excerpt": "",
-      "lang": "en",
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-31T21:55:59Z",
-      "day": "2026-12-30",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery"
-      },
-      "eventId": "5ad9c8e16bd3f669",
-      "related": [],
-      "score": {
-       "total": 63.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 63.0,
-        "topic": 75.0,
-        "novelty": 91.3
-       },
-       "asOf": "2027-01-01T00:00:00Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "کشف منابع ارگانیک 1.0 و بانیان: اتصال ارگانی‌ها به داده‌های باز جهان",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-31T21:55:59Z"
        }
       }
      },
@@ -849,8 +856,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-12-02T00:00:00Z",
-   "to": "2027-01-01T00:00:00Z",
+   "from": "2026-12-02T03:00:07Z",
+   "to": "2027-01-01T03:00:07Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -886,15 +893,15 @@
       "eventId": "906af0ccad1a2d49",
       "related": [],
       "score": {
-       "total": 71.5,
+       "total": 71.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.7,
+        "recency": 96.9,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -948,15 +955,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 71.1,
+       "total": 71.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 49.4,
+        "recency": 49.0,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -1007,15 +1014,15 @@
       "eventId": "4e230cbb3fa6fa8a",
       "related": [],
       "score": {
-       "total": 71.0,
+       "total": 70.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 97.6,
+        "recency": 96.8,
         "topic": 90.0,
         "novelty": 80.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -1066,15 +1073,15 @@
       "eventId": "5b47fd950137b897",
       "related": [],
       "score": {
-       "total": 70.3,
+       "total": 70.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.8,
+        "recency": 84.1,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -1125,15 +1132,15 @@
       "eventId": "c009a8b59807a64a",
       "related": [],
       "score": {
-       "total": 68.8,
+       "total": 68.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.5,
+        "recency": 90.8,
         "topic": 70.0,
         "novelty": 100.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -1185,15 +1192,15 @@
       "eventId": "409a095bc867a4de",
       "related": [],
       "score": {
-       "total": 68.7,
+       "total": 68.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.3,
+        "recency": 97.4,
         "topic": 65.0,
         "novelty": 93.3
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -1239,15 +1246,15 @@
       "eventId": "5ad9c8e16bd3f669",
       "related": [],
       "score": {
-       "total": 67.8,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.1,
+        "recency": 86.3,
         "topic": 75.0,
         "novelty": 91.3
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -1300,15 +1307,15 @@
       "eventId": "4443a102516a7f0b",
       "related": [],
       "score": {
-       "total": 67.1,
+       "total": 66.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 96.6,
+        "recency": 95.8,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -1359,15 +1366,15 @@
       "eventId": "6e8722b07f88841e",
       "related": [],
       "score": {
-       "total": 66.7,
+       "total": 66.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.9,
+        "recency": 85.2,
         "topic": 70.0,
         "novelty": 90.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
@@ -1418,15 +1425,15 @@
       "eventId": "8a431da1de2934af",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 65.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 93.0,
+        "recency": 92.2,
         "topic": 65.0,
         "novelty": 75.0
        },
-       "asOf": "2027-01-01T00:00:00Z"
+       "asOf": "2027-01-01T03:00:07Z"
       },
       "tr": {
        "fa": {
