@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2027-01-01T11:00:17Z",
+ "asOf": "2027-01-01T18:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,57 +10,59 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-31T11:00:17Z",
-   "to": "2027-01-01T11:00:17Z",
+   "from": "2026-12-31T18:00:00Z",
+   "to": "2027-01-01T18:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
      "article": {
-      "id": "812341a1e9bc2e59",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-      "excerpt": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026. And…",
+      "id": "953292800cf8febc",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it",
       "lang": "en",
-      "publishedAt": "2027-01-01T11:00:17Z",
+      "publishedAt": "2027-01-01T16:56:47Z",
       "dateEstimated": false,
-      "fetchedAt": "2027-01-01T11:22:43Z",
+      "fetchedAt": "2027-01-01T19:59:46Z",
       "day": "2027-01-01",
-      "category": "policy",
+      "category": "models",
       "tags": [
-       "technology",
-       "ai (artificial intelligence)",
-       "computing",
-       "gadgets"
+       "ai",
+       "anthropic",
+       "news",
+       "security",
+       "tech"
       ],
-      "entities": [],
-      "brand": null,
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
       "image": {
-       "url": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=adc959ec8be80b27e6e78279d1f40a1a",
-       "credit": "Photograph: Sascha Steinbach/EPA",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
        "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "812341a1e9bc2e59",
+      "eventId": "953292800cf8febc",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 66.4,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 85.0,
-        "novelty": 90.0
+        "recency": 94.1,
+        "topic": 100.0,
+        "novelty": 85.7
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "بازار الکترونیک استفاده شده در سال 2026 با افزایش قیمت دستگاه‌ها رونق یافت",
-        "excerpt": "تحت فشار افزایش قیمت‌ها، مصرف کنندگان در حال رشد دو رقمی برای بازار‌هایی هستند که تلفن‌های هوشمند استفاده شده را می‌فروشند همانطور که قیمت‌ها در سال 2026 افزایش یافته است، مصرف کنندگان در سراسر جهان به طور فزاینده ای تلفن‌های هوشمند، لپ تاپ‌ها و سایر وسایل الکترونیکی ارزان‌تر را به جای تلفن‌های جدید، برای اولین بار انتخاب می‌کنند. در نتیجه، بازارهای الکترونیک بازسازی شده یا استفاده شده در سال ۲۰۲۶ رشد سریع و عظیم را گزارش کردند. و...",
+        "title": "انترپیک میگه که به طور ناخواسته داده‌های چت و موقعیت رو به شخص ثالث فرستاده",
+        "excerpt": "آنترپیک گفته است که \"به طور ناخواسته\" عناوین چت کلود و داده‌های مکان را برای بیش از دو سال به سیستم عامل جلوگیری از کلاهبرداری شخص ثالث، سیفت ارسال کرده است. در یک به روز رسانی روز جمعه، آنترپیک نوشت که \"سیفت به تمام این داده‌ها نیاز ندارد و ما نباید آنها را ارسال می‌کردیم\"، همانطور که قبلا توسط آکسیوس و Business Insider گزارش شده است. سایت \"سیفت\" میگه",
         "engine": "nllb-200-distilled-600M",
-        "at": "2027-01-01T11:22:43Z"
+        "at": "2027-01-01T19:59:46Z"
        }
       }
      },
@@ -74,53 +76,51 @@
     },
     {
      "article": {
-      "id": "04bb3262a012a693",
-      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "id": "d78118109f334a6e",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
       "sourceId": "guardian-ai",
       "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-      "excerpt": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate…",
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "excerpt": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San…",
       "lang": "en",
-      "publishedAt": "2027-01-01T05:00:10Z",
+      "publishedAt": "2027-01-01T15:00:23Z",
       "dateEstimated": false,
-      "fetchedAt": "2027-01-01T11:22:43Z",
+      "fetchedAt": "2027-01-01T19:59:46Z",
       "day": "2027-01-01",
       "category": "policy",
       "tags": [
-       "global economy",
-       "economics",
        "ai (artificial intelligence)",
-       "business",
-       "stock markets",
-       "uk news"
+       "technology",
+       "computing",
+       "language"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=700&quality=85&auto=format&fit=max&s=013254fceb4ab2f9c85cf7a0c6640cfe",
-       "credit": "Photograph: Angela Weiss/AFP/Getty Images",
+       "url": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=700&quality=85&auto=format&fit=max&s=e4cdc2d562513ed04fcac10037f3dcb6",
+       "credit": "Illustration: Ana Malai/The Guardian",
        "kind": "feed",
        "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "04bb3262a012a693",
+      "eventId": "d78118109f334a6e",
       "related": [],
       "score": {
-       "total": 59.8,
+       "total": 62.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 70.7,
+        "recency": 84.1,
         "topic": 85.0,
-        "novelty": 88.9
+        "novelty": 93.3
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "رشد ثابت یا فرود خشن؟ آنچه تحلیلگران شهر و وال استریت برای سال 2027 پیش بینی می‌کنند",
-        "excerpt": "توافق خوش بینانه است، اما برخی معتقدند که یک کاخ سفید جنگجو و عدم اطمینان در مورد هوش مصنوعی می‌تواند به معنای یک سقوط دردناک برای اقتصاد جهانی باشد. سال آینده رشد جهانی ثابت، عدم تورم و فرود نرم برای رونق هوش مصنوعی در ایالات متحده را به همراه خواهد داشت. با توجه به اینکه اقتصاد جهانی نسبتاً انعطاف پذیر باقی می‌ماند، بانک‌های مرکزی نرخ بهره را بیشتر افزایش می‌دهند و بازارهای سهام به عنوان شرکت...",
+        "title": "چگونه با هوش مصنوعی صحبت کنیم: ⁇ meat proxy ⁇، ⁇ agentic ⁇ و 38 اصطلاح دیگر برای زنده ماندن از واقعیت جدید ما",
+        "excerpt": "یک محصول از ژارگون مانند ⁇ vibe coding ⁇ و ⁇ e/acc ⁇ به عموم رسیده است ⁇ در اینجا توضیحات برای غیر تکنولوژیک است اگر شما در یکی از مراکز اصلی فناوری ایالات متحده زندگی می‌کنید، ممکن است در سال‌های اخیر متوجه شده باشید که شما قادر به درک تبلیغات در دیوار‌های مترو یا تخته‌های تبلیغاتی جاده ای نیستید مگر اینکه مدرک مهندسی داشته باشید. مسافران روزانه در نیویورک و سان...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2027-01-01T11:22:43Z"
+        "at": "2027-01-01T19:59:46Z"
        }
       }
      },
@@ -134,239 +134,239 @@
     },
     {
      "article": {
-      "id": "906af0ccad1a2d49",
-      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
-      "sourceId": "mit-news-ai",
-      "sourceName": "MIT News — Artificial intelligence",
-      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
-      "excerpt": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "id": "a757624a711ab849",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/ai-job-lobbyists",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Inside the lobbying war over the US AI laws",
+      "excerpt": "Lobbying intensifies as state lawmakers propose more AI bills and Trump administration stays hands-off, 15 lawmakers say The billboards displayed the faces of somber California business owners, warning of a looming threat. “Governor Newsom. SB 7 will hurt my business & my customers. We can’t afford it,” said one of Gavin Newsom. Dozens of these billboards blanketed Interstate 80, between the Bay…",
       "lang": "en",
-      "publishedAt": "2026-12-31T16:00:00Z",
+      "publishedAt": "2027-01-01T15:00:22Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-31T21:55:59Z",
-      "day": "2026-12-31",
-      "category": "research",
+      "fetchedAt": "2027-01-01T19:59:46Z",
+      "day": "2027-01-01",
+      "category": "policy",
       "tags": [
-       "research",
-       "fusion",
-       "superconductivity",
-       "magnets",
-       "artificial intelligence",
-       "machine learning"
+       "technology",
+       "us politics",
+       "us news",
+       "ai (artificial intelligence)",
+       "california",
+       "colorado"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC",
-       "credit": "Credit: Getty Images",
+       "url": "https://i.guim.co.uk/img/media/4bc40d59e6d425df4db042e7ac871f2240193ad2/505_0_6070_4856/master/6070.jpg?width=700&quality=85&auto=format&fit=max&s=e6cc529ec7d75164f5470935d6af4e74",
+       "credit": "Photograph: Tayfun Coşkun/Anadolu/Getty Images",
        "kind": "feed",
-       "sourceUrl": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "906af0ccad1a2d49",
+      "eventId": "a757624a711ab849",
       "related": [],
       "score": {
-       "total": 58.7,
+       "total": 62.3,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 33.4,
-        "topic": 80.0,
-        "novelty": 100.0
+        "recency": 84.1,
+        "topic": 85.0,
+        "novelty": 87.5
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "رویکرد مبتنی بر هوش مصنوعی می‌تواند مقناطیس‌های قدرتمندتری را برای انرژی فیوژن باز کند",
-        "excerpt": "محققان MIT راهی برای شبیه سازی اثر نقص‌های میکروساختوری در مغناطیس‌های سوپر رسانا که رآکتورهای فیوژن کوچکتر را قادر می‌سازد، توسعه دادند.",
+        "title": "در جنگ لابی در مورد قوانین هوش مصنوعی ایالات متحده",
+        "excerpt": "در حالی که قانونگذاران ایالتی طرح‌های بیشتری از هوش مصنوعی را پیشنهاد می‌کنند و دولت ترامپ دست به دست نمی‌گذارد، 15 قانونگذار می‌گویند صفحه تبلیغاتی چهره‌های صاحبان کسب و کار غمگین کالیفرنیا را نشان می‌دهد و از تهدیدی تهدید کننده هشدار می‌دهد. گورنر نیوزوم SB 7 به کسب و کار من و مشتریانم آسیب می‌زند. ما نمی‌تونیم پولش رو داشته باشیم\" یکی از گافین نیوزوم گفت. ده‌ها تا از این تبلیغاتی که بین جاده 80، بین خلیج...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-31T21:55:59Z"
+        "at": "2027-01-01T19:59:46Z"
        }
       }
      },
      "rank": 3,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "48810b28faad22a3",
-      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
-      "sourceId": "the-decoder",
-      "sourceName": "The Decoder",
-      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
-      "excerpt": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak involving fraud detection vendor Sift appeared first on The Decoder.",
+      "id": "ade22c93c6bf0985",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "excerpt": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
       "lang": "en",
-      "publishedAt": "2027-01-01T08:01:11Z",
+      "publishedAt": "2027-01-01T18:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2027-01-01T11:22:43Z",
+      "fetchedAt": "2027-01-01T19:59:46Z",
       "day": "2027-01-01",
-      "category": "models",
+      "category": "business",
       "tags": [
-       "ai in practice",
-       "artificial intelligence",
-       "short news",
-       "anthropic",
-       "claude"
+       "ai",
+       "apps",
+       "social",
+       "social media",
+       "instagram",
+       "tiktok"
       ],
-      "entities": [
-       "anthropic"
-      ],
-      "brand": "claude",
+      "entities": [],
+      "brand": null,
       "image": {
-       "url": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
-       "kind": "feed",
-       "sourceUrl": "https://the-decoder.com/feed/"
+       "url": "images/fallbacks/business.svg",
+       "kind": "fallback"
       },
-      "eventId": "48810b28faad22a3",
+      "eventId": "ade22c93c6bf0985",
       "related": [],
       "score": {
-       "total": 58.0,
+       "total": 61.1,
        "parts": {
-        "reliability": 60.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 84.2,
-        "topic": 100.0,
-        "novelty": 81.2
+        "recency": 100.0,
+        "topic": 55.0,
+        "novelty": 88.2
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "انتروپیک یه دومین دزدی از داده‌های کلاود را در ارتباط با فروشنده کشف کلاهبرداری سیفت افشا میکنه",
-        "excerpt": "این دزدیدن، دومین آنترپیک برای کلود آشکار شده است، به تابستان سال 2024 برمی گردد و شامل URL های صفحه و عناوین چت‌ها، پروژه‌ها و آثار هنری است. ممکن است تمام پیام‌ها یا اصطلاحات جستجو در میان داده‌هایی باشد که Anthropic به طور تصادفی با Sift به اشتراک گذاشته است. مقاله Anthropic نشان می‌دهد یک خروجی دوم از داده‌های کلاود که شامل فروشنده تشخیص کلاهبرداری Sift است اولین بار در Decoder ظاهر شد.",
+        "title": "چگونه کنترل فید خود را دوباره بدست آورید اگر شما به رسانه‌های اجتماعی ادامه می‌دهید",
+        "excerpt": "ترک رسانه‌های اجتماعی آسان‌تر از گفتن است. اما، اگر از فید‌های خود خسته شده اید و برای ترک کردن شبکه‌های اجتماعی کاملا آماده نیستید، می‌توانید اقدامات لازم را انجام دهید تا فید خود را بازیابی کنید و دوباره برای شما کار کند.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2027-01-01T11:22:43Z"
+        "at": "2027-01-01T19:59:46Z"
        }
       }
      },
      "rank": 4,
      "sources": 1,
      "reason": [
-      "tier-3",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "4e230cbb3fa6fa8a",
-      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
-      "excerpt": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+      "id": "c6fd94d5401c2a25",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Meet the new tech laws of 2027",
+      "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI",
       "lang": "en",
-      "publishedAt": "2026-12-31T15:38:00Z",
+      "publishedAt": "2027-01-01T13:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-31T15:48:37Z",
-      "day": "2026-12-31",
-      "category": "safety",
+      "fetchedAt": "2027-01-01T19:59:46Z",
+      "day": "2027-01-01",
+      "category": "policy",
       "tags": [
-       "advanced (300)",
-       "amazon bedrock agentcore",
-       "customer solutions"
+       "ai",
+       "policy",
+       "politics",
+       "report",
+       "social media",
+       "tech"
       ],
-      "entities": [
-       "amazon"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21965-1.png",
-       "alt": "Architecture diagram. Monitoring events enter through Slack, and SRE requests for analysis and tasks enter through Slack or the web console. On the Slack path, Amazon API Gateway receives and relays r",
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "Digital photo collage of a statue of justice with too many arms.",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "4e230cbb3fa6fa8a",
+      "eventId": "c6fd94d5401c2a25",
       "related": [],
       "score": {
-       "total": 58.0,
+       "total": 59.5,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 32.7,
-        "topic": 90.0,
-        "novelty": 80.0
+        "recency": 74.9,
+        "topic": 85.0,
+        "novelty": 77.8
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "AIOps حساب سامسونگ: سفر اتوماسیون عملیات چند عامل با Amazon Bedrock AgentCore",
-        "excerpt": "تیم SRE حساب سامسونگ یک سیستم AIOps اجنتیک را در آمازون Bedrock AgentCore ساخت تا یک سرویس استفاده شده توسط 2.1 میلیارد نفر را اداره کند. بخش 1 معماری چند عامل و پایه‌های عملیات قابل اعتماد را پوشش می‌دهد: زمان اجرا مدیریت شده، قابل مشاهده، ارزیابی و محافظ، با کنترل انسان تغییرات با ریسک بالاتر.",
+        "title": "با قوانین تکنولوژی جدید سال 2027 مطابقت داشته باشید",
+        "excerpt": "از امروز، کاربران هوش مصنوعی و رسانه‌های اجتماعی در بسیاری از ایالت‌ها تحت قوانین جدید زندگی می‌کنند که به منظور محدود کردن خطرات سلامت روانی آنلاین، افزایش هزینه‌های انرژی، دروغ‌های عمیق هوش مصنوعی و موارد دیگر است. این قوانین شامل ممنوعیت مواد غذایی الگوریتم رسانه‌های اجتماعی برای کودکان، مطالبات شفافیت برای شرکت‌های مدل هوش مصنوعی مرزی و محدودیت‌هایی در مورد چگونگی هوش مصنوعی است.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-31T15:48:37Z"
+        "at": "2027-01-01T19:59:46Z"
        }
       }
      },
      "rank": 5,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "409a095bc867a4de",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
-      "excerpt": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+      "id": "5085c481458e89d5",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "sourceId": "ars-ai",
+      "sourceName": "Ars Technica — AI",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "excerpt": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
       "lang": "en",
-      "publishedAt": "2026-12-31T17:56:15Z",
+      "publishedAt": "2027-01-01T12:00:59Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-31T21:55:59Z",
-      "day": "2026-12-31",
-      "category": "products",
+      "fetchedAt": "2027-01-01T19:59:46Z",
+      "day": "2027-01-01",
+      "category": "research",
       "tags": [
-       "amazon elastic block store (amazon ebs)",
-       "announcements",
-       "aws transform",
-       "intermediate (200)"
+       "ai",
+       "features",
+       "ai drones",
+       "delivery drones",
+       "delivery robots",
+       "drones"
       ],
-      "entities": [
-       "amazon"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-1.png",
-       "alt": "Bar chart comparing gp3 and gp3a monthly billing for a 2,000 GiB volume holding 800 GiB of data, split into storage and performance costs",
+       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+       "alt": "Delivery drones land at the Amazon Papillion fulfillment center in Papillion, Nebraska on November 24, 2026.",
+       "credit": "Chris Machian/Omaha World-Herald via Getty Images",
        "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+       "sourceUrl": "https://arstechnica.com/ai/feed/"
       },
-      "eventId": "409a095bc867a4de",
+      "eventId": "5085c481458e89d5",
       "related": [],
       "score": {
-       "total": 56.5,
+       "total": 59.2,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 37.3,
-        "topic": 65.0,
-        "novelty": 93.3
+        "recency": 70.8,
+        "topic": 80.0,
+        "novelty": 90.9
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "کاهش هزینه‌های ذخیره سازی بلاک با Amazon EBS Adaptive Volumes و AWS Transform",
-        "excerpt": "Amazon EBS Adaptive Volumes (gp3a و io2a) حساب ذخیره سازی بر روی داده‌هایی که شما ذخیره می‌کنید، نه ظرفیت شما فراهم می‌کند، بنابراین حجم‌های مهاجرت شده می‌توانند اندازه‌های خود را در محل حفظ کنند بدون پرداخت فضای خالی. AWS Transform نوع حجم EBS مناسب را برای هر بار کاری در طول ارزیابی مهاجرت توصیه می‌کند و آن را به حجم‌های سازنده مهاجرت می‌کند.",
+        "title": "سال بزرگ هوش مصنوعی با نشانه‌های هشداردهنده ای از کاهش احتمالی",
+        "excerpt": "روند فیزیکی هوش مصنوعی که باید مشاهده شود، بازسازی زنجیره‌های تأمین کار، جنگ و رباتیک است.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-31T21:55:59Z"
+        "at": "2027-01-01T19:59:46Z"
        }
       }
      },
      "rank": 6,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -374,8 +374,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-25T11:00:17Z",
-   "to": "2027-01-01T11:00:17Z",
+   "from": "2026-12-25T18:00:00Z",
+   "to": "2027-01-01T18:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -411,15 +411,15 @@
       "eventId": "906af0ccad1a2d49",
       "related": [],
       "score": {
-       "total": 68.7,
+       "total": 67.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.3,
+        "recency": 77.9,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -434,6 +434,66 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "953292800cf8febc",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it",
+      "lang": "en",
+      "publishedAt": "2027-01-01T16:56:47Z",
+      "dateEstimated": false,
+      "fetchedAt": "2027-01-01T19:59:46Z",
+      "day": "2027-01-01",
+      "category": "models",
+      "tags": [
+       "ai",
+       "anthropic",
+       "news",
+       "security",
+       "tech"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "953292800cf8febc",
+      "related": [],
+      "score": {
+       "total": 67.4,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 99.0,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2027-01-01T18:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "انترپیک میگه که به طور ناخواسته داده‌های چت و موقعیت رو به شخص ثالث فرستاده",
+        "excerpt": "آنترپیک گفته است که \"به طور ناخواسته\" عناوین چت کلود و داده‌های مکان را برای بیش از دو سال به سیستم عامل جلوگیری از کلاهبرداری شخص ثالث، سیفت ارسال کرده است. در یک به روز رسانی روز جمعه، آنترپیک نوشت که \"سیفت به تمام این داده‌ها نیاز ندارد و ما نباید آنها را ارسال می‌کردیم\"، همانطور که قبلا توسط آکسیوس و Business Insider گزارش شده است. سایت \"سیفت\" میگه",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2027-01-01T19:59:46Z"
+       }
+      }
+     },
+     "rank": 2,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -470,15 +530,15 @@
       "eventId": "4e230cbb3fa6fa8a",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 83.0,
+        "recency": 77.6,
         "topic": 90.0,
         "novelty": 80.0
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -489,10 +549,128 @@
        }
       }
      },
-     "rank": 2,
+     "rank": 3,
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "d78118109f334a6e",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "excerpt": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San…",
+      "lang": "en",
+      "publishedAt": "2027-01-01T15:00:23Z",
+      "dateEstimated": false,
+      "fetchedAt": "2027-01-01T19:59:46Z",
+      "day": "2027-01-01",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "technology",
+       "computing",
+       "language"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=700&quality=85&auto=format&fit=max&s=e4cdc2d562513ed04fcac10037f3dcb6",
+       "credit": "Illustration: Ana Malai/The Guardian",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "d78118109f334a6e",
+      "related": [],
+      "score": {
+       "total": 65.5,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 97.2,
+        "topic": 85.0,
+        "novelty": 93.3
+       },
+       "asOf": "2027-01-01T18:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چگونه با هوش مصنوعی صحبت کنیم: ⁇ meat proxy ⁇، ⁇ agentic ⁇ و 38 اصطلاح دیگر برای زنده ماندن از واقعیت جدید ما",
+        "excerpt": "یک محصول از ژارگون مانند ⁇ vibe coding ⁇ و ⁇ e/acc ⁇ به عموم رسیده است ⁇ در اینجا توضیحات برای غیر تکنولوژیک است اگر شما در یکی از مراکز اصلی فناوری ایالات متحده زندگی می‌کنید، ممکن است در سال‌های اخیر متوجه شده باشید که شما قادر به درک تبلیغات در دیوار‌های مترو یا تخته‌های تبلیغاتی جاده ای نیستید مگر اینکه مدرک مهندسی داشته باشید. مسافران روزانه در نیویورک و سان...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2027-01-01T19:59:46Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "47de9aa4f1d56a45",
+      "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
+      "excerpt": "Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing China has proposed new rules to govern runaway AI systems, giving Beijing powers to destroy models that escape control or cause casualties in a move experts hope could encourage a US-China AI safety pact. The draft 81-article AI law includes measures to prevent extreme…",
+      "lang": "en",
+      "publishedAt": "2027-01-01T14:11:33Z",
+      "dateEstimated": false,
+      "fetchedAt": "2027-01-01T19:59:46Z",
+      "day": "2027-01-01",
+      "category": "policy",
+      "tags": [
+       "ai (artificial intelligence)",
+       "china",
+       "donald trump",
+       "us news",
+       "world news",
+       "anthropic"
+      ],
+      "entities": [],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/22011b3a86b7ea84b7af025ffded64c9c9f57009/1004_0_5300_4240/master/5300.jpg?width=700&quality=85&auto=format&fit=max&s=e030b85d0e1c0f19a5066cc8d53dbaf7",
+       "credit": "Photograph: Andy Wong/AP",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "47de9aa4f1d56a45",
+      "related": [],
+      "score": {
+       "total": 65.4,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 96.4,
+        "topic": 85.0,
+        "novelty": 94.1
+       },
+       "asOf": "2027-01-01T18:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "چین پیشنهاد قانون برای جلوگیری از مدل‌های هوش مصنوعی فرار، امید به پیمان ایمنی ایالات متحده را افزایش می‌دهد",
+        "excerpt": "طرح قانونگذاری به پکن اجازه می‌دهد تا سیستم‌های هوش مصنوعی را خاموش کند، اما به محض اینکه آزمایش‌های ایمنی مستقل اجباری انجام شود، چین قوانین جدیدی برای حاکمیت بر سیستم‌های هوش مصنوعی را پیشنهاد کرده است و به پکن اجازه می‌دهد تا مدل‌هایی را که از کنترل فرار می‌کنند یا باعث تلفات می‌شوند را نابود کند. این اقدام به امید کارشناسان است که می‌تواند یک پیمان ایمنی هوش مصنوعی بین ایالات متحده و چین را تشویق کند. طرح قانون 81 ماده هوش مصنوعی شامل اقدامات برای جلوگیری از...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2027-01-01T19:59:46Z"
+       }
+      }
+     },
+     "rank": 5,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -530,15 +708,15 @@
       "eventId": "409a095bc867a4de",
       "related": [],
       "score": {
-       "total": 66.0,
+       "total": 64.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.8,
+        "recency": 79.3,
         "topic": 65.0,
         "novelty": 93.3
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -546,183 +724,6 @@
         "excerpt": "Amazon EBS Adaptive Volumes (gp3a و io2a) حساب ذخیره سازی بر روی داده‌هایی که شما ذخیره می‌کنید، نه ظرفیت شما فراهم می‌کند، بنابراین حجم‌های مهاجرت شده می‌توانند اندازه‌های خود را در محل حفظ کنند بدون پرداخت فضای خالی. AWS Transform نوع حجم EBS مناسب را برای هر بار کاری در طول ارزیابی مهاجرت توصیه می‌کند و آن را به حجم‌های سازنده مهاجرت می‌کند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-31T21:55:59Z"
-       }
-      }
-     },
-     "rank": 3,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "812341a1e9bc2e59",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-      "excerpt": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026. And…",
-      "lang": "en",
-      "publishedAt": "2027-01-01T11:00:17Z",
-      "dateEstimated": false,
-      "fetchedAt": "2027-01-01T11:22:43Z",
-      "day": "2027-01-01",
-      "category": "policy",
-      "tags": [
-       "technology",
-       "ai (artificial intelligence)",
-       "computing",
-       "gadgets"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=adc959ec8be80b27e6e78279d1f40a1a",
-       "credit": "Photograph: Sascha Steinbach/EPA",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "812341a1e9bc2e59",
-      "related": [],
-      "score": {
-       "total": 65.8,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 100.0,
-        "topic": 85.0,
-        "novelty": 90.0
-       },
-       "asOf": "2027-01-01T11:00:17Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "بازار الکترونیک استفاده شده در سال 2026 با افزایش قیمت دستگاه‌ها رونق یافت",
-        "excerpt": "تحت فشار افزایش قیمت‌ها، مصرف کنندگان در حال رشد دو رقمی برای بازار‌هایی هستند که تلفن‌های هوشمند استفاده شده را می‌فروشند همانطور که قیمت‌ها در سال 2026 افزایش یافته است، مصرف کنندگان در سراسر جهان به طور فزاینده ای تلفن‌های هوشمند، لپ تاپ‌ها و سایر وسایل الکترونیکی ارزان‌تر را به جای تلفن‌های جدید، برای اولین بار انتخاب می‌کنند. در نتیجه، بازارهای الکترونیک بازسازی شده یا استفاده شده در سال ۲۰۲۶ رشد سریع و عظیم را گزارش کردند. و...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2027-01-01T11:22:43Z"
-       }
-      }
-     },
-     "rank": 4,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "04bb3262a012a693",
-      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-      "excerpt": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate…",
-      "lang": "en",
-      "publishedAt": "2027-01-01T05:00:10Z",
-      "dateEstimated": false,
-      "fetchedAt": "2027-01-01T11:22:43Z",
-      "day": "2027-01-01",
-      "category": "policy",
-      "tags": [
-       "global economy",
-       "economics",
-       "ai (artificial intelligence)",
-       "business",
-       "stock markets",
-       "uk news"
-      ],
-      "entities": [],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=700&quality=85&auto=format&fit=max&s=013254fceb4ab2f9c85cf7a0c6640cfe",
-       "credit": "Photograph: Angela Weiss/AFP/Getty Images",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "04bb3262a012a693",
-      "related": [],
-      "score": {
-       "total": 64.5,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 94.4,
-        "topic": 85.0,
-        "novelty": 88.9
-       },
-       "asOf": "2027-01-01T11:00:17Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "رشد ثابت یا فرود خشن؟ آنچه تحلیلگران شهر و وال استریت برای سال 2027 پیش بینی می‌کنند",
-        "excerpt": "توافق خوش بینانه است، اما برخی معتقدند که یک کاخ سفید جنگجو و عدم اطمینان در مورد هوش مصنوعی می‌تواند به معنای یک سقوط دردناک برای اقتصاد جهانی باشد. سال آینده رشد جهانی ثابت، عدم تورم و فرود نرم برای رونق هوش مصنوعی در ایالات متحده را به همراه خواهد داشت. با توجه به اینکه اقتصاد جهانی نسبتاً انعطاف پذیر باقی می‌ماند، بانک‌های مرکزی نرخ بهره را بیشتر افزایش می‌دهند و بازارهای سهام به عنوان شرکت...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2027-01-01T11:22:43Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c009a8b59807a64a",
-      "url": "https://www.youtube.com/shorts/ctSHsEoSdTc",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "Las Vegas, we’ll see you soon. 👀",
-      "excerpt": "Experience the future of AI, from work to play, with NVIDIA at #CES2027. January 5–9. See what’s ahead: nvidia.com/en-us/events/ces",
-      "lang": "en",
-      "publishedAt": "2026-12-30T17:24:21Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-30T17:45:04Z",
-      "day": "2026-12-30",
-      "category": "hardware",
-      "tags": [],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i4.ytimg.com/vi/ctSHsEoSdTc/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "ctSHsEoSdTc",
-       "url": "https://www.youtube.com/watch?v=ctSHsEoSdTc"
-      },
-      "eventId": "c009a8b59807a64a",
-      "related": [],
-      "score": {
-       "total": 63.9,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 67.0,
-        "topic": 70.0,
-        "novelty": 100.0
-       },
-       "asOf": "2027-01-01T11:00:17Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "لاس وگاس، به زودی میبینیم",
-        "excerpt": "تجربه آینده هوش مصنوعی، از کار به بازی، با NVIDIA در #CES2027 ژانویه 59 ببینید چه اتفاقی می‌افتد: nvidia.com/en-us/events/ces",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-30T17:45:04Z"
        }
       }
      },
@@ -736,112 +737,121 @@
     },
     {
      "article": {
-      "id": "5b47fd950137b897",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google — The Keyword (AI)",
-      "title": "The latest AI news we announced in December 2026",
-      "excerpt": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "id": "5085c481458e89d5",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+      "sourceId": "ars-ai",
+      "sourceName": "Ars Technica — AI",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "excerpt": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
       "lang": "en",
-      "publishedAt": "2026-12-29T15:00:00Z",
+      "publishedAt": "2027-01-01T12:00:59Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-29T20:50:35Z",
-      "day": "2026-12-29",
-      "category": "models",
+      "fetchedAt": "2027-01-01T19:59:46Z",
+      "day": "2027-01-01",
+      "category": "research",
       "tags": [
        "ai",
-       "gemini models",
-       "google labs",
-       "photos"
+       "features",
+       "ai drones",
+       "delivery drones",
+       "delivery robots",
+       "drones"
       ],
-      "entities": [
-       "google"
-      ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+       "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+       "alt": "Delivery drones land at the Amazon Papillion fulfillment center in Papillion, Nebraska on November 24, 2026.",
+       "credit": "Chris Machian/Omaha World-Herald via Getty Images",
        "kind": "feed",
-       "sourceUrl": "https://blog.google/technology/ai/rss/"
+       "sourceUrl": "https://arstechnica.com/ai/feed/"
       },
-      "eventId": "5b47fd950137b897",
+      "eventId": "5085c481458e89d5",
       "related": [],
       "score": {
-       "total": 63.7,
+       "total": 64.0,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 52.0,
-        "topic": 100.0,
-        "novelty": 83.3
+        "recency": 94.4,
+        "topic": 80.0,
+        "novelty": 90.9
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "آخرین اخبار هوش مصنوعی که در دسامبر 2026 اعلام کردیم",
-        "excerpt": "قوس منحنی نشان دهنده Frontier و مدل‌های خلاقانه بالای کارت‌های Gemini Titanium، Nano Banana 3 و Lyria 4 در آبی روشن.",
+        "title": "سال بزرگ هوش مصنوعی با نشانه‌های هشداردهنده ای از کاهش احتمالی",
+        "excerpt": "روند فیزیکی هوش مصنوعی که باید مشاهده شود، بازسازی زنجیره‌های تأمین کار، جنگ و رباتیک است.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-29T20:50:35Z"
+        "at": "2027-01-01T19:59:46Z"
        }
       }
      },
      "rank": 7,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
     },
     {
      "article": {
-      "id": "5ad9c8e16bd3f669",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "sourceId": "huggingface-blog",
-      "sourceName": "Hugging Face Blog",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "excerpt": "",
+      "id": "c6fd94d5401c2a25",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Meet the new tech laws of 2027",
+      "excerpt": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI",
       "lang": "en",
-      "publishedAt": "2026-12-30T00:00:00Z",
+      "publishedAt": "2027-01-01T13:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-31T21:55:59Z",
-      "day": "2026-12-30",
-      "category": "open-source",
-      "tags": [],
-      "entities": [
-       "huggingface"
+      "fetchedAt": "2027-01-01T19:59:46Z",
+      "day": "2027-01-01",
+      "category": "policy",
+      "tags": [
+       "ai",
+       "policy",
+       "politics",
+       "report",
+       "social media",
+       "tech"
       ],
+      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
-       "kind": "og",
-       "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery"
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "alt": "Digital photo collage of a statue of justice with too many arms.",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
       },
-      "eventId": "5ad9c8e16bd3f669",
+      "eventId": "c6fd94d5401c2a25",
       "related": [],
       "score": {
-       "total": 61.7,
+       "total": 63.6,
        "parts": {
-        "reliability": 100.0,
+        "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 56.7,
-        "topic": 75.0,
-        "novelty": 91.3
+        "recency": 95.3,
+        "topic": 85.0,
+        "novelty": 77.8
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "کشف منابع ارگانیک 1.0 و بانیان: اتصال ارگانی‌ها به داده‌های باز جهان",
+        "title": "با قوانین تکنولوژی جدید سال 2027 مطابقت داشته باشید",
+        "excerpt": "از امروز، کاربران هوش مصنوعی و رسانه‌های اجتماعی در بسیاری از ایالت‌ها تحت قوانین جدید زندگی می‌کنند که به منظور محدود کردن خطرات سلامت روانی آنلاین، افزایش هزینه‌های انرژی، دروغ‌های عمیق هوش مصنوعی و موارد دیگر است. این قوانین شامل ممنوعیت مواد غذایی الگوریتم رسانه‌های اجتماعی برای کودکان، مطالبات شفافیت برای شرکت‌های مدل هوش مصنوعی مرزی و محدودیت‌هایی در مورد چگونگی هوش مصنوعی است.",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-31T21:55:59Z"
+        "at": "2027-01-01T19:59:46Z"
        }
       }
      },
      "rank": 8,
      "sources": 1,
      "reason": [
-      "tier-1",
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -849,8 +859,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-12-02T11:00:17Z",
-   "to": "2027-01-01T11:00:17Z",
+   "from": "2026-12-02T18:00:00Z",
+   "to": "2027-01-01T18:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -886,15 +896,15 @@
       "eventId": "906af0ccad1a2d49",
       "related": [],
       "score": {
-       "total": 70.9,
+       "total": 70.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.7,
+        "recency": 92.8,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -948,15 +958,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 70.8,
+       "total": 70.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 47.9,
+        "recency": 46.9,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1007,15 +1017,15 @@
       "eventId": "4e230cbb3fa6fa8a",
       "related": [],
       "score": {
-       "total": 70.4,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.6,
+        "recency": 92.7,
         "topic": 90.0,
         "novelty": 80.0
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1066,15 +1076,15 @@
       "eventId": "5b47fd950137b897",
       "related": [],
       "score": {
-       "total": 69.8,
+       "total": 69.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.2,
+        "recency": 80.5,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1125,15 +1135,15 @@
       "eventId": "c009a8b59807a64a",
       "related": [],
       "score": {
-       "total": 68.2,
+       "total": 67.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.7,
+        "recency": 86.9,
         "topic": 70.0,
         "novelty": 100.0
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1185,15 +1195,15 @@
       "eventId": "409a095bc867a4de",
       "related": [],
       "score": {
-       "total": 68.1,
+       "total": 67.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 95.2,
+        "recency": 93.3,
         "topic": 65.0,
         "novelty": 93.3
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1208,6 +1218,66 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "953292800cf8febc",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge — AI",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "excerpt": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it",
+      "lang": "en",
+      "publishedAt": "2027-01-01T16:56:47Z",
+      "dateEstimated": false,
+      "fetchedAt": "2027-01-01T19:59:46Z",
+      "day": "2027-01-01",
+      "category": "models",
+      "tags": [
+       "ai",
+       "anthropic",
+       "news",
+       "security",
+       "tech"
+      ],
+      "entities": [
+       "anthropic"
+      ],
+      "brand": "claude",
+      "image": {
+       "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+       "kind": "feed",
+       "sourceUrl": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+      },
+      "eventId": "953292800cf8febc",
+      "related": [],
+      "score": {
+       "total": 67.5,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 99.7,
+        "topic": 100.0,
+        "novelty": 85.7
+       },
+       "asOf": "2027-01-01T18:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "انترپیک میگه که به طور ناخواسته داده‌های چت و موقعیت رو به شخص ثالث فرستاده",
+        "excerpt": "آنترپیک گفته است که \"به طور ناخواسته\" عناوین چت کلود و داده‌های مکان را برای بیش از دو سال به سیستم عامل جلوگیری از کلاهبرداری شخص ثالث، سیفت ارسال کرده است. در یک به روز رسانی روز جمعه، آنترپیک نوشت که \"سیفت به تمام این داده‌ها نیاز ندارد و ما نباید آنها را ارسال می‌کردیم\"، همانطور که قبلا توسط آکسیوس و Business Insider گزارش شده است. سایت \"سیفت\" میگه",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2027-01-01T19:59:46Z"
+       }
+      }
+     },
+     "rank": 7,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -1239,15 +1309,15 @@
       "eventId": "5ad9c8e16bd3f669",
       "related": [],
       "score": {
-       "total": 67.2,
+       "total": 66.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 84.3,
+        "recency": 82.6,
         "topic": 75.0,
         "novelty": 91.3
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1257,7 +1327,7 @@
        }
       }
      },
-     "rank": 7,
+     "rank": 8,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1300,15 +1370,15 @@
       "eventId": "4443a102516a7f0b",
       "related": [],
       "score": {
-       "total": 66.5,
+       "total": 66.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 93.6,
+        "recency": 91.7,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1319,7 +1389,7 @@
        }
       }
      },
-     "rank": 8,
+     "rank": 9,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -1329,110 +1399,51 @@
     },
     {
      "article": {
-      "id": "6e8722b07f88841e",
-      "url": "https://www.youtube.com/shorts/sdt2k-hHrSE",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "10 questions with someone who sees Earth a little differently. 🛰️",
-      "excerpt": "We caught up with Planet Labs Chief Technologist & VP of Spacecraft Kiruthika Devaraj to talk space, AI, and life outside of work. Watch the full interview on Instagram: https://nvda.ws/4BYQCSv",
-      "lang": "en",
-      "publishedAt": "2026-12-29T19:32:04Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-29T20:50:35Z",
-      "day": "2026-12-29",
-      "category": "hardware",
-      "tags": [],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i4.ytimg.com/vi/sdt2k-hHrSE/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "sdt2k-hHrSE",
-       "url": "https://www.youtube.com/watch?v=sdt2k-hHrSE"
-      },
-      "eventId": "6e8722b07f88841e",
-      "related": [],
-      "score": {
-       "total": 66.2,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 83.3,
-        "topic": 70.0,
-        "novelty": 90.0
-       },
-       "asOf": "2027-01-01T11:00:17Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "10 سوال با کسی که زمین را کمی متفاوت می‌بیند",
-        "excerpt": "ما با \"پلانت لابراتوارز\" (Planet Labs) با \"کیروتیکا دیواراژ\" (Kiruthika Devaraj) (Chair Technologist & VP of Spacecraft) تماس گرفتیم تا در مورد فضا، هوش مصنوعی و زندگی خارج از کار صحبت کنیم. مصاحبه کامل را در اینستاگرام ببینید: https://nvda.ws/4BYQCSv",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-29T20:50:35Z"
-       }
-      }
-     },
-     "rank": 9,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "812341a1e9bc2e59",
-      "url": "https://www.theguardian.com/technology/2027/jan/01/used-smartphones-secondhand-electronics",
+      "id": "d78118109f334a6e",
+      "url": "https://www.theguardian.com/technology/ng-interactive/2027/jan/01/ai-terms-definition",
       "sourceId": "guardian-ai",
       "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Secondhand electronics marketplaces boomed in 2026 as device prices soared",
-      "excerpt": "Pressured by rising prices, consumers are driving double-digit growth for marketplaces that sell used smartphones As prices soared in 2026, consumers around the world increasingly chose cheaper secondhand smartphones, laptops and other electronics over brand new ones, many for the first time. As a result, marketplaces for refurbished or used electronics reported rapid, huge growth in 2026. And…",
+      "title": "How to speak AI: ‘meat proxy’, ‘agentic’ and 38 more terms for surviving our new reality",
+      "excerpt": "A crop of jargon like ‘vibe coding’ and ‘e/acc’ has reached the public – here are explanations for the non-tech-pilled If you live in one of the main tech hubs of the United States, you may have found in recent years that you are incapable of understanding advertisements on the subway walls or highway billboards unless you hold an engineering degree. Everyday commuters in New York and San…",
       "lang": "en",
-      "publishedAt": "2027-01-01T11:00:17Z",
+      "publishedAt": "2027-01-01T15:00:23Z",
       "dateEstimated": false,
-      "fetchedAt": "2027-01-01T11:22:43Z",
+      "fetchedAt": "2027-01-01T19:59:46Z",
       "day": "2027-01-01",
       "category": "policy",
       "tags": [
-       "technology",
        "ai (artificial intelligence)",
+       "technology",
        "computing",
-       "gadgets"
+       "language"
       ],
       "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/d06021569192df3c36a1d8ed15dd9e072eab9ab8/375_0_3750_3000/master/3750.jpg?width=700&quality=85&auto=format&fit=max&s=adc959ec8be80b27e6e78279d1f40a1a",
-       "credit": "Photograph: Sascha Steinbach/EPA",
+       "url": "https://i.guim.co.uk/img/media/d59e12590eb1b04c69de18daf09cf0416d7dd731/456_914_1481_1184/master/1481.jpg?width=700&quality=85&auto=format&fit=max&s=e4cdc2d562513ed04fcac10037f3dcb6",
+       "credit": "Illustration: Ana Malai/The Guardian",
        "kind": "feed",
        "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
       },
-      "eventId": "812341a1e9bc2e59",
+      "eventId": "d78118109f334a6e",
       "related": [],
       "score": {
-       "total": 65.8,
+       "total": 65.9,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 99.1,
         "topic": 85.0,
-        "novelty": 90.0
+        "novelty": 93.3
        },
-       "asOf": "2027-01-01T11:00:17Z"
+       "asOf": "2027-01-01T18:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "بازار الکترونیک استفاده شده در سال 2026 با افزایش قیمت دستگاه‌ها رونق یافت",
-        "excerpt": "تحت فشار افزایش قیمت‌ها، مصرف کنندگان در حال رشد دو رقمی برای بازار‌هایی هستند که تلفن‌های هوشمند استفاده شده را می‌فروشند همانطور که قیمت‌ها در سال 2026 افزایش یافته است، مصرف کنندگان در سراسر جهان به طور فزاینده ای تلفن‌های هوشمند، لپ تاپ‌ها و سایر وسایل الکترونیکی ارزان‌تر را به جای تلفن‌های جدید، برای اولین بار انتخاب می‌کنند. در نتیجه، بازارهای الکترونیک بازسازی شده یا استفاده شده در سال ۲۰۲۶ رشد سریع و عظیم را گزارش کردند. و...",
+        "title": "چگونه با هوش مصنوعی صحبت کنیم: ⁇ meat proxy ⁇، ⁇ agentic ⁇ و 38 اصطلاح دیگر برای زنده ماندن از واقعیت جدید ما",
+        "excerpt": "یک محصول از ژارگون مانند ⁇ vibe coding ⁇ و ⁇ e/acc ⁇ به عموم رسیده است ⁇ در اینجا توضیحات برای غیر تکنولوژیک است اگر شما در یکی از مراکز اصلی فناوری ایالات متحده زندگی می‌کنید، ممکن است در سال‌های اخیر متوجه شده باشید که شما قادر به درک تبلیغات در دیوار‌های مترو یا تخته‌های تبلیغاتی جاده ای نیستید مگر اینکه مدرک مهندسی داشته باشید. مسافران روزانه در نیویورک و سان...",
         "engine": "nllb-200-distilled-600M",
-        "at": "2027-01-01T11:22:43Z"
+        "at": "2027-01-01T19:59:46Z"
        }
       }
      },
