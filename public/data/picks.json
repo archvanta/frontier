@@ -1,6 +1,6 @@
 {
  "schemaVersion": 3,
- "asOf": "2026-12-31T19:27:58Z",
+ "asOf": "2027-01-01T00:00:00Z",
  "weights": {
   "reliability": 0.3,
   "corroboration": 0.25,
@@ -10,8 +10,8 @@
  },
  "windows": {
   "daily": {
-   "from": "2026-12-30T19:27:58Z",
-   "to": "2026-12-31T19:27:58Z",
+   "from": "2026-12-31T00:00:00Z",
+   "to": "2027-01-01T00:00:00Z",
    "halfLifeHours": 12,
    "picks": [
     {
@@ -47,15 +47,15 @@
       "eventId": "906af0ccad1a2d49",
       "related": [],
       "score": {
-       "total": 68.4,
+       "total": 64.6,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 81.9,
+        "recency": 63.0,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -106,15 +106,15 @@
       "eventId": "4e230cbb3fa6fa8a",
       "related": [],
       "score": {
-       "total": 67.5,
+       "total": 63.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 80.1,
+        "recency": 61.7,
         "topic": 90.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -166,15 +166,15 @@
       "eventId": "409a095bc867a4de",
       "related": [],
       "score": {
-       "total": 67.4,
+       "total": 63.2,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 91.5,
+        "recency": 70.5,
         "topic": 65.0,
         "novelty": 93.3
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -189,6 +189,68 @@
      "sources": 1,
      "reason": [
       "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "4443a102516a7f0b",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+      "sourceId": "guardian-ai",
+      "sourceName": "The Guardian — Artificial intelligence",
+      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "excerpt": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used…",
+      "lang": "en",
+      "publishedAt": "2026-12-31T12:00:49Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-31T15:25:42Z",
+      "day": "2026-12-31",
+      "category": "models",
+      "tags": [
+       "technology",
+       "google",
+       "ai (artificial intelligence)",
+       "alphabet",
+       "children's tech",
+       "chatbots"
+      ],
+      "entities": [
+       "google"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i.guim.co.uk/img/media/00a401016525643fcd4b8f9aa5a2454e59d835a9/291_0_2906_2325/master/2906.jpg?width=700&quality=85&auto=format&fit=max&s=2b71820b707efce21e4a5736ae583c66",
+       "credit": "Photograph: Jeff Chiu/AP",
+       "kind": "feed",
+       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+      },
+      "eventId": "4443a102516a7f0b",
+      "related": [],
+      "score": {
+       "total": 57.8,
+       "parts": {
+        "reliability": 80.0,
+        "corroboration": 0.0,
+        "recency": 50.0,
+        "topic": 100.0,
+        "novelty": 87.5
+       },
+       "asOf": "2027-01-01T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "گوگل موافقت را به عنوان یک افزایش سرعت در مسابقه هوش مصنوعی به عنوان یک اشتباه محاسبه 1 میلیارد دلاری در نظر گرفته است.",
+        "excerpt": "در تلاش عجله ای خود برای بالا بردن جمینی از موقعیت شکست خورده، غول فناوری استفاده کنندگان را به طور ناگهانی در پایان سال 2024، مدیران گوگل نگران بودند که دستیار هوش مصنوعی شرکت، جمینی، به اندازه کافی سریع رشد نمی‌کند. اما این غول تکنولوژی چیزی داشت که تعداد کمی از رقبای آن در زمینه هوش مصنوعی داشت... مخاطبان اسیر ده‌ها میلیون کودک و دانش آموز بودند که قبلاً از...",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-31T15:25:42Z"
+       }
+      }
+     },
+     "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-2",
       "first-report",
       "top-factor-reliability"
      ]
@@ -226,15 +288,15 @@
       "eventId": "41d836294ae92fbc",
       "related": [],
       "score": {
-       "total": 61.8,
+       "total": 57.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 94.6,
+        "recency": 72.8,
         "topic": 65.0,
         "novelty": 91.7
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -245,7 +307,7 @@
        }
       }
      },
-     "rank": 4,
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-2",
@@ -279,15 +341,15 @@
       "eventId": "c0d9030908fd4312",
       "related": [],
       "score": {
-       "total": 61.1,
+       "total": 56.5,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 100.0,
+        "recency": 77.0,
         "topic": 55.0,
         "novelty": 88.9
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -295,68 +357,6 @@
         "excerpt": "هوش مصنوعی ممکن است در حال حاضر با ایده‌های خودش، از جمله یک نوع عجیب و غریب از ریاضیات.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-31T21:55:59Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-2",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4443a102516a7f0b",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
-      "excerpt": "In its hasty endeavor to lift Gemini out of the underdog position, the tech giant steamrollered users’ consent At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough. But the tech giant had something few of its rivals in artificial intelligence had – a captive audience of tens of millions of children and students who already used…",
-      "lang": "en",
-      "publishedAt": "2026-12-31T12:00:49Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-31T15:25:42Z",
-      "day": "2026-12-31",
-      "category": "models",
-      "tags": [
-       "technology",
-       "google",
-       "ai (artificial intelligence)",
-       "alphabet",
-       "children's tech",
-       "chatbots"
-      ],
-      "entities": [
-       "google"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i.guim.co.uk/img/media/00a401016525643fcd4b8f9aa5a2454e59d835a9/291_0_2906_2325/master/2906.jpg?width=700&quality=85&auto=format&fit=max&s=2b71820b707efce21e4a5736ae583c66",
-       "credit": "Photograph: Jeff Chiu/AP",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
-      },
-      "eventId": "4443a102516a7f0b",
-      "related": [],
-      "score": {
-       "total": 60.8,
-       "parts": {
-        "reliability": 80.0,
-        "corroboration": 0.0,
-        "recency": 65.0,
-        "topic": 100.0,
-        "novelty": 87.5
-       },
-       "asOf": "2026-12-31T19:27:58Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "گوگل موافقت را به عنوان یک افزایش سرعت در مسابقه هوش مصنوعی به عنوان یک اشتباه محاسبه 1 میلیارد دلاری در نظر گرفته است.",
-        "excerpt": "در تلاش عجله ای خود برای بالا بردن جمینی از موقعیت شکست خورده، غول فناوری استفاده کنندگان را به طور ناگهانی در پایان سال 2024، مدیران گوگل نگران بودند که دستیار هوش مصنوعی شرکت، جمینی، به اندازه کافی سریع رشد نمی‌کند. اما این غول تکنولوژی چیزی داشت که تعداد کمی از رقبای آن در زمینه هوش مصنوعی داشت... مخاطبان اسیر ده‌ها میلیون کودک و دانش آموز بودند که قبلاً از...",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-31T15:25:42Z"
        }
       }
      },
@@ -371,8 +371,8 @@
    ]
   },
   "weekly": {
-   "from": "2026-12-24T19:27:58Z",
-   "to": "2026-12-31T19:27:58Z",
+   "from": "2026-12-25T00:00:00Z",
+   "to": "2027-01-01T00:00:00Z",
    "halfLifeHours": 72,
    "picks": [
     {
@@ -408,15 +408,15 @@
       "eventId": "906af0ccad1a2d49",
       "related": [],
       "score": {
-       "total": 71.3,
+       "total": 70.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.7,
+        "recency": 92.6,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -467,15 +467,15 @@
       "eventId": "4e230cbb3fa6fa8a",
       "related": [],
       "score": {
-       "total": 70.8,
+       "total": 70.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 96.4,
+        "recency": 92.3,
         "topic": 90.0,
         "novelty": 80.0
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -527,15 +527,15 @@
       "eventId": "409a095bc867a4de",
       "related": [],
       "score": {
-       "total": 68.8,
+       "total": 67.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 98.5,
+        "recency": 94.3,
         "topic": 65.0,
         "novelty": 93.3
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -589,15 +589,15 @@
       "eventId": "4443a102516a7f0b",
       "related": [],
       "score": {
-       "total": 66.4,
+       "total": 65.6,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 93.1,
+        "recency": 89.1,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -648,15 +648,15 @@
       "eventId": "c009a8b59807a64a",
       "related": [],
       "score": {
-       "total": 66.1,
+       "total": 65.4,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 77.8,
+        "recency": 74.5,
         "topic": 70.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -707,15 +707,15 @@
       "eventId": "5b47fd950137b897",
       "related": [],
       "score": {
-       "total": 65.4,
+       "total": 64.9,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 60.3,
+        "recency": 57.8,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -766,15 +766,15 @@
       "eventId": "8a431da1de2934af",
       "related": [],
       "score": {
-       "total": 63.7,
+       "total": 63.0,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 82.0,
+        "recency": 78.5,
         "topic": 65.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -795,59 +795,53 @@
     },
     {
      "article": {
-      "id": "a4fc558a2eb0090a",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/ai-humans-want-more-rapid-technology",
-      "sourceId": "guardian-ai",
-      "sourceName": "The Guardian — Artificial intelligence",
-      "title": "AI doesn’t scare me. Why? Because humans will always want more | Naomi Alderman",
-      "excerpt": "The rapid march of technology is fuelled by something no one has yet solved: human desire. Here are some of the ways that may play out As a science-fiction writer with a background in tech, I pay close attention to predictions about AI. Some of them strike me as sci-fi. Others seem more realistic. The key to figuring out which is which is understanding human desire. You cannot overestimate how…",
+      "id": "5ad9c8e16bd3f669",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face Blog",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "excerpt": "",
       "lang": "en",
-      "publishedAt": "2026-12-31T06:00:42Z",
+      "publishedAt": "2026-12-30T00:00:00Z",
       "dateEstimated": false,
-      "fetchedAt": "2026-12-31T06:45:09Z",
-      "day": "2026-12-31",
-      "category": "policy",
-      "tags": [
-       "ai (artificial intelligence)",
-       "technology",
-       "science",
-       "computing",
-       "inequality"
+      "fetchedAt": "2026-12-31T21:55:59Z",
+      "day": "2026-12-30",
+      "category": "open-source",
+      "tags": [],
+      "entities": [
+       "huggingface"
       ],
-      "entities": [],
       "brand": null,
       "image": {
-       "url": "https://i.guim.co.uk/img/media/4f5788a8bf881b0217ce47b7de4bd7a6460decc4/0_0_6634_5307/master/6634.jpg?width=700&quality=85&auto=format&fit=max&s=88b17176f90f5c1eee650f658ada8d6a",
-       "credit": "Photograph: SCIENCE PHOTO LIBRARY/Getty Images/Science Photo Library RF",
-       "kind": "feed",
-       "sourceUrl": "https://www.theguardian.com/technology/artificialintelligenceai/rss"
+       "url": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+       "kind": "og",
+       "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery"
       },
-      "eventId": "a4fc558a2eb0090a",
+      "eventId": "5ad9c8e16bd3f669",
       "related": [],
       "score": {
-       "total": 63.6,
+       "total": 63.0,
        "parts": {
-        "reliability": 80.0,
+        "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.9,
-        "topic": 85.0,
-        "novelty": 92.9
+        "recency": 63.0,
+        "topic": 75.0,
+        "novelty": 91.3
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
-        "title": "هوش مصنوعی منو نمیترسونه چرا؟ چون انسان‌ها همیشه بیشتر میخوان",
-        "excerpt": "پیشرفت سریع تکنولوژی توسط چیزی که هنوز کسی حل نکرده است تقویت می‌شود: تمایلات انسانی. در اینجا برخی از راه‌هایی وجود دارد که ممکن است به عنوان یک نویسنده داستان‌های علمی تخیلی با سابقه در فناوری، به پیش بینی‌های مربوط به هوش مصنوعی توجه می‌کنم. برخی از آنها به نظر من به عنوان علمی تخیلی. بعضی‌ها واقع بین‌تر به نظر می‌رسند. کلید برای فهمیدن اینکه چه چیزی هست، فهمیدن خواسته‌های انسانی است. نمیتونی بیش از حد ارزیابی کنی که چطور...",
+        "title": "کشف منابع ارگانیک 1.0 و بانیان: اتصال ارگانی‌ها به داده‌های باز جهان",
         "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-31T06:45:09Z"
+        "at": "2026-12-31T21:55:59Z"
        }
       }
      },
      "rank": 8,
      "sources": 1,
      "reason": [
-      "tier-2",
+      "tier-1",
       "first-report",
       "top-factor-reliability"
      ]
@@ -855,8 +849,8 @@
    ]
   },
   "monthly": {
-   "from": "2026-12-01T19:27:58Z",
-   "to": "2026-12-31T19:27:58Z",
+   "from": "2026-12-02T00:00:00Z",
+   "to": "2027-01-01T00:00:00Z",
    "halfLifeHours": 240,
    "picks": [
     {
@@ -892,15 +886,15 @@
       "eventId": "906af0ccad1a2d49",
       "related": [],
       "score": {
-       "total": 71.8,
+       "total": 71.5,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.0,
+        "recency": 97.7,
         "topic": 80.0,
         "novelty": 100.0
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -912,65 +906,6 @@
       }
      },
      "rank": 1,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "4e230cbb3fa6fa8a",
-      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore",
-      "sourceId": "aws-ml",
-      "sourceName": "AWS Machine Learning Blog",
-      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
-      "excerpt": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
-      "lang": "en",
-      "publishedAt": "2026-12-31T15:38:00Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-31T15:48:37Z",
-      "day": "2026-12-31",
-      "category": "safety",
-      "tags": [
-       "advanced (300)",
-       "amazon bedrock agentcore",
-       "customer solutions"
-      ],
-      "entities": [
-       "amazon"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21965-1.png",
-       "alt": "Architecture diagram. Monitoring events enter through Slack, and SRE requests for analysis and tasks enter through Slack or the web console. On the Slack path, Amazon API Gateway receives and relays r",
-       "kind": "feed",
-       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
-      },
-      "eventId": "4e230cbb3fa6fa8a",
-      "related": [],
-      "score": {
-       "total": 71.3,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 98.9,
-        "topic": 90.0,
-        "novelty": 80.0
-       },
-       "asOf": "2026-12-31T19:27:58Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "AIOps حساب سامسونگ: سفر اتوماسیون عملیات چند عامل با Amazon Bedrock AgentCore",
-        "excerpt": "تیم SRE حساب سامسونگ یک سیستم AIOps اجنتیک را در آمازون Bedrock AgentCore ساخت تا یک سرویس استفاده شده توسط 2.1 میلیارد نفر را اداره کند. بخش 1 معماری چند عامل و پایه‌های عملیات قابل اعتماد را پوشش می‌دهد: زمان اجرا مدیریت شده، قابل مشاهده، ارزیابی و محافظ، با کنترل انسان تغییرات با ریسک بالاتر.",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-31T15:48:37Z"
-       }
-      }
-     },
-     "rank": 2,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1013,15 +948,15 @@
        "945597f48594e545"
       ],
       "score": {
-       "total": 71.3,
+       "total": 71.1,
        "parts": {
         "reliability": 100.0,
         "corroboration": 50.0,
-        "recency": 50.1,
+        "recency": 49.4,
         "topic": 100.0,
         "novelty": 37.5
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1032,11 +967,70 @@
        }
       }
      },
-     "rank": 3,
+     "rank": 2,
      "sources": 2,
      "reason": [
       "tier-1",
       "voices-2",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "4e230cbb3fa6fa8a",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore",
+      "sourceId": "aws-ml",
+      "sourceName": "AWS Machine Learning Blog",
+      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "excerpt": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+      "lang": "en",
+      "publishedAt": "2026-12-31T15:38:00Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-31T15:48:37Z",
+      "day": "2026-12-31",
+      "category": "safety",
+      "tags": [
+       "advanced (300)",
+       "amazon bedrock agentcore",
+       "customer solutions"
+      ],
+      "entities": [
+       "amazon"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-21965-1.png",
+       "alt": "Architecture diagram. Monitoring events enter through Slack, and SRE requests for analysis and tasks enter through Slack or the web console. On the Slack path, Amazon API Gateway receives and relays r",
+       "kind": "feed",
+       "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/feed/"
+      },
+      "eventId": "4e230cbb3fa6fa8a",
+      "related": [],
+      "score": {
+       "total": 71.0,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 97.6,
+        "topic": 90.0,
+        "novelty": 80.0
+       },
+       "asOf": "2027-01-01T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "AIOps حساب سامسونگ: سفر اتوماسیون عملیات چند عامل با Amazon Bedrock AgentCore",
+        "excerpt": "تیم SRE حساب سامسونگ یک سیستم AIOps اجنتیک را در آمازون Bedrock AgentCore ساخت تا یک سرویس استفاده شده توسط 2.1 میلیارد نفر را اداره کند. بخش 1 معماری چند عامل و پایه‌های عملیات قابل اعتماد را پوشش می‌دهد: زمان اجرا مدیریت شده، قابل مشاهده، ارزیابی و محافظ، با کنترل انسان تغییرات با ریسک بالاتر.",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-31T15:48:37Z"
+       }
+      }
+     },
+     "rank": 3,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
       "top-factor-reliability"
      ]
     },
@@ -1072,15 +1066,15 @@
       "eventId": "5b47fd950137b897",
       "related": [],
       "score": {
-       "total": 70.5,
+       "total": 70.3,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 85.9,
+        "recency": 84.8,
         "topic": 100.0,
         "novelty": 83.3
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1092,6 +1086,65 @@
       }
      },
      "rank": 4,
+     "sources": 1,
+     "reason": [
+      "tier-1",
+      "first-report",
+      "top-factor-reliability"
+     ]
+    },
+    {
+     "article": {
+      "id": "c009a8b59807a64a",
+      "url": "https://www.youtube.com/shorts/ctSHsEoSdTc",
+      "sourceId": "nvidia-youtube",
+      "sourceName": "NVIDIA (YouTube)",
+      "title": "Las Vegas, we’ll see you soon. 👀",
+      "excerpt": "Experience the future of AI, from work to play, with NVIDIA at #CES2027. January 5–9. See what’s ahead: nvidia.com/en-us/events/ces",
+      "lang": "en",
+      "publishedAt": "2026-12-30T17:24:21Z",
+      "dateEstimated": false,
+      "fetchedAt": "2026-12-30T17:45:04Z",
+      "day": "2026-12-30",
+      "category": "hardware",
+      "tags": [],
+      "entities": [
+       "nvidia"
+      ],
+      "brand": null,
+      "image": {
+       "url": "https://i4.ytimg.com/vi/ctSHsEoSdTc/hqdefault.jpg",
+       "kind": "feed",
+       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
+      },
+      "video": {
+       "provider": "youtube",
+       "id": "ctSHsEoSdTc",
+       "url": "https://www.youtube.com/watch?v=ctSHsEoSdTc"
+      },
+      "eventId": "c009a8b59807a64a",
+      "related": [],
+      "score": {
+       "total": 68.8,
+       "parts": {
+        "reliability": 100.0,
+        "corroboration": 0.0,
+        "recency": 91.5,
+        "topic": 70.0,
+        "novelty": 100.0
+       },
+       "asOf": "2027-01-01T00:00:00Z"
+      },
+      "tr": {
+       "fa": {
+        "title": "لاس وگاس، به زودی میبینیم",
+        "excerpt": "تجربه آینده هوش مصنوعی، از کار به بازی، با NVIDIA در #CES2027 ژانویه 59 ببینید چه اتفاقی می‌افتد: nvidia.com/en-us/events/ces",
+        "engine": "nllb-200-distilled-600M",
+        "at": "2026-12-30T17:45:04Z"
+       }
+      }
+     },
+     "rank": 5,
      "sources": 1,
      "reason": [
       "tier-1",
@@ -1132,15 +1185,15 @@
       "eventId": "409a095bc867a4de",
       "related": [],
       "score": {
-       "total": 69.0,
+       "total": 68.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 99.6,
+        "recency": 98.3,
         "topic": 65.0,
         "novelty": 93.3
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1148,65 +1201,6 @@
         "excerpt": "Amazon EBS Adaptive Volumes (gp3a و io2a) حساب ذخیره سازی بر روی داده‌هایی که شما ذخیره می‌کنید، نه ظرفیت شما فراهم می‌کند، بنابراین حجم‌های مهاجرت شده می‌توانند اندازه‌های خود را در محل حفظ کنند بدون پرداخت فضای خالی. AWS Transform نوع حجم EBS مناسب را برای هر بار کاری در طول ارزیابی مهاجرت توصیه می‌کند و آن را به حجم‌های سازنده مهاجرت می‌کند.",
         "engine": "nllb-200-distilled-600M",
         "at": "2026-12-31T21:55:59Z"
-       }
-      }
-     },
-     "rank": 5,
-     "sources": 1,
-     "reason": [
-      "tier-1",
-      "first-report",
-      "top-factor-reliability"
-     ]
-    },
-    {
-     "article": {
-      "id": "c009a8b59807a64a",
-      "url": "https://www.youtube.com/shorts/ctSHsEoSdTc",
-      "sourceId": "nvidia-youtube",
-      "sourceName": "NVIDIA (YouTube)",
-      "title": "Las Vegas, we’ll see you soon. 👀",
-      "excerpt": "Experience the future of AI, from work to play, with NVIDIA at #CES2027. January 5–9. See what’s ahead: nvidia.com/en-us/events/ces",
-      "lang": "en",
-      "publishedAt": "2026-12-30T17:24:21Z",
-      "dateEstimated": false,
-      "fetchedAt": "2026-12-30T17:45:04Z",
-      "day": "2026-12-30",
-      "category": "hardware",
-      "tags": [],
-      "entities": [
-       "nvidia"
-      ],
-      "brand": null,
-      "image": {
-       "url": "https://i4.ytimg.com/vi/ctSHsEoSdTc/hqdefault.jpg",
-       "kind": "feed",
-       "sourceUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHuiy8bXnmK5nisYHUd1J5g"
-      },
-      "video": {
-       "provider": "youtube",
-       "id": "ctSHsEoSdTc",
-       "url": "https://www.youtube.com/watch?v=ctSHsEoSdTc"
-      },
-      "eventId": "c009a8b59807a64a",
-      "related": [],
-      "score": {
-       "total": 69.0,
-       "parts": {
-        "reliability": 100.0,
-        "corroboration": 0.0,
-        "recency": 92.7,
-        "topic": 70.0,
-        "novelty": 100.0
-       },
-       "asOf": "2026-12-31T19:27:58Z"
-      },
-      "tr": {
-       "fa": {
-        "title": "لاس وگاس، به زودی میبینیم",
-        "excerpt": "تجربه آینده هوش مصنوعی، از کار به بازی، با NVIDIA در #CES2027 ژانویه 59 ببینید چه اتفاقی می‌افتد: nvidia.com/en-us/events/ces",
-        "engine": "nllb-200-distilled-600M",
-        "at": "2026-12-30T17:45:04Z"
        }
       }
      },
@@ -1245,15 +1239,15 @@
       "eventId": "5ad9c8e16bd3f669",
       "related": [],
       "score": {
-       "total": 68.0,
+       "total": 67.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 88.2,
+        "recency": 87.1,
         "topic": 75.0,
         "novelty": 91.3
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1306,15 +1300,15 @@
       "eventId": "4443a102516a7f0b",
       "related": [],
       "score": {
-       "total": 67.3,
+       "total": 67.1,
        "parts": {
         "reliability": 80.0,
         "corroboration": 0.0,
-        "recency": 97.9,
+        "recency": 96.6,
         "topic": 100.0,
         "novelty": 87.5
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1365,15 +1359,15 @@
       "eventId": "6e8722b07f88841e",
       "related": [],
       "score": {
-       "total": 66.9,
+       "total": 66.7,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 87.1,
+        "recency": 85.9,
         "topic": 70.0,
         "novelty": 90.0
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
@@ -1424,15 +1418,15 @@
       "eventId": "8a431da1de2934af",
       "related": [],
       "score": {
-       "total": 66.1,
+       "total": 65.8,
        "parts": {
         "reliability": 100.0,
         "corroboration": 0.0,
-        "recency": 94.2,
+        "recency": 93.0,
         "topic": 65.0,
         "novelty": 75.0
        },
-       "asOf": "2026-12-31T19:27:58Z"
+       "asOf": "2027-01-01T00:00:00Z"
       },
       "tr": {
        "fa": {
